@@ -1068,5 +1068,22 @@
     "summary": null,
     "source": "collection",
     "priority": 2
+  },
+  {
+    "id": "a86c5fc5eac0",
+    "org": "BD Govt Job (সংকলন)",
+    "title": "বাংলাদেশ নৌবাহিনী নিয়োগ বিজ্ঞপ্তি ২০২৬ Navy Job Circular 2026",
+    "positions": "1",
+    "posted": "2026-11-28",
+    "startDate": "2026-11-20",
+    "deadline": null,
+    "eligibility": null,
+    "applyMode": null,
+    "applyUrl": "https://bdgovtjob.net/bangladesh-navy-job-circular/",
+    "pdfUrl": null,
+    "sourceUrl": "https://bdgovtjob.net/bangladesh-navy-job-circular/",
+    "summary": null,
+    "source": "collection",
+    "priority": 2
   }
 ]
