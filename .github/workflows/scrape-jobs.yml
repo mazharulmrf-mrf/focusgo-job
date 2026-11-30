@@ -18,6 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
       - name: Unzip if a zip was uploaded
         run: |
           shopt -s nullglob
@@ -32,17 +33,23 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - name: Commit if changed
+        id: commit
         run: |
           git config user.name "jobs-bot"
           git config user.email "jobs-bot@users.noreply.github.com"
           git add -A
-          if git diff --staged --quiet; then echo "No changes"; exit 0; fi
+          if git diff --staged --quiet; then echo "No changes"; echo "committed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           git commit -m "chore: update"
           # Run চলার সময় repo-তে অন্য commit এলে push reject হয় — তাই pull করে আবার চেষ্টা করে।
           # jobs.json generated file, conflict হলে bot-এর version-টাই থাকবে (-X theirs)।
           for i in 1 2 3 4 5; do
-            git pull --no-rebase -X theirs origin main && git push && exit 0
+            if git pull --no-rebase -X theirs origin main && git push; then echo "committed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
             echo "Push rejected, retry $i..."
             sleep 10
           done
           echo "Push failed after retries" && exit 1
+      - name: Notify app about new circulars
+        if: steps.commit.outputs.committed == 'true'
+        run: node scripts/notify-new.mjs
+        env:
+          NOTIFY_SECRET: ${{ secrets.NOTIFY_SECRET }}
