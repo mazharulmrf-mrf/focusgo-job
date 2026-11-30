@@ -4,9 +4,9 @@ import fs from "node:fs";
 import crypto from "node:crypto";
 import * as cheerio from "cheerio";
 import { SOURCES } from "./sources.mjs";
-import { findDeadline, findStart, findPositions, todayDhaka, addDays, diffDays } from "./lib.mjs";
+import { findDeadline, findStart, findPositions, findDate, todayDhaka, addDays, diffDays } from "./lib.mjs";
 
-const OUT = "public/jobs.json", PENDING = "public/pending.json", MANUAL = "data/manual.json";
+const OUT = "public/jobs.json", PENDING = "public/pending.json", MANUAL = "data/manual.json", IOUT = "public/internships.json";
 const KEEP_AFTER_DEADLINE = 14;       // মেয়াদ শেষের পর কত দিন লিস্টে রাখবে
 const UA = "Mozilla/5.0 (compatible; FocusGoJobsBot/1.0)";
 const today = todayDhaka();
@@ -197,6 +197,67 @@ function isEduInstitution(j) {
   return EDU_WORDS.some((w) => t.includes(w.toLowerCase()));
 }
 
+
+// ============ Internship (MGTLink-এর জন্য): শুধু internship post ============
+// Source: bdjobslive-এর internship page (BDJobs-এর post-গুলোই ওখানে সাজানো থাকে, deadline-সহ)।
+// পাশাপাশি সরকারি jobs list থেকে internship শিরোনামের circular-গুলোও (BRTA/মন্ত্রণালয় ইত্যাদি) যোগ হয়।
+// এই অংশ fail করলে jobs-এর run থামবে না — main() থেকে try/catch দিয়ে ডাকা হয়।
+const INTERN_LIST_URL = "https://bdjobslive.com/bdjobs-circular/internship-opportunity";
+const BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36";
+async function getBrowser(url) {
+  const r = await fetch(url, { headers: { "User-Agent": BROWSER_UA }, signal: AbortSignal.timeout(25000) });
+  if (!r.ok) throw new Error(`${r.status} ${url}`);
+  return r.text();
+}
+async function scrapeInternships(govtJobs) {
+  const prev = read(IOUT);
+  const byId = new Map(prev.map((j) => [j.id, j]));
+  let freshCount = 0;
+  try {
+    const listHtml = await getBrowser(INTERN_LIST_URL);
+    const $l = cheerio.load(listHtml);
+    const links = new Set();
+    $l('a[href*="/bdjobs-details/"]').each((_, a) => {
+      try { links.add(new URL($l(a).attr("href"), INTERN_LIST_URL).href); } catch {}
+    });
+    console.log(`Internships: listing-এ ${links.size}টি post`);
+    for (const url of links) {
+      try {
+        const html = await getBrowser(url);
+        const $ = cheerio.load(html);
+        const pageText = clean($("body").text());
+        const titleTag = clean($("title").text()); // "Telesales (Intern) | Felna Tech - BDJobs Live"
+        const parts = titleTag.split("|").map((x) => x.trim());
+        const title = (clean($("h1").first().text()) || parts[0] || "").replace(/⭐/g, "").replace(/\s*Featured Job\s*$/i, "").trim();
+        const org = (parts[1] || "").replace(/\s*-\s*BDJobs Live.*$/i, "").trim();
+        if (!title || title.length < 3) continue;
+        const deadline = findDeadline(pageText);
+        const pubM = pageText.match(/Published\s*:?\s*(\d{1,2}\s+[A-Za-z]+\s+\d{4})/i);
+        const posted = pubM ? findDate(pubM[1]) : null;
+        const locM = pageText.match(/Location\s*:?\s*([^|]{2,60}?)(?=\s+Salary\s*:|\s+Experience\s*:|$)/i);
+        const item = {
+          id: "int-" + idOf(url), title, org,
+          location: locM ? clean(locM[1]) : null,
+          positions: (() => { const v = findPositions(pageText); return v && /\d/.test(v) ? v.replace(/,+$/, "") : null; })(),
+          posted, deadline, applyUrl: url, source: "bdjobs",
+        };
+        byId.set(item.id, item); freshCount++;
+      } catch (e) { console.warn("  internship detail fail:", e.message); }
+    }
+  } catch (e) { console.warn("Internships list fail:", e.message); }
+  // সরকারি internship circular — jobs list থেকেই
+  for (const j of govtJobs || []) {
+    if (!/ইন্টার্নশিপ|internship/i.test(j.title || "")) continue;
+    byId.set(j.id, { id: j.id, title: j.title, org: j.org, location: null, positions: j.positions ?? null,
+      posted: j.posted || j.startDate || null, deadline: j.deadline || null, applyUrl: j.applyUrl, source: j.source, govt: true });
+  }
+  const list = [...byId.values()]
+    .filter((j) => (j.deadline ? diffDays(j.deadline, today) >= 0 : j.posted ? diffDays(today, j.posted) <= 30 : false))
+    .sort((a, b) => ((a.deadline || "9999") < (b.deadline || "9999") ? -1 : 1));
+  fs.writeFileSync(IOUT, JSON.stringify(list, null, 2));
+  console.log(`✔ internships=${list.length} (নতুন scrape ${freshCount}টি)`);
+}
+
 async function main() {
   const jobs = read(OUT), pending = read(PENDING);
   const known = new Set([...jobs, ...pending].map((j) => j.id));
@@ -245,5 +306,6 @@ async function main() {
   fs.writeFileSync(OUT, JSON.stringify(noEdu, null, 2));
   fs.writeFileSync(PENDING, JSON.stringify(pending, null, 2));
   console.log(`✔ jobs=${noEdu.length} (+${added}), pending=${pending.length} (+${queued})`);
+  try { await scrapeInternships(noEdu); } catch (e) { console.warn("Internships fail:", e.message); }
 }
 main().catch((e) => { console.error(e); process.exit(1); });
