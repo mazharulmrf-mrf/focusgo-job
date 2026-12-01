@@ -6,7 +6,7 @@ import * as cheerio from "cheerio";
 import { SOURCES } from "./sources.mjs";
 import { findDeadline, findStart, findPositions, findDate, todayDhaka, addDays, diffDays } from "./lib.mjs";
 
-const OUT = "public/jobs.json", PENDING = "public/pending.json", MANUAL = "data/manual.json", IOUT = "public/internships.json";
+const OUT = "public/jobs.json", PENDING = "public/pending.json", MANUAL = "data/manual.json", IOUT = "public/internships.json", MANI = "data/manual-internships.json";
 const KEEP_AFTER_DEADLINE = 14;       // মেয়াদ শেষের পর কত দিন লিস্টে রাখবে
 const UA = "Mozilla/5.0 (compatible; FocusGoJobsBot/1.0)";
 const today = todayDhaka();
@@ -251,8 +251,15 @@ async function scrapeInternships(govtJobs) {
     byId.set(j.id, { id: j.id, title: j.title, org: j.org, location: null, positions: j.positions ?? null,
       posted: j.posted || j.startDate || null, deadline: j.deadline || null, applyUrl: j.applyUrl, source: j.source, govt: true });
   }
+  // হাতে-দেওয়া internship (data/manual-internships.json) — যেমন BRAC BRIDGE, bKash bnext, GP Nextern।
+  // এগুলো কোনো listing-এ থাকে না, তাই তালিকায় আলাদাভাবে মিশিয়ে দেওয়া হয়; মেয়াদ শেষ হলে বাদ।
+  for (const m of read(MANI)) {
+    if (!m || !m.id) continue;
+    if (m.deadline && diffDays(m.deadline, today) < 0) continue;
+    byId.set(m.id, m);
+  }
   const list = [...byId.values()]
-    .filter((j) => (j.deadline ? diffDays(j.deadline, today) >= 0 : j.posted ? diffDays(today, j.posted) <= 30 : false))
+    .filter((j) => (j.manual || (j.deadline ? diffDays(j.deadline, today) >= 0 : j.posted ? diffDays(today, j.posted) <= 30 : false)))
     .sort((a, b) => ((a.deadline || "9999") < (b.deadline || "9999") ? -1 : 1));
   fs.writeFileSync(IOUT, JSON.stringify(list, null, 2));
   console.log(`✔ internships=${list.length} (নতুন scrape ${freshCount}টি)`);
