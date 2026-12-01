@@ -4,7 +4,7 @@ on:
     - cron: "0 */6 * * *"
   workflow_dispatch: {}
   push:
-    paths: ["*.zip", "data/manual.json", "scripts/**", "package.json", ".github/workflows/scrape-jobs.yml"]
+    paths: ["*.zip", "data/manual.json", "data/manual-internships.json", "scripts/**", "package.json", ".github/workflows/scrape-jobs.yml"]
 
 permissions:
   contents: write
@@ -32,6 +32,8 @@ jobs:
       - run: node scripts/scrape-jobs.mjs
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Scrape internships
+        run: node scripts/scrape-internships.mjs
       - name: Commit if changed
         id: commit
         run: |
