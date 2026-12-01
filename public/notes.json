@@ -413,7 +413,7 @@
           "id": "dhatu",
           "title": "ধাতু",
           "book": "অগ্রদূত বাংলা",
-          "page": 514,
+          "page": 514, "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/dhatu.pdf",
           "tags": [
             "ধাতু",
             "মৌলিক ধাতু",
@@ -940,7 +940,7 @@
           "id": "prokriti",
           "title": "প্রকৃতি",
           "book": "অগ্রদূত বাংলা",
-          "page": 517,
+          "page": 517, "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/prokriti.pdf",
           "tags": [
             "প্রকৃতি",
             "প্রাতিপদিক",
@@ -1288,7 +1288,7 @@
           "id": "pratyay",
           "title": "প্রত্যয়",
           "book": "অগ্রদূত বাংলা",
-          "page": 518,
+          "page": 518, "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/pratyay.pdf",
           "tags": [
             "প্রত্যয়",
             "কৃৎ প্রত্যয়",
@@ -1604,7 +1604,7 @@
           "id": "krit-pratyay",
           "title": "কৃৎ প্রত্যয়",
           "book": "অগ্রদূত বাংলা",
-          "page": 520,
+          "page": 520, "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/krit-pratyay.pdf",
           "tags": [
             "কৃৎ প্রত্যয়",
             "কৃদন্ত শব্দ",
@@ -2392,7 +2392,7 @@
           "id": "taddhit-pratyay",
           "title": "তদ্ধিত প্রত্যয়",
           "book": "অগ্রদূত বাংলা",
-          "page": 527,
+          "page": 527, "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/taddhit-pratyay.pdf",
           "tags": [
             "তদ্ধিত প্রত্যয়",
             "তদ্ধিতান্ত শব্দ",
