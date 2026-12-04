@@ -1,7 +1,9 @@
 // চালান: node scripts/scrape-news.mjs
 // ফল: public/news.json — StudyPlano Current Affairs ফিড: [{id, date, ts, title, summary, category, source, url}]
-// প্রতিটা বড় বাংলা পত্রিকার RSS (না পেলে হোমপেজ) থেকে সর্বশেষ headline সংগ্রহ করে,
+// যতগুলো বড় বাংলা/ইংরেজি পত্রিকা পারা যায়, সবগুলোই source — প্রতিটার সবচেয়ে নির্ভরযোগ্য machine-readable
+// channel ব্যবহার হয়: RSS → Google News sitemap → WordPress wp-json → dated sitemap → হোমপেজ।
 // article পড়ে ~৬০ শব্দের সারাংশ বানায় (ANTHROPIC_API_KEY থাকলে Claude, নাহলে extractive fallback)।
+// ইংরেজি পত্রিকার সারাংশও বাংলায় হয় (AI দিয়ে); AI না থাকলে ইংরেজি item skip করা হয়।
 // এরপর আলাদা editorial pass-এ পত্রিকাগুলোর সম্পাদকীয় (category "সম্পাদকীয়") ও মতামত/বিশ্লেষণ
 // (category "বিশ্লেষণ") পাতা থেকে আরও কিছু লেখা একই ফাইলে যোগ হয় — সারাংশে মূল বক্তব্য/যুক্তি থাকে।
 // কোনো source fail করলে শুধু ওইটা skip — script কখনো crash করে না।
@@ -11,29 +13,140 @@ import * as cheerio from "cheerio";
 import { todayDhaka, addDays, diffDays } from "./lib.mjs";
 
 const OUT = "public/news.json";
-const MAX_NEW = 35;        // প্রতি run-এ সর্বোচ্চ নতুন আইটেম
-const PER_SOURCE = 12;     // প্রতি পত্রিকা থেকে সর্বোচ্চ
+const MAX_NEW = 80;        // প্রতি run-এ সর্বোচ্চ নতুন আইটেম (সব source মিলিয়ে, trim-এর পর)
+const PER_SOURCE = 6;      // প্রতি পত্রিকা থেকে সর্বোচ্চ নতুন
+const EXAMINE_CAP = 25;    // প্রতি পত্রিকার সর্বোচ্চ কয়টা candidate যাচাই হবে
 const KEEP_DAYS = 45;      // এত দিনের পুরনো খবর ফাইলে থাকবে
 const FRESH_DAYS = 4;      // feed-এ এর চেয়ে পুরনো item নেবে না
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
 const CATEGORIES = ["জাতীয়", "আন্তর্জাতিক", "অর্থনীতি", "খেলা", "প্রযুক্তি", "স্বাস্থ্য", "চাকরি", "অন্যান্য"];
 const today = todayDhaka();
+const HAS_AI = !!process.env.ANTHROPIC_API_KEY;
 
+// channel type: rss | newsmap (Google News sitemap: title+date থাকে) | sitemap (plain urlset; title slug/article থেকে)
+//             | dailymap ({date} template-এ দৈনিক sitemap ফাইল) | wpjson | home (হোমপেজের headline link)
+// যেসব host এই VM থেকে 403/000 দেয়, সেগুলোর channel-ও রাখা আছে — Actions-এর IP থেকে চলতে পারে; fail হলে silent skip।
 const SOURCES = [
-  { name: "প্রথম আলো", rss: ["https://www.prothomalo.com/feed"], home: "https://www.prothomalo.com/" },
-  { name: "বিডিনিউজ টোয়েন্টিফোর", rss: ["https://bangla.bdnews24.com/rss.xml"], home: "https://bangla.bdnews24.com/" },
-  { name: "যুগান্তর", rss: ["https://www.jugantor.com/rss.xml"], home: "https://www.jugantor.com/" },
-  { name: "ইত্তেফাক", rss: ["https://www.ittefaq.com.bd/rss.xml"], home: "https://www.ittefaq.com.bd/" },
-  { name: "কালের কণ্ঠ", rss: ["https://www.kalerkantho.com/rss.xml"], home: "https://www.kalerkantho.com/" },
-  { name: "বাংলাদেশ প্রতিদিন", rss: ["https://www.bd-pratidin.com/rss.xml"], home: "https://www.bd-pratidin.com/" },
+  { name: "প্রথম আলো", channels: [
+    { t: "rss", u: "https://www.prothomalo.com/feed" },
+    { t: "home", u: "https://www.prothomalo.com/" },
+  ] },
+  { name: "বিডিনিউজ টোয়েন্টিফোর", channels: [
+    { t: "rss", u: "https://bangla.bdnews24.com/rss.xml" },
+    { t: "home", u: "https://bangla.bdnews24.com/" },
+  ] },
+  { name: "আজকের পত্রিকা", channels: [
+    { t: "rss", u: "https://www.ajkerpatrika.com/feed" },
+    { t: "newsmap", u: "https://www.ajkerpatrika.com/news-sitemap.xml" },
+    { t: "home", u: "https://www.ajkerpatrika.com/" },
+  ] },
+  { name: "সংবাদ", channels: [
+    { t: "rss", u: "https://www.sangbad.net.bd/rss.xml" },
+    { t: "home", u: "https://www.sangbad.net.bd/" },
+  ] },
+  { name: "মানবজমিন", channels: [
+    { t: "sitemap", u: "https://www.mzamin.com/post-sitemap.xml", path: "/article/" },
+    { t: "home", u: "https://www.mzamin.com/" },
+  ] },
+  { name: "ভোরের কাগজ", channels: [
+    { t: "dailymap", tpl: "https://www.bhorerkagoj.net/sitemap/sitemap-daily-{date}.xml" },
+    { t: "rss", u: "https://www.bhorerkagoj.com/rss.xml" },
+    { t: "home", u: "https://www.bhorerkagoj.net/" },
+  ] },
+  { name: "নয়াদিগন্ত", channels: [
+    { t: "dailymap", tpl: "https://dailynayadiganta.com/sitemap/news/{date}", suffix: ": Daily Naya Diganta (দৈনিক নয়া দিগন্ত)" },
+    { t: "home", u: "https://dailynayadiganta.com/" },
+  ] },
+  { name: "যুগান্তর", channels: [
+    { t: "newsmap", u: "https://www.jugantor.com/news_sitemap.xml" },
+    { t: "rss", u: "https://www.jugantor.com/rss.xml" },
+    { t: "home", u: "https://www.jugantor.com/" },
+  ] },
+  { name: "সমকাল", channels: [
+    { t: "rss", u: "https://samakal.com/rss.xml" },
+    { t: "dailymap", tpl: "https://samakal.com/sitemap/sitemap-daily-{date}.xml" },
+    { t: "home", u: "https://samakal.com/" },
+  ] },
+  { name: "ইত্তেফাক", channels: [
+    { t: "rss", u: "https://www.ittefaq.com.bd/rss.xml" },
+    { t: "newsmap", u: "https://www.ittefaq.com.bd/news_sitemap.xml" },
+    { t: "home", u: "https://www.ittefaq.com.bd/" },
+  ] },
+  { name: "কালের কণ্ঠ", channels: [
+    { t: "rss", u: "https://www.kalerkantho.com/rss.xml" },
+    { t: "newsmap", u: "https://www.kalerkantho.com/news_sitemap.xml" },
+    { t: "home", u: "https://www.kalerkantho.com/" },
+  ] },
+  { name: "বাংলাদেশ প্রতিদিন", channels: [
+    { t: "rss", u: "https://www.bd-pratidin.com/rss.xml" },
+    { t: "newsmap", u: "https://www.bd-pratidin.com/news_sitemap.xml" },
+    { t: "home", u: "https://www.bd-pratidin.com/" },
+  ] },
+  { name: "জনকণ্ঠ", channels: [
+    { t: "rss", u: "https://www.dailyjanakantha.com/rss.xml" },
+    { t: "newsmap", u: "https://www.dailyjanakantha.com/news_sitemap.xml" },
+    { t: "home", u: "https://www.dailyjanakantha.com/" },
+  ] },
+  { name: "ইনকিলাব", channels: [
+    { t: "rss", u: "https://www.dailyinqilab.com/rss.xml" },
+    { t: "newsmap", u: "https://www.dailyinqilab.com/news_sitemap.xml" },
+    { t: "home", u: "https://www.dailyinqilab.com/" },
+  ] },
+  { name: "জাগো নিউজ ২৪", channels: [
+    { t: "rss", u: "https://www.jagonews24.com/rss.xml" },
+    { t: "home", u: "https://www.jagonews24.com/" },
+  ] },
+  { name: "বাংলা ট্রিবিউন", channels: [
+    { t: "rss", u: "https://www.banglatribune.com/rss.xml" },
+    { t: "newsmap", u: "https://www.banglatribune.com/news_sitemap.xml" },
+    { t: "home", u: "https://www.banglatribune.com/" },
+  ] },
+  { name: "ঢাকা পোস্ট", channels: [
+    { t: "rss", u: "https://www.dhakapost.com/rss.xml" },
+    { t: "newsmap", u: "https://www.dhakapost.com/news_sitemap.xml" },
+    { t: "home", u: "https://www.dhakapost.com/" },
+  ] },
+  { name: "কালবেলা", channels: [
+    { t: "rss", u: "https://www.kalbela.com/rss.xml" },
+    { t: "newsmap", u: "https://www.kalbela.com/news_sitemap.xml" },
+    { t: "home", u: "https://www.kalbela.com/" },
+  ] },
+  { name: "দেশ রূপান্তর", channels: [
+    { t: "rss", u: "https://www.deshrupantor.com/rss.xml" },
+    { t: "newsmap", u: "https://www.deshrupantor.com/news_sitemap.xml" },
+    { t: "home", u: "https://www.deshrupantor.com/" },
+  ] },
+  { name: "সময় নিউজ", channels: [
+    { t: "rss", u: "https://www.somoynews.tv/rss.xml" },
+    { t: "newsmap", u: "https://www.somoynews.tv/news_sitemap.xml" },
+    { t: "home", u: "https://www.somoynews.tv/" },
+  ] },
+  { name: "একাত্তর", channels: [
+    { t: "rss", u: "https://ekattor.tv/rss.xml" },
+    { t: "home", u: "https://ekattor.tv/" },
+  ] },
+  { name: "The Daily Star", lang: "en", channels: [
+    { t: "rss", u: "https://www.thedailystar.net/rss.xml" },
+    { t: "home", u: "https://www.thedailystar.net/" },
+  ] },
+  { name: "Dhaka Tribune", lang: "en", channels: [
+    { t: "rss", u: "https://www.dhakatribune.com/rss.xml" },
+    { t: "rss", u: "https://www.dhakatribune.com/feed" },
+    { t: "home", u: "https://www.dhakatribune.com/" },
+  ] },
+  { name: "The Business Standard", lang: "en", channels: [
+    { t: "rss", u: "https://www.tbsnews.net/rss.xml" },
+    { t: "home", u: "https://www.tbsnews.net/" },
+  ] },
 ];
 
 // --- সম্পাদকীয় / বিশ্লেষণ pass-এর config ---
 // cat: "সম্পাদকীয়" = পত্রিকার নিজের (স্বাক্ষরবিহীন) সম্পাদকীয়; "বিশ্লেষণ" = স্বাক্ষরিত কলাম/মতামত/বিশ্লেষণ;
-// "auto" = article-এর byline দেখে ঠিক হবে (byline-এ "সম্পাদকীয়" থাকলে সম্পাদকীয়, নাহলে বিশ্লেষণ)।
-// via: "pa" = প্রথম আলোর পাতার embedded JSON (headline/slug/last-published-at); "links" = section পাতার <a> link।
+// "auto" = article-এর byline দেখে ঠিক হবে (byline-এ "সম্পাদকীয়"/"editorial" থাকলে সম্পাদকীয়, নাহলে বিশ্লেষণ)।
+// via: "pa" = প্রথম আলোর পাতার embedded JSON; "links" = section পাতার <a> link; "rss" = section RSS feed।
 // path থাকলে শুধু ওই path-যুক্ত article link নেবে। যেসব host এই VM থেকে 403 দেয়, সেগুলো Actions-এ চলতে পারে — fail হলে silent skip।
-const ED_MAX_NEW = 6;      // প্রতি run-এ সম্পাদকীয়+বিশ্লেষণ মিলিয়ে সর্বোচ্চ নতুন
+// lang: "en" হলে সারাংশ AI দিয়ে বাংলায় হবে; AI না থাকলে ওই source-এর editorial item নেওয়া হয় না।
+const ED_MAX_NEW = 10;     // প্রতি run-এ সম্পাদকীয়+বিশ্লেষণ মিলিয়ে সর্বোচ্চ নতুন
 const ED_PER_SOURCE = 2;   // প্রতি পত্রিকা থেকে category-প্রতি (সম্পাদকীয়/বিশ্লেষণ আলাদা bucket) সর্বোচ্চ
 const ED_FRESH_DAYS = 5;   // এর চেয়ে পুরনো লেখা নেবে না (তারিখ জানা থাকলে)
 const ED_SOURCES = [
@@ -59,6 +172,21 @@ const ED_SOURCES = [
     { url: "https://www.bd-pratidin.com/editorial", via: "links", path: "/editorial", cat: "সম্পাদকীয়" },
     { url: "https://www.bd-pratidin.com/opinion", via: "links", path: "/opinion/", cat: "বিশ্লেষণ" },
   ] },
+  { name: "আজকের পত্রিকা", sections: [
+    { url: "https://www.ajkerpatrika.com/opinion", via: "links", path: "/opinion", cat: "auto" },
+  ] },
+  { name: "সংবাদ", sections: [
+    { url: "https://www.sangbad.net.bd/opinion", via: "links", path: "/opinion", cat: "auto" },
+  ] },
+  { name: "The Daily Star", lang: "en", sections: [
+    { url: "https://www.thedailystar.net/opinion/rss.xml", via: "rss", cat: "auto" },
+  ] },
+  { name: "The Business Standard", lang: "en", sections: [
+    { url: "https://www.tbsnews.net/opinion", via: "links", path: "/opinion", cat: "auto" },
+  ] },
+  { name: "Dhaka Tribune", lang: "en", sections: [
+    { url: "https://www.dhakatribune.com/opinion", via: "links", path: "/opinion", cat: "auto" },
+  ] },
 ];
 
 const read = (p) => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch { return []; } };
@@ -69,12 +197,12 @@ const normTitle = (t) => clean(t).toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, "")
 const dhakaDate = (d) => new Date(d).toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" });
 
 async function get(url) {
-  const r = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(20000) });
+  const r = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(15000) });
   if (!r.ok) throw new Error(`${r.status} ${url}`);
   return r.text();
 }
 
-// --- প্রার্থী সংগ্রহ: RSS আগে, না হলে হোমপেজের headline link ---
+// --- প্রার্থী সংগ্রহ: channel অনুযায়ী parser ---
 function parseRss(xml) {
   const $ = cheerio.load(xml, { xmlMode: true });
   const out = [];
@@ -100,15 +228,66 @@ function parseRss(xml) {
   return out;
 }
 
-async function fromHome(src) {
-  const html = await get(src.home);
+// Google News sitemap: প্রতিটা <url>-এ loc + news:title + news:publication_date থাকে
+function parseNewsMap(xml) {
+  const $ = cheerio.load(xml, { xmlMode: true });
+  const out = [];
+  $("url").each((_, el) => {
+    const $el = $(el);
+    const link = clean($el.find("loc").first().text());
+    const title = clean($el.find("news\\:title").first().text());
+    const pub = $el.find("news\\:publication_date").first().text();
+    if (title.length >= 12 && /^https?:\/\//.test(link)) out.push({ title, url: link, pubDate: pub ? new Date(pub) : null, rssText: "" });
+  });
+  return out;
+}
+
+// plain urlset sitemap: loc + lastmod; title থাকলে slug থেকে (বাংলা headline-slug), নাহলে article page থেকে আসবে
+function slugTitle(url) {
+  try {
+    const seg = decodeURIComponent(new URL(url).pathname.split("/").filter(Boolean).pop() || "");
+    if (/^\d+$/.test(seg)) return "";
+    const t = clean(seg.replace(/[-_]+/g, " "));
+    return t.length >= 12 ? t : "";
+  } catch { return ""; }
+}
+function parseSitemap(xml, ch) {
+  const $ = cheerio.load(xml, { xmlMode: true });
+  const out = [];
+  $("url").each((_, el) => {
+    const $el = $(el);
+    const link = clean($el.find("loc").first().text());
+    if (!/^https?:\/\//.test(link)) return;
+    if (ch.path && !link.includes(ch.path)) return;
+    const lm = $el.find("lastmod").first().text();
+    out.push({ title: slugTitle(link), url: link, pubDate: lm ? new Date(lm) : null, rssText: "" });
+  });
+  return out;
+}
+
+// WordPress REST: title/excerpt/content সরাসরি JSON-এই থাকে
+function parseWpJson(txt) {
+  const posts = JSON.parse(txt);
+  if (!Array.isArray(posts)) return [];
+  const out = [];
+  for (const p of posts) {
+    const title = stripTags(p?.title?.rendered || "");
+    const link = p?.link || "";
+    const body = stripTags(p?.content?.rendered || "") || stripTags(p?.excerpt?.rendered || "");
+    if (title.length >= 12 && /^https?:\/\//.test(link)) out.push({ title, url: link, pubDate: p?.date ? new Date(p.date) : null, rssText: body });
+  }
+  return out;
+}
+
+async function fromHome(homeUrl) {
+  const html = await get(homeUrl);
   const $ = cheerio.load(html);
-  const host = new URL(src.home).hostname.replace(/^www\./, "");
+  const host = new URL(homeUrl).hostname.replace(/^www\./, "");
   const seen = new Set(), out = [];
   $("a[href]").each((_, a) => {
     const title = clean($(a).text());
     if (title.length < 25 || title.length > 180) return;
-    let href; try { href = new URL($(a).attr("href"), src.home).href; } catch { return; }
+    let href; try { href = new URL($(a).attr("href"), homeUrl).href; } catch { return; }
     if (!href.includes(host) || seen.has(href)) return;
     if (/\/(video|photo|live|tag|topic|author|category|archive|search)/i.test(href)) return;
     seen.add(href);
@@ -118,10 +297,34 @@ async function fromHome(src) {
 }
 
 async function collectCandidates(src) {
-  for (const u of src.rss) {
-    try { const items = parseRss(await get(u)); if (items.length) return items; } catch (e) { console.warn(`  rss fail (${src.name}):`, e.message); }
+  for (const ch of src.channels) {
+    try {
+      let items = [];
+      if (ch.t === "rss") items = parseRss(await get(ch.u));
+      else if (ch.t === "newsmap") items = parseNewsMap(await get(ch.u));
+      else if (ch.t === "sitemap") items = parseSitemap(await get(ch.u), ch);
+      else if (ch.t === "wpjson") items = parseWpJson(await get(ch.u));
+      else if (ch.t === "dailymap") {
+        const seen = new Set();
+        for (const back of [0, 1, 2]) {
+          const u = ch.tpl.replace("{date}", addDays(today, -back));
+          try {
+            for (const it of parseSitemap(await get(u), ch)) {
+              if (seen.has(it.url)) continue;
+              seen.add(it.url);
+              if (!it.pubDate) it.pubDate = new Date(`${addDays(today, -back)}T12:00:00+06:00`);
+              items.push(it);
+            }
+          } catch { /* ওই দিনের ফাইল না থাকলে পরের দিন */ }
+          if (items.length >= 40) break;
+        }
+        items.sort((a, b) => (a.pubDate < b.pubDate ? 1 : -1));
+      }
+      else if (ch.t === "home") items = await fromHome(ch.u);
+      if (items.length) { console.log(`  channel ok (${src.name}): ${ch.t}`); return items.slice(0, 40); }
+    } catch (e) { console.warn(`  channel fail (${src.name}/${ch.t}):`, e.message); }
   }
-  try { return await fromHome(src); } catch (e) { console.warn(`  home fail (${src.name}):`, e.message); return []; }
+  return [];
 }
 
 // --- article-এর মূল লেখা ---
@@ -141,8 +344,35 @@ async function articleText(cand) {
   return (cand.rssText || "").slice(0, 6000);
 }
 
+// sitemap candidate-এর title না থাকলে article page থেকে og:title + লেখা এক fetch-এ
+function cleanPageTitle(t, suffix) {
+  let out = clean(t).normalize("NFC");
+  if (suffix) {
+    const suf = suffix.normalize("NFC");
+    if (out.endsWith(suf)) out = out.slice(0, -suf.length);
+    else { const i = out.indexOf(suf); if (i > 12) out = out.slice(0, i); }
+  }
+  if (out.includes(" | ")) out = out.split(" | ")[0];
+  return clean(out);
+}
+async function articlePage(cand, suffix) {
+  try {
+    const $ = cheerio.load(await get(cand.url));
+    let title = $('meta[property="og:title"]').attr("content") || $("title").first().text() || $("h1").first().text() || "";
+    title = cleanPageTitle(title, suffix);
+    $("script, style, nav, header, footer, aside, form, iframe, noscript").remove();
+    const paras = [];
+    $("article p, main p, .content p, p").each((_, p) => {
+      const t = clean($(p).text());
+      if (t.length >= 40 && !paras.includes(t)) paras.push(t);
+    });
+    return { title, text: paras.join("\n").slice(0, 6000) };
+  } catch { return { title: "", text: "" }; }
+}
+
 // --- সারাংশ: Claude (scrape-jobs.mjs-এর extractWithAI প্যাটার্ন), নাহলে extractive ---
-async function summarizeWithAI(title, text) {
+// সারাংশ সবসময় বাংলায় — মূল লেখা ইংরেজি হলেও (lang="en") বাংলায় মূল পয়েন্ট দিতে বলা হয়।
+async function summarizeWithAI(title, text, lang = "bn") {
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key || !text) return null;
   try {
@@ -150,7 +380,7 @@ async function summarizeWithAI(title, text) {
       method: "POST",
       headers: { "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json" },
       body: JSON.stringify({ model: "claude-haiku-5-5", max_tokens: 500, messages: [{ role: "user", content:
-        `নিচের বাংলা সংবাদের শুধু মূল পয়েন্টগুলো দিয়ে ৫০–৭০ শব্দের একটি সারাংশ লিখুন (বাংলায়, নিজের ভাষায়, কোনো ভূমিকা/মন্তব্য নয় — শুধু তথ্য: কী ঘটেছে, কোথায়, কারা জড়িত, কেন গুরুত্বপূর্ণ)।\n` +
+        `নিচের ${lang === "en" ? "ইংরেজি " : ""}সংবাদের শুধু মূল পয়েন্টগুলো দিয়ে ৫০–৭০ শব্দের একটি সারাংশ লিখুন (অবশ্যই বাংলায়, নিজের ভাষায়, কোনো ভূমিকা/মন্তব্য নয় — শুধু তথ্য: কী ঘটেছে, কোথায়, কারা জড়িত, কেন গুরুত্বপূর্ণ)।\n` +
         `শিরোনাম: ${title}\nলেখা:\n${text.slice(0, 5000)}\n` +
         `শুধু JSON দিন (অন্য কিছু নয়): {"summary": "...", "category": "..."} — category অবশ্যই এই তালিকার একটি হবে: ${CATEGORIES.join(" / ")}` }] }),
       signal: AbortSignal.timeout(45000),
@@ -257,8 +487,8 @@ async function articleFull(cand) {
   } catch { return { text: "", pubDate: null, author: "" }; }
 }
 
-// --- সম্পাদকীয়/বিশ্লেষণের সারাংশ: মূল বক্তব্য/যুক্তি ধরা হয় ---
-async function summarizeOpinionAI(title, text) {
+// --- সম্পাদকীয়/বিশ্লেষণের সারাংশ: মূল বক্তব্য/যুক্তি ধরা হয়; সারাংশ সবসময় বাংলায় ---
+async function summarizeOpinionAI(title, text, lang = "bn") {
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key || !text) return null;
   try {
@@ -266,7 +496,7 @@ async function summarizeOpinionAI(title, text) {
       method: "POST",
       headers: { "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json" },
       body: JSON.stringify({ model: "claude-haiku-5-5", max_tokens: 500, messages: [{ role: "user", content:
-        `নিচের বাংলা সম্পাদকীয়/বিশ্লেষণধর্মী লেখাটির মূল বক্তব্য ৬০–৮০ শব্দে বাংলায় সারাংশ করুন — লেখক কী দাবি বা বক্তব্য রাখছেন, কেন (কোন যুক্তি/তথ্যে), এবং শেষে কী প্রস্তাব বা সিদ্ধান্ত দিচ্ছেন তা ধরুন। নিরপেক্ষ ভাষায় সরাসরি পয়েন্টগুলো লিখুন; "লেখক বলেছেন" জাতীয় ভূমিকা নয়। বিশ্লেষণ হলে মূল তথ্য ও তার তাৎপর্য ধরুন।\n` +
+        `নিচের ${lang === "en" ? "ইংরেজি " : "বাংলা "}সম্পাদকীয়/বিশ্লেষণধর্মী লেখাটির মূল বক্তব্য ৬০–৮০ শব্দে অবশ্যই বাংলায় সারাংশ করুন — লেখক কী দাবি বা বক্তব্য রাখছেন, কেন (কোন যুক্তি/তথ্যে), এবং শেষে কী প্রস্তাব বা সিদ্ধান্ত দিচ্ছেন তা ধরুন। নিরপেক্ষ ভাষায় সরাসরি পয়েন্টগুলো লিখুন; "লেখক বলেছেন" জাতীয় ভূমিকা নয়। বিশ্লেষণ হলে মূল তথ্য ও তার তাৎপর্য ধরুন।\n` +
         `শিরোনাম: ${title}\nলেখা:\n${text.slice(0, 5000)}\n` +
         `শুধু JSON দিন (অন্য কিছু নয়): {"summary": "..."}` }] }),
       signal: AbortSignal.timeout(45000),
@@ -287,6 +517,7 @@ async function collectEditorial(knownUrls, knownTitles) {
   const bucketFull = (name, bucket) => (perBucket.get(`${name}|${bucket}`) || 0) >= ED_PER_SOURCE;
   for (const src of ED_SOURCES) {
     if (items.length >= ED_MAX_NEW) break;
+    if (src.lang === "en" && !HAS_AI) { console.log(`${src.name} (সম্পাদকীয়/বিশ্লেষণ): skip — English source, AI key নেই`); continue; }
     let added = 0;
     for (const sec of src.sections) {
       if (items.length >= ED_MAX_NEW) break;
@@ -294,7 +525,9 @@ async function collectEditorial(knownUrls, knownTitles) {
       if (bucketFull(src.name, bucket)) continue;
       let cands = [];
       try {
-        cands = sec.via === "pa" ? paStories(await get(sec.url), sec.prefix) : await sectionLinks(sec);
+        if (sec.via === "pa") cands = paStories(await get(sec.url), sec.prefix);
+        else if (sec.via === "rss") cands = parseRss(await get(sec.url));
+        else cands = await sectionLinks(sec);
       } catch (e) { console.warn(`  editorial section fail (${src.name}):`, e.message); continue; }
       for (const cand of cands) {
         if (items.length >= ED_MAX_NEW || bucketFull(src.name, bucket)) break;
@@ -307,10 +540,13 @@ async function collectEditorial(knownUrls, knownTitles) {
         const pubDate = (cand.pubDate && !isNaN(cand.pubDate)) ? cand.pubDate : full.pubDate;
         if (pubDate && !isNaN(pubDate) && diffDays(today, dhakaDate(pubDate)) > ED_FRESH_DAYS) continue;
         const category = sec.cat === "auto"
-          ? (/সম্পাদকীয়/.test(full.author || "") ? "সম্পাদকীয়" : "বিশ্লেষণ")
+          ? (/সম্পাদকীয়|editorial/i.test(full.author || "") ? "সম্পাদকীয়" : "বিশ্লেষণ")
           : sec.cat;
-        let summary = await summarizeOpinionAI(cand.title, text);
-        if (!summary) summary = extractiveSummary(text, cand.title, 68, 85);
+        let summary = await summarizeOpinionAI(cand.title, text, src.lang || "bn");
+        if (!summary) {
+          if (src.lang === "en") continue; // ইংরেজি লেখার extractive fallback নেই — বাংলা সারাংশ ছাড়া নেওয়া হয় না
+          summary = extractiveSummary(text, cand.title, 68, 85);
+        }
         if (!summary || summary.length < 40) continue;
         const ts = pubDate && !isNaN(pubDate) ? pubDate : new Date();
         items.push({
@@ -328,6 +564,56 @@ async function collectEditorial(knownUrls, knownTitles) {
   return items;
 }
 
+// --- পড়াশোনা-প্রথম trim: intake বেশি হলে খেলা/অন্যান্য (বিনোদন-জাতীয়) আগে ঝরবে;
+// জাতীয়/আন্তর্জাতিক/অর্থনীতি/প্রযুক্তি/চাকরি/স্বাস্থ্য/সম্পাদকীয়/বিশ্লেষণ সুরক্ষিত ---
+const DROP_FIRST = ["খেলা", "অন্যান্য"];
+function trimFresh(fresh) {
+  if (fresh.length <= MAX_NEW) return fresh;
+  let pool = fresh.slice();
+  const byOld = (a, b) => (a.ts < b.ts ? -1 : 1);
+  for (const cat of DROP_FIRST) {
+    if (pool.length <= MAX_NEW) break;
+    for (const v of pool.filter((i) => i.category === cat).sort(byOld)) {
+      if (pool.length <= MAX_NEW) break;
+      pool = pool.filter((i) => i !== v);
+      console.log(`  trim (intake): বাদ ${cat} — ${v.title.slice(0, 40)}`);
+    }
+  }
+  if (pool.length > MAX_NEW) pool = pool.sort(byOld).slice(pool.length - MAX_NEW);
+  return pool;
+}
+
+// --- soft balance: কোনো এক দিনে এক পত্রিকা মোটের ~৪০%-এর বেশি হবে না ---
+// dominant source-এর item ঝরিয়ে ভারসাম্য আনা হয় — শিকার বাছাইয়ে পড়াশোনা-প্রথম নিয়ম:
+// খেলা/অন্যান্য আগে, তারপর সাধারণ, সুরক্ষিত category (জাতীয়/আন্তর্জাতিক/অর্থনীতি/প্রযুক্তি/স্বাস্থ্য/
+// চাকরি/সম্পাদকীয়/বিশ্লেষণ) সবার শেষে; একই rank-এ সবচেয়ে পুরনো আগে। তবে ওই দিনে বাকি সব পত্রিকা
+// মিলিয়ে যতগুলো item আছে, dominant-কে তার নিচে নামানো হয় না (অন্য source কম থাকলে দিনটা ফাঁকা হবে না)।
+const PROTECTED_CATS = ["জাতীয়", "আন্তর্জাতিক", "অর্থনীতি", "প্রযুক্তি", "স্বাস্থ্য", "চাকরি", "সম্পাদকীয়", "বিশ্লেষণ"];
+const victimRank = (it) => (DROP_FIRST.includes(it.category) ? 0 : PROTECTED_CATS.includes(it.category) ? 2 : 1);
+function applyBalance(all) {
+  const byDate = new Map();
+  for (const it of all) { if (!byDate.has(it.date)) byDate.set(it.date, []); byDate.get(it.date).push(it); }
+  const removed = new Set();
+  for (const [date, dayItems] of byDate) {
+    let pool = dayItems.slice();
+    for (;;) {
+      const total = pool.length;
+      if (!total) break;
+      const counts = {};
+      for (const it of pool) counts[it.source] = (counts[it.source] || 0) + 1;
+      const [topSrc, topN] = Object.entries(counts).sort((a, b) => b[1] - a[1])[0];
+      const others = total - topN;
+      if (topN / total <= 0.40 || others === 0 || topN <= others) break;
+      const victim = pool.filter((i) => i.source === topSrc)
+        .sort((a, b) => victimRank(a) - victimRank(b) || (a.ts < b.ts ? -1 : 1))[0];
+      removed.add(victim.id);
+      pool = pool.filter((i) => i !== victim);
+      console.log(`  balance ${date}: বাদ ${topSrc} (${victim.category}) — ${victim.title.slice(0, 40)}`);
+    }
+  }
+  return all.filter((i) => !removed.has(i.id));
+}
+
 async function main() {
   const existing = read(OUT).filter((x) => x && x.url && x.title);
   const knownUrls = new Set(existing.map((x) => x.url));
@@ -336,42 +622,61 @@ async function main() {
   let aiUsed = 0, aiTried = 0;
 
   for (const src of SOURCES) {
-    if (fresh.length >= MAX_NEW) break;
+    if (src.lang === "en" && !HAS_AI) { console.log(`${src.name}: skip — English source, AI key নেই (Bangla সারাংশ হবে না)`); continue; }
     const cands = await collectCandidates(src);
-    let added = 0;
+    const suffix = (src.channels.find((c) => c.suffix) || {}).suffix || null;
+    let added = 0, examined = 0;
     for (const cand of cands) {
-      if (fresh.length >= MAX_NEW || added >= PER_SOURCE) break;
-      if (knownUrls.has(cand.url) || knownTitles.has(normTitle(cand.title))) continue;
+      if (added >= PER_SOURCE || examined >= EXAMINE_CAP) break;
+      if (knownUrls.has(cand.url)) continue;
+      if (cand.title && knownTitles.has(normTitle(cand.title))) continue;
       if (cand.pubDate && !isNaN(cand.pubDate) && diffDays(today, dhakaDate(cand.pubDate)) > FRESH_DAYS) continue;
-      const text = await articleText(cand);
+      examined++;
+      let title = cand.title, text = "";
+      if (!title || title.length < 12) {
+        const page = await articlePage(cand, suffix);
+        title = page.title; text = page.text;
+        if (!title || title.length < 12) continue;
+        if (knownTitles.has(normTitle(title))) continue;
+      } else {
+        text = await articleText(cand);
+      }
       if (!text || text.length < 120) continue;
       aiTried++;
-      const ai = await summarizeWithAI(cand.title, text);
+      const ai = await summarizeWithAI(title, text, src.lang || "bn");
       let summary, category;
       if (ai) { summary = ai.summary; category = ai.category; aiUsed++; }
-      else { summary = extractiveSummary(text, cand.title); category = guessCategory(cand.title, text); }
+      else if (src.lang === "en") continue; // ইংরেজি item-এর extractive fallback নেই — বাংলা সারাংশ ছাড়া নেওয়া হয় না
+      else { summary = extractiveSummary(text, title); category = guessCategory(title, text); }
       if (!summary || summary.length < 40) continue;
       const ts = cand.pubDate && !isNaN(cand.pubDate) ? cand.pubDate : new Date();
       fresh.push({
         id: idOf(cand.url), date: dhakaDate(ts), ts: ts.toISOString(),
-        title: cand.title, summary, category, source: src.name, url: cand.url,
+        title, summary, category, source: src.name, url: cand.url,
       });
-      knownUrls.add(cand.url); knownTitles.add(normTitle(cand.title));
+      knownUrls.add(cand.url); knownTitles.add(normTitle(title));
       added++;
     }
     console.log(`${src.name}: +${added} new`);
   }
+
+  // পড়াশোনা-প্রথম trim (cap-এর বেশি intake হলে খেলা/অন্যান্য আগে ঝরে)
+  const kept = trimFresh(fresh);
+  if (kept.length !== fresh.length) console.log(`intake trim: ${fresh.length} -> ${kept.length}`);
 
   // সম্পাদকীয় / বিশ্লেষণ pass (আলাদা cap; news-এর MAX_NEW-এর সঙ্গে ভাগাভাগি নয়)
   const edFresh = await collectEditorial(knownUrls, knownTitles);
 
   const cutoff = addDays(today, -KEEP_DAYS);
   const seen = new Set();
-  const all = [...fresh, ...edFresh, ...existing]
+  let all = [...kept, ...edFresh, ...existing]
     .filter((x) => x.date >= cutoff && !seen.has(x.id) && seen.add(x.id))
     .sort((a, b) => (a.ts < b.ts ? 1 : -1));
+  const beforeBalance = all.length;
+  all = applyBalance(all);
+  if (all.length !== beforeBalance) console.log(`balance trim: ${beforeBalance} -> ${all.length}`);
   fs.writeFileSync(OUT, JSON.stringify(all, null, 2));
-  console.log(`news.json: ${all.length} items (${fresh.length} new news + ${edFresh.length} new সম্পাদকীয়/বিশ্লেষণ this run; AI summaries ${aiUsed}/${aiTried})`);
+  console.log(`news.json: ${all.length} items (${kept.length} new news + ${edFresh.length} new সম্পাদকীয়/বিশ্লেষণ this run; AI summaries ${aiUsed}/${aiTried})`);
 }
 
 main().catch((e) => { console.error("scrape-news failed:", e.message); process.exit(0); });
