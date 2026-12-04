@@ -381,6 +381,7 @@ async function summarizeWithAI(title, text, lang = "bn") {
       headers: { "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json" },
       body: JSON.stringify({ model: "claude-haiku-5-5", max_tokens: 500, messages: [{ role: "user", content:
         `নিচের ${lang === "en" ? "ইংরেজি " : ""}সংবাদের শুধু মূল পয়েন্টগুলো দিয়ে ৫০–৭০ শব্দের একটি সারাংশ লিখুন (অবশ্যই বাংলায়, নিজের ভাষায়, কোনো ভূমিকা/মন্তব্য নয় — শুধু তথ্য: কী ঘটেছে, কোথায়, কারা জড়িত, কেন গুরুত্বপূর্ণ)।\n` +
+        `গুরুত্বপূর্ণ তথ্যগুলো **bold** আকারে চিহ্নিত করুন: মূল নাম, সংখ্যা/পরিসংখ্যান, তারিখ, সিদ্ধান্ত/ফলাফল — পুরো সারাংশে মাত্র ২–৪টি **...** span রাখুন; কখনো পুরো বাক্য bold করবেন না, পুরো সারাংশও নয়।\n` +
         `শিরোনাম: ${title}\nলেখা:\n${text.slice(0, 5000)}\n` +
         `শুধু JSON দিন (অন্য কিছু নয়): {"summary": "...", "category": "..."} — category অবশ্যই এই তালিকার একটি হবে: ${CATEGORIES.join(" / ")}` }] }),
       signal: AbortSignal.timeout(45000),
@@ -390,7 +391,7 @@ async function summarizeWithAI(title, text, lang = "bn") {
     const raw = j.content?.map((c) => c.text || "").join("") || "";
     const parsed = JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1));
     if (!parsed.summary || parsed.summary.length < 40) return null;
-    return { summary: clean(parsed.summary), category: CATEGORIES.includes(parsed.category) ? parsed.category : guessCategory(title, text) };
+    return { summary: ensureBalanced(clean(parsed.summary)), category: CATEGORIES.includes(parsed.category) ? parsed.category : guessCategory(title, text) };
   } catch { return null; }
 }
 
@@ -409,6 +410,31 @@ function guessCategory(title, text) {
   return best;
 }
 
+// --- bold: সারাংশের গুরুত্বপূর্ণ তথ্য **...** দিয়ে চিহ্নিত থাকে (app render করে) ---
+// চূড়ান্ত সারাংশে ** অবশ্যই জোড়ায় (even) থাকতে হবে — বেজোড় হলে সব marker সরিয়ে plain রাখা হয়।
+function ensureBalanced(s) {
+  const t = String(s || "");
+  const n = (t.match(/\*\*/g) || []).length;
+  return n % 2 === 0 ? t : t.replace(/\*\*/g, "");
+}
+
+// extractive fallback-এর জন্য সতর্ক auto-bold: শুধু একক সংখ্যাগত তথ্য (%, কোটি, টাকা, জন, সাল/তারিখ)
+// সর্বোচ্চ ৩টি span; অনিশ্চিত হলে plain-ই থাকে, কখনো unbalanced marker হয় না।
+function autoBold(text) {
+  let out = String(text || ""), spans = 0;
+  if (out.includes("**")) return ensureBalanced(out);
+  const patterns = [
+    /[\d০-৯][\d০-৯,.\/–-]*\s*(?:%|শতাংশ|কোটি|লাখ|হাজার|টাকা|জন|টি|বার|গুণ|বছর|মাস|দিন)/g,
+    /(?:১৯|২০)[\d০-৯]{2}\s*সাল/g,
+    /[\d০-৯]{1,2}\s*(?:জানুয়ারি|ফেব্রুয়ারি|মার্চ|এপ্রিল|মে|জুন|জুলাই|আগস্ট|সেপ্টেম্বর|অক্টোবর|নভেম্বর|ডিসেম্বর)/g,
+  ];
+  for (const re of patterns) {
+    if (spans >= 3) break;
+    out = out.replace(re, (m) => (spans >= 3 ? m : (spans++, `**${m}**`)));
+  }
+  return ensureBalanced(out);
+}
+
 function extractiveSummary(text, title, targetWords = 55, capWords = 70) {
   const body = clean(text).replace(/^(বাংলাদেশ|ঢাকা)\s*[:|]\s*/i, "");
   const sentences = body.split(/(?<=।)\s+|(?<=\.)\s+/).map((s) => s.trim()).filter((s) => s.length >= 25);
@@ -422,7 +448,7 @@ function extractiveSummary(text, title, targetWords = 55, capWords = 70) {
   if (!out) out = body.split(/\s+/).slice(0, 60).join(" ");
   const words = out.split(/\s+/);
   if (words.length > capWords) out = words.slice(0, capWords).join(" ") + "…";
-  return out;
+  return autoBold(out);
 }
 
 // --- সম্পাদকীয় / বিশ্লেষণ: প্রার্থী সংগ্রহ ---
@@ -496,7 +522,7 @@ async function summarizeOpinionAI(title, text, lang = "bn") {
       method: "POST",
       headers: { "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json" },
       body: JSON.stringify({ model: "claude-haiku-5-5", max_tokens: 500, messages: [{ role: "user", content:
-        `নিচের ${lang === "en" ? "ইংরেজি " : "বাংলা "}সম্পাদকীয়/বিশ্লেষণধর্মী লেখাটির মূল বক্তব্য ৬০–৮০ শব্দে অবশ্যই বাংলায় সারাংশ করুন — লেখক কী দাবি বা বক্তব্য রাখছেন, কেন (কোন যুক্তি/তথ্যে), এবং শেষে কী প্রস্তাব বা সিদ্ধান্ত দিচ্ছেন তা ধরুন। নিরপেক্ষ ভাষায় সরাসরি পয়েন্টগুলো লিখুন; "লেখক বলেছেন" জাতীয় ভূমিকা নয়। বিশ্লেষণ হলে মূল তথ্য ও তার তাৎপর্য ধরুন।\n` +
+        `নিচের ${lang === "en" ? "ইংরেজি " : "বাংলা "}সম্পাদকীয়/বিশ্লেষণধর্মী লেখাটির মূল বক্তব্য ৬০–৮০ শব্দে অবশ্যই বাংলায় সারাংশ করুন — লেখক কী দাবি বা বক্তব্য রাখছেন, কেন (কোন যুক্তি/তথ্যে), এবং শেষে কী প্রস্তাব বা সিদ্ধান্ত দিচ্ছেন তা ধরুন। নিরপেক্ষ ভাষায় সরাসরি পয়েন্টগুলো লিখুন; "লেখক বলেছেন" জাতীয় ভূমিকা নয়। বিশ্লেষণ হলে মূল তথ্য ও তার তাৎপর্য ধরুন। গুরুত্বপূর্ণ অংশগুলো **bold** আকারে চিহ্নিত করুন: মূল দাবি/নাম, সংখ্যা/পরিসংখ্যান, তারিখ, প্রস্তাব/সিদ্ধান্ত — পুরো সারাংশে মাত্র ২–৪টি **...** span রাখুন; কখনো পুরো বাক্য bold করবেন না, পুরো সারাংশও নয়।\n` +
         `শিরোনাম: ${title}\nলেখা:\n${text.slice(0, 5000)}\n` +
         `শুধু JSON দিন (অন্য কিছু নয়): {"summary": "..."}` }] }),
       signal: AbortSignal.timeout(45000),
@@ -506,7 +532,7 @@ async function summarizeOpinionAI(title, text, lang = "bn") {
     const raw = j.content?.map((c) => c.text || "").join("") || "";
     const parsed = JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1));
     if (!parsed.summary || parsed.summary.length < 40) return null;
-    return clean(parsed.summary);
+    return ensureBalanced(clean(parsed.summary));
   } catch { return null; }
 }
 
