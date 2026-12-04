@@ -177,7 +177,9 @@ function extract(html, pageUrl) {
   if (!out.posts && posts.length >= 2) {
     const hasField = (p) => p.qualification || p.experience || p.salary || p.vacancy;
     const withFields = posts.filter(hasField);
-    out.posts = withFields.length >= 2 ? posts.filter((p) => hasField(p) || (p.extra || "").length >= 40) : posts;
+    // একটা post-এরও structured field না থাকলে ওগুলো আসলে page-এর section heading (bdjobslive ধরনের) — posts হিসেবে রাখা যাবে না
+    if (withFields.length >= 2) out.posts = posts.filter((p) => hasField(p) || (p.extra || "").length >= 40);
+    else if (withFields.length === 1) out.posts = withFields;
   }
 
   // ---- official notice images ----
@@ -261,12 +263,12 @@ async function main() {
   const today = todayDhaka();
   let fetched = 0, added = 0, synthesized = 0;
 
-  const alive = all.filter((j) => j && j.id && (!j.deadline || diffDays(today, j.deadline) >= -1));
+  const alive = all.filter((j) => j && j.id && (!j.deadline || diffDays(j.deadline, today) >= -1));
   alive.sort((a, b) => String(b.posted || "").localeCompare(String(a.posted || "")));
 
   for (const job of alive) {
     const prev = details[job.id];
-    const fresh = prev && prev.fetchedAt && diffDays(prev.fetchedAt, today) <= REFRESH_DAYS;
+    const fresh = prev && prev.fetchedAt && diffDays(today, prev.fetchedAt) <= REFRESH_DAYS;
     if (ONLY && !job.id.includes(ONLY)) continue;
 
     // Teletalk: page is a JS app — no fetch; the API's application_site IS the direct apply link.
