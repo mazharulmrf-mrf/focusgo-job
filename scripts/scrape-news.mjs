@@ -1,5 +1,5 @@
 // চালান: node scripts/scrape-news.mjs
-// ফল: public/news.json — StudyPlano Current Affairs ফিড: [{id, date, ts, title, summary, category, source, url}]
+// ফল: public/news.json — StudyPlano Current Affairs ফিড: [{id, date, ts, title, summary, category, studyScore, source, url}]
 // যতগুলো বড় বাংলা/ইংরেজি পত্রিকা পারা যায়, সবগুলোই source — প্রতিটার সবচেয়ে নির্ভরযোগ্য machine-readable
 // channel ব্যবহার হয়: RSS → Google News sitemap → WordPress wp-json → dated sitemap → হোমপেজ।
 // article পড়ে ~৬০ শব্দের সারাংশ বানায় (ANTHROPIC_API_KEY থাকলে Claude, নাহলে extractive fallback)।
@@ -382,8 +382,9 @@ async function summarizeWithAI(title, text, lang = "bn") {
       body: JSON.stringify({ model: "claude-haiku-5-5", max_tokens: 500, messages: [{ role: "user", content:
         `নিচের ${lang === "en" ? "ইংরেজি " : ""}সংবাদের শুধু মূল পয়েন্টগুলো দিয়ে ৫০–৭০ শব্দের একটি সারাংশ লিখুন (অবশ্যই বাংলায়, নিজের ভাষায়, কোনো ভূমিকা/মন্তব্য নয় — শুধু তথ্য: কী ঘটেছে, কোথায়, কারা জড়িত, কেন গুরুত্বপূর্ণ)।\n` +
         `গুরুত্বপূর্ণ তথ্যগুলো **bold** আকারে চিহ্নিত করুন: মূল নাম, সংখ্যা/পরিসংখ্যান, তারিখ, সিদ্ধান্ত/ফলাফল — পুরো সারাংশে মাত্র ২–৪টি **...** span রাখুন; কখনো পুরো বাক্য bold করবেন না, পুরো সারাংশও নয়।\n` +
+        `সঙ্গে এই খবরটির পড়াশোনা/পরীক্ষা-প্রাসঙ্গিকতা ০–৩ স্কেলে "score" হিসেবে দিন: ৩ = সরাসরি পরীক্ষা-প্রাসঙ্গিক (সরকারি নীতি/সিদ্ধান্ত, অর্থনীতি/ব্যাংক, আন্তর্জাতিক বড় ঘটনা, বিজ্ঞান/প্রযুক্তি, পুরস্কার/সম্মাননা, নিয়োগ/শিক্ষা), ২ = সাধারণভাবে কাজের সাধারণ জ্ঞান (জাতীয় বড় খবর, খেলার বড় অর্জন, পরিবেশ/স্বাস্থ্য), ১ = সাধারণ খবর, ০ = পড়াশোনায় কম মূল্যের (দুর্ঘটনা, অপরাধ, স্থানীয় ছোট ঘটনা, বিনোদন গুজব)।\n` +
         `শিরোনাম: ${title}\nলেখা:\n${text.slice(0, 5000)}\n` +
-        `শুধু JSON দিন (অন্য কিছু নয়): {"summary": "...", "category": "..."} — category অবশ্যই এই তালিকার একটি হবে: ${CATEGORIES.join(" / ")}` }] }),
+        `শুধু JSON দিন (অন্য কিছু নয়): {"summary": "...", "category": "...", "score": 0} — category অবশ্যই এই তালিকার একটি হবে: ${CATEGORIES.join(" / ")}` }] }),
       signal: AbortSignal.timeout(45000),
     });
     if (!r.ok) { console.warn("AI error", r.status); return null; }
@@ -391,7 +392,10 @@ async function summarizeWithAI(title, text, lang = "bn") {
     const raw = j.content?.map((c) => c.text || "").join("") || "";
     const parsed = JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1));
     if (!parsed.summary || parsed.summary.length < 40) return null;
-    return { summary: ensureBalanced(clean(parsed.summary)), category: CATEGORIES.includes(parsed.category) ? parsed.category : guessCategory(title, text) };
+    const category = CATEGORIES.includes(parsed.category) ? parsed.category : guessCategory(title, text);
+    const sc = Number(parsed.score);
+    const score = Number.isFinite(sc) ? Math.min(3, Math.max(0, Math.round(sc))) : studyScoreFor(title, text, category);
+    return { summary: ensureBalanced(clean(parsed.summary)), category, score };
   } catch { return null; }
 }
 
@@ -408,6 +412,21 @@ function guessCategory(title, text) {
   let best = "জাতীয়", score = 0;
   for (const [cat, re] of CAT_KEYS) { const n = (t.match(re) || []).length; if (n > score) { score = n; best = cat; } }
   return best;
+}
+
+// --- studyScore (০–৩): পরীক্ষা/পড়াশোনায় খবরটার মূল্য — app study-valuable খবর আগে দেখায়।
+// AI score না দিলে বা AI না থাকলে এই heuristic: category + শিরোনামের keyword দেখে ঠিক হয়।
+const SCORE_STRONG_CATS = ["অর্থনীতি", "আন্তর্জাতিক", "প্রযুক্তি", "সম্পাদকীয়", "বিশ্লেষণ", "চাকরি"];
+const SCORE3_KEYS = /ব্যাংক|বাজেট|মুদ্রানীতি|নীতি|সিদ্ধান্ত|রিজার্ভ|মূল্যস্ফীতি|রেমিট্যান্স|রপ্তানি|আমদানি|জিডিপি|প্রবৃদ্ধি|সুদের হার|ঋণ|বিনিয়োগ|শেয়ারবাজার|পুঁজিবাজার|আইএমএফ|বিশ্বব্যাংক|নিয়োগ|বিসিএস|ভর্তি|পুরস্কার|নোবেল|সম্মাননা|জাতিসংঘ|চুক্তি|সমঝোতা|স্যাটেলাইট|মহাকাশ|গবেষণা/;
+const SCORE0_KEYS = /দুর্ঘটনা|অগ্নিকাণ্ড|আগুন|নিহত|আহত|গ্রেপ্তার|আটক|রিমান্ড|মামলা|হত্যা|খুন|ধর্ষণ|ডাকাতি|ছিনতাই|লাশ|মরদেহ|আত্মহত্যা|বজ্রপাত|নৌকাডুবি|ভূমিধস|বিদ্যুৎস্পৃষ্ট/;
+const SCORE_SPORT_BIG = /রেকর্ড|বিশ্বকাপ|চ্যাম্পিয়ন|শিরোপা|স্বর্ণ|অলিম্পিক|ঐতিহাসিক জয়|বড় জয়/;
+function studyScoreFor(title, text, category) {
+  const t = `${title} ${(text || "").slice(0, 600)}`;
+  if (SCORE_STRONG_CATS.includes(category)) return SCORE3_KEYS.test(t) ? 3 : 2;
+  if (SCORE0_KEYS.test(t)) return 0;
+  if (category === "খেলা") return SCORE_SPORT_BIG.test(t) ? 2 : 1;
+  if (SCORE3_KEYS.test(t)) return 2; // জাতীয়/স্বাস্থ্য/অন্যান্য-তে নীতি/সিদ্ধান্ত-জাতীয় বড় খবর = কাজের GK
+  return 1;
 }
 
 // --- bold: সারাংশের গুরুত্বপূর্ণ তথ্য **...** দিয়ে চিহ্নিত থাকে (app render করে) ---
@@ -514,7 +533,7 @@ async function articleFull(cand) {
 }
 
 // --- সম্পাদকীয়/বিশ্লেষণের সারাংশ: মূল বক্তব্য/যুক্তি ধরা হয়; সারাংশ সবসময় বাংলায় ---
-async function summarizeOpinionAI(title, text, lang = "bn") {
+async function summarizeOpinionAI(title, text, lang = "bn", category = "বিশ্লেষণ") {
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key || !text) return null;
   try {
@@ -523,8 +542,9 @@ async function summarizeOpinionAI(title, text, lang = "bn") {
       headers: { "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json" },
       body: JSON.stringify({ model: "claude-haiku-5-5", max_tokens: 500, messages: [{ role: "user", content:
         `নিচের ${lang === "en" ? "ইংরেজি " : "বাংলা "}সম্পাদকীয়/বিশ্লেষণধর্মী লেখাটির মূল বক্তব্য ৬০–৮০ শব্দে অবশ্যই বাংলায় সারাংশ করুন — লেখক কী দাবি বা বক্তব্য রাখছেন, কেন (কোন যুক্তি/তথ্যে), এবং শেষে কী প্রস্তাব বা সিদ্ধান্ত দিচ্ছেন তা ধরুন। নিরপেক্ষ ভাষায় সরাসরি পয়েন্টগুলো লিখুন; "লেখক বলেছেন" জাতীয় ভূমিকা নয়। বিশ্লেষণ হলে মূল তথ্য ও তার তাৎপর্য ধরুন। গুরুত্বপূর্ণ অংশগুলো **bold** আকারে চিহ্নিত করুন: মূল দাবি/নাম, সংখ্যা/পরিসংখ্যান, তারিখ, প্রস্তাব/সিদ্ধান্ত — পুরো সারাংশে মাত্র ২–৪টি **...** span রাখুন; কখনো পুরো বাক্য bold করবেন না, পুরো সারাংশও নয়।\n` +
+        `সঙ্গে এই লেখাটির পড়াশোনা/পরীক্ষা-প্রাসঙ্গিকতা ০–৩ স্কেলে "score" হিসেবে দিন: ৩ = সরাসরি পরীক্ষা-প্রাসঙ্গিক বিষয় (সরকারি নীতি/সিদ্ধান্ত, অর্থনীতি/ব্যাংক, আন্তর্জাতিক বড় ঘটনা, বিজ্ঞান/প্রযুক্তি, নিয়োগ/শিক্ষা), ২ = সাধারণভাবে কাজের সাধারণ জ্ঞান, ১ = সাধারণ, ০ = পড়াশোনায় কম মূল্যের।\n` +
         `শিরোনাম: ${title}\nলেখা:\n${text.slice(0, 5000)}\n` +
-        `শুধু JSON দিন (অন্য কিছু নয়): {"summary": "..."}` }] }),
+        `শুধু JSON দিন (অন্য কিছু নয়): {"summary": "...", "score": 0}` }] }),
       signal: AbortSignal.timeout(45000),
     });
     if (!r.ok) { console.warn("AI error", r.status); return null; }
@@ -532,7 +552,9 @@ async function summarizeOpinionAI(title, text, lang = "bn") {
     const raw = j.content?.map((c) => c.text || "").join("") || "";
     const parsed = JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1));
     if (!parsed.summary || parsed.summary.length < 40) return null;
-    return ensureBalanced(clean(parsed.summary));
+    const sc = Number(parsed.score);
+    const score = Number.isFinite(sc) ? Math.min(3, Math.max(0, Math.round(sc))) : studyScoreFor(title, text, category);
+    return { summary: ensureBalanced(clean(parsed.summary)), score };
   } catch { return null; }
 }
 
@@ -568,16 +590,19 @@ async function collectEditorial(knownUrls, knownTitles) {
         const category = sec.cat === "auto"
           ? (/সম্পাদকীয়|editorial/i.test(full.author || "") ? "সম্পাদকীয়" : "বিশ্লেষণ")
           : sec.cat;
-        let summary = await summarizeOpinionAI(cand.title, text, src.lang || "bn");
+        const op = await summarizeOpinionAI(cand.title, text, src.lang || "bn", category);
+        let summary = op ? op.summary : null;
+        let studyScore = op ? op.score : null;
         if (!summary) {
           if (src.lang === "en") continue; // ইংরেজি লেখার extractive fallback নেই — বাংলা সারাংশ ছাড়া নেওয়া হয় না
           summary = extractiveSummary(text, cand.title, 68, 85);
+          studyScore = studyScoreFor(cand.title, text, category);
         }
         if (!summary || summary.length < 40) continue;
         const ts = pubDate && !isNaN(pubDate) ? pubDate : new Date();
         items.push({
           id: idOf(cand.url), date: dhakaDate(ts), ts: ts.toISOString(),
-          title: cand.title, summary, category, source: src.name, url: cand.url,
+          title: cand.title, summary, category, studyScore, source: src.name, url: cand.url,
         });
         knownUrls.add(cand.url); knownTitles.add(normTitle(cand.title));
         const key = `${src.name}|${bucket}`;
@@ -640,8 +665,29 @@ function applyBalance(all) {
   return all.filter((i) => !removed.has(i.id));
 }
 
+// --- score-0 cap: কোনো দিনে studyScore 0 item চূড়ান্ত সেটের ~১৫%-এর বেশি থাকবে না;
+// বেশি হলে সবচেয়ে পুরনো score-0 গুলো আগে ঝরবে (দুর্ঘটনা/অপরাধের ভিড় কমাতে) ---
+function applyScoreCap(all) {
+  const byDate = new Map();
+  for (const it of all) { if (!byDate.has(it.date)) byDate.set(it.date, []); byDate.get(it.date).push(it); }
+  const removed = new Set();
+  for (const [date, dayItems] of byDate) {
+    const zeros = dayItems.filter((i) => i.studyScore === 0).sort((a, b) => (a.ts < b.ts ? -1 : 1)); // পুরনো আগে
+    const nonZero = dayItems.length - zeros.length;
+    if (!nonZero || !zeros.length) continue;
+    const keep0 = Math.floor((nonZero * 0.15) / 0.85); // ঝরানোর পরেও 0-এর share ≤ ~১৫% থাকে
+    for (const v of zeros.slice(keep0)) {
+      removed.add(v.id);
+      console.log(`  score-cap ${date}: বাদ (score 0) — ${v.title.slice(0, 40)}`);
+    }
+  }
+  return all.filter((i) => !removed.has(i.id));
+}
+
 async function main() {
   const existing = read(OUT).filter((x) => x && x.url && x.title);
+  // পুরনো item-এ studyScore না থাকলে heuristic দিয়ে ভরো — score-cap আর app-এর ranking পুরো ফাইলে কাজ করবে
+  for (const x of existing) if (typeof x.studyScore !== "number") x.studyScore = studyScoreFor(x.title, x.summary, x.category);
   const knownUrls = new Set(existing.map((x) => x.url));
   const knownTitles = new Set(existing.map((x) => normTitle(x.title)));
   const fresh = [];
@@ -670,15 +716,15 @@ async function main() {
       if (!text || text.length < 120) continue;
       aiTried++;
       const ai = await summarizeWithAI(title, text, src.lang || "bn");
-      let summary, category;
-      if (ai) { summary = ai.summary; category = ai.category; aiUsed++; }
+      let summary, category, studyScore;
+      if (ai) { summary = ai.summary; category = ai.category; studyScore = ai.score; aiUsed++; }
       else if (src.lang === "en") continue; // ইংরেজি item-এর extractive fallback নেই — বাংলা সারাংশ ছাড়া নেওয়া হয় না
-      else { summary = extractiveSummary(text, title); category = guessCategory(title, text); }
+      else { summary = extractiveSummary(text, title); category = guessCategory(title, text); studyScore = studyScoreFor(title, text, category); }
       if (!summary || summary.length < 40) continue;
       const ts = cand.pubDate && !isNaN(cand.pubDate) ? cand.pubDate : new Date();
       fresh.push({
         id: idOf(cand.url), date: dhakaDate(ts), ts: ts.toISOString(),
-        title, summary, category, source: src.name, url: cand.url,
+        title, summary, category, studyScore, source: src.name, url: cand.url,
       });
       knownUrls.add(cand.url); knownTitles.add(normTitle(title));
       added++;
@@ -701,6 +747,9 @@ async function main() {
   const beforeBalance = all.length;
   all = applyBalance(all);
   if (all.length !== beforeBalance) console.log(`balance trim: ${beforeBalance} -> ${all.length}`);
+  const beforeCap = all.length;
+  all = applyScoreCap(all);
+  if (all.length !== beforeCap) console.log(`score-0 cap: ${beforeCap} -> ${all.length}`);
   fs.writeFileSync(OUT, JSON.stringify(all, null, 2));
   console.log(`news.json: ${all.length} items (${kept.length} new news + ${edFresh.length} new সম্পাদকীয়/বিশ্লেষণ this run; AI summaries ${aiUsed}/${aiTried})`);
 }
