@@ -34,6 +34,8 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - name: Scrape private jobs
         run: node scripts/scrape-private.mjs
+      - name: Enrich job details
+        run: node scripts/enrich-details.mjs
       - name: Commit if changed
         id: commit
         run: |
