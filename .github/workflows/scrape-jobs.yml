@@ -36,6 +36,10 @@ jobs:
         run: node scripts/scrape-private.mjs
       - name: Enrich job details
         run: node scripts/enrich-details.mjs
+      - name: Scrape news (Current Affairs)
+        run: node scripts/scrape-news.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - name: Commit if changed
         id: commit
         run: |
