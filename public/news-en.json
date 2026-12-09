@@ -11,48 +11,15 @@
     "url": "https://www.thedailystar.net/business/news/garment-owners-seek-low-cost-fund-pay-workers-salaries-4357286"
   },
   {
-    "id": "b773c1b28165",
+    "id": "b85dbb7fd005",
     "date": "2026-12-10",
     "ts": "2026-12-09T18:00:00.000Z",
-    "title": "Apparel exports to US fall 2.29% in Jan-Oct",
-    "summary": "Garment exports from Bangladesh to the United States (US) declined by 2.29 percent year-on-year to $6.92 billion in the January-October period of 2026, as overall apparel imports by American buyers also fell during the period. In the same period, export volume fell by 0.77 percent year-on-year, while total US import volume declined by more than 6 percent.",
-    "category": "Economy",
+    "title": "Dhaka seeks new Ganges treaty with guarantee clause",
+    "summary": "Bangladesh has proposed a new Ganges water-sharing agreement with India, with a guarantee clause modelled on the 1977 pact, instead of renewing the 30-year treaty that expires on December 12. Water Resources Minister Shahiduddin Chowdhury Anee made the statement in an interview with The Daily Star on Tuesday night. He said the 1977 treaty, signed during president Ziaur Rahman’s tenure, contained a guarantee clause under which Bangladesh received 80 percent…",
+    "category": "International",
     "studyScore": 3,
     "source": "The Daily Star",
-    "url": "https://www.thedailystar.net/business/economy/news/apparel-exports-us-fall-229-jan-oct-4357086"
-  },
-  {
-    "id": "d82a73fecf30",
-    "date": "2026-12-10",
-    "ts": "2026-12-09T18:00:00.000Z",
-    "title": "Pharma industry expands footprint in Latin America, Africa",
-    "summary": "Bangladesh’s pharmaceutical manufacturers are expanding into new markets in Latin America, Africa, the Middle East and Asia as they seek to boost exports and strengthen their presence in the global generic medicine market. Drug exports rose 39.27 percent year-on-year to $132.72 million in the first five months of fiscal 2026–27, up from $95 million in the same period a year earlier, according to the Export Promotion Bureau (EPB).",
-    "category": "Economy",
-    "studyScore": 3,
-    "source": "The Daily Star",
-    "url": "https://www.thedailystar.net/business/economy/news/pharma-industry-expands-footprint-latin-america-africa-4357096"
-  },
-  {
-    "id": "242a559e041d",
-    "date": "2026-12-10",
-    "ts": "2026-12-09T18:00:00.000Z",
-    "title": "FTA talks with EU begin on Dec 15",
-    "summary": "Bangladesh and the European Union (EU) will hold their first exploratory meeting on December 15 to discuss a possible free trade agreement (FTA), Commerce Minister Khandakar Abdul Muktadir told The Daily Star yesterday. “Both Bangladesh and the EU have exchanged letters expressing their intention to sign an FTA following consultations and negotiations. The first exploratory meeting is scheduled to be held on December 15 in Dhaka,” he said.",
-    "category": "Economy",
-    "studyScore": 3,
-    "source": "The Daily Star",
-    "url": "https://www.thedailystar.net/business/economy/news/fta-talks-eu-begin-dec-15-4357101"
-  },
-  {
-    "id": "82fc8bb054bc",
-    "date": "2026-12-10",
-    "ts": "2026-12-09T18:00:00.000Z",
-    "title": "Bangladesh faces S Asia’s second lowest growth, highest inflation",
-    "summary": "The Asian Development Bank (ADB) has lowered Bangladesh’s growth forecast and raised its inflation projection for fiscal year 2026-27, leaving the country with the region’s second-lowest projected growth and highest inflation. In its December issue of Asian Development Outlook (ADO) released yesterday, the Manila-based lender cut its growth forecast for Bangladesh to 3.5 percent from 4 percent projected in September, citing weak investment, subdued domestic activity and an energy crisis.",
-    "category": "Economy",
-    "studyScore": 3,
-    "source": "The Daily Star",
-    "url": "https://www.thedailystar.net/business/economy/news/bangladesh-faces-s-asias-second-lowest-growth-highest-inflation-4357106"
+    "url": "https://www.thedailystar.net/news/bangladesh/news/dhaka-seeks-new-ganges-treaty-guarantee-clause-4357161"
   },
   {
     "id": "5b6055d492f8",
@@ -66,15 +33,158 @@
     "url": "https://www.thedailystar.net/news/bangladesh/news/india-seeks-fresh-deal-not-renewal-the-hindu-4357151"
   },
   {
-    "id": "b85dbb7fd005",
+    "id": "82fc8bb054bc",
     "date": "2026-12-10",
     "ts": "2026-12-09T18:00:00.000Z",
-    "title": "Dhaka seeks new Ganges treaty with guarantee clause",
-    "summary": "Bangladesh has proposed a new Ganges water-sharing agreement with India, with a guarantee clause modelled on the 1977 pact, instead of renewing the 30-year treaty that expires on December 12. Water Resources Minister Shahiduddin Chowdhury Anee made the statement in an interview with The Daily Star on Tuesday night. He said the 1977 treaty, signed during president Ziaur Rahman’s tenure, contained a guarantee clause under which Bangladesh received 80 percent…",
+    "title": "Bangladesh faces S Asia’s second lowest growth, highest inflation",
+    "summary": "The Asian Development Bank (ADB) has lowered Bangladesh’s growth forecast and raised its inflation projection for fiscal year 2026-27, leaving the country with the region’s second-lowest projected growth and highest inflation. In its December issue of Asian Development Outlook (ADO) released yesterday, the Manila-based lender cut its growth forecast for Bangladesh to 3.5 percent from 4 percent projected in September, citing weak investment, subdued domestic activity and an energy crisis.",
+    "category": "Economy",
+    "studyScore": 3,
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/economy/news/bangladesh-faces-s-asias-second-lowest-growth-highest-inflation-4357106"
+  },
+  {
+    "id": "242a559e041d",
+    "date": "2026-12-10",
+    "ts": "2026-12-09T18:00:00.000Z",
+    "title": "FTA talks with EU begin on Dec 15",
+    "summary": "Bangladesh and the European Union (EU) will hold their first exploratory meeting on December 15 to discuss a possible free trade agreement (FTA), Commerce Minister Khandakar Abdul Muktadir told The Daily Star yesterday. “Both Bangladesh and the EU have exchanged letters expressing their intention to sign an FTA following consultations and negotiations. The first exploratory meeting is scheduled to be held on December 15 in Dhaka,” he said.",
+    "category": "Economy",
+    "studyScore": 3,
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/economy/news/fta-talks-eu-begin-dec-15-4357101"
+  },
+  {
+    "id": "d82a73fecf30",
+    "date": "2026-12-10",
+    "ts": "2026-12-09T18:00:00.000Z",
+    "title": "Pharma industry expands footprint in Latin America, Africa",
+    "summary": "Bangladesh’s pharmaceutical manufacturers are expanding into new markets in Latin America, Africa, the Middle East and Asia as they seek to boost exports and strengthen their presence in the global generic medicine market. Drug exports rose 39.27 percent year-on-year to $132.72 million in the first five months of fiscal 2026–27, up from $95 million in the same period a year earlier, according to the Export Promotion Bureau (EPB).",
+    "category": "Economy",
+    "studyScore": 3,
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/economy/news/pharma-industry-expands-footprint-latin-america-africa-4357096"
+  },
+  {
+    "id": "b773c1b28165",
+    "date": "2026-12-10",
+    "ts": "2026-12-09T18:00:00.000Z",
+    "title": "Apparel exports to US fall 2.29% in Jan-Oct",
+    "summary": "Garment exports from Bangladesh to the United States (US) declined by 2.29 percent year-on-year to $6.92 billion in the January-October period of 2026, as overall apparel imports by American buyers also fell during the period. In the same period, export volume fell by 0.77 percent year-on-year, while total US import volume declined by more than 6 percent.",
+    "category": "Economy",
+    "studyScore": 3,
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/economy/news/apparel-exports-us-fall-229-jan-oct-4357086"
+  },
+  {
+    "id": "b6e0a22386d1",
+    "date": "2026-12-10",
+    "ts": "2026-12-09T18:00:00.000Z",
+    "title": "Eisenkot seals deal with Ultra-Orthodox party",
+    "summary": "An Israeli ultra-Orthodox party announced yesterday it had reached a coalition deal with prime ministerial hopeful Gadi Eisenkot, giving him crucial extra votes a day before he seeks parliament’s approval for his government. “At the direction of the leading Torah authorities of Israel, may they live long and well, the United Torah Judaism faction has signed a coalition agreement with the Yashar party, headed by Gadi Eisenkot, to establish a…",
     "category": "International",
     "studyScore": 3,
     "source": "The Daily Star",
-    "url": "https://www.thedailystar.net/news/bangladesh/news/dhaka-seeks-new-ganges-treaty-guarantee-clause-4357161"
+    "url": "https://www.thedailystar.net/news/world/news/eisenkot-seals-deal-ultra-orthodox-party-4357216"
+  },
+  {
+    "id": "f67f6e872a64",
+    "date": "2026-12-10",
+    "ts": "2026-12-09T18:00:00.000Z",
+    "title": "‘Tax the rich’",
+    "summary": "New York’s leftist Mayor Zohran Mamdani called Tuesday for $8 billion of tax hikes on the city’s wealthiest residents and businesses to fund increased spending, setting him on a collision course with centrist Democrats. “New York City, it is time to change the equation,” the 35-year-old mayor said at a rally Tuesday evening, adding: “It is time to tax the rich to cut our costs.” The tax venture comes as…",
+    "category": "International",
+    "studyScore": 2,
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/news/world/united-states/news/tax-the-rich-4357201"
+  },
+  {
+    "id": "6f2c3d506ca7",
+    "date": "2026-12-10",
+    "ts": "2026-12-09T18:00:00.000Z",
+    "title": "India quarantines 400 amid Nipah virus scare",
+    "summary": "Authorities have quarantined over 400 people in southern India to contain the spread of the Nipah virus, launching sanitation drives and stepping up testing after an outbreak in one district resulted in at least four deaths from the deadly infection. Four people had died, all of whom tested positive for Nipah, Musharraf Ali Faruqui, Telangana’s commissioner of health and family welfare, said, adding that two more Nipah patients were undergoing…",
+    "category": "International",
+    "studyScore": 2,
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/news/world/india/news/india-quarantines-400-amid-nipah-virus-scare-4357211"
+  },
+  {
+    "id": "973d1e0f9279",
+    "date": "2026-12-10",
+    "ts": "2026-12-09T18:00:00.000Z",
+    "title": "AI meets its match. The rising cost of money",
+    "summary": "Tesla and SpaceX pulled the plug on their proposed merger on Monday, exposing another crack in the AI facade. Beneath the many explanations for the sputtering multi-trillion-dollar AI boom lies the oldest one in the book: the rising cost of money. The AI boom that has powered Wall Street and much of the US economy in recent years appears to be unraveling.",
+    "category": "Business",
+    "studyScore": 2,
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/global-economy/news/ai-meets-its-match-the-rising-cost-money-4357066"
+  },
+  {
+    "id": "b53e55bc263a",
+    "date": "2026-12-10",
+    "ts": "2026-12-09T18:00:00.000Z",
+    "title": "FDI incentive scheme: Be Bangladesh’s investment ambassador",
+    "summary": "Early in 2025, we spoke over Zoom with a Bangladeshi professor at a leading Beijing university who had lived in China for more than 30 years. He had built a relationship with a medical device manufacturer and wanted to introduce the company to BIDA, now Invest Bangladesh. After discussing how to enter Bangladesh, the approval process and investment opportunities, he asked: “Once I connect the investor with the government, how…",
+    "category": "Business",
+    "studyScore": 3,
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/organisation-news/news/fdi-incentive-scheme-be-bangladeshs-investment-ambassador-4357061"
+  },
+  {
+    "id": "1213a71bccd7",
+    "date": "2026-12-10",
+    "ts": "2026-12-09T18:00:00.000Z",
+    "title": "BSEC fines former Sonali Paper officials Tk 113cr",
+    "summary": "The Bangladesh Securities and Exchange Commission (BSEC) has fined former officials of Sonali Paper & Board Mills Ltd Tk 113 crore, including Tk 50 crore each for its former chairman and managing director, over financial irregularities uncovered in a special audit. The decision came at the commission’s meeting on Tuesday, chaired by BSEC Chairman Masud Khan, according to a press release issued by the regulatory body.",
+    "category": "Economy",
+    "studyScore": 2,
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/economy/news/bsec-fines-former-sonali-paper-officials-tk-113cr-4357021"
+  },
+  {
+    "id": "c31b11a5b603",
+    "date": "2026-12-10",
+    "ts": "2026-12-09T18:00:00.000Z",
+    "title": "Sugar mills bleed as farmers turn to more profitable crops",
+    "summary": "Mobarakganj Sugar Mill, the only heavy industrial establishment in Jhenaidah, has been running at a loss for nearly two decades. The mill produced 3,464 tonnes of sugar in the 2025-26 fiscal year at a cost of Tk 354 per kilogramme. Excluding the income and expenditure accounts of its farms, it incurred a loss of Tk 75.47 crore during the year.",
+    "category": "Economy",
+    "studyScore": 3,
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/economy/news/sugar-mills-bleed-farmers-turn-more-profitable-crops-4357071"
+  },
+  {
+    "id": "23230e74e59c",
+    "date": "2026-12-10",
+    "ts": "2026-12-09T18:00:00.000Z",
+    "title": "No plan to phase out feature phones",
+    "summary": "The government has no plan to phase out feature phones as part of its move to sunset second-generation (2G) mobile technology, Rehan Asad, Prime Minister’s adviser on ICT, Telecommunications and Science and Technology, said yesterday. Feature phones will continue to be available, but the government wants users to shift to devices that support 4G or 5G networks so that scarce spectrum can be used more efficiently, he said.",
+    "category": "Economy",
+    "studyScore": 2,
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/economy/news/no-plan-phase-out-feature-phones-4357076"
+  },
+  {
+    "id": "4e24ce7bd600",
+    "date": "2026-12-10",
+    "ts": "2026-12-09T18:00:00.000Z",
+    "title": "Over 95% of solar products still imported",
+    "summary": "More than 95 percent of solar products used in Bangladesh are imported, while local activities, mainly assembly, installation and distribution, add only 10 to 15 percent of their value, according to a new assessment by the South Asian Network on Economic Modeling (SANEM). The assessment identifies policy uncertainty, lengthy approval procedures, limited access to finance and a shortage of technical skills as major barriers to developing a competitive domestic solar…",
+    "category": "Economy",
+    "studyScore": 3,
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/economy/news/over-95-solar-products-still-imported-4357081"
+  },
+  {
+    "id": "9a2a8a13cafd",
+    "date": "2026-12-09",
+    "ts": "2026-12-09T15:09:53.000Z",
+    "title": "Govt considers measures to protect domestic industries in public procurement",
+    "summary": "The government is considering provisions in the proposed Public Procurement Rules 2026 to protect domestic industries and expand opportunities for local entrepreneurs to participate in public procurement. Officials discussed the draft rules during a consultative meeting held at the Ministry of Industries in Dhaka today. Industries Secretary Abdun Naser Khan chaired the meeting, which followed the gazette publication of the Public Procurement (Second Amendment) Act 2026.",
+    "category": "Economy",
+    "studyScore": 2,
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/news/govt-considers-measures-protect-domestic-industries-public-procurement-4356931"
   },
   {
     "id": "9d50be968108",
