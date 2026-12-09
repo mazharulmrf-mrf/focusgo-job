@@ -419,7 +419,7 @@ function guessCategory(title, text) {
 // --- studyScore (০–৩): পরীক্ষা/পড়াশোনায় খবরটার মূল্য — app study-valuable খবর আগে দেখায়।
 // AI score না দিলে বা AI না থাকলে এই heuristic: category + শিরোনামের keyword দেখে ঠিক হয়।
 const SCORE_STRONG_CATS = ["অর্থনীতি", "বাণিজ্য", "আন্তর্জাতিক", "প্রযুক্তি", "সম্পাদকীয়", "বিশ্লেষণ", "চাকরি"];
-const SCORE3_KEYS = /ব্যাংক|বাজেট|মুদ্রানীতি|নীতি|সিদ্ধান্ত|রিজার্ভ|মূল্যস্ফীতি|রেমিট্যান্স|রপ্তানি|আমদানি|জিডিপি|প্রবৃদ্ধি|সুদের হার|ঋণ|বিনিয়োগ|শেয়ারবাজার|পুঁজিবাজার|আইএমএফ|বিশ্বব্যাংক|নিয়োগ|বিসিএস|ভর্তি|পুরস্কার|নোবেল|সম্মাননা|জাতিসংঘ|চুক্তি|সমঝোতা|স্যাটেলাইট|মহাকাশ|গবেষণা/;
+const SCORE3_KEYS = /ব্যাংক|বাজেট|মুদ্রানীতি|নীতি|সিদ্ধান্ত|রিজার্ভ|মূল্যস্ফীতি|রেমিট্যান্স|রপ্তানি|আমদানি|জিডিপি|প্রবৃদ্ধি|সুদের হার|ঋণ|বিনিয়োগ|শেয়ারবাজার|পুঁজিবাজার|আইএমএফ|বিশ্বব্যাংক|নিয়োগ|বিসিএস|ভর্তি|পুরস্কার|নোবেল|সম্মাননা|জাতিসংঘ|চুক্তি|সমঝোতা|স্যাটেলাইট|মহাকাশ|গবেষণা|শিক্ষা|বিশ্ববিদ্যালয়|এসএসসি|এইচএসসি|বৃত্তি|স্কলারশিপ/;
 const SCORE0_KEYS = /দুর্ঘটনা|অগ্নিকাণ্ড|আগুন|নিহত|আহত|গ্রেপ্তার|আটক|রিমান্ড|মামলা|হত্যা|খুন|ধর্ষণ|ডাকাতি|ছিনতাই|লাশ|মরদেহ|আত্মহত্যা|বজ্রপাত|নৌকাডুবি|ভূমিধস|বিদ্যুৎস্পৃষ্ট/;
 const SCORE_SPORT_BIG = /রেকর্ড|বিশ্বকাপ|চ্যাম্পিয়ন|শিরোপা|স্বর্ণ|অলিম্পিক|ঐতিহাসিক জয়|বড় জয়/;
 function studyScoreFor(title, text, category) {
@@ -686,6 +686,147 @@ function applyScoreCap(all) {
   return all.filter((i) => !removed.has(i.id));
 }
 
+// ================= English Newspapers pass (public/news-en.json) =================
+// আলাদা ফিড (user, 2026-12-10): Daily Star + Dhaka Tribune-এর ইংরেজি খবর — ইংরেজি সারাংশ, English category,
+// একই item shape; app-এর আলাদা "English Newspapers" page এটা পড়ে। পড়াশোনা-কেন্দ্রিক নিয়ম: studyScore < 2
+// (বিনোদন/খেলা-শুধু/অপরাধ-ফিলার) item এই ফিডে ঢোকে না। AI key লাগে না — extractive English সারাংশ, তাই
+// লোকাল run (EN_ONLY=1) আর Actions run একই ফল দেয়। এই pass main()-এর শেষে চলে; fail হলে শুধু warn —
+// Bangla pipeline কখনো এর জন্য crash করে না। Dhaka Tribune এই VM থেকে 403/000 দিতে পারে; Actions-এ চলতে পারে।
+const EN_OUT = "public/news-en.json";
+const EN_PER_SOURCE = 10;   // প্রতি পত্রিকা থেকে প্রতি run-এ সর্বোচ্চ নতুন (সব section মিলিয়ে)
+const EN_EXAMINE_CAP = 30;  // প্রতি পত্রিকার সর্বোচ্চ candidate যাচাই
+const EN_FRESH_DAYS = 10;   // English section feed (বিশেষত Education) ধীরে update হয় — Bangla FRESH_DAYS (৪)-এর বদলে ১০ দিন
+const EN_SOURCES = [
+  { name: "The Daily Star", sections: [
+    { u: "https://www.thedailystar.net/news/bangladesh/education/rss.xml", cat: "Education" },
+    { u: "https://www.thedailystar.net/news/bangladesh/rss.xml", cat: null },
+    { u: "https://www.thedailystar.net/business/economy/rss.xml", cat: "Economy" },
+    { u: "https://www.thedailystar.net/business/rss.xml", cat: "Business" },
+    { u: "https://www.thedailystar.net/news/world/rss.xml", cat: "International" },
+    { u: "https://www.thedailystar.net/opinion/rss.xml", cat: "auto-opinion" },
+    { u: "https://www.thedailystar.net/news/rss.xml", cat: null },
+  ], channels: [
+    { t: "home", u: "https://www.thedailystar.net/" },
+  ] },
+  { name: "Dhaka Tribune", sections: [
+    { u: "https://www.dhakatribune.com/rss.xml", cat: null },
+    { u: "https://www.dhakatribune.com/feed", cat: null },
+  ], channels: [
+    { t: "home", u: "https://www.dhakatribune.com/" },
+  ] },
+];
+
+const EN_SKIP_URL = /\/(sports?|entertainment|showbiz|lifestyle|slow-reads|bytes|weekend|magazine)\//i;
+const EN_SCORE0_KEYS = /accident|killed|dies\b|death toll|arrested|detained|rape|murder|stabbed|crash|drown|electrocut|suicide|robbery|mugging|fire breaks|fire at/i;
+const EN_SCORE3_KEYS = /\b(BCS|PSC|admission|exam|examination|scholarship|university|education|SSC|HSC|cabinet|policy|budget|inflation|GDP|remittance|exports?|imports?|trade deficit|foreign reserves|interest rate|monetary|IMF|World Bank|ADB|Nobel|treaty|agreement|MoU|United Nations|election commission|climate|satellite|research|vaccine|tariff|investment|revenue|fiscal|bank|banking)\b/i;
+const EN_SPORT_KEYS = /cricket|football|tournament|league|wicket|tennis|hockey/i;
+const EN_SPORT_BIG = /world cup|champion|title|record|gold medal|olympic/i;
+const EN_ENT_KEYS = /\b(film|movie|song|album|concert|fashion|celebrity|actress|actor|singer|drama serial)\b/i;
+
+function enCategory(cand, forced, text) {
+  const u = cand.url.toLowerCase();
+  if (u.includes("/opinion/editorial")) return "Editorial";
+  if (u.includes("/opinion/")) return "Analysis";
+  if (forced === "auto-opinion") return "Analysis";
+  if (forced) return forced;
+  if (/\/(education|campus)\//.test(u)) return "Education";
+  if (/\/business\/economy\//.test(u) || /\/economy\//.test(u)) return "Economy";
+  if (/\/business\//.test(u)) return "Business";
+  if (/\/(world|international|asia|global)\//.test(u)) return "International";
+  if (/\/(tech|technology|science|gadgets)\//.test(u)) return "Technology";
+  const t = `${cand.title} ${(text || "").slice(0, 500)}`;
+  if (/\b(exam|admission|university|students?|education|school|college|BCS|PSC|SSC|HSC|scholarship|curriculum|teachers?)\b/i.test(t)) return "Education";
+  if (/\b(stock market|shares?|trade|exports?|imports?|garments?|business|company|market|tariff|entrepreneur)\b/i.test(t)) return "Business";
+  if (/\b(bank|inflation|budget|GDP|remittance|economy|economic|revenue|monetary|fiscal|IMF|World Bank)\b/i.test(t)) return "Economy";
+  if (/\b(technology|software|artificial intelligence|internet|digital|satellite|cyber|smartphone)\b/i.test(t)) return "Technology";
+  if (/\b(United Nations|summit|treaty|climate conference)\b/i.test(t)) return "International";
+  return "National";
+}
+
+// Bangla studyScoreFor-এর English প্রতিরূপ (০–৩): strong category = ২/৩, অপরাধ/বিনোদন = ০, খেলা = বড় অর্জন হলেই ২
+function enStudyScore(title, text, category) {
+  const t = `${title} ${(text || "").slice(0, 600)}`;
+  const strong = ["Education", "Economy", "Business", "International", "Technology", "Editorial", "Analysis"].includes(category);
+  if (EN_SCORE0_KEYS.test(t) && !EN_SCORE3_KEYS.test(t)) return strong ? 1 : 0;
+  if (EN_ENT_KEYS.test(t) && !EN_SCORE3_KEYS.test(t)) return 0;
+  if (EN_SPORT_KEYS.test(t) && !EN_SCORE3_KEYS.test(t)) return EN_SPORT_BIG.test(t) ? 2 : 1;
+  if (strong) return EN_SCORE3_KEYS.test(t) || category === "Education" ? 3 : 2;
+  if (EN_SCORE3_KEYS.test(t)) return 2;
+  return 1;
+}
+
+const EN_BOILERPLATE = /copyright|unauthori[sz]ed use|all rights reserved|reproduction of .* content|click to (read|view)|advertisement|subscribe to/i;
+function extractiveSummaryEn(text, title, targetWords = 55, capWords = 70) {
+  const body = clean(text);
+  const sentences = body.split(/(?<=[.!?])\s+/).map((s) => s.trim()).filter((s) => s.length >= 30 && /[a-zA-Z]/.test(s) && !EN_BOILERPLATE.test(s));
+  let out = "";
+  for (const s of sentences) {
+    if (s === title) continue;
+    if (out && out.split(/\s+/).length >= targetWords) break;
+    out = out ? `${out} ${s}` : s;
+    if (out.split(/\s+/).length >= targetWords + 15) break;
+  }
+  if (!out) out = body.split(/\s+/).slice(0, 60).join(" ");
+  const words = out.split(/\s+/);
+  if (words.length > capWords) out = words.slice(0, capWords).join(" ") + "…";
+  return out;
+}
+
+async function collectEnglish() {
+  const existingEn = read(EN_OUT).filter((x) => x && x.url && x.title);
+  const knownUrls = new Set(existingEn.map((x) => x.url));
+  const knownTitles = new Set(existingEn.map((x) => normTitle(x.title)));
+  const fresh = [];
+  for (const src of EN_SOURCES) {
+    let added = 0, examined = 0;
+    const candGroups = [];
+    for (const sec of src.sections || []) {
+      try {
+        const items = parseRss(await get(sec.u));
+        if (items.length) candGroups.push({ items, cat: sec.cat });
+      } catch (e) { console.warn(`  en section fail (${src.name}):`, e.message); }
+    }
+    if (!candGroups.length && src.channels) {
+      const items = await collectCandidates(src);
+      if (items.length) candGroups.push({ items, cat: null });
+    }
+    for (const g of candGroups) {
+      for (const cand of g.items) {
+        if (added >= EN_PER_SOURCE || examined >= EN_EXAMINE_CAP) break;
+        if (!cand.title || knownUrls.has(cand.url) || knownTitles.has(normTitle(cand.title))) continue;
+        if (EN_SKIP_URL.test(cand.url)) continue;
+        if (cand.pubDate && !isNaN(cand.pubDate) && diffDays(today, dhakaDate(cand.pubDate)) > EN_FRESH_DAYS) continue;
+        examined++;
+        const text = await articleText(cand);
+        if (!text || text.length < 120) continue;
+        const category = enCategory(cand, g.cat, text);
+        const studyScore = enStudyScore(cand.title, text, category);
+        if (studyScore < 2) continue; // পড়াশোনা-কেন্দ্রিক: threshold-এর নিচের item এই ফিডে যাবে না
+        const summary = extractiveSummaryEn(text, cand.title);
+        if (!summary || summary.length < 40) continue;
+        const ts = cand.pubDate && !isNaN(cand.pubDate) ? cand.pubDate : new Date();
+        fresh.push({
+          id: idOf(cand.url), date: dhakaDate(ts), ts: ts.toISOString(),
+          title: cand.title, summary, category, studyScore, source: src.name, url: cand.url,
+        });
+        knownUrls.add(cand.url); knownTitles.add(normTitle(cand.title));
+        added++;
+      }
+      if (added >= EN_PER_SOURCE) break;
+    }
+    console.log(`${src.name} (EN): +${added} new`);
+  }
+  const cutoff = addDays(today, -KEEP_DAYS);
+  const seen = new Set();
+  const all = [...fresh, ...existingEn]
+    .filter((x) => x.date >= cutoff && !seen.has(x.id) && seen.add(x.id))
+    .sort((a, b) => (a.ts < b.ts ? 1 : -1))
+    .slice(0, 300);
+  fs.writeFileSync(EN_OUT, JSON.stringify(all, null, 2));
+  console.log(`news-en.json: ${all.length} items (${fresh.length} new this run)`);
+  return all;
+}
+
 async function main() {
   const existing = read(OUT).filter((x) => x && x.url && x.title);
   // বাণিজ্য category চালুর backfill: অর্থনীতি/অন্যান্য/সাধারণ-এ পড়ে থাকা পরিষ্কার বাণিজ্য/ব্যবসা item
@@ -769,6 +910,14 @@ async function main() {
   if (all.length !== beforeCap) console.log(`score-0 cap: ${beforeCap} -> ${all.length}`);
   fs.writeFileSync(OUT, JSON.stringify(all, null, 2));
   console.log(`news.json: ${all.length} items (${kept.length} new news + ${edFresh.length} new সম্পাদকীয়/বিশ্লেষণ this run; AI summaries ${aiUsed}/${aiTried})`);
+
+  // English Newspapers ফিড (আলাদা ফাইল public/news-en.json) — fail হলেও Bangla run ঠিক থাকে
+  try { await collectEnglish(); } catch (e) { console.warn("news-en pass failed:", e.message); }
 }
 
-main().catch((e) => { console.error("scrape-news failed:", e.message); process.exit(0); });
+// EN_ONLY=1 দিলে শুধু English ফিড তৈরি হয় (লোকাল first-generation / যাচাইয়ের জন্য)
+if (process.env.EN_ONLY) {
+  collectEnglish().catch((e) => { console.error("scrape-news-en failed:", e.message); process.exit(0); });
+} else {
+  main().catch((e) => { console.error("scrape-news failed:", e.message); process.exit(0); });
+}
