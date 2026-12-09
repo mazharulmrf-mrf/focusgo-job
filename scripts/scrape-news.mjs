@@ -1,5 +1,6 @@
 // চালান: node scripts/scrape-news.mjs
-// ফল: public/news.json — StudyPlano Current Affairs ফিড: [{id, date, ts, title, summary, category, studyScore, source, url}]
+// ফল: public/news.json — StudyPlano Current Affairs ফিড: [{id, date, ts, title, summary, category, studyScore, source, url, img?}]
+// img (ছবি) থাকলে তবেই field থাকে: RSS media/enclosure/body-<img>, নাহলে article page-এর og:image — অতিরিক্ত fetch ছাড়াই।
 // যতগুলো বড় বাংলা/ইংরেজি পত্রিকা পারা যায়, সবগুলোই source — প্রতিটার সবচেয়ে নির্ভরযোগ্য machine-readable
 // channel ব্যবহার হয়: RSS → Google News sitemap → WordPress wp-json → dated sitemap → হোমপেজ।
 // article পড়ে ~৬০ শব্দের সারাংশ বানায় (ANTHROPIC_API_KEY থাকলে Claude, নাহলে extractive fallback)।
@@ -203,6 +204,24 @@ async function get(url) {
 }
 
 // --- প্রার্থী সংগ্রহ: channel অনুযায়ী parser ---
+// RSS item-এর ছবি (যদি থাকে): media:content/thumbnail, image enclosure, অথবা body HTML-র প্রথম <img> —
+// পাওয়া না গেলে পরে article page-এর og:image (articleText/articlePage/articleFull) দিয়ে ভরা হয়।
+function rssImage($, $el, bodyHtml) {
+  let img = "";
+  $el.find("media\\:content, media\\:thumbnail, enclosure").each((_, e) => {
+    if (img) return;
+    const $e = $(e);
+    const u = $e.attr("url") || $e.attr("href") || "";
+    const t = $e.attr("type") || "";
+    if (/^https?:\/\//.test(u) && (/^image\//i.test(t) || /\.(jpe?g|png|webp)(\?|$)/i.test(u))) img = u;
+  });
+  if (!img && bodyHtml) {
+    const m = String(bodyHtml).match(/<img[^>]+src=["'](https?:\/\/[^"']+)["']/i);
+    if (m) img = m[1];
+  }
+  return img;
+}
+
 function parseRss(xml) {
   const $ = cheerio.load(xml, { xmlMode: true });
   const out = [];
@@ -213,7 +232,8 @@ function parseRss(xml) {
     if (!link) link = clean($el.find("guid").first().text());
     const pub = $el.find("pubDate, date, published, updated").first().text();
     const body = $el.find("content\\:encoded, encoded").first().text() || $el.find("description").first().text() || "";
-    if (title.length >= 12 && /^https?:\/\//.test(link)) out.push({ title, url: link, pubDate: pub ? new Date(pub) : null, rssText: stripTags(body) });
+    const img = rssImage($, $el, body);
+    if (title.length >= 12 && /^https?:\/\//.test(link)) out.push({ title, url: link, pubDate: pub ? new Date(pub) : null, rssText: stripTags(body), ...(img ? { img } : {}) });
   });
   if (!out.length) { // Atom
     $("entry").each((_, el) => {
@@ -222,7 +242,8 @@ function parseRss(xml) {
       const link = $el.find("link[rel=alternate]").attr("href") || $el.find("link").attr("href") || "";
       const pub = $el.find("published, updated").first().text();
       const body = $el.find("content, summary").first().text() || "";
-      if (title.length >= 12 && /^https?:\/\//.test(link)) out.push({ title, url: link, pubDate: pub ? new Date(pub) : null, rssText: stripTags(body) });
+      const img = rssImage($, $el, body);
+      if (title.length >= 12 && /^https?:\/\//.test(link)) out.push({ title, url: link, pubDate: pub ? new Date(pub) : null, rssText: stripTags(body), ...(img ? { img } : {}) });
     });
   }
   return out;
@@ -332,6 +353,7 @@ async function articleText(cand) {
   if (cand.rssText && cand.rssText.length >= 500) return cand.rssText.slice(0, 6000);
   try {
     const $ = cheerio.load(await get(cand.url));
+    if (!cand.img) { const og = $('meta[property="og:image"]').attr("content"); if (og && /^https?:\/\//.test(og)) cand.img = og; }
     $("script, style, nav, header, footer, aside, form, iframe, noscript").remove();
     const paras = [];
     $("article p, main p, .content p, p").each((_, p) => {
@@ -360,14 +382,16 @@ async function articlePage(cand, suffix) {
     const $ = cheerio.load(await get(cand.url));
     let title = $('meta[property="og:title"]').attr("content") || $("title").first().text() || $("h1").first().text() || "";
     title = cleanPageTitle(title, suffix);
+    const og = $('meta[property="og:image"]').attr("content");
+    const img = og && /^https?:\/\//.test(og) ? og : "";
     $("script, style, nav, header, footer, aside, form, iframe, noscript").remove();
     const paras = [];
     $("article p, main p, .content p, p").each((_, p) => {
       const t = clean($(p).text());
       if (t.length >= 40 && !paras.includes(t)) paras.push(t);
     });
-    return { title, text: paras.join("\n").slice(0, 6000) };
-  } catch { return { title: "", text: "" }; }
+    return { title, text: paras.join("\n").slice(0, 6000), img };
+  } catch { return { title: "", text: "", img: "" }; }
 }
 
 // --- সারাংশ: Claude (scrape-jobs.mjs-এর extractWithAI প্যাটার্ন), নাহলে extractive ---
@@ -524,14 +548,16 @@ async function articleFull(cand) {
     let author = clean($('meta[name="author"]').attr("content") || "");
     if (!author) { const m = html.match(/"author"\s*:\s*(?:\{\s*"name"\s*:\s*"([^"]+)"|"([^"]+)")/); if (m) author = clean(m[1] || m[2]); }
     if (!author) author = clean($('[class*="author"], [class*="byline"]').first().text()).slice(0, 60);
+    const og = $('meta[property="og:image"]').attr("content");
+    const img = og && /^https?:\/\//.test(og) ? og : "";
     $("script, style, nav, header, footer, aside, form, iframe, noscript").remove();
     const paras = [];
     $("article p, main p, .content p, p").each((_, p) => {
       const t = clean($(p).text());
       if (t.length >= 40 && !paras.includes(t)) paras.push(t);
     });
-    return { text: paras.join("\n").slice(0, 6000), pubDate: pub ? new Date(pub) : null, author };
-  } catch { return { text: "", pubDate: null, author: "" }; }
+    return { text: paras.join("\n").slice(0, 6000), pubDate: pub ? new Date(pub) : null, author, img };
+  } catch { return { text: "", pubDate: null, author: "", img: "" }; }
 }
 
 // --- সম্পাদকীয়/বিশ্লেষণের সারাংশ: মূল বক্তব্য/যুক্তি ধরা হয়; সারাংশ সবসময় বাংলায় ---
@@ -602,9 +628,11 @@ async function collectEditorial(knownUrls, knownTitles) {
         }
         if (!summary || summary.length < 40) continue;
         const ts = pubDate && !isNaN(pubDate) ? pubDate : new Date();
+        const edImg = cand.img || full.img || "";
         items.push({
           id: idOf(cand.url), date: dhakaDate(ts), ts: ts.toISOString(),
           title: cand.title, summary, category, studyScore, source: src.name, url: cand.url,
+          ...(edImg ? { img: edImg } : {}),
         });
         knownUrls.add(cand.url); knownTitles.add(normTitle(cand.title));
         const key = `${src.name}|${bucket}`;
@@ -808,6 +836,7 @@ async function collectEnglish() {
         fresh.push({
           id: idOf(cand.url), date: dhakaDate(ts), ts: ts.toISOString(),
           title: cand.title, summary, category, studyScore, source: src.name, url: cand.url,
+          ...(cand.img ? { img: cand.img } : {}),
         });
         knownUrls.add(cand.url); knownTitles.add(normTitle(cand.title));
         added++;
@@ -862,10 +891,10 @@ async function main() {
       if (cand.title && knownTitles.has(normTitle(cand.title))) continue;
       if (cand.pubDate && !isNaN(cand.pubDate) && diffDays(today, dhakaDate(cand.pubDate)) > FRESH_DAYS) continue;
       examined++;
-      let title = cand.title, text = "";
+      let title = cand.title, text = "", pageImg = "";
       if (!title || title.length < 12) {
         const page = await articlePage(cand, suffix);
-        title = page.title; text = page.text;
+        title = page.title; text = page.text; pageImg = page.img || "";
         if (!title || title.length < 12) continue;
         if (knownTitles.has(normTitle(title))) continue;
       } else {
@@ -880,9 +909,11 @@ async function main() {
       else { summary = extractiveSummary(text, title); category = guessCategory(title, text); studyScore = studyScoreFor(title, text, category); }
       if (!summary || summary.length < 40) continue;
       const ts = cand.pubDate && !isNaN(cand.pubDate) ? cand.pubDate : new Date();
+      const mainImg = cand.img || pageImg || "";
       fresh.push({
         id: idOf(cand.url), date: dhakaDate(ts), ts: ts.toISOString(),
         title, summary, category, studyScore, source: src.name, url: cand.url,
+        ...(mainImg ? { img: mainImg } : {}),
       });
       knownUrls.add(cand.url); knownTitles.add(normTitle(title));
       added++;
