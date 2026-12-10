@@ -715,7 +715,8 @@ function applyScoreCap(all) {
 }
 
 // ================= English Newspapers pass (public/news-en.json) =================
-// আলাদা ফিড (user, 2026-12-10): Daily Star + Dhaka Tribune-এর ইংরেজি খবর — ইংরেজি সারাংশ, English category,
+// আলাদা ফিড (user, 2026-12-10): Daily Star + Dhaka Tribune + Business Standard + Financial Express
+// (+ New Age/Daily Sun channel, VM থেকে 403)-এর ইংরেজি খবর — ইংরেজি সারাংশ, English category,
 // একই item shape; app-এর আলাদা "English Newspapers" page এটা পড়ে। পড়াশোনা-কেন্দ্রিক নিয়ম: studyScore < 2
 // (বিনোদন/খেলা-শুধু/অপরাধ-ফিলার) item এই ফিডে ঢোকে না। AI key লাগে না — extractive English সারাংশ, তাই
 // লোকাল run (EN_ONLY=1) আর Actions run একই ফল দেয়। এই pass main()-এর শেষে চলে; fail হলে শুধু warn —
@@ -741,6 +742,35 @@ const EN_SOURCES = [
     { u: "https://www.dhakatribune.com/feed", cat: null },
   ], channels: [
     { t: "home", u: "https://www.dhakatribune.com/" },
+  ] },
+  // 2026-12-10 যোগ: TBS-এর section RSS যাচাই করা (সাম্প্রতিক item + media:content ছবি আসে);
+  // মূল rss.xml পুরনো (2019–2021) বলে section feed-ই ব্যবহার হয়।
+  { name: "The Business Standard", sections: [
+    { u: "https://www.tbsnews.net/bangladesh/education/rss.xml", cat: "Education" },
+    { u: "https://www.tbsnews.net/bangladesh/rss.xml", cat: null },
+    { u: "https://www.tbsnews.net/economy/rss.xml", cat: "Economy" },
+    { u: "https://www.tbsnews.net/world/rss.xml", cat: "International" },
+    { u: "https://www.tbsnews.net/tech/rss.xml", cat: "Technology" },
+    { u: "https://www.tbsnews.net/analysis/rss.xml", cat: "Analysis" },
+  ], channels: [
+    { t: "home", u: "https://www.tbsnews.net/" },
+  ] },
+  // Financial Express-এর RSS নেই (rss.xml/feed 404, sitemap শুধু section তালিকা) — হোমপেজের
+  // headline link থেকেই candidate আসে; article page থেকে লেখা + og:image পাওয়া যায় (যাচাই করা)।
+  { name: "Financial Express", sections: [], channels: [
+    { t: "home", u: "https://thefinancialexpress.com.bd/" },
+  ] },
+  // New Age + Daily Sun এই VM থেকে 403 (Cloudflare) — Dhaka Tribune-এর মতোই channel রাখা আছে,
+  // Actions-এর IP থেকে চললে নিজে নিজেই item আসবে; fail হলে silent skip।
+  { name: "New Age", sections: [
+    { u: "https://www.newagebd.net/rss.xml", cat: null },
+  ], channels: [
+    { t: "home", u: "https://www.newagebd.net/" },
+  ] },
+  { name: "Daily Sun", sections: [
+    { u: "https://www.daily-sun.com/rss.xml", cat: null },
+  ], channels: [
+    { t: "home", u: "https://www.daily-sun.com/" },
   ] },
 ];
 
