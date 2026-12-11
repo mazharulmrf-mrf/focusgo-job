@@ -1,6 +1,65 @@
 {
   "days": [
     {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "As the 30-year Ganges water-sharing treaty approaches its expiry on 12 December 2026, Bangladesh, the lower riparian state, faces uncertainty over its dry-season share at Farakka. Signed in 1996, the pact allocates lean-season flows through a tiered formula, but it can be renewed only by mutual consent. Without a successor arrangement, the allocation rules that have governed January-to-May sharing for three decades will simply lapse. Dhaka therefore needs not merely an extension, but a more predictable guarantee when river flows dwindle.",
+          "model": "৩০ বছর মেয়াদি গঙ্গা পানি বণ্টন চুক্তির মেয়াদ ১২ ডিসেম্বর ২০২৬-এ শেষ হতে চলায় ভাটির দেশ বাংলাদেশ ফারাক্কায় শুষ্ক মৌসুমের নিজের ভাগ নিয়ে অনিশ্চয়তার মুখে পড়েছে। ১৯৯৬ সালে স্বাক্ষরিত এই চুক্তিতে স্তরভিত্তিক সূত্রে স্বল্পপ্রবাহের মৌসুমের পানি বণ্টন করা হয়, তবে পারস্পরিক সম্মতিতেই কেবল এটি নবায়ন করা যায়। উত্তরসূরি কোনো ব্যবস্থা না হলে জানুয়ারি থেকে মে পর্যন্ত বণ্টন নিয়ন্ত্রণকারী তিন দশকের বরাদ্দ-বিধি স্রেফ মেয়াদোত্তীর্ণ হয়ে যাবে। তাই ঢাকার দরকার শুধু মেয়াদ বাড়ানো নয়, নদীর প্রবাহ কমে গেলে আরও অনুমানযোগ্য নিশ্চয়তা।",
+          "vocab": [
+            {
+              "w": "lower riparian state",
+              "m": "ভাটির দেশ"
+            },
+            {
+              "w": "lean-season flow",
+              "m": "স্বল্পপ্রবাহের মৌসুমের পানিপ্রবাহ"
+            },
+            {
+              "w": "tiered formula",
+              "m": "স্তরভিত্তিক সূত্র"
+            },
+            {
+              "w": "mutual consent",
+              "m": "পারস্পরিক সম্মতি"
+            },
+            {
+              "w": "lapse",
+              "m": "মেয়াদোত্তীর্ণ হয়ে যাওয়া"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "জীবনযাত্রার ব্যয় আয়ের চেয়ে দ্রুত বাড়লে পরিবারগুলো ক্রমেই ঋণনির্ভর হয়ে পড়ে। বাংলাদেশ ব্যাংকের হিসাবে, সেপ্টেম্বর ২০২৬ শেষে ভোক্তা ঋণের স্থিতি দাঁড়িয়েছে ১,৬৯,০৪০ কোটি টাকায়, যা এক বছরে বেড়েছে ১৮,৬৯৯ কোটি টাকা। এই ঋণগ্রস্ততা ক্রয়ক্ষমতার সংকোচনকেই প্রকট করে, কারণ ধার করা অর্থের বড় অংশই যাচ্ছে আবাসন ও নিত্যপ্রয়োজনীয় খাতে। সঞ্চয়প্রবণতা ফিরিয়ে আনতে না পারলে পরিবার পর্যায়ের আর্থিক ঝুঁকি আরও গভীর হবে।",
+          "model": "When the cost of living rises faster than income, households become increasingly dependent on borrowing. According to Bangladesh Bank, outstanding consumer loans stood at Tk 169,040 crore at the end of September 2026, up by Tk 18,699 crore in a year. This indebtedness lays bare the contraction in purchasing power, as much of the borrowed money goes into housing and essentials. Unless the propensity to save is restored, financial risk at the household level will deepen further.",
+          "vocab": [
+            {
+              "w": "ঋণনির্ভর",
+              "m": "dependent on borrowing"
+            },
+            {
+              "w": "ঋণগ্রস্ততা",
+              "m": "indebtedness"
+            },
+            {
+              "w": "ক্রয়ক্ষমতার সংকোচন",
+              "m": "contraction in purchasing power"
+            },
+            {
+              "w": "সঞ্চয়প্রবণতা",
+              "m": "propensity to save"
+            },
+            {
+              "w": "আর্থিক ঝুঁকি",
+              "m": "financial risk"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "items": [
         {
