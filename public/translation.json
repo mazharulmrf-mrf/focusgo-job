@@ -1,6 +1,65 @@
 {
   "days": [
     {
+      "date": "2026-12-12",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "Bangladesh's sovereign rating remains at B2 with a stable outlook, yet the reassurance is thinner than it sounds. Moody's still places the banking sector's operating environment in the 'very weak plus' category, while non-performing loans reached 33.8 percent by September 2026. A rating that has not fallen is not the same as a balance sheet that has healed. Unless recapitalisation is credible and loss-sharing is spelled out, the cost of forbearance will keep accumulating beneath the surface.",
+          "model": "বাংলাদেশের সার্বভৌম ঋণমান স্থিতিশীল পূর্বাভাসসহ ‘বি২’-তেই রয়েছে, তবু এই আশ্বস্ততা শুনতে যতটা মনে হয়, ততটা জোরালো নয়। মুডিস এখনো ব্যাংক খাতের পরিচালন পরিবেশকে ‘ভেরি উইক প্লাস’ শ্রেণিতে রেখেছে, আর ২০২৬ সালের সেপ্টেম্বর নাগাদ খেলাপি ঋণ পৌঁছেছে ৩৩.৮ শতাংশে। ঋণমান না কমা আর ব্যালান্স শিট সেরে ওঠা এক কথা নয়। মূলধন পুনর্গঠন বিশ্বাসযোগ্য না হলে এবং ক্ষতির বোঝা ভাগাভাগির রূপরেখা স্পষ্ট না হলে, সহনশীলতার খরচ আড়ালে জমতেই থাকবে।",
+          "vocab": [
+            {
+              "w": "thinner than it sounds",
+              "m": "শুনতে যতটা মনে হয় ততটা জোরালো নয়"
+            },
+            {
+              "w": "operating environment",
+              "m": "পরিচালন পরিবেশ"
+            },
+            {
+              "w": "recapitalisation",
+              "m": "মূলধন পুনর্গঠন"
+            },
+            {
+              "w": "loss-sharing",
+              "m": "ক্ষতির বোঝা ভাগাভাগি"
+            },
+            {
+              "w": "forbearance",
+              "m": "সহনশীলতা / ছাড় দিয়ে চলা"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "নারী উদ্যোক্তাদের সবচেয়ে বড় বাধা প্রতিভার অভাব নয়, স্বীকৃতির ঘাটতি ও মূলধনপ্রাপ্তির বৈষম্য। প্রাতিষ্ঠানিক পক্ষপাতের কারণে অনেক উদ্ভাবনী উদ্যোগ শুরুতেই থেমে যায়, যদিও সেগুলোর বাজারসম্ভাবনা থাকে প্রচুর। ‘অপরাজেয় নারী উদ্যোক্তা পুরস্কার ২০২৬’ সাত শ্রেণিতে সাতজনকে পাঁচ লাখ টাকা করে দিয়ে সেই ঘাটতি পূরণের ইঙ্গিত দিচ্ছে। তবে পুরস্কারের চেয়ে জরুরি টেকসই অর্থায়ন, যাতে স্বীকৃতি একদিনের অনুষ্ঠানে সীমাবদ্ধ না থাকে।",
+          "model": "The biggest obstacle for women entrepreneurs is not a lack of talent, but a deficit of recognition and unequal access to capital. Because of institutional bias, many innovative ventures stall at the very outset, even though their market potential is considerable. The 'Aparajeya Nari Uddokta Award 2026', giving five lakh taka each to seven women in seven categories, signals an attempt to bridge that deficit. Yet more important than an award is sustainable financing, so that recognition does not remain confined to a one-day ceremony.",
+          "vocab": [
+            {
+              "w": "স্বীকৃতির ঘাটতি",
+              "m": "deficit of recognition"
+            },
+            {
+              "w": "মূলধনপ্রাপ্তির বৈষম্য",
+              "m": "unequal access to capital"
+            },
+            {
+              "w": "প্রাতিষ্ঠানিক পক্ষপাত",
+              "m": "institutional bias"
+            },
+            {
+              "w": "বাজারসম্ভাবনা",
+              "m": "market potential"
+            },
+            {
+              "w": "টেকসই অর্থায়ন",
+              "m": "sustainable financing"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "items": [
         {
