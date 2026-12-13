@@ -1,6 +1,65 @@
 {
   "days": [
     {
+      "date": "2026-12-13",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "Bangladesh cannot postpone its hardest reforms any longer. Nobel laureate Michael Kremer argues that the country must frontload difficult decisions: restore stability to a banking sector burdened by non-performing loans, place energy pricing on a sustainable footing, and mobilise domestic revenue, now only 8 percent of GDP. Independent asset quality reviews must expose losses honestly, while unviable institutions cannot be kept alive through regulatory forbearance. Without fiscal space, public investment in education, health and infrastructure will remain constrained.",
+          "model": "বাংলাদেশ আর তার সবচেয়ে কঠিন সংস্কারগুলো পিছিয়ে দিতে পারে না। নোবেলজয়ী মাইকেল ক্রেমারের মতে, দেশটিকে কঠিন সিদ্ধান্তগুলো আগেভাগেই নিতে হবে: খেলাপি ঋণে ভারাক্রান্ত ব্যাংক খাতে স্থিতি ফেরাতে হবে, জ্বালানির মূল্যনির্ধারণকে টেকসই ভিত্তির ওপর দাঁড় করাতে হবে এবং দেশীয় রাজস্ব বাড়াতে হবে, যা এখন জিডিপির মাত্র ৮ শতাংশ। স্বাধীন সম্পদ-মান পর্যালোচনায় ক্ষতির প্রকৃত চিত্র সততার সঙ্গে প্রকাশ করতে হবে, আর অকার্যকর প্রতিষ্ঠানগুলোকে নিয়ন্ত্রক ছাড়ের মাধ্যমে বাঁচিয়ে রাখা যাবে না। রাজস্ব-পরিসর না থাকলে শিক্ষা, স্বাস্থ্য ও অবকাঠামোতে সরকারি বিনিয়োগ সীমিতই থেকে যাবে।",
+          "vocab": [
+            {
+              "w": "frontload",
+              "m": "আগেভাগেই সম্পন্ন করা"
+            },
+            {
+              "w": "asset quality review",
+              "m": "সম্পদ-মান পর্যালোচনা"
+            },
+            {
+              "w": "regulatory forbearance",
+              "m": "নিয়ন্ত্রক ছাড় / শিথিলতা"
+            },
+            {
+              "w": "unviable institutions",
+              "m": "অকার্যকর প্রতিষ্ঠান"
+            },
+            {
+              "w": "fiscal space",
+              "m": "রাজস্ব-পরিসর"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "সংস্কৃতিকে রাজধানীকেন্দ্রিক রাখলে সাংস্কৃতিক ঐতিহ্য তৃণমূল পর্যায়ে পৌঁছায় না। ছয় মাসব্যাপী জাতীয় সাংস্কৃতিক উৎসব ২০২৬–২৭ সব জেলা ও উপজেলায় ছড়িয়ে দিয়ে সেই বিকেন্দ্রীকরণেরই চেষ্টা করা হচ্ছে। সৃজনশীল খাতে জিডিপির অন্তত ১.৫ শতাংশ অবদান ও পাঁচ লাখ কর্মসংস্থানের লক্ষ্য উচ্চাভিলাষী হলেও অর্জনযোগ্য। বার্ষিক কালচারাল মিনিস্ট্রি অ্যাওয়ার্ড সৃজনশীল পেশাজীবীদের প্রাতিষ্ঠানিক স্বীকৃতি দিলে এই খাত শুধু উৎসবের আয়োজনে সীমাবদ্ধ থাকবে না।",
+          "model": "If culture remains capital-centric, cultural heritage does not reach the grassroots. The six-month National Cultural Festival 2026–27, spread across all districts and upazilas, is precisely an attempt at such decentralisation. The target of at least 1.5 percent of GDP and five lakh jobs from the creative sector is ambitious yet attainable. If the annual Cultural Ministry Award gives creative professionals institutional recognition, the sector will not remain confined to festival arrangements alone.",
+          "vocab": [
+            {
+              "w": "রাজধানীকেন্দ্রিক",
+              "m": "capital-centric"
+            },
+            {
+              "w": "তৃণমূল পর্যায়",
+              "m": "grassroots level"
+            },
+            {
+              "w": "বিকেন্দ্রীকরণ",
+              "m": "decentralisation"
+            },
+            {
+              "w": "উচ্চাভিলাষী",
+              "m": "ambitious"
+            },
+            {
+              "w": "প্রাতিষ্ঠানিক স্বীকৃতি",
+              "m": "institutional recognition"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "items": [
         {
