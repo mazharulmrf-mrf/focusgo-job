@@ -1,6 +1,65 @@
 {
   "days": [
     {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "Targeted transfers succeed only when the beneficiary registry is credible and leakage is kept in check. The Family Card for one lakh women and the Farmer Card for 2.17 lakh farmers, launched in Chattogram on 13 December, must therefore prove their last-mile delivery, not merely their fiscal outlay. Digital payment can curb intermediaries, but exclusion errors would quietly defeat the purpose. A social safety net is judged by whom it reaches, not by how loudly it is announced.",
+          "model": "লক্ষ্যভিত্তিক হস্তান্তর তখনই সফল হয়, যখন উপকারভোগীর তালিকা বিশ্বাসযোগ্য থাকে এবং অপচয়-ছিদ্র নিয়ন্ত্রণে থাকে। ১৩ ডিসেম্বর চট্টগ্রামে চালু হওয়া এক লাখ নারীর ফ্যামিলি কার্ড ও ২ লাখ ১৭ হাজার কৃষকের কৃষক কার্ডকে তাই শুধু রাজস্ব বরাদ্দ নয়, শেষ ধাপ পর্যন্ত পৌঁছানোর সক্ষমতাও প্রমাণ করতে হবে। ডিজিটাল পরিশোধ মধ্যস্বত্বভোগী কমাতে পারে, তবে বাদ পড়ার ভুল নীরবে উদ্দেশ্যটাই ব্যর্থ করে দেবে। সামাজিক সুরক্ষা বেষ্টনী বিচার হয় তা কাদের কাছে পৌঁছাল দিয়ে, কত জোরে ঘোষণা দেওয়া হলো তা দিয়ে নয়।",
+          "vocab": [
+            {
+              "w": "targeted transfers",
+              "m": "লক্ষ্যভিত্তিক হস্তান্তর"
+            },
+            {
+              "w": "beneficiary registry",
+              "m": "উপকারভোগীর তালিকা"
+            },
+            {
+              "w": "leakage",
+              "m": "অপচয়-ছিদ্র / অর্থ চুইয়ে পড়া"
+            },
+            {
+              "w": "last-mile delivery",
+              "m": "শেষ ধাপ পর্যন্ত পৌঁছে দেওয়া"
+            },
+            {
+              "w": "exclusion errors",
+              "m": "বাদ পড়ার ভুল"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "প্রতিবন্ধী ব্যক্তিদের সহানুভূতির বস্তু নয়, অধিকারভিত্তিক দৃষ্টিভঙ্গিতে দেখাই প্রকৃত অন্তর্ভুক্তির শর্ত। ১০ সাংসদের সংসদীয় ককাস সেই প্রাতিষ্ঠানিক বাধা দূর করতে পারে, যা নীতিনির্ধারণে প্রতিনিধিত্বের অভাবে বছরের পর বছর টিকে আছে। অন্তর্ভুক্তিমূলক বাজেট ছাড়া শিক্ষা, স্বাস্থ্য ও কর্মসংস্থানের প্রতিশ্রুতি কাগজেই থেকে যাবে। ককাসের সাফল্য মাপা হবে আইনের বাস্তবায়ন ও জবাবদিহির চাপ দিয়ে, উদ্বোধনী অনুষ্ঠানের ভাষণ দিয়ে নয়।",
+          "model": "The real condition of inclusion is to view persons with disabilities not as objects of pity, but through a rights-based approach. The ten-member parliamentary caucus can remove the institutional barriers that have persisted for years for want of representation in policymaking. Without disability-inclusive budgeting, promises on education, health and employment will remain on paper. The caucus will be judged by implementation of the law and pressure for accountability, not by speeches at its launch.",
+          "vocab": [
+            {
+              "w": "সহানুভূতির বস্তু",
+              "m": "objects of pity"
+            },
+            {
+              "w": "অধিকারভিত্তিক দৃষ্টিভঙ্গি",
+              "m": "rights-based approach"
+            },
+            {
+              "w": "প্রাতিষ্ঠানিক বাধা",
+              "m": "institutional barriers"
+            },
+            {
+              "w": "নীতিনির্ধারণে প্রতিনিধিত্ব",
+              "m": "representation in policymaking"
+            },
+            {
+              "w": "অন্তর্ভুক্তিমূলক বাজেট",
+              "m": "disability-inclusive budgeting"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "items": [
         {
