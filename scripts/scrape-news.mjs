@@ -408,7 +408,7 @@ async function summarizeWithAI(title, text, lang = "bn") {
         `গুরুত্বপূর্ণ তথ্যগুলো **bold** আকারে চিহ্নিত করুন: মূল নাম, সংখ্যা/পরিসংখ্যান, তারিখ, সিদ্ধান্ত/ফলাফল — পুরো সারাংশে মাত্র ২–৪টি **...** span রাখুন; কখনো পুরো বাক্য bold করবেন না, পুরো সারাংশও নয়।\n` +
         `সঙ্গে এই খবরটির পড়াশোনা/পরীক্ষা-প্রাসঙ্গিকতা ০–৩ স্কেলে "score" হিসেবে দিন: ৩ = সরাসরি পরীক্ষা-প্রাসঙ্গিক (সরকারি নীতি/সিদ্ধান্ত, অর্থনীতি/বাণিজ্য/ব্যাংক, আন্তর্জাতিক বড় ঘটনা, বিজ্ঞান/প্রযুক্তি, পুরস্কার/সম্মাননা, নিয়োগ/শিক্ষা), ২ = সাধারণভাবে কাজের সাধারণ জ্ঞান (জাতীয় বড় খবর, খেলার বড় অর্জন, পরিবেশ/স্বাস্থ্য), ১ = সাধারণ খবর, ০ = পড়াশোনায় কম মূল্যের (দুর্ঘটনা, অপরাধ, স্থানীয় ছোট ঘটনা, বিনোদন গুজব)।\n` +
         `শিরোনাম: ${title}\nলেখা:\n${text.slice(0, 5000)}\n` +
-        `category বাছাইয়ে খেয়াল রাখুন: বাণিজ্য = বাণিজ্য/ব্যবসা/বাজার/আমদানি-রপ্তানি/শেয়ারবাজার/কোম্পানি-সংক্রান্ত খবর; অর্থনীতি = সামষ্টিক নীতি/বাজেট/মুদ্রাস্ফীতি/ব্যাংক-নীতি।\n` +
+        `category বাছাইয়ে খেয়াল রাখুন: বাণিজ্য = বাণিজ্য/ব্যবসা/বাজার/আমদানি-রপ্তানি/শেয়ারবাজার/কোম্পানি-সংক্রান্ত খবর; অর্থনীতি = সামষ্টিক নীতি/বাজেট/মুদ্রাস্ফীতি/ব্যাংক-নীতি। কোটা/আন্দোলন/শিক্ষার্থী/প্রেসক্লাব/সাংবাদিক-সংক্রান্ত খবর জাতীয় (কখনো বাণিজ্য বা চাকরি নয়); চাকরি শুধু আসল নিয়োগ বিজ্ঞপ্তি/জনবল নিয়োগের খবরে।\n` +
         `শুধু JSON দিন (অন্য কিছু নয়): {"summary": "...", "category": "...", "score": 0} — category অবশ্যই এই তালিকার একটি হবে: ${CATEGORIES.join(" / ")}` }] }),
       signal: AbortSignal.timeout(45000),
     });
@@ -417,7 +417,7 @@ async function summarizeWithAI(title, text, lang = "bn") {
     const raw = j.content?.map((c) => c.text || "").join("") || "";
     const parsed = JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1));
     if (!parsed.summary || parsed.summary.length < 40) return null;
-    const category = CATEGORIES.includes(parsed.category) ? parsed.category : guessCategory(title, text);
+    const category = fixCategory(title, text, CATEGORIES.includes(parsed.category) ? parsed.category : guessCategory(title, text));
     const sc = Number(parsed.score);
     const score = Number.isFinite(sc) ? Math.min(3, Math.max(0, Math.round(sc))) : studyScoreFor(title, text, category);
     return { summary: ensureBalanced(clean(parsed.summary)), category, score };
@@ -437,7 +437,26 @@ function guessCategory(title, text) {
   const t = `${title} ${(text || "").slice(0, 800)}`;
   let best = "জাতীয়", score = 0;
   for (const [cat, re] of CAT_KEYS) { const n = (t.match(re) || []).length; if (n > score) { score = n; best = cat; } }
-  return best;
+  return fixCategory(title, text, best);
+}
+
+// Category guard (2026-12-15): AI/heuristic ভুল tag ঠিক করা — কোটা আন্দোলনের খবরে
+// বাণিজ্য আর প্রেসক্লাবের খবরে চাকরি এসেছিল। চাকরি শুধু আসল নিয়োগ বিজ্ঞপ্তিতে,
+// বাণিজ্য শুধু শক্তিশালী বাণিজ্য keyword-এ (শিরোনামে, অথবা লেখায় অন্তত ২ বার)।
+const PROTEST_KEYS = /কোটা|আন্দোলন|বিক্ষোভ|মানববন্ধন|অবরোধ|হরতাল|প্রেসক্লাব|সাংবাদিক|শিক্ষার্থী|ছাত্রছাত্রী|ছাত্রদল|ছাত্রলীগ|ছাত্রশিবির/;
+const JOB_STRONG = /নিয়োগ বিজ্ঞপ্তি|চাকরির বিজ্ঞপ্তি|জনবল নিয়োগ|পদে নিয়োগ|নিয়োগ দেওয়া হবে|আবেদনের শেষ|আবেদনপত্র|শূন্য পদ|পদসংখ্যা/;
+const TRADE_STRONG_KEYS = /বাণিজ্য|আমদানি|রপ্তানি|শেয়ারবাজার|পুঁজিবাজার|বাজারদর|শুল্ক|ঋণপত্র|গার্মেন্টস|তৈরি পোশাক|ব্যবসায়ী|ব্যবসা প্রতিষ্ঠান|কোম্পানির মুনাফা/;
+const ECON_KEYS = /ব্যাংক|বাজেট|মূল্যস্ফীতি|মুদ্রানীতি|রিজার্ভ|রেমিট্যান্স|জিডিপি|সুদের হার|কেন্দ্রীয় ব্যাংক/;
+function fixCategory(title, text, cat) {
+  if (cat === "সম্পাদকীয়" || cat === "বিশ্লেষণ") return cat;
+  const t = String(title || "");
+  const full = `${t} ${(text || "").slice(0, 1200)}`;
+  if (PROTEST_KEYS.test(t) && !JOB_STRONG.test(t)) return "জাতীয়";
+  if (cat === "চাকরি" && !JOB_STRONG.test(full)) return "জাতীয়";
+  if (cat === "বাণিজ্য" && !TRADE_STRONG_KEYS.test(t) &&
+      (full.match(new RegExp(TRADE_STRONG_KEYS.source, "g")) || []).length < 2)
+    return ECON_KEYS.test(full) ? "অর্থনীতি" : "জাতীয়";
+  return cat;
 }
 
 // --- studyScore (০–৩): পরীক্ষা/পড়াশোনায় খবরটার মূল্য — app study-valuable খবর আগে দেখায়।
@@ -894,9 +913,12 @@ async function main() {
   // সারাংশে আকস্মিকভাবে আসা ব্যবসা/কোম্পানি/বাজার শব্দে অপরাধ/দুর্ঘটনার খবরও সরে যেত।
   const TRADE_STRONG = /বাণিজ্য|আমদানি|রপ্তানি|শেয়ারবাজার|পুঁজিবাজার|বাজারদর|শুল্ক|ঋণপত্র|এলসি|গার্মেন্টস|তৈরি পোশাক/;
   const TRADE_TITLE = /বাণিজ্য|আমদানি|রপ্তানি|শেয়ারবাজার|পুঁজিবাজার|বাজারদর|বাজার|ব্যবসায়ী|ব্যবসা|কোম্পানি|মেলা|শুল্ক|ঋণপত্র/;
-  let moved = 0;
+  let moved = 0, fixed = 0;
+  for (const x of existing) { const fc = fixCategory(x.title, x.summary, x.category); if (fc !== x.category) { x.category = fc; fixed++; } }
+  if (fixed) console.log(`backfill: ${fixed}টি item-এর ভুল category ঠিক করা হলো`);
   for (const x of existing) {
     if (x.category === "অর্থনীতি" || x.category === "অন্যান্য" || x.category === "সাধারণ") {
+      if (PROTEST_KEYS.test(String(x.title))) continue;
       if (guessCategory(x.title, x.summary) !== "বাণিজ্য") continue;
       const inTitle = TRADE_TITLE.test(String(x.title).replace(/কক্সবাজার/g, ""));
       if (TRADE_STRONG.test(`${x.title} ${x.summary || ""}`) || inTitle) { x.category = "বাণিজ্য"; moved++; }
