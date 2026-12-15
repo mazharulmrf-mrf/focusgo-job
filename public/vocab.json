@@ -1,0 +1,19 @@
+{
+  "days": [
+    {
+      "date": "2026-12-15",
+      "words": [
+        { "w": "resilient", "pos": "বিশেষণ", "m": "ধাক্কা সামলে ঘুরে দাঁড়াতে সক্ষম; সহনশীল", "ex": "A resilient economy can recover quickly from a sudden shock." },
+        { "w": "consensus", "pos": "বিশেষ্য", "m": "সর্বসম্মত মত; ঐকমত্য", "ex": "The committee reached a consensus after a long discussion." },
+        { "w": "albeit", "pos": "অব্যয়", "m": "যদিও; যদিচ", "ex": "The reform was successful, albeit slower than expected." },
+        { "w": "unprecedented", "pos": "বিশেষণ", "m": "নজিরবিহীন; আগে কখনো ঘটেনি এমন", "ex": "The country faced an unprecedented rise in food prices." },
+        { "w": "scrutiny", "pos": "বিশেষ্য", "m": "কড়া নজরদারি; খুঁটিয়ে পরীক্ষা", "ex": "The budget came under close scrutiny in parliament." },
+        { "w": "alleviate", "pos": "ক্রিয়া", "m": "কষ্ট বা সমস্যা লাঘব করা; কমানো", "ex": "The new policy aims to alleviate poverty in rural areas." },
+        { "w": "inevitable", "pos": "বিশেষণ", "m": "অনিবার্য; এড়ানো যায় না এমন", "ex": "Change is inevitable in a rapidly growing city." },
+        { "w": "advocate", "pos": "ক্রিয়া", "m": "পক্ষে যুক্তি দেওয়া; সমর্থন করা", "ex": "Experts advocate greater investment in primary education." },
+        { "w": "substantial", "pos": "বিশেষণ", "m": "উল্লেখযোগ্য পরিমাণের; যথেষ্ট বড়", "ex": "The project requires a substantial amount of funding." },
+        { "w": "deteriorate", "pos": "ক্রিয়া", "m": "অবনতি হওয়া; ক্রমে খারাপ হওয়া", "ex": "Air quality tends to deteriorate during the dry season." }
+      ]
+    }
+  ]
+}
