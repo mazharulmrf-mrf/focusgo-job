@@ -1153,5 +1153,22 @@
     "summary": null,
     "source": "collection",
     "priority": 2
+  },
+  {
+    "id": "8fbc5417d499",
+    "org": "BD Govt Job (সংকলন)",
+    "title": "বাংলাদেশ সেনাবাহিনী বেসামরিক পদে নিয়োগ বিজ্ঞপ্তি ২০২৬ Army Civil Job Circular 2026",
+    "positions": "150",
+    "posted": "2026-12-15",
+    "startDate": "2026-12-09",
+    "deadline": null,
+    "eligibility": null,
+    "applyMode": null,
+    "applyUrl": "https://bdgovtjob.net/bangladesh-army-civilian-job-circular/",
+    "pdfUrl": null,
+    "sourceUrl": "https://bdgovtjob.net/bangladesh-army-civilian-job-circular/",
+    "summary": null,
+    "source": "collection",
+    "priority": 2
   }
 ]
