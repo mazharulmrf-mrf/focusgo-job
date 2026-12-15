@@ -1,6 +1,65 @@
 {
   "days": [
     {
+      "date": "2026-12-15",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "Crossing the $500 billion threshold is a milestone, not a verdict on prosperity. With inflation easing to 7.97 percent in November, below 8 percent for the first time in 52 months, Bangladesh has breathing space, yet a tax-to-GDP ratio of only 6.8 percent leaves the state chronically under-resourced. Aviation, contributing about $6.8 billion and supporting some 520,000 jobs, can widen the growth frontier if maintenance and other high-value services are brought onshore. A trillion-dollar economy by 2034 will demand revenue mobilisation and productivity gains, not merely buoyant remittances.",
+          "model": "৫০০ বিলিয়ন ডলারের সীমা ছাড়ানো একটি মাইলফলক, সমৃদ্ধির চূড়ান্ত রায় নয়। নভেম্বরে মূল্যস্ফীতি ৭.৯৭ শতাংশে নেমে ৫২ মাসের মধ্যে প্রথমবার ৮ শতাংশের নিচে আসায় বাংলাদেশ কিছুটা স্বস্তির অবকাশ পেয়েছে, তবু কর-জিডিপি অনুপাত মাত্র ৬.৮ শতাংশ থাকায় রাষ্ট্র দীর্ঘস্থায়ীভাবে সম্পদ-সংকটে রয়েছে। প্রায় ৬.৮ বিলিয়ন ডলার অবদান রাখা ও প্রায় ৫ লাখ ২০ হাজার কর্মসংস্থান জোগানো এভিয়েশন খাত প্রবৃদ্ধির সীমানা বাড়াতে পারে, যদি রক্ষণাবেক্ষণসহ উচ্চমূল্যের সেবাগুলো দেশের ভেতরে আনা যায়। ২০৩৪ সালের মধ্যে ট্রিলিয়ন ডলারের অর্থনীতি গড়তে হলে শুধু উচ্ছ্বসিত রেমিট্যান্স নয়, রাজস্ব আহরণ ও উৎপাদনশীলতার উন্নতিও লাগবে।",
+          "vocab": [
+            {
+              "w": "threshold",
+              "m": "সীমা / প্রান্তসীমা"
+            },
+            {
+              "w": "breathing space",
+              "m": "স্বস্তির অবকাশ"
+            },
+            {
+              "w": "chronically under-resourced",
+              "m": "দীর্ঘস্থায়ীভাবে সম্পদ-সংকটে থাকা"
+            },
+            {
+              "w": "brought onshore",
+              "m": "দেশের ভেতরে আনা"
+            },
+            {
+              "w": "revenue mobilisation",
+              "m": "রাজস্ব আহরণ"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "আন্তর্জাতিক স্বীকৃতি তখনই অর্থবহ হয়, যখন তা দেশীয় উদ্ভাবনের বাণিজ্যিকীকরণে রূপ নেয়। জাকার্তায় এপিক্টা অ্যাওয়ার্ডসে বাংলাদেশের ১২টি পুরস্কার—যার অর্ধেকই শিক্ষার্থীদের উদ্ভাবন থেকে এসেছে—প্রমাণ করে প্রতিভার ঘাটতি নয়, পৃষ্ঠপোষকতার ধারাবাহিকতাই মূল সংকট। কৃত্রিম বুদ্ধিমত্তানির্ভর স্বাস্থ্যপ্রযুক্তি থেকে সামাজিক কল্যাণে যন্ত্র-শিক্ষণভিত্তিক সমাধান পর্যন্ত এই সাফল্য বিস্তৃত। এখন প্রয়োজন প্রাথমিক অর্থায়ন, নিয়ন্ত্রক সহায়তা ও বাজারে প্রবেশের পথ, যাতে পুরস্কারপ্রাপ্ত প্রকল্পগুলো পরীক্ষামূলক পর্যায়েই আটকে না থাকে।",
+          "model": "International recognition becomes meaningful only when it translates into the commercialisation of domestic innovation. Bangladesh's 12 awards at the APICTA Awards in Jakarta — half of them from student innovations — prove that the core crisis is not a dearth of talent but a lack of sustained patronage. The success spans AI-driven health technology to machine-learning solutions for social welfare. What is now needed is seed financing, regulatory support and a route to market, so that award-winning projects do not remain stuck at the pilot stage.",
+          "vocab": [
+            {
+              "w": "বাণিজ্যিকীকরণ",
+              "m": "commercialisation"
+            },
+            {
+              "w": "পৃষ্ঠপোষকতার ধারাবাহিকতা",
+              "m": "sustained patronage"
+            },
+            {
+              "w": "প্রতিভার ঘাটতি",
+              "m": "dearth of talent"
+            },
+            {
+              "w": "প্রাথমিক অর্থায়ন",
+              "m": "seed financing"
+            },
+            {
+              "w": "পরীক্ষামূলক পর্যায়",
+              "m": "pilot stage"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "items": [
         {
