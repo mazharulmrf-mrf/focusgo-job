@@ -3,16 +3,326 @@
     {
       "date": "2026-12-15",
       "words": [
-        { "w": "resilient", "pos": "বিশেষণ", "m": "ধাক্কা সামলে ঘুরে দাঁড়াতে সক্ষম; সহনশীল", "ex": "A resilient economy can recover quickly from a sudden shock." },
-        { "w": "consensus", "pos": "বিশেষ্য", "m": "সর্বসম্মত মত; ঐকমত্য", "ex": "The committee reached a consensus after a long discussion." },
-        { "w": "albeit", "pos": "অব্যয়", "m": "যদিও; যদিচ", "ex": "The reform was successful, albeit slower than expected." },
-        { "w": "unprecedented", "pos": "বিশেষণ", "m": "নজিরবিহীন; আগে কখনো ঘটেনি এমন", "ex": "The country faced an unprecedented rise in food prices." },
-        { "w": "scrutiny", "pos": "বিশেষ্য", "m": "কড়া নজরদারি; খুঁটিয়ে পরীক্ষা", "ex": "The budget came under close scrutiny in parliament." },
-        { "w": "alleviate", "pos": "ক্রিয়া", "m": "কষ্ট বা সমস্যা লাঘব করা; কমানো", "ex": "The new policy aims to alleviate poverty in rural areas." },
-        { "w": "inevitable", "pos": "বিশেষণ", "m": "অনিবার্য; এড়ানো যায় না এমন", "ex": "Change is inevitable in a rapidly growing city." },
-        { "w": "advocate", "pos": "ক্রিয়া", "m": "পক্ষে যুক্তি দেওয়া; সমর্থন করা", "ex": "Experts advocate greater investment in primary education." },
-        { "w": "substantial", "pos": "বিশেষণ", "m": "উল্লেখযোগ্য পরিমাণের; যথেষ্ট বড়", "ex": "The project requires a substantial amount of funding." },
-        { "w": "deteriorate", "pos": "ক্রিয়া", "m": "অবনতি হওয়া; ক্রমে খারাপ হওয়া", "ex": "Air quality tends to deteriorate during the dry season." }
+        {
+          "w": "resilient",
+          "pos": "বিশেষণ",
+          "m": "ধাক্কা সামলে ঘুরে দাঁড়াতে সক্ষম; সহনশীল",
+          "ex": "A resilient economy can recover quickly from a sudden shock."
+        },
+        {
+          "w": "consensus",
+          "pos": "বিশেষ্য",
+          "m": "সর্বসম্মত মত; ঐকমত্য",
+          "ex": "The committee reached a consensus after a long discussion."
+        },
+        {
+          "w": "albeit",
+          "pos": "অব্যয়",
+          "m": "যদিও; যদিচ",
+          "ex": "The reform was successful, albeit slower than expected."
+        },
+        {
+          "w": "unprecedented",
+          "pos": "বিশেষণ",
+          "m": "নজিরবিহীন; আগে কখনো ঘটেনি এমন",
+          "ex": "The country faced an unprecedented rise in food prices."
+        },
+        {
+          "w": "scrutiny",
+          "pos": "বিশেষ্য",
+          "m": "কড়া নজরদারি; খুঁটিয়ে পরীক্ষা",
+          "ex": "The budget came under close scrutiny in parliament."
+        },
+        {
+          "w": "alleviate",
+          "pos": "ক্রিয়া",
+          "m": "কষ্ট বা সমস্যা লাঘব করা; কমানো",
+          "ex": "The new policy aims to alleviate poverty in rural areas."
+        },
+        {
+          "w": "inevitable",
+          "pos": "বিশেষণ",
+          "m": "অনিবার্য; এড়ানো যায় না এমন",
+          "ex": "Change is inevitable in a rapidly growing city."
+        },
+        {
+          "w": "advocate",
+          "pos": "ক্রিয়া",
+          "m": "পক্ষে যুক্তি দেওয়া; সমর্থন করা",
+          "ex": "Experts advocate greater investment in primary education."
+        },
+        {
+          "w": "substantial",
+          "pos": "বিশেষণ",
+          "m": "উল্লেখযোগ্য পরিমাণের; যথেষ্ট বড়",
+          "ex": "The project requires a substantial amount of funding."
+        },
+        {
+          "w": "deteriorate",
+          "pos": "ক্রিয়া",
+          "m": "অবনতি হওয়া; ক্রমে খারাপ হওয়া",
+          "ex": "Air quality tends to deteriorate during the dry season."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "words": [
+        {
+          "w": "ambiguous",
+          "pos": "adj.",
+          "m": "দ্ব্যর্থক; অস্পষ্ট",
+          "ex": "The wording of the circular is ambiguous and may confuse applicants."
+        },
+        {
+          "w": "coherent",
+          "pos": "adj.",
+          "m": "সুসংগত; যুক্তিপূর্ণভাবে সাজানো",
+          "ex": "Write a coherent essay with a clear introduction and conclusion."
+        },
+        {
+          "w": "disparity",
+          "pos": "n.",
+          "m": "বৈষম্য; বড় ব্যবধান",
+          "ex": "There is a wide disparity between urban and rural health services."
+        },
+        {
+          "w": "exacerbate",
+          "pos": "v.",
+          "m": "আরও খারাপ করা; বাড়িয়ে তোলা",
+          "ex": "Unplanned urbanisation can exacerbate traffic congestion."
+        },
+        {
+          "w": "fiscal",
+          "pos": "adj.",
+          "m": "রাজস্ব বা সরকারি আয়-ব্যয় সংক্রান্ত",
+          "ex": "The government announced a new fiscal policy to control inflation."
+        },
+        {
+          "w": "impose",
+          "pos": "v.",
+          "m": "আরোপ করা; চাপিয়ে দেওয়া",
+          "ex": "The central bank may impose stricter rules on loan disbursement."
+        },
+        {
+          "w": "lucrative",
+          "pos": "adj.",
+          "m": "লাভজনক",
+          "ex": "Digital marketing has become a lucrative career for young graduates."
+        },
+        {
+          "w": "mitigate",
+          "pos": "v.",
+          "m": "প্রশমিত করা; ক্ষতি কমানো",
+          "ex": "Planting trees can mitigate the effects of climate change."
+        },
+        {
+          "w": "plausible",
+          "pos": "adj.",
+          "m": "বিশ্বাসযোগ্য; যুক্তিসংগত মনে হয় এমন",
+          "ex": "He gave a plausible explanation for the delay."
+        },
+        {
+          "w": "reluctant",
+          "pos": "adj.",
+          "m": "অনিচ্ছুক",
+          "ex": "Many farmers are reluctant to adopt a new technology without training."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "words": [
+        {
+          "w": "abolish",
+          "pos": "v.",
+          "m": "বিলুপ্ত বা রহিত করা",
+          "ex": "The government decided to abolish the outdated law."
+        },
+        {
+          "w": "compensate",
+          "pos": "v.",
+          "m": "ক্ষতিপূরণ দেওয়া; ঘাটতি পূরণ করা",
+          "ex": "The company agreed to compensate workers for their losses."
+        },
+        {
+          "w": "deprive",
+          "pos": "v.",
+          "m": "বঞ্চিত করা",
+          "ex": "Poverty can deprive children of quality education."
+        },
+        {
+          "w": "emerge",
+          "pos": "v.",
+          "m": "আবির্ভূত হওয়া; উদ্ভূত হওয়া",
+          "ex": "New opportunities may emerge as the economy grows."
+        },
+        {
+          "w": "incentive",
+          "pos": "n.",
+          "m": "প্রণোদনা; উৎসাহমূলক সুবিধা",
+          "ex": "Tax incentives can encourage investment in rural industries."
+        },
+        {
+          "w": "monopoly",
+          "pos": "n.",
+          "m": "একচেটিয়া আধিপত্য",
+          "ex": "A monopoly can lead to higher prices for consumers."
+        },
+        {
+          "w": "negligence",
+          "pos": "n.",
+          "m": "অবহেলা; গাফিলতি",
+          "ex": "The accident was caused by the driver's negligence."
+        },
+        {
+          "w": "obsolete",
+          "pos": "adj.",
+          "m": "অপ্রচলিত; সেকেলে",
+          "ex": "Manual record-keeping is becoming obsolete in modern offices."
+        },
+        {
+          "w": "prudent",
+          "pos": "adj.",
+          "m": "বিচক্ষণ; সতর্ক ও দূরদর্শী",
+          "ex": "It is prudent to save part of your income every month."
+        },
+        {
+          "w": "viable",
+          "pos": "adj.",
+          "m": "টেকসই; কার্যকরভাবে চলতে সক্ষম",
+          "ex": "Solar power is a viable alternative for remote villages."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "words": [
+        {
+          "w": "austerity",
+          "pos": "n.",
+          "m": "কৃচ্ছ্রসাধন; ব্যয়সংকোচন",
+          "ex": "Austerity measures were introduced to reduce the budget deficit."
+        },
+        {
+          "w": "bureaucracy",
+          "pos": "n.",
+          "m": "আমলাতন্ত্র",
+          "ex": "Excessive bureaucracy often delays public services."
+        },
+        {
+          "w": "contemplate",
+          "pos": "v.",
+          "m": "গভীরভাবে বিবেচনা করা",
+          "ex": "The authorities are contemplating a change in the examination system."
+        },
+        {
+          "w": "diversify",
+          "pos": "v.",
+          "m": "বৈচিত্র্যময় করা; নানা খাতে ছড়িয়ে দেওয়া",
+          "ex": "Bangladesh needs to diversify its export products beyond garments."
+        },
+        {
+          "w": "enforce",
+          "pos": "v.",
+          "m": "কার্যকর করা; প্রয়োগ নিশ্চিত করা",
+          "ex": "Strict traffic rules must be enforced to reduce accidents."
+        },
+        {
+          "w": "fluctuate",
+          "pos": "v.",
+          "m": "ওঠানামা করা",
+          "ex": "Vegetable prices fluctuate sharply during the rainy season."
+        },
+        {
+          "w": "governance",
+          "pos": "n.",
+          "m": "শাসনব্যবস্থা; শাসন পরিচালনা",
+          "ex": "Good governance is essential for sustainable development."
+        },
+        {
+          "w": "infrastructure",
+          "pos": "n.",
+          "m": "অবকাঠামো",
+          "ex": "Better transport infrastructure will boost regional trade."
+        },
+        {
+          "w": "legislation",
+          "pos": "n.",
+          "m": "আইন প্রণয়ন; প্রণীত আইন",
+          "ex": "New legislation is needed to protect the rights of consumers."
+        },
+        {
+          "w": "transparency",
+          "pos": "n.",
+          "m": "স্বচ্ছতা",
+          "ex": "Transparency in recruitment increases public trust."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "words": [
+        {
+          "w": "accumulate",
+          "pos": "v.",
+          "m": "সঞ্চিত হওয়া; জড়ো করা",
+          "ex": "Small savings can accumulate into a large fund over time."
+        },
+        {
+          "w": "benchmark",
+          "pos": "n.",
+          "m": "মানদণ্ড; তুলনার ভিত্তি",
+          "ex": "The report sets a benchmark for measuring educational quality."
+        },
+        {
+          "w": "concede",
+          "pos": "v.",
+          "m": "স্বীকার করা; মেনে নেওয়া",
+          "ex": "The minister conceded that implementation had been slow."
+        },
+        {
+          "w": "deficit",
+          "pos": "n.",
+          "m": "ঘাটতি",
+          "ex": "The trade deficit widened as imports rose faster than exports."
+        },
+        {
+          "w": "empower",
+          "pos": "v.",
+          "m": "ক্ষমতায়ন করা; সক্ষম করে তোলা",
+          "ex": "Education can empower women to make independent decisions."
+        },
+        {
+          "w": "facilitate",
+          "pos": "v.",
+          "m": "সহজতর করা",
+          "ex": "Online banking facilitates quick and safe transactions."
+        },
+        {
+          "w": "hazardous",
+          "pos": "adj.",
+          "m": "বিপজ্জনক; ঝুঁকিপূর্ণ",
+          "ex": "Workers must wear protective gear in hazardous environments."
+        },
+        {
+          "w": "innovation",
+          "pos": "n.",
+          "m": "উদ্ভাবন; নতুন ধারণা বা পদ্ধতি",
+          "ex": "Innovation in agriculture can raise crop yields."
+        },
+        {
+          "w": "marginalized",
+          "pos": "adj.",
+          "m": "প্রান্তিক; মূলধারার বাইরে ঠেলে দেওয়া",
+          "ex": "Policies should include marginalized communities in development planning."
+        },
+        {
+          "w": "sustainability",
+          "pos": "n.",
+          "m": "টেকসইতা; দীর্ঘমেয়াদে টিকে থাকার সক্ষমতা",
+          "ex": "Environmental sustainability must guide industrial growth."
+        }
       ]
     }
   ]
