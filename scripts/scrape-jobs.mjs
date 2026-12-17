@@ -142,6 +142,41 @@ async function collectTeletalkApi(src) {
 }
 
 
+// BOESL বিদেশে সরকারি নিয়োগ — Overseas Employment Platform-এর কার্ড তালিকা।
+// কার্ডেই শিরোনাম/প্রতিষ্ঠান/শূন্যপদ/শেষ তারিখ থাকে, detail page লাগে না।
+// মেয়াদ শেষ (deadline < আজ) কার্ড বাদ — expired সার্কুলার অ্যাপে দেখানো হয় না।
+async function collectOep(src) {
+  const items = [], seen = new Set();
+  for (let page = 1; page <= (src.pages || 2); page++) {
+    const html = await get(page === 1 ? src.url : `${src.url}?page=${page}`);
+    const $ = cheerio.load(html);
+    let found = 0;
+    $(".jc-card-title").each((_, el) => {
+      const card = $(el).closest("div").parent().parent();
+      const title = clean($(el).attr("title") || $(el).text());
+      const href = card.find('a[href*="/job-circulars/"]').first().attr("href");
+      if (!title || !href || seen.has(href)) return;
+      seen.add(href); found++;
+      const employer = clean(card.find(".jc-card-employer span").first().text());
+      const deadline = findDate(clean(card.find(".jc-deadline strong").first().text()));
+      if (!deadline || diffDays(deadline, today) < 0) return; // expired বাদ
+      const vacM = clean(card.text()).match(/([\d,]+)\s*vacanc/i);
+      items.push({
+        id: "boesl-" + idOf(href),
+        org: employer ? `${employer} (BOESL)` : src.org,
+        title,
+        positions: vacM ? vacM[1].replace(/,/g, "") : null,
+        posted: today, startDate: today, deadline,
+        eligibility: null, applyMode: "অনলাইন (OEP/BOESL)",
+        applyUrl: href, pdfUrl: null, sourceUrl: href,
+        source: "boesl", priority: 2, summary: null,
+      });
+    });
+    if (!found) break;
+  }
+  return items;
+}
+
 // ================= Duplicate বাদ: BD Govt Job-এর যেসব সার্কুলার Teletalk-এও আছে =================
 // Teletalk মূল সোর্স (direct link + deadline থাকে), তাই একই প্রতিষ্ঠানের সংকলন কপি বাদ যাবে।
 const BN_D = {"০":"0","১":"1","২":"2","৩":"3","৪":"4","৫":"5","৬":"6","৭":"7","৮":"8","৯":"9"};
@@ -280,6 +315,16 @@ async function main() {
         for (const job of all) { jobs.push(job); added++; }
         console.log(`  ${all.length}টি পদ (সরাসরি link সহ)`);
       } catch (e) { console.warn("  api fail:", e.message); }
+      continue;
+    }
+    if (src.type === "oep") {
+      try {
+        const all = await collectOep(src);
+        // আগের BOESL আইটেম ফেলে নতুন তালিকা বসে — মেয়াদ শেষগুলো নিজে থেকেই ঝরে যায়
+        for (let i = jobs.length - 1; i >= 0; i--) if (jobs[i].source === "boesl") jobs.splice(i, 1);
+        for (const job of all) { jobs.push(job); added++; }
+        console.log(`  ${all.length}টি চলমান বিদেশি সার্কুলার (expired বাদ)`);
+      } catch (e) { console.warn("  oep fail:", e.message); }
       continue;
     }
     let links = [];

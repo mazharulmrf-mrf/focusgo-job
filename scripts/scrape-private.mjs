@@ -20,6 +20,7 @@ async function getBrowser(url) {
 // Management Studies-এর ছাত্রদের জন্য প্রাসঙ্গিক BDJobs category-গুলো (প্রাসঙ্গিকতা অনুযায়ী সাজানো)
 const CATS = [
   "general-management-admin-jobs",
+  "ngo-development-jobs", // NGO/উন্নয়ন সংস্থা (NGO Forum-সহ; ওদের নিজের সাইট fetch হয় না, Bdjobs-এই পোস্ট হয়)
   "accounting-finance-jobs",
   "bank-financial-institution-jobs",
   "commercial-jobs",
@@ -70,7 +71,13 @@ async function main() {
     } catch (e) { console.warn("  private detail fail:", e.message); }
   }
   if (!fresh && !prev.length) { console.log("কিছুই পাওয়া যায়নি — ফাইল লেখা হলো না"); return; }
-  const list = [...byId.values()]
+  // একই post দুই category/URL-এ এলে একটাই থাকবে (শিরোনাম+প্রতিষ্ঠান মিলিয়ে, punctuation উপেক্ষা করে)
+  const dedup = new Map();
+  for (const j of byId.values()) {
+    const k = clean(`${j.title}|${j.org}`).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+    if (!dedup.has(k)) dedup.set(k, j);
+  }
+  const list = [...dedup.values()]
     .filter((j) => !/intern|ইন্টার্ন/i.test(j.title || ""))
     .filter((j) => (j.deadline ? diffDays(j.deadline, today) >= 0 : j.posted ? diffDays(today, j.posted) <= 30 : false))
     .sort((a, b) => ((a.deadline || "9999") < (b.deadline || "9999") ? -1 : 1));
