@@ -129,6 +129,71 @@
           "ex": "Many farmers are reluctant to adopt a new technology without training."
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "words": [
+        {
+          "w": "mobilisation",
+          "pos": "n.",
+          "m": "সংগ্রহ; জোগাড় করা (রাজস্ব সংগ্রহ)",
+          "ex": "Revenue mobilisation remains a major challenge for the government."
+        },
+        {
+          "w": "persistent",
+          "pos": "adj.",
+          "m": "দীর্ঘস্থায়ী; অবিরাম",
+          "ex": "Persistent weaknesses in the banking sector worry policymakers."
+        },
+        {
+          "w": "sluggish",
+          "pos": "adj.",
+          "m": "মন্থর; ধীরগতির",
+          "ex": "Sluggish revenue collection has widened the budget deficit."
+        },
+        {
+          "w": "anonymity",
+          "pos": "n.",
+          "m": "নাম গোপন রাখা; অজ্ঞাতপরিচয়",
+          "ex": "The official spoke on condition of anonymity."
+        },
+        {
+          "w": "multilateral",
+          "pos": "adj.",
+          "m": "বহুপক্ষীয়",
+          "ex": "Bangladesh sought support from a multilateral lender."
+        },
+        {
+          "w": "consecutive",
+          "pos": "adj.",
+          "m": "পরপর; ধারাবাহিক",
+          "ex": "Remittances fell for the fourth consecutive month."
+        },
+        {
+          "w": "surveillance",
+          "pos": "n.",
+          "m": "নজরদারি; তত্ত্বাবধান",
+          "ex": "The central bank increased surveillance of weak banks."
+        },
+        {
+          "w": "undermine",
+          "pos": "v.",
+          "m": "দুর্বল করে দেওয়া; আস্থা নষ্ট করা",
+          "ex": "Instability can undermine depositors' confidence."
+        },
+        {
+          "w": "prescribed",
+          "pos": "adj.",
+          "m": "নির্ধারিত; বিধিবদ্ধ",
+          "ex": "Vehicles must meet the prescribed safety standards."
+        },
+        {
+          "w": "repeal",
+          "pos": "v.",
+          "m": "বাতিল করা; রদ করা",
+          "ex": "The previous policy has been repealed by the government."
+        }
+      ]
     }
   ]
 }
