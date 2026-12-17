@@ -212,7 +212,8 @@ function parseNewsMap(xml) {
     const link = clean($el.find("loc").first().text());
     const title = clean($el.find("news\\:title").first().text());
     const pub = $el.find("news\\:publication_date").first().text();
-    if (title.length >= 12 && /^https?:\/\//.test(link)) out.push({ title, url: link, pubDate: pub ? new Date(pub) : null, rssText: "" });
+    const img = clean($el.find("image\\:loc").first().text());
+    if (title.length >= 12 && /^https?:\/\//.test(link)) out.push({ title, url: link, pubDate: pub ? new Date(pub) : null, rssText: "", ...(img ? { img } : {}) });
   });
   return out;
 }
@@ -445,13 +446,42 @@ function cluster(items) {
     for (const o of sorted) {
       if (used.has(o.id) || o.source === it.source) continue;
       if (Math.abs(o.ts - it.ts) > 48 * 3600e3) continue;
-      if (similar(it.title, o.title)) { used.add(o.id); others.push({ source: o.source, url: o.url, title: o.title, ts: o.ts }); }
+      if (similar(it.title, o.title)) { used.add(o.id); others.push({ source: o.source, url: o.url, title: o.title, ts: o.ts }); if (!it.img && o.img) it.img = o.img; if (!it.summary && o.summary) it.summary = o.summary; }
     }
     const ageH = Math.max(0, (Date.now() - it.ts) / 3600e3);
     const score = Math.round((others.length * 30 + Math.max(0, 48 - ageH) + (it.img ? 5 : 0)) * 10) / 10;
     out.push({ ...it, others, score });
   }
   return out.sort((a, b) => b.ts - a.ts);
+}
+
+// ছবিহীন খবরের backfill: কিছু উৎসের feed/sitemap-এ ছবি থাকে না (যুগান্তর news sitemap,
+// চ্যানেল আই RSS) — খবরের পেজের og:image তুলে আনা হয়। শুধু ছবিহীনদের জন্য, সমান্তরালে,
+// ছোট timeout-এ, সর্বোচ্চ ৮০টা; ব্যর্থ হলে (যেমন Cloudflare 403) খবরটা ছবি ছাড়াই থাকে।
+async function backfillImages(items) {
+  const targets = items.filter((i) => !i.img).sort((a, b) => b.ts - a.ts).slice(0, 80);
+  if (!targets.length) return;
+  let filled = 0;
+  const queue = [...targets];
+  await Promise.all(Array.from({ length: 8 }, async () => {
+    while (queue.length) {
+      const it = queue.shift();
+      try {
+        // og:image তোলার জন্য facebookexternalhit UA — যুগান্তরের মতো Cloudflare-আটকানো
+        // সাইটও এই crawler-কে og ট্যাগসহ পেজ দেয় (robots.txt-এ Allow করা)
+        const r = await fetch(it.url, { headers: { "User-Agent": "facebookexternalhit/1.1" }, signal: AbortSignal.timeout(8000) });
+        if (!r.ok) continue;
+        const $ = cheerio.load(await r.text());
+        const og = $('meta[property="og:image"]').attr("content") || $('meta[name="twitter:image"]').attr("content") || "";
+        if (/^https?:\/\//.test(og)) { it.img = og; filled++; }
+        if (!it.summary) {
+          const desc = clean($('meta[property="og:description"]').attr("content") || "");
+          if (desc.length >= 30) it.summary = autoBold(desc.slice(0, 400));
+        }
+      } catch { /* ছবি ছাড়াই থাকবে */ }
+    }
+  }));
+  console.log(`image backfill: ${filled}/${targets.length} filled`);
 }
 
 async function main() {
@@ -490,6 +520,7 @@ async function main() {
   for (const it of [...flatPrev, ...fresh]) if (it.ts >= cutoff && it.summary !== undefined) byUrl.set(it.url, it);
   // summary-ছাড়া পুরনো others-কে মূল হিসেবে রাখা হয় না (শুধু dedupe-এর জন্য ছিল)
   const all = [...byUrl.values()].filter((i) => !i._other);
+  await backfillImages(all);
   const items = cluster(all).slice(0, 1200);
   const out = { updatedAt: new Date().toISOString(), sources: SOURCES.map((s) => s.name), items };
   fs.writeFileSync(OUT, JSON.stringify(out));

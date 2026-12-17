@@ -144,6 +144,11 @@ nav.main .search-btn svg{width:20px;height:20px}
 .card{cursor:pointer;text-align:left;width:100%;padding:18px 0;border-bottom:1px solid var(--line)}
 @media(min-width:640px){.card{padding:0;border-bottom:0}}
 .card img{width:100%;aspect-ratio:16/9.4;object-fit:cover;background:var(--soft);border-radius:3px;margin-bottom:12px}
+.noimg{display:flex;align-items:center;justify-content:center;background:var(--teal-soft,#e6f2f3);color:var(--teal-dark);font-family:var(--serif);font-weight:700;border-radius:3px;text-align:center;padding:8px}
+.card .noimg{width:100%;aspect-ratio:16/9.4;margin-bottom:12px;font-size:19px}
+.mini .noimg{width:104px;height:74px;font-size:13px}
+.sec-list .mini .noimg{width:92px;height:66px}
+.lead .noimg,.sec-lead .noimg,.wide-lead .noimg{width:100%;aspect-ratio:16/9;font-size:24px}
 .card h3{font-family:var(--serif);font-size:19px;line-height:1.42;margin:4px 0 6px;font-weight:600}
 .card .sum{font-size:14.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .wide-lead{cursor:pointer;text-align:left;width:100%;display:grid;grid-template-columns:1fr;gap:16px;padding:10px 0 30px}
@@ -248,21 +253,23 @@ function meta(it){return '<div class="meta-row">'+chips(it)+'<span class="when">
 function nav(){ $("#nav").innerHTML=CATS.map(c=>'<button data-cat="'+c+'" class="'+((view.type==="home"&&c==="সব")||(view.type==="cat"&&view.cat===c)?"on":"")+'">'+c+'</button>').join("")+'<span class="sp"></span><button class="search-btn" id="sbtn" aria-label="খুঁজুন"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>';
  document.querySelectorAll("#nav [data-cat]").forEach(b=>b.onclick=()=>{const c=b.dataset.cat;view=c==="সব"?{type:"home"}:{type:"cat",cat:c};shown=30;render();window.scrollTo({top:0});});
  $("#sbtn").onclick=()=>{$("#searchbar").classList.toggle("open");$("#q").focus();};}
-function card(it){return '<button class="card" data-id="'+it.id+'">'+(it.img?'<img loading="lazy" src="'+esc(it.img)+'" alt="" onerror="this.remove()">':"")+'<span class="cat">'+esc(it.category)+'</span><h3>'+esc(it.title)+'</h3><p class="sum">'+bold(it.summary)+'</p>'+meta(it)+'</button>';}
-function mini(it){return '<button class="mini" data-id="'+it.id+'"><span><span class="cat">'+esc(it.category)+'</span><h3>'+esc(it.title)+'</h3><span class="when">'+esc(it.source)+' · '+when(it.ts)+(it.others&&it.others.length?' · আরো '+bn(it.others.length)+'টি সূত্র':"")+'</span></span>'+(it.img?'<img loading="lazy" src="'+esc(it.img)+'" alt="" onerror="this.remove()">':"<span></span>")+'</button>';}
+function imgFail(el){el.outerHTML='<span class="noimg">'+el.dataset.s+'</span>';}
+function ph(it){return '<span class="noimg">'+esc(it.source)+'</span>';}
+function card(it){return '<button class="card" data-id="'+it.id+'">'+(it.img?'<img loading="lazy" src="'+esc(it.img)+'" alt="" data-s="'+esc(it.source)+'" onerror="imgFail(this)">':ph(it))+'<span class="cat">'+esc(it.category)+'</span><h3>'+esc(it.title)+'</h3><p class="sum">'+bold(it.summary)+'</p>'+meta(it)+'</button>';}
+function mini(it){return '<button class="mini" data-id="'+it.id+'"><span><span class="cat">'+esc(it.category)+'</span><h3>'+esc(it.title)+'</h3><span class="when">'+esc(it.source)+' · '+when(it.ts)+(it.others&&it.others.length?' · আরো '+bn(it.others.length)+'টি সূত্র':"")+'</span></span>'+(it.img?'<img loading="lazy" src="'+esc(it.img)+'" alt="" data-s="'+esc(it.source)+'" onerror="imgFail(this)">':ph(it))+'</button>';}
 function secHead(t,cat){return '<div class="sec-head"><span class="bar"></span><h2>'+t+'</h2><span class="sp"></span>'+(cat?'<button class="all" data-all="'+cat+'">সব দেখুন →</button>':"")+'</div>';}
 function home(){
  const byScore=[...ITEMS].sort((a,b)=>(b.score||0)-(a.score||0));
  const lead=byScore.find(i=>i.img)||byScore[0];
  const rail=byScore.filter(i=>i!==lead).slice(0,6);
  const latest=ITEMS.slice(0,14);
- let h='<section class="front"><div><div class="kicker">প্রধান খবর</div><button class="lead" data-id="'+lead.id+'">'+(lead.img?'<img src="'+esc(lead.img)+'" alt="" onerror="this.remove()">':"")+'<h2>'+esc(lead.title)+'</h2><p class="sum">'+bold(lead.summary)+'</p>'+meta(lead)+'</button></div><div><h2 class="rail-head">গুরুত্বপূর্ণ খবর</h2>'+rail.map(mini).join("")+'</div></section>';
+ let h='<section class="front"><div><div class="kicker">প্রধান খবর</div><button class="lead" data-id="'+lead.id+'">'+(lead.img?'<img src="'+esc(lead.img)+'" alt="" data-s="'+esc(lead.source)+'" onerror="imgFail(this)">':ph(lead))+'<h2>'+esc(lead.title)+'</h2><p class="sum">'+bold(lead.summary)+'</p>'+meta(lead)+'</button></div><div><h2 class="rail-head">গুরুত্বপূর্ণ খবর</h2>'+rail.map(mini).join("")+'</div></section>';
  h+='<section class="sec">'+secHead("সর্বশেষ")+'<div class="timeline">'+latest.map(it=>'<button class="tl-item" data-id="'+it.id+'"><span class="tl-top"><span class="tl-time">'+clock(it.ts)+'</span>'+chips(it)+'<span class="tl-cat">'+esc(it.category)+'</span></span><span class="tl-title">'+esc(it.title)+'</span></button>').join("")+'</div></section>';
  for(const cat of CATS.slice(1)){
    const list=ITEMS.filter(i=>i.category===cat);
    if(list.length<3)continue;
    const l=list.find(i=>i.img)||list[0];
-   h+='<section class="sec">'+secHead(cat,cat)+'<div class="sec-grid"><button class="sec-lead" data-id="'+l.id+'">'+(l.img?'<img loading="lazy" src="'+esc(l.img)+'" alt="" onerror="this.remove()">':"")+'<h3>'+esc(l.title)+'</h3><p class="sum">'+bold(l.summary)+'</p>'+meta(l)+'</button><div class="sec-list">'+list.filter(i=>i!==l).slice(0,5).map(mini).join("")+'</div></div></section>';
+   h+='<section class="sec">'+secHead(cat,cat)+'<div class="sec-grid"><button class="sec-lead" data-id="'+l.id+'">'+(l.img?'<img loading="lazy" src="'+esc(l.img)+'" alt="" data-s="'+esc(l.source)+'" onerror="imgFail(this)">':ph(l))+'<h3>'+esc(l.title)+'</h3><p class="sum">'+bold(l.summary)+'</p>'+meta(l)+'</button><div class="sec-list">'+list.filter(i=>i!==l).slice(0,5).map(mini).join("")+'</div></div></section>';
  }
  const rest=ITEMS.slice(0,shown);
  h+='<section class="sec">'+secHead("আরো খবর")+'<div class="grid c3">'+rest.map(card).join("")+'</div>'+(shown<ITEMS.length?'<div class="more-wrap"><button class="more" id="more">আরো খবর দেখুন</button></div>':"")+'</section>';
@@ -272,7 +279,7 @@ function listPage(title,list){
  if(!list.length)return '<div class="pagehead"><h2>'+esc(title)+'</h2></div><div class="empty">এই বিভাগে এখনো খবর আসেনি।</div>';
  const l=list.find(i=>i.img)||list[0];
  return '<div class="pagehead"><h2>'+esc(title)+'</h2><p>'+bn(list.length)+'টি খবর · সময় অনুযায়ী সাজানো</p></div>'
- +'<button class="wide-lead" data-id="'+l.id+'">'+(l.img?'<img src="'+esc(l.img)+'" alt="" onerror="this.remove()">':"")+'<span><span class="cat">'+esc(l.category)+'</span><h3>'+esc(l.title)+'</h3><p class="sum">'+bold(l.summary)+'</p>'+meta(l)+'</span></button>'
+ +'<button class="wide-lead" data-id="'+l.id+'">'+(l.img?'<img src="'+esc(l.img)+'" alt="" data-s="'+esc(l.source)+'" onerror="imgFail(this)">':ph(l))+'<span><span class="cat">'+esc(l.category)+'</span><h3>'+esc(l.title)+'</h3><p class="sum">'+bold(l.summary)+'</p>'+meta(l)+'</span></button>'
  +'<div class="grid c3">'+list.filter(i=>i!==l).slice(0,shown).map(card).join("")+'</div>'
  +(shown<list.length-1?'<div class="more-wrap"><button class="more" id="more">আরো খবর দেখুন</button></div>':"");
 }
@@ -280,7 +287,7 @@ function reader(it){
  const rel=ITEMS.filter(i=>i.id!==it.id&&i.category===it.category).slice(0,6);
  return '<article class="reader"><button class="back" id="back">← ফিরে যান</button><div><span class="cat">'+esc(it.category)+'</span></div><h2>'+esc(it.title)+'</h2>'
  +'<div class="rmeta">'+chips(it)+'<span>'+new Date(it.ts).toLocaleString("bn-BD",{day:"numeric",month:"long",hour:"numeric",minute:"2-digit",timeZone:"Asia/Dhaka"})+'</span><span class="sp"></span><span class="font-ctl"><button data-fs="16" class="'+(fontSize===16?"on":"")+'">অ-</button><button data-fs="18" class="'+(fontSize===18?"on":"")+'">অ</button><button data-fs="21" class="'+(fontSize===21?"on":"")+'">অ+</button></span></div>'
- +(it.img?'<figure><img src="'+esc(it.img)+'" alt="" onerror="this.parentNode.remove()"><figcaption>ছবি: '+esc(it.source)+'</figcaption></figure>':"")
+ +(it.img?'<figure><img src="'+esc(it.img)+'" alt="" data-s="'+esc(it.source)+'" onerror="this.parentNode.remove()"><figcaption>ছবি: '+esc(it.source)+'</figcaption></figure>':"")
  +'<div class="body" style="font-size:'+fontSize+'px"><p>'+bold(it.summary)+'</p></div>'
  +'<a class="orig" href="'+esc(it.url)+'" target="_blank" rel="noopener">'+esc(it.source)+'-এ পুরো খবর পড়ুন ↗</a>'
  +'<p class="note">এটি খবরের ছোট সারাংশ। পুরো খবর, ছবি ও বিস্তারিত মূল পত্রিকার ওয়েবসাইটে পাবেন।</p>'
