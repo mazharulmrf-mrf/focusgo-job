@@ -31,12 +31,12 @@ if (fresh.length > 30) {
 const first = fresh[0];
 const firstLabel = [first.title, first.org].filter(Boolean).join(" — ");
 const body = fresh.length === 1
-  ? (firstLabel || "একটা নতুন circular এসেছে")
-  : `${fresh.length}টা নতুন circular এসেছে${firstLabel ? ` — যেমন: ${firstLabel}` : ""}`;
+  ? (firstLabel || "একটা নতুন সার্কুলার এসেছে")
+  : `${fresh.length}টা নতুন সার্কুলার এসেছে${firstLabel ? ` — যেমন: ${firstLabel}` : ""}`;
 
 const res = await fetch("https://studyplano.vercel.app/api/notify", {
   method: "POST",
   headers: { "Content-Type": "application/json" },
-  body: JSON.stringify({ secret, title: "📋 নতুন সরকারি চাকরির circular", body }),
+  body: JSON.stringify({ secret, title: "📋 নতুন সরকারি চাকরির সার্কুলার", body }),
 });
 console.log("notify →", res.status, (await res.text()).slice(0, 300));
