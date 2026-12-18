@@ -1,6 +1,201 @@
 {
   "days": [
     {
+      "date": "2026-12-12",
+      "words": [
+        {
+          "w": "impasse",
+          "pos": "n.",
+          "m": "অচলাবস্থা; সমাধানহীন জট",
+          "ex": "The budget talks ended in an impasse."
+        },
+        {
+          "w": "expel",
+          "pos": "v.",
+          "m": "বহিষ্কার করা",
+          "ex": "The university expelled students found cheating."
+        },
+        {
+          "w": "dissolve",
+          "pos": "v.",
+          "m": "ভেঙে দেওয়া; বিলুপ্ত করা",
+          "ex": "The authority dissolved the governing body."
+        },
+        {
+          "w": "grassroots",
+          "pos": "n.",
+          "m": "তৃণমূল পর্যায়",
+          "ex": "The party wants to strengthen its grassroots."
+        },
+        {
+          "w": "allowance",
+          "pos": "n.",
+          "m": "ভাতা",
+          "ex": "Many beneficiaries do not get the allowance regularly."
+        },
+        {
+          "w": "recruitment",
+          "pos": "n.",
+          "m": "নিয়োগ",
+          "ex": "The ministry approved recruitment of new staff."
+        },
+        {
+          "w": "cyclone",
+          "pos": "n.",
+          "m": "ঘূর্ণিঝড়",
+          "ex": "A rare cyclone left the coast without major damage."
+        },
+        {
+          "w": "negotiation",
+          "pos": "n.",
+          "m": "আলোচনা; দর-কষাকষি",
+          "ex": "Fresh negotiation is needed before the lean season."
+        },
+        {
+          "w": "lean",
+          "pos": "adj.",
+          "m": "শুষ্ক ও পানিস্বল্প (মৌসুম); ক্ষীণ",
+          "ex": "Water flow falls sharply in the lean period."
+        },
+        {
+          "w": "guarantee",
+          "pos": "n.",
+          "m": "নিশ্চয়তা; জামিন",
+          "ex": "Dhaka sought a guarantee clause in the treaty."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "words": [
+        {
+          "w": "subservience",
+          "pos": "n.",
+          "m": "পরাধীনতা; অন্যের বশ্যতা",
+          "ex": "The country will never accept subservience to any nation."
+        },
+        {
+          "w": "bolster",
+          "pos": "v.",
+          "m": "শক্তিশালী করা; জোরদার করা",
+          "ex": "The plan aims to bolster university-industry links."
+        },
+        {
+          "w": "refinance",
+          "pos": "v.",
+          "m": "পুনঃঅর্থায়ন করা",
+          "ex": "The central bank simplified its refinance rules."
+        },
+        {
+          "w": "subsidy",
+          "pos": "n.",
+          "m": "ভর্তুকি",
+          "ex": "The corporation sought a subsidy to cover its losses."
+        },
+        {
+          "w": "intimidate",
+          "pos": "v.",
+          "m": "ভয় দেখানো; আতঙ্কিত করা",
+          "ex": "The blasts were meant to intimidate the public."
+        },
+        {
+          "w": "fascism",
+          "pos": "n.",
+          "m": "ফ্যাসিবাদ",
+          "ex": "Democratic forces united against fascism."
+        },
+        {
+          "w": "provisioning",
+          "pos": "n.",
+          "m": "সম্ভাব্য ক্ষতির জন্য অর্থ সংরক্ষণ",
+          "ex": "Banks fear a surge in provisioning requirements."
+        },
+        {
+          "w": "shortfall",
+          "pos": "n.",
+          "m": "ঘাটতি",
+          "ex": "The new standard may expose capital shortfalls."
+        },
+        {
+          "w": "downsize",
+          "pos": "v.",
+          "m": "আকার বা বরাদ্দ কমানো",
+          "ex": "The government may downsize the development programme."
+        },
+        {
+          "w": "trafficking",
+          "pos": "n.",
+          "m": "পাচার",
+          "ex": "Trafficking victims were rescued near the border."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "words": [
+        {
+          "w": "martyred",
+          "pos": "adj.",
+          "m": "শহিদ",
+          "ex": "The nation paid homage to the martyred intellectuals."
+        },
+        {
+          "w": "bilateral",
+          "pos": "adj.",
+          "m": "দ্বিপাক্ষিক",
+          "ex": "Bilateral trade is expected to rise within five years."
+        },
+        {
+          "w": "memorandum",
+          "pos": "n.",
+          "m": "সমঝোতা স্মারক; স্মারকলিপি",
+          "ex": "Eleven memorandums were signed during the visit."
+        },
+        {
+          "w": "hostage",
+          "pos": "n.",
+          "m": "জিম্মি",
+          "ex": "Talks continued for the release of the hostages."
+        },
+        {
+          "w": "captive",
+          "pos": "n.",
+          "m": "বন্দি; আটক ব্যক্তি",
+          "ex": "Three captives remained in the hills."
+        },
+        {
+          "w": "scattered",
+          "pos": "adj.",
+          "m": "বিক্ষিপ্ত; ছড়িয়ে-ছিটিয়ে থাকা",
+          "ex": "Scattered rain is possible in some districts."
+        },
+        {
+          "w": "sporadic",
+          "pos": "adj.",
+          "m": "মাঝে মাঝে ঘটে এমন; বিক্ষিপ্ত",
+          "ex": "A sporadic cold wave may set in in the north."
+        },
+        {
+          "w": "encash",
+          "pos": "v.",
+          "m": "ভাঙানো; নগদে রূপান্তর করা",
+          "ex": "Customers can now encash savings certificates again."
+        },
+        {
+          "w": "drought",
+          "pos": "n.",
+          "m": "খরা; দীর্ঘ ঘাটতির সময়",
+          "ex": "The approvals ended a two-year primary-market drought."
+        },
+        {
+          "w": "modernise",
+          "pos": "v.",
+          "m": "আধুনিকায়ন করা",
+          "ex": "The project will modernise the central bank."
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "words": [
         {
@@ -192,6 +387,71 @@
           "pos": "v.",
           "m": "বাতিল করা; রদ করা",
           "ex": "The previous policy has been repealed by the government."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "words": [
+        {
+          "w": "sovereignty",
+          "pos": "n.",
+          "m": "সার্বভৌমত্ব",
+          "ex": "No conspiracy can compromise the country's sovereignty."
+        },
+        {
+          "w": "conspiracy",
+          "pos": "n.",
+          "m": "ষড়যন্ত্র",
+          "ex": "Leaders warned against any conspiracy from abroad."
+        },
+        {
+          "w": "expatriate",
+          "pos": "n.",
+          "m": "প্রবাসী",
+          "ex": "Expatriates' Day recognises migrant workers' contributions."
+        },
+        {
+          "w": "deadlock",
+          "pos": "n.",
+          "m": "অচলাবস্থা",
+          "ex": "The government moved to end the deadlock."
+        },
+        {
+          "w": "espionage",
+          "pos": "n.",
+          "m": "গুপ্তচরবৃত্তি",
+          "ex": "The cyber team warned of an espionage threat."
+        },
+        {
+          "w": "default",
+          "pos": "v.",
+          "m": "ঋণ শোধে ব্যর্থ হওয়া",
+          "ex": "Banks face risk if top borrowers default."
+        },
+        {
+          "w": "waterlogged",
+          "pos": "adj.",
+          "m": "জলাবদ্ধ",
+          "ex": "Rain waterlogged potato fields in several districts."
+        },
+        {
+          "w": "bumper",
+          "pos": "adj.",
+          "m": "প্রচুর; রেকর্ড পরিমাণ (ফসল)",
+          "ex": "Bumper harvests pushed potato prices down."
+        },
+        {
+          "w": "unseasonal",
+          "pos": "adj.",
+          "m": "অসময়ের; মৌসুমবহির্ভূত",
+          "ex": "Unseasonal rain affected crops in ten districts."
+        },
+        {
+          "w": "detain",
+          "pos": "v.",
+          "m": "আটক করা",
+          "ex": "Police detained the former senior secretary."
         }
       ]
     }
