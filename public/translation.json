@@ -1,6 +1,419 @@
 {
   "days": [
     {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "A library is more than a room of books; it is where a society keeps its memory and trains its judgement. For job seekers, the hours spent among reference books and newspapers quietly compound into confidence. Digital resources have widened the doorway, yet they have not replaced the discipline of sustained reading. Nations that read deeply tend, in time, to decide wisely.",
+          "model": "গ্রন্থাগার বইয়ের ঘরের চেয়ে বেশি কিছু; এটি সেই জায়গা যেখানে সমাজ তার স্মৃতি রাখে ও বিচারবোধ গড়ে তোলে। চাকরিপ্রার্থীদের জন্য রেফারেন্স বই ও সংবাদপত্রের মধ্যে কাটানো ঘণ্টাগুলো নীরবে আত্মবিশ্বাসে রূপ নেয়। ডিজিটাল সম্পদ দরজা প্রশস্ত করেছে, তবু দীর্ঘক্ষণ মনোযোগী পাঠের শৃঙ্খলার বিকল্প হয়নি। যে জাতি গভীরভাবে পড়ে, সময়ের সঙ্গে সে বিচক্ষণ সিদ্ধান্ত নিতে শেখে।",
+          "vocab": [
+            {
+              "w": "memory",
+              "m": "স্মৃতি"
+            },
+            {
+              "w": "compound into confidence",
+              "m": "আত্মবিশ্বাসে রূপ নেওয়া"
+            },
+            {
+              "w": "sustained reading",
+              "m": "মনোযোগী পাঠ"
+            },
+            {
+              "w": "discipline",
+              "m": "শৃঙ্খলা"
+            },
+            {
+              "w": "decide wisely",
+              "m": "বিচক্ষণ সিদ্ধান্ত নেওয়া"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "খেলাধুলায় সাফল্য জাতীয় মনোবল বাড়ায়, কিন্তু টেকসই সাফল্যের ভিত্তি হলো তৃণমূলের কাঠামো। স্কুল ও জেলাপর্যায়ে নিয়মিত প্রতিযোগিতা না হলে প্রতিভা হারিয়ে যায়। নতুন ঘরোয়া টুর্নামেন্টগুলো তরুণ খেলোয়াড়দের জন্য মঞ্চ তৈরি করতে পারে। তবে মঞ্চের পাশাপাশি চাই প্রশিক্ষণ, পুষ্টি ও আর্থিক নিরাপত্তা।",
+          "model": "Success in sport lifts national morale, but the foundation of lasting success is grassroots structure. Without regular competition at school and district level, talent is lost. New domestic tournaments can create a stage for young players. Yet alongside the stage, they need coaching, nutrition and financial security.",
+          "vocab": [
+            {
+              "w": "মনোবল",
+              "m": "morale"
+            },
+            {
+              "w": "তৃণমূল",
+              "m": "grassroots"
+            },
+            {
+              "w": "ঘরোয়া টুর্নামেন্ট",
+              "m": "domestic tournament"
+            },
+            {
+              "w": "পুষ্টি",
+              "m": "nutrition"
+            },
+            {
+              "w": "আর্থিক নিরাপত্তা",
+              "m": "financial security"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "Artificial intelligence is entering the examination hall, the newsroom and the bank counter at once. Used wisely, it can widen access to quality learning for students far from the capital. Used carelessly, it can spread error with impressive confidence and erode the habit of independent thought. The task for institutions is neither to worship the tool nor to ban it, but to teach judgement alongside its use.",
+          "model": "কৃত্রিম বুদ্ধিমত্তা একই সঙ্গে পরীক্ষার হল, সংবাদকক্ষ ও ব্যাংকের কাউন্টারে ঢুকছে। বুদ্ধিমত্তার সঙ্গে ব্যবহার করলে এটি রাজধানী থেকে দূরের শিক্ষার্থীদের জন্য মানসম্মত শিক্ষার সুযোগ বাড়াতে পারে। অসতর্কভাবে ব্যবহার করলে এটি চমকপ্রদ আত্মবিশ্বাসে ভুল ছড়াতে ও স্বাধীন চিন্তার অভ্যাস ক্ষয় করতে পারে। প্রতিষ্ঠানগুলোর কাজ যন্ত্রটিকে পূজা করাও নয়, নিষিদ্ধ করাও নয়—এর ব্যবহারের পাশাপাশি বিচারবোধ শেখানো।",
+          "vocab": [
+            {
+              "w": "artificial intelligence",
+              "m": "কৃত্রিম বুদ্ধিমত্তা"
+            },
+            {
+              "w": "widen access",
+              "m": "সুযোগ বাড়ানো"
+            },
+            {
+              "w": "erode",
+              "m": "ক্ষয় করা"
+            },
+            {
+              "w": "independent thought",
+              "m": "স্বাধীন চিন্তা"
+            },
+            {
+              "w": "judgement",
+              "m": "বিচারবোধ"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "পর্যটন খাতে বাংলাদেশের সম্ভাবনা বিশাল, কিন্তু অবকাঠামো ও প্রচারণায় ঘাটতি স্পষ্ট। সুন্দরবন থেকে সেন্ট মার্টিন পর্যন্ত প্রাকৃতিক সৌন্দর্যের কমতি নেই। প্রয়োজন নিরাপত্তা, পরিচ্ছন্নতা ও আন্তর্জাতিক মানের সেবা। পরিবেশ ধ্বংস করে পর্যটন বাড়ালে স্বল্পমেয়াদে আয় এলেও দীর্ঘমেয়াদে সম্পদই হারিয়ে যাবে।",
+          "model": "Bangladesh's tourism potential is immense, but gaps in infrastructure and promotion are evident. From the Sundarbans to Saint Martin, there is no shortage of natural beauty. What is needed is security, cleanliness and service of international standard. Expanding tourism by destroying the environment may bring short-term income, but in the long run the asset itself will be lost.",
+          "vocab": [
+            {
+              "w": "সম্ভাবনা",
+              "m": "potential"
+            },
+            {
+              "w": "প্রচারণা",
+              "m": "promotion"
+            },
+            {
+              "w": "পরিচ্ছন্নতা",
+              "m": "cleanliness"
+            },
+            {
+              "w": "স্বল্পমেয়াদে",
+              "m": "in the short term"
+            },
+            {
+              "w": "দীর্ঘমেয়াদে",
+              "m": "in the long run"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "The proposed Probashi Card recognises a simple truth: expatriates are citizens, not merely sources of foreign exchange. Linking legal remittances with healthcare, education and legal support for families could deepen trust in formal channels. Much will depend on design — simple enrolment, transparent benefits and services that actually arrive. A card that works will be remembered; a card that only promises will be forgotten.",
+          "model": "প্রস্তাবিত প্রবাসী কার্ড একটি সহজ সত্যকে স্বীকার করে: প্রবাসীরা নাগরিক, শুধু বৈদেশিক মুদ্রার উৎস নন। বৈধ পথে পাঠানো অর্থের সঙ্গে পরিবারের স্বাস্থ্য, শিক্ষা ও আইনি সহায়তা যুক্ত করলে আনুষ্ঠানিক মাধ্যমে আস্থা বাড়তে পারে। অনেক কিছু নির্ভর করবে নকশার ওপর—সহজ নিবন্ধন, স্বচ্ছ সুবিধা এবং সত্যিই পৌঁছানো সেবা। যে কার্ড কাজ করে তা মনে থাকে; যে কার্ড শুধু প্রতিশ্রুতি দেয় তা ভুলে যাওয়া হয়।",
+          "vocab": [
+            {
+              "w": "foreign exchange",
+              "m": "বৈদেশিক মুদ্রা"
+            },
+            {
+              "w": "formal channels",
+              "m": "আনুষ্ঠানিক মাধ্যম"
+            },
+            {
+              "w": "enrolment",
+              "m": "নিবন্ধন"
+            },
+            {
+              "w": "transparent benefits",
+              "m": "স্বচ্ছ সুবিধা"
+            },
+            {
+              "w": "legal support",
+              "m": "আইনি সহায়তা"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "নারী উদ্যোক্তাদের সাফল্য অর্থনীতির এক নীরব বিপ্লবের ইঙ্গিত দেয়। পুঁজির সীমাবদ্ধতা ও সামাজিক বাধা সত্ত্বেও তাঁরা রপ্তানি, প্রযুক্তি ও সৃজনশীল খাতে জায়গা করে নিচ্ছেন। ঋণের সহজলভ্যতা ও বাজারে প্রবেশের সুযোগ পেলে এই অগ্রযাত্রা আরও দ্রুত হবে। অর্থনীতির অর্ধেক জনশক্তিকে পেছনে রেখে টেকসই প্রবৃদ্ধি সম্ভব নয়।",
+          "model": "The success of women entrepreneurs signals a quiet revolution in the economy. Despite limited capital and social barriers, they are carving out space in exports, technology and the creative sector. With easier access to credit and markets, this advance will accelerate further. Sustainable growth is impossible while leaving half the workforce behind.",
+          "vocab": [
+            {
+              "w": "নীরব বিপ্লব",
+              "m": "quiet revolution"
+            },
+            {
+              "w": "পুঁজির সীমাবদ্ধতা",
+              "m": "limited capital"
+            },
+            {
+              "w": "জায়গা করে নেওয়া",
+              "m": "carve out space"
+            },
+            {
+              "w": "সহজলভ্যতা",
+              "m": "access"
+            },
+            {
+              "w": "টেকসই প্রবৃদ্ধি",
+              "m": "sustainable growth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "Private credit growth of barely four percent tells a story of caution on both sides of the counter. Banks, burdened by bad loans, hesitate to lend; businesses, facing high interest rates, hesitate to borrow. The central bank's push towards small enterprises and retail lending is welcome, yet credit cannot be commanded into existence. Confidence, collateral reform and honest balance sheets must do the heavier work.",
+          "model": "মাত্র চার শতাংশের বেসরকারি ঋণ প্রবৃদ্ধি কাউন্টারের দুই পাশের সতর্কতার গল্প বলে। খেলাপি ঋণে ভারাক্রান্ত ব্যাংকগুলো ঋণ দিতে দ্বিধা করে; উচ্চ সুদহারের মুখে ব্যবসায়ীরা ঋণ নিতে দ্বিধা করেন। ক্ষুদ্র উদ্যোগ ও খুচরা ঋণের দিকে কেন্দ্রীয় ব্যাংকের ধাক্কা স্বাগত, তবু নির্দেশ দিয়ে ঋণ সৃষ্টি করা যায় না। আস্থা, জামানত সংস্কার ও সৎ ব্যালান্স শিটকেই ভারী কাজটি করতে হবে।",
+          "vocab": [
+            {
+              "w": "private credit growth",
+              "m": "বেসরকারি ঋণ প্রবৃদ্ধি"
+            },
+            {
+              "w": "hesitate",
+              "m": "দ্বিধা করা"
+            },
+            {
+              "w": "retail lending",
+              "m": "খুচরা ঋণ"
+            },
+            {
+              "w": "collateral reform",
+              "m": "জামানত সংস্কার"
+            },
+            {
+              "w": "balance sheet",
+              "m": "ব্যালান্স শিট"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "ডিজিটাল সেবা বিস্তারের সঙ্গে সঙ্গে সাইবার নিরাপত্তা জাতীয় অগ্রাধিকারে পরিণত হয়েছে। ব্যাংক, বিদ্যুৎ ও টেলিকম খাতে একটিমাত্র সফল হামলাই অর্থনীতিকে অচল করে দিতে পারে। সরকারের প্রস্তাবিত প্রকল্পে জেলাপর্যায়ে সুবিধা গড়ার পরিকল্পনা প্রশংসনীয়। তবে দক্ষ জনবল তৈরি না হলে যন্ত্রপাতি কেনা অর্থের অপচয় ছাড়া কিছু হবে না।",
+          "model": "With the expansion of digital services, cybersecurity has become a national priority. A single successful attack on banking, power or telecommunications could paralyse the economy. The government's proposed project, with facilities planned at district level, is commendable. But unless skilled personnel are developed, buying equipment will be nothing but a waste of money.",
+          "vocab": [
+            {
+              "w": "সাইবার নিরাপত্তা",
+              "m": "cybersecurity"
+            },
+            {
+              "w": "অচল করে দেওয়া",
+              "m": "paralyse"
+            },
+            {
+              "w": "প্রশংসনীয়",
+              "m": "commendable"
+            },
+            {
+              "w": "দক্ষ জনবল",
+              "m": "skilled personnel"
+            },
+            {
+              "w": "অপচয়",
+              "m": "waste"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "A new airport terminal can change first impressions, but it cannot by itself transform an aviation industry. The third terminal at Hazrat Shahjalal International Airport promises modern facilities and room for twenty-four million passengers a year. What travellers will judge, however, is the quality of service: immigration queues, baggage delivery and the treatment of migrant workers. Infrastructure earns admiration only when management matches its ambition.",
+          "model": "নতুন বিমানবন্দর টার্মিনাল প্রথম ধারণা বদলে দিতে পারে, কিন্তু একা একটি বিমানশিল্পকে রূপান্তর করতে পারে না। হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল আধুনিক সুবিধা ও বছরে ২ কোটি ৪০ লাখ যাত্রীর জায়গার প্রতিশ্রুতি দেয়। তবে যাত্রীরা বিচার করবেন সেবার মান দিয়ে: অভিবাসন সারি, মালপত্র পৌঁছে দেওয়া এবং প্রবাসী কর্মীদের প্রতি আচরণ। অবকাঠামো তখনই প্রশংসা পায়, যখন ব্যবস্থাপনা তার উচ্চাকাঙ্ক্ষার সমান হয়।",
+          "vocab": [
+            {
+              "w": "first impressions",
+              "m": "প্রথম ধারণা"
+            },
+            {
+              "w": "transform",
+              "m": "রূপান্তর করা"
+            },
+            {
+              "w": "immigration queues",
+              "m": "অভিবাসন সারি"
+            },
+            {
+              "w": "baggage delivery",
+              "m": "মালপত্র পৌঁছে দেওয়া"
+            },
+            {
+              "w": "ambition",
+              "m": "উচ্চাকাঙ্ক্ষা"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "কৃষিতে জলবায়ু পরিবর্তনের অভিঘাত এখন প্রতিদিনের বাস্তবতা। অনিয়মিত বৃষ্টি ও লবণাক্ততা বাড়ায় উপকূলীয় কৃষকদের ফলন কমছে, অথচ ঋণের বোঝা বাড়ছে। লবণসহিষ্ণু ধানের জাত ও সৌরসেচের মতো প্রযুক্তি আশার আলো দেখাচ্ছে। কিন্তু প্রযুক্তি পৌঁছাতে হবে প্রান্তিক কৃষকের দোরগোড়ায়, শুধু গবেষণাগারে আটকে থাকলে চলবে না।",
+          "model": "The impact of climate change on agriculture is now an everyday reality. Irregular rainfall and rising salinity are reducing yields for coastal farmers, while their debt burden grows. Technologies such as salt-tolerant rice varieties and solar irrigation offer a ray of hope. But technology must reach the doorstep of marginal farmers; it cannot remain confined to the laboratory.",
+          "vocab": [
+            {
+              "w": "অভিঘাত",
+              "m": "impact"
+            },
+            {
+              "w": "লবণাক্ততা",
+              "m": "salinity"
+            },
+            {
+              "w": "লবণসহিষ্ণু",
+              "m": "salt-tolerant"
+            },
+            {
+              "w": "প্রান্তিক কৃষক",
+              "m": "marginal farmer"
+            },
+            {
+              "w": "গবেষণাগার",
+              "m": "laboratory"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "Graduation from the least developed country category in 2029 will be both an honour and a test. Preferential market access that now shelters nearly three-quarters of Bangladesh's exports will gradually disappear. Trade agreements with the European Union and other partners are therefore not diplomatic ornaments but economic necessities. The real challenge, however, lies at home: raising productivity, diversifying exports and meeting stricter standards of compliance.",
+          "model": "২০২৯ সালে স্বল্পোন্নত দেশের তালিকা থেকে উত্তরণ হবে একই সঙ্গে সম্মান ও পরীক্ষা। বর্তমানে বাংলাদেশের প্রায় তিন-চতুর্থাংশ রপ্তানিকে আশ্রয় দেওয়া অগ্রাধিকারমূলক বাজারসুবিধা ধীরে ধীরে উঠে যাবে। তাই ইউরোপীয় ইউনিয়নসহ অন্যান্য অংশীদারের সঙ্গে বাণিজ্য চুক্তি কূটনৈতিক অলংকার নয়, অর্থনৈতিক প্রয়োজন। তবে আসল চ্যালেঞ্জ দেশের ভেতরে: উৎপাদনশীলতা বাড়ানো, রপ্তানি বৈচিত্র্যময় করা এবং কঠোর কমপ্লায়েন্স মান পূরণ করা।",
+          "vocab": [
+            {
+              "w": "graduation",
+              "m": "উত্তরণ"
+            },
+            {
+              "w": "preferential market access",
+              "m": "অগ্রাধিকারমূলক বাজারসুবিধা"
+            },
+            {
+              "w": "diplomatic ornament",
+              "m": "কূটনৈতিক অলংকার"
+            },
+            {
+              "w": "diversifying exports",
+              "m": "রপ্তানি বৈচিত্র্যময় করা"
+            },
+            {
+              "w": "compliance",
+              "m": "কমপ্লায়েন্স / মান-অনুসরণ"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "ঢাকার বায়ুদূষণ এখন জনস্বাস্থ্যের জরুরি সংকটে পরিণত হয়েছে। শীতের সকালে বায়ুমান সূচক বিপজ্জনক পর্যায়ে পৌঁছালে শিশু ও বয়স্করাই সবচেয়ে বেশি ক্ষতিগ্রস্ত হন। ইটভাটা, নির্মাণকাজের ধুলো ও যানবাহনের ধোঁয়া—তিনটি উৎসই নিয়ন্ত্রণের বাইরে রয়ে গেছে। শুধু সতর্কবার্তা দিয়ে এই সংকট মোকাবিলা করা যাবে না; প্রয়োজন কঠোর প্রয়োগ ও পরিষ্কার জ্বালানিতে বিনিয়োগ।",
+          "model": "Dhaka's air pollution has become a public-health emergency. When the air quality index reaches dangerous levels on winter mornings, children and the elderly suffer the most. Brick kilns, construction dust and vehicle emissions — all three sources remain beyond control. Warnings alone cannot confront this crisis; strict enforcement and investment in clean energy are essential.",
+          "vocab": [
+            {
+              "w": "বায়ুমান সূচক",
+              "m": "air quality index"
+            },
+            {
+              "w": "ইটভাটা",
+              "m": "brick kiln"
+            },
+            {
+              "w": "নির্গমন / ধোঁয়া",
+              "m": "emissions"
+            },
+            {
+              "w": "সতর্কবার্তা",
+              "m": "warning"
+            },
+            {
+              "w": "কঠোর প্রয়োগ",
+              "m": "strict enforcement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "Remittances have become the quiet engine of Bangladesh's external stability. In the first five months of the fiscal year, expatriates sent home more than fourteen billion dollars, easing pressure on reserves and the exchange rate. Yet the inflow rests on a narrowing base, as overseas employment has fallen sharply amid visa restrictions and conflict in the Middle East. Policymakers therefore face a paradox: record remittances today, but fewer workers leaving to sustain them tomorrow.",
+          "model": "প্রবাসী আয় বাংলাদেশের বহিঃস্থিতিশীলতার নীরব চালিকাশক্তি হয়ে উঠেছে। অর্থবছরের প্রথম পাঁচ মাসে প্রবাসীরা ১,৪০০ কোটি ডলারের বেশি পাঠিয়েছেন, যা রিজার্ভ ও বিনিময় হারের ওপর চাপ কমিয়েছে। তবু এই প্রবাহ সংকীর্ণ ভিত্তির ওপর দাঁড়িয়ে, কারণ ভিসা বিধিনিষেধ ও মধ্যপ্রাচ্যের সংঘাতের মধ্যে বিদেশে কর্মসংস্থান তীব্রভাবে কমেছে। তাই নীতিনির্ধারকদের সামনে এক বৈপরীত্য: আজ রেকর্ড প্রবাসী আয়, কিন্তু আগামীতে তা ধরে রাখতে বিদেশগামী কর্মী কম।",
+          "vocab": [
+            {
+              "w": "external stability",
+              "m": "বহিঃস্থিতিশীলতা"
+            },
+            {
+              "w": "easing pressure",
+              "m": "চাপ কমানো"
+            },
+            {
+              "w": "narrowing base",
+              "m": "সংকীর্ণ ভিত্তি"
+            },
+            {
+              "w": "visa restrictions",
+              "m": "ভিসা বিধিনিষেধ"
+            },
+            {
+              "w": "paradox",
+              "m": "বৈপরীত্য"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "ব্যাংক খাতের আস্থা ফেরানোই এখন অর্থনৈতিক পুনরুদ্ধারের পূর্বশর্ত। খেলাপি ঋণ মোট ঋণের এক-তৃতীয়াংশ ছাড়িয়ে যাওয়ায় আমানতকারীদের মনে সংশয় তৈরি হয়েছে। সরকার রাজনৈতিক নিয়োগ বন্ধ ও পেশাদার ব্যবস্থাপনার প্রতিশ্রুতি দিয়েছে, তবে প্রতিশ্রুতির চেয়ে বড় কথা হলো প্রয়োগ। প্রভাবশালী খেলাপিদের বিরুদ্ধে ব্যবস্থা না নিলে সংস্কারের ঘোষণা কাগজেই থেকে যাবে।",
+          "model": "Restoring confidence in the banking sector is now a precondition for economic recovery. With classified loans exceeding one-third of total lending, depositors have grown uneasy. The government has pledged to end political appointments and ensure professional management, but enforcement matters more than promises. Unless action is taken against influential defaulters, reform announcements will remain on paper.",
+          "vocab": [
+            {
+              "w": "পূর্বশর্ত",
+              "m": "precondition"
+            },
+            {
+              "w": "খেলাপি ঋণ",
+              "m": "classified loans"
+            },
+            {
+              "w": "আমানতকারী",
+              "m": "depositor"
+            },
+            {
+              "w": "প্রভাবশালী খেলাপি",
+              "m": "influential defaulter"
+            },
+            {
+              "w": "কাগজেই থেকে যাওয়া",
+              "m": "remain on paper"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "items": [
         {
