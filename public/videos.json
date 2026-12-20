@@ -5,11 +5,1513 @@
       "name": "বাংলা ব্যাকরণ",
       "topics": [
         {
+          "title": "বাংলা ভাষা",
+          "videos": [
+            {
+              "youtubeId": "S6GFTOsjmIM",
+              "title": "ভাষা | SSC Bangla 2nd Paper | Chapter 01 | HSC | Admission Test | classroom",
+              "channel": "ClassRoom (ClassRoom)",
+              "duration": "৬:৪৯"
+            }
+          ]
+        },
+        {
+          "title": "বাংলা ভাষারীতি",
+          "videos": [
+            {
+              "youtubeId": "8_vdQ3rD0Ec",
+              "title": "Bangla Vashariti.বাংলা ভাষারীতি | সাধু, চলিত ও কথ্য। SSC,HSC,Admission,BCS,Bank,all job preparation",
+              "channel": "Munna'r Pathshala",
+              "duration": "২২:০৭"
+            }
+          ]
+        },
+        {
+          "title": "ব্যাকরণ",
+          "videos": [
+            {
+              "youtubeId": "VbBu-eaFlyM",
+              "title": "বাংলা ব্যাকরণের ইতিহাস | Bangla Bekaroner Itihash | BCS, Primary, Bank, SSC, HSC | Learn With Zian",
+              "channel": "Learn With Zian Bhai",
+              "duration": "৩:৩১"
+            }
+          ]
+        },
+        {
+          "title": "অভিধান",
+          "videos": [
+            {
+              "youtubeId": "j42NQ1MLwoQ",
+              "title": "অভিধান ও এর বর্ণানুক্রম | বর্ণানুক্রম নির্ণয়ের সহজ টেকনিক | বাংলা ব্যাকরণ | F. M. Shariyer Firoz",
+              "channel": "Shawon's Bangla",
+              "duration": "২৩:০৯"
+            }
+          ]
+        },
+        {
+          "title": "বাংলা ব্যাকরণের আলোচ্য বিষয়",
+          "videos": [
+            {
+              "youtubeId": "MN8vDAqH82g",
+              "title": "বাংলা ব্যাকরণের আলোচ্য বিষয়- বাদশা স্যার,  ঢাবি",
+              "channel": "NewSuccess Nursing  MATS & IHT",
+              "duration": "১৬:৩৬"
+            }
+          ]
+        },
+        {
           "title": "ধ্বনি ও বর্ণ",
           "videos": [
-            { "youtubeId": "XgYtCT70Suw", "title": "ধ্বনি ও বর্ণ — ওয়ানশট ক্লাস", "channel": "ACS Future School", "duration": "২০:১৬" },
-            { "youtubeId": "LlfIl36ats0", "title": "ধ্বনি ও বর্ণ — Part 01", "channel": "ClassRoom", "duration": "১৩:৪৮" },
-            { "youtubeId": "IlyHV0zOIlM", "title": "যেভাবে শিখলে চাকরির পরীক্ষায় ধ্বনি-বর্ণ আর ভুল হবে না!", "channel": "Biddabari", "duration": "৪৬:৩০" }
+            {
+              "youtubeId": "XgYtCT70Suw",
+              "title": "ধ্বনি ও বর্ণ — ওয়ানশট ক্লাস",
+              "channel": "ACS Future School",
+              "duration": "২০:১৬"
+            },
+            {
+              "youtubeId": "LlfIl36ats0",
+              "title": "ধ্বনি ও বর্ণ — Part 01",
+              "channel": "ClassRoom",
+              "duration": "১৩:৪৮"
+            },
+            {
+              "youtubeId": "IlyHV0zOIlM",
+              "title": "যেভাবে শিখলে চাকরির পরীক্ষায় ধ্বনি-বর্ণ আর ভুল হবে না!",
+              "channel": "Biddabari",
+              "duration": "৪৬:৩০"
+            }
+          ]
+        },
+        {
+          "title": "বর্ণের উচ্চারণ",
+          "videos": [
+            {
+              "youtubeId": "7_xlWMfEDuE",
+              "title": "বর্ণের উচ্চারণ| পরিচ্ছেদ ৮| নতুন বাংলা ব্যাকরণ বই",
+              "channel": "Learn with Abdullah",
+              "duration": "২৫:২৬"
+            }
+          ]
+        },
+        {
+          "title": "যুক্তবর্ণ",
+          "videos": [
+            {
+              "youtubeId": "sr4sehoiVfA",
+              "title": "যুক্তবর্ণ চেনার জাদুকরী শর্টকাট টেকনিক!",
+              "channel": "Bulbul Bangla Preparation",
+              "duration": "৯:১৫"
+            }
+          ]
+        },
+        {
+          "title": "ধ্বনি পরিবর্তন",
+          "videos": [
+            {
+              "youtubeId": "B4VyDkRi8xc",
+              "title": "2. Bangla 2nd Paper Dhoni Poribartan ll SSC HSC Admission BCS Dhoni Poribartan ll ধ্বনি পরিবর্তন",
+              "channel": "Technique Easy Education",
+              "duration": "২৯:৫৫"
+            }
+          ]
+        },
+        {
+          "title": "ণ-ত্ব বিধান",
+          "videos": [
+            {
+              "youtubeId": "H81FKil55hc",
+              "title": "ণ-ত্ব/ ষ-ত্ব বিধানের নিয়ম উদাহরণসহ | ণ-ত্ব/ষ-ত্ব বিধান | Notto Bidhan | বাংলা বানানের নিয়ম উদাহরণসহ",
+              "channel": "RH Study Home",
+              "duration": "২০:০৬"
+            }
+          ]
+        },
+        {
+          "title": "ষ-ত্ব বিধান",
+          "videos": [
+            {
+              "youtubeId": "H81FKil55hc",
+              "title": "ণ-ত্ব/ ষ-ত্ব বিধানের নিয়ম উদাহরণসহ | ণ-ত্ব/ষ-ত্ব বিধান | Notto Bidhan | বাংলা বানানের নিয়ম উদাহরণসহ",
+              "channel": "RH Study Home",
+              "duration": "২০:০৬"
+            }
+          ]
+        },
+        {
+          "title": "বানান শুদ্ধীকরণ",
+          "videos": [
+            {
+              "youtubeId": "6EPAI9tjB-M",
+              "title": "বানান শুদ্ধীকরণ পর্ব- ০১ | মুখস্থ নয়, কৌশলের মাধ্যমে হাজার হাজার বানান মনে রাখুন",
+              "channel": "Taposh Academy",
+              "duration": "৮:৫৯"
+            }
+          ]
+        },
+        {
+          "title": "বাক্য শুদ্ধিকরণ",
+          "videos": [
+            {
+              "youtubeId": "qFkgXskK230",
+              "title": "বাংলা ভাষার প্রয়োগ-অপপ্রয়োগ ও বাক্য শুদ্ধি | শর্টকাট টেকনিকে | BCS & University Admission",
+              "channel": "Bulbul Bangla Preparation",
+              "duration": "১৩:০০"
+            }
+          ]
+        },
+        {
+          "title": "সন্ধি",
+          "videos": [
+            {
+              "youtubeId": "NYY0VR8z6P0",
+              "title": "সন্ধি (Sondhi) | সন্ধিবিচ্ছেদ নির্ণয়ের টেকনিক ( জীবনেও ভুল হবে না)",
+              "channel": "A For Admission",
+              "duration": "১৫:০২"
+            }
+          ]
+        },
+        {
+          "title": "লিঙ্গ",
+          "videos": [
+            {
+              "youtubeId": "CGPX0kHOj3Q",
+              "title": "লিঙ্গান্তর, পুরুষবাচক, স্ত্রী বাচক, উভয়লিঙ্গ, বিদেশি লিঙ্গান্তর  থেকে বিগত 20 বছরের প্রশ্ন",
+              "channel": "Shopner School",
+              "duration": "১০:২৫"
+            }
+          ]
+        },
+        {
+          "title": "পুরুষ",
+          "videos": [
+            {
+              "youtubeId": "PayVV7mT120",
+              "title": "পুরুষ কাকে বলে | উত্তম পুরুষ | মধ্যম পুরুষ | প্রথম পুরুষ | পুরুষের উদাহরণ |",
+              "channel": "UNIVERSAL IDEAL",
+              "duration": "৬:১১"
+            }
+          ]
+        },
+        {
+          "title": "দ্বিরুক্ত শব্দ",
+          "videos": [
+            {
+              "youtubeId": "LJNWsBILZos",
+              "title": "দ্বিরুক্ত শব্দ | বাংলা ২য় পত্র | SSC | Bangla | 2nd Paper | ClassRoom | 2021",
+              "channel": "ClassRoom (ClassRoom)",
+              "duration": "৪:৫৭"
+            }
+          ]
+        },
+        {
+          "title": "বচন",
+          "videos": [
+            {
+              "youtubeId": "Q3aKlBBn7Dw",
+              "title": "বচন/ Bochon/ Bangla Grammar/ বাংলা ব্যাকরণ/ Admission, BCS, Bank, Job Preparation/ Shohel Rana",
+              "channel": "Job Preparation BD",
+              "duration": "৬:১৪"
+            }
+          ]
+        },
+        {
+          "title": "সংখ্যাবাচক শব্দ",
+          "videos": [
+            {
+              "youtubeId": "MxMHPZw1RcU",
+              "title": "সংখ্যাবাচক শব্দ ।। বাংলা ব্যাকরণ",
+              "channel": "Shopner School",
+              "duration": "৯:২৪"
+            }
+          ]
+        },
+        {
+          "title": "পদাশ্রিত নির্দেশক",
+          "videos": [
+            {
+              "youtubeId": "psNL1OWKN6I",
+              "title": "নবম-দশম শ্রেণি বাংলা ২য় পত্র | পরিচ্ছেদ ২৬: নির্দেশক | এম. অলিউর সরকার | The learning lighthouse",
+              "channel": "The Learning Lighthouse",
+              "duration": "২১:৪০"
+            }
+          ]
+        },
+        {
+          "title": "সমাস",
+          "videos": [
+            {
+              "youtubeId": "SO9mgJB6e88",
+              "title": "সমাস ০১ । বাংলা ব্যাকরণ ।  মুসাফির রাহাদ । Somas । Musafir Rahad । BCS । JOB । Admission",
+              "channel": "Musafir Rahad",
+              "duration": "৩৯:২৭"
+            }
+          ]
+        },
+        {
+          "title": "উপসর্গ",
+          "videos": [
+            {
+              "youtubeId": "El2QedLkE7Y",
+              "title": "উপসর্গ মনে রাখার কৌশল | বিসিএস বাংলা ব্যাকরণ",
+              "channel": "Creative Online School",
+              "duration": "৭:১০"
+            }
+          ]
+        },
+        {
+          "title": "ধাতু",
+          "videos": [
+            {
+              "youtubeId": "nYTxlmoPDlI",
+              "title": "ধাতু-ক্রিয়ামূল-মৌলিক ধাতু-সাধিত ধাতু-সংযোজক ধাতু-Dhatu",
+              "channel": "Omar Faruq",
+              "duration": "১৩:৫৮"
+            }
+          ]
+        },
+        {
+          "title": "প্রকৃতি",
+          "videos": [
+            {
+              "youtubeId": "M6JrqVvK5u8",
+              "title": "প্রকৃতি ও প্রত্যয়  || prokriti o prottoy Bangla Tutorial || Admission & Job Bangla Class || Nahid24",
+              "channel": "Nahid24",
+              "duration": "২৪:০৩"
+            }
+          ]
+        },
+        {
+          "title": "প্রত্যয়",
+          "videos": [
+            {
+              "youtubeId": "M6JrqVvK5u8",
+              "title": "প্রকৃতি ও প্রত্যয়  || prokriti o prottoy Bangla Tutorial || Admission & Job Bangla Class || Nahid24",
+              "channel": "Nahid24",
+              "duration": "২৪:০৩"
+            }
+          ]
+        },
+        {
+          "title": "কৃৎ প্রত্যয়",
+          "videos": [
+            {
+              "youtubeId": "ob7u8ocdSMs",
+              "title": "প্রত্যয় নির্ণয় করার সহজ উপায় | প্রকৃতি ও প্রত্যয় | তদ্ধিত ও কৃৎ প্রত্যয় | prokriti o prottoy",
+              "channel": "মিঠু স্যার বাংলা - Mithu Sir Bangla",
+              "duration": "৩৮:৩৮"
+            }
+          ]
+        },
+        {
+          "title": "তদ্ধিত প্রত্যয়",
+          "videos": [
+            {
+              "youtubeId": "ob7u8ocdSMs",
+              "title": "প্রত্যয় নির্ণয় করার সহজ উপায় | প্রকৃতি ও প্রত্যয় | তদ্ধিত ও কৃৎ প্রত্যয় | prokriti o prottoy",
+              "channel": "মিঠু স্যার বাংলা - Mithu Sir Bangla",
+              "duration": "৩৮:৩৮"
+            }
+          ]
+        },
+        {
+          "title": "শব্দ",
+          "videos": [
+            {
+              "youtubeId": "43sNm6ncerE",
+              "title": "উৎস অনুসারে শব্দের শ্রেণিবিভাগ | উৎস অনুসারে শব্দ কত প্রকার ও কি কি | ব্যাকরণ | KAZISILO",
+              "channel": "KAZISILO",
+              "duration": "৪:৫৫"
+            }
+          ]
+        },
+        {
+          "title": "সমার্থক শব্দ",
+          "videos": [
+            {
+              "youtubeId": "Iu00VSUGTic",
+              "title": "এক ক্লাসেই পারিভাষিক, সমার্থক ও বিপরীতার্থক শব্দে বাজিমাত! | বাংলা ব্যাকরণ",
+              "channel": "Bulbul Bangla Preparation",
+              "duration": "২৫:১৯"
+            }
+          ]
+        },
+        {
+          "title": "বিপরীত শব্দ",
+          "videos": [
+            {
+              "youtubeId": "C58x5mMsWDk",
+              "title": "বিপরীত শব্দ পব : ১ | গুরুত্বপূর্ণ বিপরীত শব্দ | বিপরীত শব্দ তালিকা | ব্যাকরণ | বিসিএস বিপরীত শব্দ",
+              "channel": "চাকরিপ্রার্থীদের বিষয়ভিত্তিক পাঠশালা",
+              "duration": "২:৪৫"
+            }
+          ]
+        },
+        {
+          "title": "বিভিন্ন শব্দের প্রতিশব্দ",
+          "videos": [
+            {
+              "youtubeId": "Iu00VSUGTic",
+              "title": "এক ক্লাসেই পারিভাষিক, সমার্থক ও বিপরীতার্থক শব্দে বাজিমাত! | বাংলা ব্যাকরণ",
+              "channel": "Bulbul Bangla Preparation",
+              "duration": "২৫:১৯"
+            }
+          ]
+        },
+        {
+          "title": "প্রায় সমোচ্চারিত শব্দ",
+          "videos": [
+            {
+              "youtubeId": "GqqDl48oGLw",
+              "title": "পাঠ- ২৫ | প্রায় সমোচ্চারিত ভিন্নার্থক শব্দ | Learn Bangla Online Class | Ganoseba College Bangladesh",
+              "channel": "Seba Academy",
+              "duration": "১১:৪৩"
+            }
+          ]
+        },
+        {
+          "title": "পদ প্রকরণ",
+          "videos": [
+            {
+              "youtubeId": "XFM-9QatePI",
+              "title": "পদ প্রকরণ (পর্ব ১) | BCS Bangla Grammar | P2A",
+              "channel": "P2A",
+              "duration": "৩২:০২"
+            }
+          ]
+        },
+        {
+          "title": "ক্রিয়ার কাল",
+          "videos": [
+            {
+              "youtubeId": "WxiP7hfIZfE",
+              "title": "ক্রিয়ার কাল || Kriya Kal || JSC SSC HSC BCS Admission Job Exam",
+              "channel": "Technique Easy Education",
+              "duration": "৮:৫৫"
+            }
+          ]
+        },
+        {
+          "title": "ক্রিয়ার ভাব",
+          "videos": [
+            {
+              "youtubeId": "FQs-JskaJek",
+              "title": "13. Bangla 2nd Paper Kriyar Vab ll SSC HSC BCS Kriyar Vab ll ক্রিয়ার ভাব ll  Kriyar Vab",
+              "channel": "Technique Easy Education",
+              "duration": "৯:৪৭"
+            }
+          ]
+        },
+        {
+          "title": "কারক ও বিভক্তি",
+          "videos": [
+            {
+              "youtubeId": "8lzYIVE0E3M",
+              "title": "কারক | কারক ও বিভক্তি নির্ণয়ের সহজ কৌশল | বাংলা ব্যাকরণ | কারক নির্ণয়ের সূত্র | karok #job #bangla",
+              "channel": "Math Bangla GK",
+              "duration": "৩০:৪০"
+            }
+          ]
+        },
+        {
+          "title": "অনুসর্গ",
+          "videos": [
+            {
+              "youtubeId": "TQL5b2rkzRA",
+              "title": "অনুসর্গ চেনার ম্যাজিক টেকনিক।অনুসর্গ নির্ণয়।অনুসর্গ শেখার সহজ উপায়।anusargo,onusorgo",
+              "channel": "মিঠু স্যার বাংলা - Mithu Sir Bangla",
+              "duration": "৭:৫৩"
+            }
+          ]
+        },
+        {
+          "title": "বাক্য",
+          "videos": [
+            {
+              "youtubeId": "pSvOzOaf42Q",
+              "title": "টেকনিকে বাক্য প্রকরণ | সরল, জটিল ও যৌগিক বাক্য চেনার সহজ কৌশল | বাংলা ব্যাকরণ",
+              "channel": "Bulbul Bangla Preparation",
+              "duration": "১৯:১০"
+            }
+          ]
+        },
+        {
+          "title": "প্রয়োগ-অপপ্রয়োগ",
+          "videos": [
+            {
+              "youtubeId": "AiwypZ3pG3k",
+              "title": "প্রয়োগ ও অপপ্রয়োগ (পর্ব - ১) | বাক্য শুদ্ধীকরণ টেকনিক | বাংলা ব্যাকরণ | F. M. Shariyer Firoz",
+              "channel": "Shawon's Bangla",
+              "duration": "১১:৫৭"
+            }
+          ]
+        },
+        {
+          "title": "বাক্য সংকোচন",
+          "videos": [
+            {
+              "youtubeId": "odbKy2RknCk",
+              "title": "এক কথায় প্রকাশ (বাক্য সংকোচন) | বাংলা ব্যাকরণ | চাকরি ও ভর্তি পরীক্ষার জন্য গুরুত্বপূর্ণ",
+              "channel": "BD Job Fair",
+              "duration": "৯:০৬"
+            }
+          ]
+        },
+        {
+          "title": "বাগর্থ ও প্রয়োগ",
+          "videos": [
+            {
+              "youtubeId": "hlyjz-yUgIc",
+              "title": "বাগর্থ কাকে বলে? বাংলা ব্যাকরণ: বাগর্থ (Semantics) - সম্পূর্ণ আলোচনা ও MCQ সমাধান (BCS ও Bank Job)",
+              "channel": "আমার শিক্ষালয়",
+              "duration": "১৫:০৭"
+            }
+          ]
+        },
+        {
+          "title": "বাগ্ধারা",
+          "videos": [
+            {
+              "youtubeId": "e4wO148zU-w",
+              "title": "BAGDHARA || ২৪ টি বাগধারার  ভিতরে ১০০ টি বাগধারা মুখস্থ করার অভিনব কৌশল || BCS | BANK | GOVT JOB",
+              "channel": "SchoolTime",
+              "duration": "১৪:৫৫"
+            }
+          ]
+        },
+        {
+          "title": "প্রবাদ-প্রবচন",
+          "videos": [
+            {
+              "youtubeId": "zU8YNE-3xhE",
+              "title": "প্রবাদ-প্রবচন থেকে বিগত ২০ বছরের জব পরীক্ষার প্রশ্নের সমাধান | Bangla Proverb",
+              "channel": "BD Job Preparation",
+              "duration": "৯:২৩"
+            }
+          ]
+        },
+        {
+          "title": "বাচ্য",
+          "videos": [
+            {
+              "youtubeId": "Q9zFxyJTBmo",
+              "title": "বাচ্য নির্ণয় এর জাদুকরী কৌশল। কর্তৃবাচ্য | কর্মবাচ্য | ভাববাচ্য Maksudur Rahman Tanvir. SSC HSC BCS.",
+              "channel": "BD Easy School",
+              "duration": "৩৩:৫০"
+            }
+          ]
+        },
+        {
+          "title": "বিরাম চিহ্ন",
+          "videos": [
+            {
+              "youtubeId": "ma5HW9qRdV0",
+              "title": "যতি চিহ্ন বা বিরাম চিহ্নের ব্যবহার সঠিক নিয়মে শিখুন | উদাহরণ সহ বিস্তারিত আলোচনা | StudyFly",
+              "channel": "StudyFly",
+              "duration": "১৭:৩৪"
+            }
+          ]
+        },
+        {
+          "title": "পারিভাষিক শব্দ",
+          "videos": [
+            {
+              "youtubeId": "0d_iLdGnPF8",
+              "title": "পারিভাষিক শব্দে আর এক নম্বরও কাটা যাবে না! বিসিএস ও জব প্রিপারেশনের ফাইনাল শর্টকাট",
+              "channel": "Tubepreparation",
+              "duration": "১২:১১"
+            }
+          ]
+        },
+        {
+          "title": "অলঙ্কার",
+          "videos": [
+            {
+              "youtubeId": "6TN10hw17G4",
+              "title": "বাংলা অলংকার প্রাথমিক আলোচনা - অলংকার নিয়ে ভিত্তি স্থাপন by BAIO",
+              "channel": "BAIO - Learn Together",
+              "duration": "১৬:৪৬"
+            }
+          ]
+        },
+        {
+          "title": "ছন্দ",
+          "videos": [
+            {
+              "youtubeId": "qmxbMDhctsU",
+              "title": "বাংলা ছন্দ প্রকরণ || Chondo Prokoron || স্বরবৃত্ত, মাত্রাবৃত্ত, অক্ষরবৃত্ত || Bangla with AT Babon",
+              "channel": "StudyPedia Bd.",
+              "duration": "২৪:২২"
+            }
+          ]
+        },
+        {
+          "title": "উক্তি",
+          "videos": [
+            {
+              "youtubeId": "Uy1t00r-D6s",
+              "title": "উক্তি বাংলা ব্যাকরণ || উক্তি পরিবর্তনের নিয়ম || Admission & Job Bangla Class || Nahid24",
+              "channel": "Nahid24",
+              "duration": "১১:০৯"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "বাংলা সাহিত্য",
+      "topics": [
+        {
+          "title": "চর্যাপদ",
+          "videos": [
+            {
+              "youtubeId": "FiSfkzFvRMU",
+              "title": "চর্যাপদ ও প্রাচীন যুগ সম্পর্কে যা জানতেই হবে  | বাংলা সাহিত্যের আদি নিদর্শন | BCS, Primary, Govt Job",
+              "channel": "Career Study Point",
+              "duration": "১৪:৪৩"
+            }
+          ]
+        },
+        {
+          "title": "মধ্যযুগ",
+          "videos": [
+            {
+              "youtubeId": "_2RvsFBJwTM",
+              "title": "মধ্যযুগের বাংলা সাহিত্য: ১২০০ সাল থেকে ১৮০০ সাল পর্যন্ত | BCS, ব্যাংক, প্রাইমারি প্রস্তুতি",
+              "channel": "Career Study Point",
+              "duration": "৬:৩৮"
+            },
+            {
+              "youtubeId": "Q_cnODpVo6E",
+              "title": "মধ্যযুগের ৩০ বছরে এর বাইরে কোনো প্রশ্ন আসেনি| মধ্যযুগের ডাইজেস্ট",
+              "channel": "Shopner School",
+              "duration": "২৮:০৬"
+            }
+          ]
+        },
+        {
+          "title": "অন্ধকার যুগ",
+          "videos": [
+            {
+              "youtubeId": "0-enrfnUrno",
+              "title": "বাংলা সাহিত্যে অন্ধকার যুগ। কী হয়েছিল এই ১৫০ বছরে? (তানভীর স্যার)",
+              "channel": "বাংলাবাজ",
+              "duration": "১৯:১৪"
+            }
+          ]
+        },
+        {
+          "title": "বৈষ্ণব পদাবলি",
+          "videos": [
+            {
+              "youtubeId": "814YXYGar10",
+              "title": "বৈষ্ণব পদাবলী-বাংলা সাহিত্য পূর্ণাঙ্গ হ্যান্ডনোট | বাংলা সাহিত্যে মধ্যযুগ | BCS Bangla Preparation",
+              "channel": "BCS, BANK & UNIVERSITY",
+              "duration": "৯:৩৫"
+            },
+            {
+              "youtubeId": "Xo32uFDcWFM",
+              "title": "BCS! বৈষ্ণব পদাবলি  সাহিত্যের ইতিহাস || BCS Bangla",
+              "channel": "Biddabari",
+              "duration": "৪২:৪৬"
+            }
+          ]
+        },
+        {
+          "title": "শ্রীকৃষ্ণকীর্তন",
+          "videos": [
+            {
+              "youtubeId": "JQVWs3hep18",
+              "title": "শ্রীকৃষ্ণকীর্তন, বাংলা সাহিত্য। (BCS-সহ সকল প্রতিযোগিতামূলক পরীক্ষার জন্য।)",
+              "channel": "বাংলাবাজ",
+              "duration": "১০:১২"
+            }
+          ]
+        },
+        {
+          "title": "মঙ্গলকাব্য",
+          "videos": [
+            {
+              "youtubeId": "Owed-oXFkdk",
+              "title": "মঙ্গলকাব্য।। বাংলা সাহিত্য।। BCS & All Job Exam",
+              "channel": "বাংলাবাজ",
+              "duration": "১২:০৮"
+            },
+            {
+              "youtubeId": "8Wgykr-9ObA",
+              "title": "এক ক্লাসেই জেনে নিন মঙ্গলকাব্য সম্পর্কে সেরা তথ্যগুলো!!",
+              "channel": "Biddabari",
+              "duration": "১৯:৫৩"
+            }
+          ]
+        },
+        {
+          "title": "জীবনী সাহিত্য",
+          "videos": [
+            {
+              "youtubeId": "YGaMO4e5elg",
+              "title": "জীবনী সাহিত্য || অগ্রদূত বাংলা || বিসিএস",
+              "channel": "Learn and Crack",
+              "duration": "১৪:২৫"
+            }
+          ]
+        },
+        {
+          "title": "নাথ সাহিত্য",
+          "videos": [
+            {
+              "youtubeId": "lZXvY003abQ",
+              "title": "নাথ ধর্ম, নাথ সম্প্রদায় ও নাথ সাহিত্য কী? Nath Community ‍community and Nath religion । BCS Bangla",
+              "channel": "BCS School",
+              "duration": "৭:৫৯"
+            }
+          ]
+        },
+        {
+          "title": "মর্সিয়া সাহিত্য",
+          "videos": [
+            {
+              "youtubeId": "BxeLoRuiU2w",
+              "title": "মর্সিয়া সাহিত্য কী?",
+              "channel": "BCS School",
+              "duration": "৭:০৮"
+            }
+          ]
+        },
+        {
+          "title": "লোকসাহিত্য",
+          "videos": [
+            {
+              "youtubeId": "-FbhHasNahQ",
+              "title": "বাংলা লোকসাহিত্য |  মৈমনসিংহ গীতিকা, পূর্ববঙ্গ গীতিকা | খনা ও ডাকের বচন, রূপকথা, উপকথা ও ব্রতকথা",
+              "channel": "Career Study Point",
+              "duration": "১০:০৪"
+            }
+          ]
+        },
+        {
+          "title": "অনুবাদ সাহিত্য",
+          "videos": [
+            {
+              "youtubeId": "S1ke5qzPzdg",
+              "title": "অনুবাদ সাহিত্য।। বিসিএস বাংলা সাহিত্য।। তানভীর স্যার।।",
+              "channel": "বাংলাবাজ",
+              "duration": "১১:০৪"
+            }
+          ]
+        },
+        {
+          "title": "রোমান্টিক প্রণয়োপাখ্যান",
+          "videos": [
+            {
+              "youtubeId": "MNbFr9EyQ0s",
+              "title": "মধ্যযুগের বাংলা সাহিত্য: মুসলিম কবি, আরাকান রাজসভা ও রোমান্টিক প্রণয়োপাখ্যান | BCS, Bank, NTRCA",
+              "channel": "Career Study Point",
+              "duration": "১৪:৩৩"
+            }
+          ]
+        },
+        {
+          "title": "আরাকান রাজসভা",
+          "videos": [
+            {
+              "youtubeId": "65QSgAgFtS4",
+              "title": "আরাকান রাজসভায় বাংলা সাহিত্যের চর্চা শুরু হলো যেভাবে । বিসিএস বাংলা",
+              "channel": "BCS School",
+              "duration": "৮:১১"
+            }
+          ]
+        },
+        {
+          "title": "মধ্যযুগে বাংলা সাহিত্যের পৃষ্ঠপোষক",
+          "videos": [
+            {
+              "youtubeId": "tiFVaPs5yTo",
+              "title": "মধ্যযুগে বাংলা সাহিত্যের পৃষ্ঠপোষক - বাংলা সাহিত্য - BCS, BANK, JOB",
+              "channel": "Shoriful Islam",
+              "duration": "২২:১৮"
+            }
+          ]
+        },
+        {
+          "title": "যুগ সন্ধিক্ষণ",
+          "videos": [
+            {
+              "youtubeId": "vpTYFxeS62M",
+              "title": "যুগ সন্ধিক্ষণ বলতে কি বোঝায়?",
+              "channel": "BCS School",
+              "duration": "৬:৪০"
+            },
+            {
+              "youtubeId": "iivTBWM05zU",
+              "title": "যুগসন্ধিক্ষণ।।বাংলা সাহিত্য।।বিসিএস বাংলা সাহিত্য।।",
+              "channel": "বাংলাবাজ",
+              "duration": "৪:৪২"
+            }
+          ]
+        },
+        {
+          "title": "বাঙালি জাতি ও বাংলা ভাষা",
+          "videos": [
+            {
+              "youtubeId": "kIAFCqEJbfA",
+              "title": "বাঙালি জাতি ও বাংলা ভাষার উৎপত্তির ইতিহাস | BCS বাংলা ভাষা ও সাহিত্য | Bangla Language Origin",
+              "channel": "Career Study Point",
+              "duration": "৮:০২"
+            }
+          ]
+        },
+        {
+          "title": "সাহিত্যের ধরন: উপন্যাস, নাটক, কাব্য, মহাকাব্য...",
+          "videos": [
+            {
+              "youtubeId": "Oyf2V1cGoQs",
+              "title": "সাহিত্যের রূপ ও রীতি । SSC Bangla",
+              "channel": "Students Care TC",
+              "duration": "৮:৩৭"
+            }
+          ]
+        },
+        {
+          "title": "আধুনিক যুগ ও বাংলা গদ্যসাহিত্য",
+          "videos": [
+            {
+              "youtubeId": "UG0Vw2a3x-I",
+              "title": "বাংলা সাহিত্যের আধুনিক যুগ - পর্ব ০১ |",
+              "channel": "BCS ReadingRoom",
+              "duration": "১৬:২১"
+            },
+            {
+              "youtubeId": "E2cb9kYy0zc",
+              "title": "বাংলা গদ্যের উৎপত্তি ও বিকাশ। বাংলা গদ্য সাহিত্যের ইতিহাস। বাংলা সম্ভার। BCS। Job",
+              "channel": "বাংলা সম্ভার",
+              "duration": "১৩:৩২"
+            }
+          ]
+        },
+        {
+          "title": "ফোর্ট উইলিয়াম কলেজ",
+          "videos": [
+            {
+              "youtubeId": "mQ3LQvxT97E",
+              "title": "বাংলা গদ্যের বিকাশে ফোর্ট উইলিয়ম কলেজের অবদান । Fort William College বিসিএস বাংলা । BCS Bangla",
+              "channel": "BCS School",
+              "duration": "১১:২৭"
+            }
+          ]
+        },
+        {
+          "title": "শ্রীরামপুর মিশন ও বাংলা ছাপাখানা",
+          "videos": [
+            {
+              "youtubeId": "XUyTbonHM7c",
+              "title": "বাংলা সাহিত্যে শ্রীরামপুর মিশনের অবদান। Serampore Mission press। BCS School",
+              "channel": "BCS School",
+              "duration": "১০:০১"
+            }
+          ]
+        },
+        {
+          "title": "হিন্দু কলেজ ও ইয়ংবেঙ্গল",
+          "videos": [
+            {
+              "youtubeId": "dlnpM0_EeQc",
+              "title": "ইয়ং বেঙ্গল ও হেনরি লুই ভিভিয়ান ডিরোজিও Henry Louis Vivian Derozio and Young Bengal",
+              "channel": "BCS School",
+              "duration": "৮:৪০"
+            }
+          ]
+        },
+        {
+          "title": "ঢাকা মুসলিম সাহিত্য সমাজ",
+          "videos": [
+            {
+              "youtubeId": "LWddVUeR-to",
+              "title": "✅ ঢাকা মুসলিম সাহিত্য ✅ শিখা গোষ্ঠী ✅ শিখা পত্রিকা",
+              "channel": "উত্তরণ | Uttoron Career & Skills Academy",
+              "duration": "৪:০৩"
+            }
+          ]
+        },
+        {
+          "title": "বাংলাদেশ এশিয়াটিক সোসাইটি",
+          "videos": [
+            {
+              "youtubeId": "UJauIkB7HKU",
+              "title": "বাংলাদেশ এশিয়াটিক সোসাইটি | বাংলা সাহিত্য | BCS Question Solution",
+              "channel": "Happy Learning School & College",
+              "duration": "৫:১৯"
+            }
+          ]
+        },
+        {
+          "title": "বাংলা একাডেমি",
+          "videos": [
+            {
+              "youtubeId": "PuRD20WGCGo",
+              "title": "বাংলা একাডেমি।  Bangla Academy. Bcs, bank job and others.",
+              "channel": "Job Explain BD",
+              "duration": "৫:১৫"
+            }
+          ]
+        },
+        {
+          "title": "১. রবীন্দ্রনাথ ঠাকুর",
+          "videos": [
+            {
+              "youtubeId": "lvdxAjwgS60",
+              "title": "রবীন্দ্রনাথ ঠাকুরের সকল সাহিত্যকর্ম মনে রাখার শর্টকাট কৌশল।BCS|Primary|NTRCA|Bank Job preparation|",
+              "channel": "Job Warriors",
+              "duration": "১০:৩১"
+            },
+            {
+              "youtubeId": "rexC91c-fXE",
+              "title": "🔥 এক ক্লাসেই রবীন্দ্রনাথ ঠাকুর এর MCQ কমপ্লিট! || BCS 10-50th || Rabindranath Tagore BCS MCQ",
+              "channel": "Shaon Vaiya",
+              "duration": "৩৭:০৯"
+            }
+          ]
+        },
+        {
+          "title": "২. কাজী নজরুল ইসলাম",
+          "videos": [
+            {
+              "youtubeId": "UydzJXhtbso",
+              "title": "এক ক্লাসেই কাজী নজরুল ইসলাম এর  নাটক, উপন্যাস ও গল্পগ্রন্থ মনের রাখার জাদুকরী কৌশল!!",
+              "channel": "Biddabari",
+              "duration": "১০:০৮"
+            },
+            {
+              "youtubeId": "7H3pnYnUSHc",
+              "title": "কাজী নজরুলের সাহিত্যকর্ম মনে রাখার শর্টকাট | BCS Preparation Bangla",
+              "channel": "BCS Study",
+              "duration": "৪:৫৫"
+            }
+          ]
+        },
+        {
+          "title": "৩. ঈশ্বরচন্দ্র বিদ্যাসাগর",
+          "videos": [
+            {
+              "youtubeId": "ZACX1PuV30I",
+              "title": "বিসিএস পরীক্ষায় #ঈশ্বরচন্দ্র #বিদ্যাসাগর সম্পর্কে যে প্রশ্নগুলো নিয়মিত আসে Ishwar Chandra Vidyasagar",
+              "channel": "BCS School",
+              "duration": "৯:৩৬"
+            }
+          ]
+        },
+        {
+          "title": "৪. বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+          "videos": [
+            {
+              "youtubeId": "zYn5qaXq_Yo",
+              "title": "📚 এক নজরে বঙ্কিমচন্দ্র চট্টোপাধ্যায় (বিসিএস প্রিলির জন্য অত্যন্ত গুরুত্বপূর্ণ)",
+              "channel": "উত্তরণ | Uttoron Career & Skills Academy",
+              "duration": "১৭:১৩"
+            }
+          ]
+        },
+        {
+          "title": "৫. মাইকেল মধুসূদন দত্ত",
+          "videos": [
+            {
+              "youtubeId": "YESLmc9Xb50",
+              "title": "মাইকেল মধুসূদন দত্তের সাহিত্য মনে রাখার কৌশল!",
+              "channel": "Biddabari",
+              "duration": "১১:০১"
+            }
+          ]
+        },
+        {
+          "title": "৬. শরৎচন্দ্র চট্টোপাধ্যায়",
+          "videos": [
+            {
+              "youtubeId": "B17xT8-Xmr4",
+              "title": "শরৎচন্দ্র চট্টোপাধ্যায় এক নজরে | অপরাজেয় কথাশিল্পীর জীবন, সাহিত্য ও অন্যান্য তথ্য | বাংলা সাহিত্য",
+              "channel": "Career Study Point",
+              "duration": "১৩:৪৮"
+            }
+          ]
+        },
+        {
+          "title": "৭. জসীম উদ্দীন",
+          "videos": [
+            {
+              "youtubeId": "5UCCY8AWxto",
+              "title": "জসীম উদ্‌দীন: পল্লীকবি থেকে বাংলা সাহিত্যের কিংবদন্তি | BCS বাংলা সাহিত্য | নক্সী কাঁথার মাঠ",
+              "channel": "Career Study Point",
+              "duration": "১৪:০৯"
+            },
+            {
+              "youtubeId": "5DEpzfhaBvc",
+              "title": "BCS Bangla / Jasim Uddin /For Admission, BCS, Bank Job Preparation BD by Shohel Rana",
+              "channel": "Job Preparation BD",
+              "duration": "৬:৩৮"
+            }
+          ]
+        },
+        {
+          "title": "৮. জীবনানন্দ দাশ",
+          "videos": [
+            {
+              "youtubeId": "yLzO1KB0yfQ",
+              "title": "জীবনানন্দ দাশ ও তাঁর সাহিত্যকর্ম | বাংলা সাহিত্য | BCS, Bank, Govt Jobs Preparation",
+              "channel": "Career Study Point",
+              "duration": "১২:৩০"
+            }
+          ]
+        },
+        {
+          "title": "৯. বেগম রোকেয়া",
+          "videos": [
+            {
+              "youtubeId": "zoQI5kRzUck",
+              "title": "বেগম রোকেয়া | বাংলা সাহিত্য | চাকরির পড়াশোনা",
+              "channel": "Mamun Mentor",
+              "duration": "৮:৪৪"
+            }
+          ]
+        },
+        {
+          "title": "১০. মানিক বন্দ্যোপাধ্যায়",
+          "videos": [
+            {
+              "youtubeId": "WGFRRAHxzw4",
+              "title": "ছন্দে ছন্দে মানিক বন্দ্যোপাধ্যায় এর সকল সাহিত্য কর্ম। বাংলা সাহিত্য।",
+              "channel": "Ali  Academy BD",
+              "duration": "৭:৩৩"
+            }
+          ]
+        },
+        {
+          "title": "১১. বিভূতিভূষণ বন্দ্যোপাধ্যায়",
+          "videos": [
+            {
+              "youtubeId": "WZMZVBs4QOw",
+              "title": "বিভূতিভূষণ বন্দ্যোপাধ্যায়। সকল চাকরি পরীক্ষার জন্য।",
+              "channel": "বাংলাবাজ",
+              "duration": "১৭:০০"
+            }
+          ]
+        },
+        {
+          "title": "১২. প্রমথ চৌধুরী",
+          "videos": [
+            {
+              "youtubeId": "2Y9yn3IJhKE",
+              "title": "প্রমথ চৌধুরী | বাংলা সাহিত্য | বিসিএস",
+              "channel": "Mamun Mentor",
+              "duration": "১৩:০৬"
+            }
+          ]
+        },
+        {
+          "title": "১৩. সৈয়দ ওয়ালীউল্লাহ",
+          "videos": [
+            {
+              "youtubeId": "ynzhQXkfATk",
+              "title": "সৈয়দ ওয়ালী উল্লাহ জীবন ও সাহিত্য | Bangla | SSC | HSC | Admission Test | BCS | Classroom",
+              "channel": "ClassRoom (ClassRoom)",
+              "duration": "৭:২৫"
+            }
+          ]
+        },
+        {
+          "title": "১৪. ফররুখ আহমদ",
+          "videos": [
+            {
+              "youtubeId": "nwiO6Hs6a4I",
+              "title": "এক ক্লাসে জেনে নিন ফররুখ আহমদ এর সাহিত্য সম্পর্কে!!",
+              "channel": "Biddabari",
+              "duration": "১০:৫২"
+            }
+          ]
+        },
+        {
+          "title": "১৫. সুকান্ত ভট্টাচার্য",
+          "videos": [
+            {
+              "youtubeId": "6coHIOtkgAQ",
+              "title": "কিশোর কবি সুকান্ত ভট্টাচার্য: জীবন, বিখ্যাত কাব্যগ্রন্থ ও কবিতা বিশ্লেষণ | BCS & Job Preparation",
+              "channel": "Career Study Point",
+              "duration": "১১:১৭"
+            }
+          ]
+        },
+        {
+          "title": "১৬. দীনবন্ধু মিত্র",
+          "videos": [
+            {
+              "youtubeId": "Cb3Li7skVio",
+              "title": "দীনবন্ধু মিত্র | বাংলা সাহিত্য | বিসিএস | প্রাইমারি",
+              "channel": "Mamun Mentor",
+              "duration": "৮:৩৫"
+            }
+          ]
+        },
+        {
+          "title": "১৭. মীর মশাররফ হোসেন",
+          "videos": [
+            {
+              "youtubeId": "_T5Xr6xl1Lg",
+              "title": "মীর মশাররফ হোসেন, চাকুরি প্রস্তুতি বাংলা সাহিত্য,ক্লাস-০৩ | BCS Preparation",
+              "channel": "Piru Molla",
+              "duration": "১৩:৫০"
+            }
+          ]
+        },
+        {
+          "title": "১৮. তারাশঙ্কর বন্দ্যোপাধ্যায়",
+          "videos": [
+            {
+              "youtubeId": "t0-Nh2c9f2E",
+              "title": "তারাশঙ্কর বন্দ্যোপাধ্যায় ।। Tarasankar Bandyopadhyay ।। SLST/ Madrasa Bengali Preparation।।",
+              "channel": "Bengali Guidance",
+              "duration": "১৫:৩৫"
+            }
+          ]
+        },
+        {
+          "title": "১৯. প্যারীচাঁদ মিত্র",
+          "videos": [
+            {
+              "youtubeId": "h9nLR2fBuC4",
+              "title": "বাংলা সাহিত্যের প্রথম ঔপন্যাসিক প্যারীচাঁদ মিত্র ও চাকরির পরীক্ষার প্রশ্নোত্তর Parichand Mitra",
+              "channel": "Edu Care Bangla",
+              "duration": "৩:২৬"
+            }
+          ]
+        },
+        {
+          "title": "২০. সুধীন্দ্রনাথ দত্ত",
+          "videos": [
+            {
+              "youtubeId": "dZZpcVFNeoE",
+              "title": "সুধীন্দ্রনাথ দত্ত ।। বাংলা সাহিত্য ।। পর্ব- ১৭২ ।। BCS Preliminary Preparation ।। সেহলী নয়ন।।",
+              "channel": "Touhid Polash",
+              "duration": "৭:৪১"
+            }
+          ]
+        },
+        {
+          "title": "২১. বুদ্ধদেব বসু",
+          "videos": [
+            {
+              "youtubeId": "1lV9y-q4brE",
+              "title": "৫৭.বুদ্ধদেব বসু (নাগরিক কবি) এর জীবনী বাংলা সাহিত্য বিসিএস।",
+              "channel": "Job Seeker",
+              "duration": "৯:৪০"
+            },
+            {
+              "youtubeId": "Ln3HCIqSNeQ",
+              "title": "বুদ্ধদেব বসু সাহিত্য মনে রাখার সেরা কৌশল 🔥 ৪৬টি উপন্যাস, গল্প ও কাব্যগ্রন্থ (সহজ গল্পে মনে রাখুন)",
+              "channel": "Enam Study Zone",
+              "duration": "১৬:০৬"
+            }
+          ]
+        },
+        {
+          "title": "২২. বিষ্ণু দে",
+          "videos": [
+            {
+              "youtubeId": "LPr07kLFJcE",
+              "title": "বাংলা সাহিত্য -বিষ্ণু দে-উনিভারসিটি বিসিএস প্রাইমারি জব প্রিপারেশন",
+              "channel": "Online Tutor -অনলাইন শিক্ষক",
+              "duration": "৮:৩৩"
+            }
+          ]
+        },
+        {
+          "title": "২৩. অমিয় চক্রবর্তী",
+          "videos": [
+            {
+              "youtubeId": "hgVhUgB8ezA",
+              "title": "ছন্দে ছন্দে অমিয় চক্রবর্তীর সকল সাহিত্য কর্ম ।Amio Chakraborti । বাংলা সাহিত্য ।",
+              "channel": "Ali  Academy BD",
+              "duration": "৭:১৯"
+            }
+          ]
+        },
+        {
+          "title": "২৪. আল মাহমুদ",
+          "videos": [
+            {
+              "youtubeId": "3qHdRZSgXvk",
+              "title": "বিসিএস প্রস্তুতি |জেনে নিন কবি আল মাহমুদ সম্পর্কে গুরুত্বপূর্ণ কিছু তথ্য | BD Study Corner",
+              "channel": "BD Study Corner",
+              "duration": "৬:২১"
+            }
+          ]
+        },
+        {
+          "title": "২৫. আহসান হাবীব",
+          "videos": [
+            {
+              "youtubeId": "MstmEotqDgw",
+              "title": "আহসান হাবিবের পরিচিতি, সাহিত্য কর্ম, প্রতিযোগিতামূলক পরীক্ষার প্রশ্নোত্তর  Ahsan Habib and his works",
+              "channel": "Edu Care Bangla",
+              "duration": "৩:১৩"
+            }
+          ]
+        },
+        {
+          "title": "২৬. সৈয়দ শামসুল হক",
+          "videos": [
+            {
+              "youtubeId": "vIUEszd5Muk",
+              "title": "©️সৈয়দ শামসুল হক(উপন্যাস,নাটক,কাব্য) চিত্রের টেকনিকে খতম করুন 💥",
+              "channel": "SHORTCUT BCS PREPARATION",
+              "duration": "৬:১২"
+            }
+          ]
+        },
+        {
+          "title": "২৭. শওকত ওসমান",
+          "videos": [
+            {
+              "youtubeId": "KSzh4N4z3zg",
+              "title": "বাংলা সাহিত্য শর্ট টেকনিক শওকত ওসমান।।BCS Bangla literature shortcut preparation।BD Job Tips।",
+              "channel": "Khamar Vita",
+              "duration": "৪:২৩"
+            },
+            {
+              "youtubeId": "TTwgVWYr8UM",
+              "title": "শওকত ওসমান। বিসিএস ও অন্যান্য চাকরি প্রস্তুতি।🔥",
+              "channel": "বাংলাবাজ",
+              "duration": "২০:৩৭"
+            }
+          ]
+        },
+        {
+          "title": "২৮. আখতারুজ্জামান ইলিয়াস",
+          "videos": [
+            {
+              "youtubeId": "lD2Fubfq9E8",
+              "title": "আখতারুজ্জামান ইলিয়াস: জীবন ও সাহিত্যকর্ম | মাত্র ২টি উপন্যাস লিখে বাংলা সাহিত্যে অমর হয়ে আছেন যিনি!",
+              "channel": "Career Study Point",
+              "duration": "১০:৪৮"
+            }
+          ]
+        },
+        {
+          "title": "২৯. হাসান হাফিজুর রহমান",
+          "videos": [
+            {
+              "youtubeId": "gha8QuSeZ80",
+              "title": "হাসান হাফিজুর রহমান। ছন্দে ছন্দে বাংলা সাহিত্য।",
+              "channel": "Ali  Academy BD",
+              "duration": "৯:২৭"
+            }
+          ]
+        },
+        {
+          "title": "৩০. সৈয়দ মুজতবা আলী",
+          "videos": [
+            {
+              "youtubeId": "Qwznzizxl7g",
+              "title": "সৈয়দ মুজতবা আলী পরিচিতি, সাহিত্যকর্ম, প্রশ্নোত্তর | Bcs preparation, বাংলা সাহিত্য, Soid Mujtoba Ali",
+              "channel": "Edu Care Bangla",
+              "duration": "৪:২০"
+            }
+          ]
+        },
+        {
+          "title": "৩১. কায়কোবাদ",
+          "videos": [
+            {
+              "youtubeId": "mAL2PFfieSU",
+              "title": "এক নজরে কায়কোবাদ সাহিত্য!!",
+              "channel": "Biddabari",
+              "duration": "১২:৫১"
+            }
+          ]
+        },
+        {
+          "title": "৩২. ইসমাইল হোসেন সিরাজী",
+          "videos": [
+            {
+              "youtubeId": "48nIiiXPJhc",
+              "title": "এক ভিডিওতেই শেষ -সৈয়দ ইসমাইল হোসেন সিরাজী  |BCS Bengali literature",
+              "channel": "BCS Frontiers",
+              "duration": "৫:৪৬"
+            }
+          ]
+        },
+        {
+          "title": "৩৩. অদ্বৈত মল্লবর্মণ",
+          "videos": [
+            {
+              "youtubeId": "XmNIPtjHmDI",
+              "title": "অদ্বৈত মল্লবর্মণ এর বর্ণময় জীবন কাহিনী | Adyawita Mallabarman | জীবনী | Bangla",
+              "channel": "Ami Avijit Bolchi",
+              "duration": "৯:৫১"
+            },
+            {
+              "youtubeId": "JwM14yBE8ic",
+              "title": "তিতাস একটি নদীর নাম | অদ্বৈত মল্লবর্মণ | বিস্তারিত সারসংক্ষেপ ও চরিত্র বিশ্লেষণ",
+              "channel": "Md Sadiul Haque",
+              "duration": "৭:১১"
+            }
+          ]
+        },
+        {
+          "title": "৩৪. আবু ইসহাক",
+          "videos": [
+            {
+              "youtubeId": "2m8XjO48Wp8",
+              "title": "আবু ইসহাক। ছন্দে ছন্দে বাংলা সাহিত্য।",
+              "channel": "Ali  Academy BD",
+              "duration": "৬:১২"
+            }
+          ]
+        },
+        {
+          "title": "৩৫. আলাউদ্দীন আল আজাদ",
+          "videos": [
+            {
+              "youtubeId": "MDQRO4U07r0",
+              "title": "আলাউদ্দিন আল আজাদ। ছন্দে ছন্দে বাংলা সাহিত্য।",
+              "channel": "Ali  Academy BD",
+              "duration": "১০:৪৬"
+            }
+          ]
+        },
+        {
+          "title": "৩৬. শওকত আলী",
+          "videos": [
+            {
+              "youtubeId": "-5qqxjO6iwY",
+              "title": "কথা সাহিত্যিক শওকত আলী এর জীবনী ও সাহিত্যকর্ম | Shawkat Ali in Bangla Literature | BCS 24",
+              "channel": "Hamidur Rahman Bappa",
+              "duration": "৭:৩৮"
+            }
+          ]
+        },
+        {
+          "title": "৩৭. মমতাজ উদ্দীন আহমদ",
+          "videos": [
+            {
+              "youtubeId": "uGM7pZx_NAM",
+              "title": "Momtaz Uddin Ahmed Biography / অধ্যাপক মমতাজউদদীন আহমদ",
+              "channel": "Boxoffice BD",
+              "duration": "১৭:৩৯"
+            }
+          ]
+        },
+        {
+          "title": "৩৮. শামসুদ্দীন আবুল কালাম",
+          "videos": [
+            {
+              "youtubeId": "2fwanhcNWBk",
+              "title": "শামসুদ্দিন আবুল কালাম। ছন্দে ছন্দে বাংলা সাহিত্য।",
+              "channel": "Ali  Academy BD",
+              "duration": "৬:৩৮"
+            }
+          ]
+        },
+        {
+          "title": "৩৯. বলাইচাঁদ মুখোপাধ্যায় (বনফুল)",
+          "videos": [
+            {
+              "youtubeId": "gBXIzxWROQU",
+              "title": "বলাইচাঁদ মুখোপাধ্যায় ( বনফুল )।।Balai Chand Mukhopadhyay।। বলাইচাঁদ মুখোপাধ্যায়ের সাহিত্য কর্ম।",
+              "channel": "Pathshala365",
+              "duration": "৩:১৪"
+            },
+            {
+              "youtubeId": "4VS2KOynwSA",
+              "title": "বলাইচাঁদ মুখোপাধ্যায় ।। Balai Chand Mukhopadhyay ।। বনফুল ।। Banaphul ।। SLST Bengali Preparation।।",
+              "channel": "Bengali Guidance",
+              "duration": "১৩:৫৪"
+            }
+          ]
+        },
+        {
+          "title": "৪০. সুকুমার রায়",
+          "videos": [
+            {
+              "youtubeId": "e2ylQb_vOEc",
+              "title": "সুকুমার রায় l l Sukumar Ray l l বাংলা সাহিত্যের ইতিহাস l l Edu Care TripurA l l",
+              "channel": "Edu Care TripurA",
+              "duration": "১২:২৪"
+            }
+          ]
+        },
+        {
+          "title": "৪১. বন্দে আলী মিয়া",
+          "videos": [
+            {
+              "youtubeId": "kOUKeNIdTVg",
+              "title": "পল্লী কবি বন্দে আলী মিয়া জীবনী",
+              "channel": "সাধারণ জ্ঞান",
+              "duration": "৫:৩০"
+            },
+            {
+              "youtubeId": "HVa-_9rZ2LQ",
+              "title": "BCS Preliminary Preparation Bangla ।। EP-115 ।। বন্দে আলী মিয়া ।। সেহলী নয়ন।।",
+              "channel": "Touhid Polash",
+              "duration": "১৭:৩৮"
+            }
+          ]
+        },
+        {
+          "title": "৪২. সোমেন চন্দ",
+          "videos": [
+            {
+              "youtubeId": "PmuZGcKQK9Q",
+              "title": "বাংলার প্রথম শহিদ লেখক সোমেন চন্দ | ২২ বছরেই বিপ্লবী লেখকের মর্মান্তিক মৃত্যু|Somendro Chandra Story",
+              "channel": "রচনা অনুচ্ছেদ ভাণ্ডার",
+              "duration": "১৫:৫৭"
+            }
+          ]
+        },
+        {
+          "title": "৪৩. রাজিয়া খান",
+          "videos": [
+            {
+              "youtubeId": "r-mr7DsFcXE",
+              "title": "BCS Preliminary Preparation ।। Bangla EP- 53 ।। রাজিয়া খান ।। সেহলী নয়ন।।",
+              "channel": "Touhid Polash",
+              "duration": "৮:০৭"
+            }
+          ]
+        },
+        {
+          "title": "৪৪. সৈয়দ আলী আহসান",
+          "videos": [
+            {
+              "youtubeId": "W1ZxI8hgAoI",
+              "title": "কবি জিজ্ঞাসা (পর্ব:৫১)| ছন্দে ছন্দে  সৈয়দ আলী আহসানের সাহিত্যকর্ম। বাংলা সাহিত্য।90 Degree School.",
+              "channel": "90 Degree School",
+              "duration": "২:১০"
+            }
+          ]
+        },
+        {
+          "title": "৪৫. আবুল কালাম শামসুদ্দীন",
+          "videos": [
+            {
+              "youtubeId": "njgXTOA9iK4",
+              "title": "আবুল কালাম শামসুদ্দীন সম্পর্কে গুরুত্বপূর্ণ তথ্য এবং তাঁর প্রধান সাহিত্যকর্ম সমূহ",
+              "channel": "ALLinONE Vidzz",
+              "duration": "১:১০"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "General Knowledge (Bangladesh)",
+      "topics": [
+        {
+          "title": "প্রস্তাবনা, প্রজাতন্ত্র ও মূলনীতি",
+          "videos": [
+            {
+              "channel": "BCS Daily",
+              "duration": "১২:৫৩",
+              "title": "বাংলাদেশের সংবিধান | Constitution of Bangladesh | সাধারণ জ্ঞান | বাংলাদেশ বিষয়াবলী | BCS GK",
+              "youtubeId": "Ftk3EoLyhLc"
+            }
+          ]
+        },
+        {
+          "title": "মৌলিক অধিকার",
+          "videos": [
+            {
+              "channel": "Law Study Circle",
+              "duration": "১৩:৩৭",
+              "title": "মৌলিক অধিকার ও মানবাধিকার | Fundamental Rights & Human Rights | Bangladesh Constitution.",
+              "youtubeId": "zMGrz9jvGps"
+            }
+          ]
+        },
+        {
+          "title": "নির্বাহী বিভাগ — রাষ্ট্রপতি ও প্রধানমন্ত্রী",
+          "videos": [
+            {
+              "channel": "আইনের সহযাত্রী: Law Companion",
+              "duration": "১৩:১১",
+              "title": "সংবিধানের চতুর্থ ভাগ: নির্বাহী বিভাগ || অনুচ্ছেদ ৪৮-৫৪: President of Bangladesh under Constitution",
+              "youtubeId": "LF6jTFVQKSg"
+            },
+            {
+              "channel": "আইনের সহযাত্রী: Law Companion",
+              "duration": "১২:১১",
+              "title": "সংবিধান অনুচ্ছেদ ৫৫-৬৪: প্রধানমন্ত্রী ও মন্ত্রিসভা, স্থানীয় প্রশাসন, প্রতিরক্ষা ও অ্যাটর্নি-জেনারেল",
+              "youtubeId": "OGk_gcx2xxE"
+            }
+          ]
+        },
+        {
+          "title": "আইনসভা — জাতীয় সংসদ",
+          "videos": [
+            {
+              "channel": "আইনের সহযাত্রী: Law Companion",
+              "duration": "২৩:৫৭",
+              "title": "সংবিধানে বাংলাদেশ সংসদ (Articles 65-79): গঠন, ক্ষমতা ও কার্যপ্রণালী | Bangladesh Parliament",
+              "youtubeId": "a7fP1eQmbf4"
+            },
+            {
+              "channel": "আইনের সহযাত্রী: Law Companion",
+              "duration": "২৭:৪০",
+              "title": "সংবিধান: আইন প্রণয়ন ও অর্থসংক্রান্ত পদ্ধতি (Articles 80-93) ||রাষ্ট্রপতির অধ্যাদেশ জারির ক্ষমতা",
+              "youtubeId": "BQ99TzdIhRw"
+            }
+          ]
+        },
+        {
+          "title": "বিচার বিভাগ",
+          "videos": [
+            {
+              "channel": "আইনের সহযাত্রী: Law Companion",
+              "duration": "১৩:০৯",
+              "title": "বাংলাদেশ সংবিধান: অনুচ্ছেদ  ৯৪-১০০ - সুপ্রীম কোর্ট: গঠন, ক্ষমতা ও বিচারক নিয়োগ | Article 94-100",
+              "youtubeId": "bkx58cOlgpY"
+            },
+            {
+              "channel": "আইনের সহযাত্রী: Law Companion",
+              "duration": "২০:৪২",
+              "title": "সংবিধান: অনুচ্ছেদ  ১০১-১১৭: হাইকোর্ট বিভাগ (রিট) ,আপীল বিভাগ , অধস্তন আদালত ও প্রশাসনিক ট্রাইব্যুনাল",
+              "youtubeId": "sc1c370zAcE"
+            }
+          ]
+        },
+        {
+          "title": "নির্বাচন, সংশোধন, বিবিধ ও তফসিল",
+          "videos": [
+            {
+              "channel": "আইনের সহযাত্রী: Law Companion",
+              "duration": "১০:৫৩",
+              "title": "সংবিধানের ৭ম ভাগ: নির্বাচন কমিশন ও অনুচ্ছেদ ১১৮-১২৬ | Constitution of Bangladesh Part VII",
+              "youtubeId": "ieR4CIgCw6I"
+            },
+            {
+              "channel": "Mentorliza",
+              "duration": "৫:০৬",
+              "title": "বাংলাদেশের সংবিধান | শপথ কে কাকে পড়ান? তফসিল, সংশোধনী, কোরাম ৬০, ন্যায়পাল ও অধ্যাদেশ | BCS NTRCA",
+              "youtubeId": "SFLxAdFuhsM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ব্যাংকিং ও ফাইন্যান্স",
+      "topics": [
+        {
+          "title": "ব্যাংকিং-এর ধারণা ও কাজ; ব্যাংকের ধরন",
+          "videos": [
+            {
+              "channel": "Banking Rules & Regulation and Financial Crime",
+              "duration": "৬:০৯",
+              "title": "বাংলাদেশে ব্যাংক কত প্রকার ও কি কি? | Types of Banks in Bangladesh",
+              "youtubeId": "y9BNnidoIRw"
+            },
+            {
+              "channel": "Md. Abdur Rashid",
+              "duration": "১১:১৭",
+              "title": "কাজের ভিত্তিতে ব্যাংকের প্রকারভেদ।। Classification of banks on the basis of work",
+              "youtubeId": "gwrsa6zM1-A"
+            }
           ]
         }
       ]
