@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "subjects": [
+    {
+      "name": "বাংলা ব্যাকরণ",
+      "topics": [
+        {
+          "title": "ধ্বনি ও বর্ণ",
+          "videos": [
+            { "youtubeId": "XgYtCT70Suw", "title": "ধ্বনি ও বর্ণ — ওয়ানশট ক্লাস", "channel": "ACS Future School", "duration": "২০:১৬" },
+            { "youtubeId": "LlfIl36ats0", "title": "ধ্বনি ও বর্ণ — Part 01", "channel": "ClassRoom", "duration": "১৩:৪৮" },
+            { "youtubeId": "IlyHV0zOIlM", "title": "যেভাবে শিখলে চাকরির পরীক্ষায় ধ্বনি-বর্ণ আর ভুল হবে না!", "channel": "Biddabari", "duration": "৪৬:৩০" }
+          ]
+        }
+      ]
+    }
+  ]
+}
