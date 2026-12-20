@@ -1,0 +1,930 @@
+{
+ "version": 1,
+ "subjects": [
+  {
+   "name": "English Grammar",
+   "topics": [
+    {
+     "id": "english-grammar-overview",
+     "title": "English Grammar Overview",
+     "book": "",
+     "page": null,
+     "tags": [
+      "English Grammar Overview",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-20T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "Grammar হলো sentence ঠিকভাবে বানানোর নিয়মের মানচিত্র: word-এর কাজ, verb-এর form, sentence-এর গঠন আর অর্থের সম্পর্ক।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "আগে Parts of Speech চিনুন",
+        "তারপর Tense, Voice, Narration",
+        "শেষে Preposition, Correction ও Sentence Structure অনুশীলন করুন"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে",
+       "rows": [
+        [
+         "মূল একক",
+         "Word → Phrase → Clause → Sentence"
+        ],
+        [
+         "সবচেয়ে গুরুত্বপূর্ণ",
+         "Subject–Verb Agreement"
+        ],
+        [
+         "পরীক্ষার কৌশল",
+         "আগে verb, পরে subject ও modifier দেখুন"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "He go to school. → He goes to school. ★",
+        "One of the boys is absent. (one-এর সঙ্গে is)",
+        "Neither of the answers is correct."
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ মুহূর্তের রিভিশন",
+       "items": [
+        "He go to school. → He goes to school. ★",
+        "One of the boys is absent. (one-এর সঙ্গে is)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "parts-of-speech",
+     "title": "Parts of Speech",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Parts of Speech",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-20T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "Sentence-এ প্রতিটি word যে কাজ করে, সেটাই তার Parts of Speech; একই word জায়গা বদলালে কাজও বদলাতে পারে।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "Noun ও Pronoun আলাদা করুন",
+        "Verb চিনে Adjective/Adverb ধরুন",
+        "Preposition, Conjunction, Interjection-এর কাজ মনে রাখুন"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে",
+       "rows": [
+        [
+         "Noun",
+         "ব্যক্তি, বস্তু, স্থান বা ভাবের নাম"
+        ],
+        [
+         "Verb",
+         "কাজ বা অবস্থা বোঝায়"
+        ],
+        [
+         "Adjective",
+         "Noun/Pronoun-এর গুণ বলে"
+        ],
+        [
+         "Adverb",
+         "Verb/Adjective/Adverb-কে modify করে"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "water (noun) / Water the plants. (verb) ★",
+        "fast গাড়ির গুণ হলে adjective, দৌড়ের ধরন হলে adverb",
+        "Pronoun সবসময় noun-এর বদলে বসে"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ মুহূর্তের রিভিশন",
+       "items": [
+        "water (noun) / Water the plants. (verb) ★",
+        "fast গাড়ির গুণ হলে adjective, দৌড়ের ধরন হলে adverb"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tense-and-verb",
+     "title": "Tense and Verb",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Tense and Verb",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-20T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "Tense সময় বোঝায়, আর verb-এর form সেই সময় অনুযায়ী বদলায়; subject singular/plural হলে present tense-এ verb-ও বদলায়।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "Present, Past, Future-এর ৪টি করে form শিখুন",
+        "Time marker দেখে tense ধরুন",
+        "Subject–Verb Agreement আলাদা করে অনুশীলন করুন"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে",
+       "rows": [
+        [
+         "Present Indefinite",
+         "sub + base verb / verb+s"
+        ],
+        [
+         "Present Continuous",
+         "am/is/are + verb+ing"
+        ],
+        [
+         "Present Perfect",
+         "have/has + past participle"
+        ],
+        [
+         "Past Perfect",
+         "had + past participle"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "since + point of time, for + period of time ★",
+        "Yesterday থাকলে সাধারণত Past Indefinite",
+        "News/collection-এর নাম singular ধরা হয়: The news is true."
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ মুহূর্তের রিভিশন",
+       "items": [
+        "since + point of time, for + period of time ★",
+        "Yesterday থাকলে সাধারণত Past Indefinite"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "voice",
+     "title": "Voice",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Voice",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-20T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "Active voice-এ subject কাজ করে, passive voice-এ object সামনে আসে এবং be-verb + past participle বসে।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "Object আছে কিনা দেখুন",
+        "Tense অনুযায়ী be-verb বসান",
+        "Main verb-কে past participle করুন"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে",
+       "rows": [
+        [
+         "Present Indefinite",
+         "am/is/are + V3"
+        ],
+        [
+         "Past Indefinite",
+         "was/were + V3"
+        ],
+        [
+         "Perfect",
+         "have/has/had + been + V3"
+        ],
+        [
+         "Modal",
+         "modal + be + V3"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "Active: Rahim wrote a letter. → Passive: A letter was written by Rahim. ★",
+        "Intransitive verb-এর সাধারণত passive হয় না",
+        "Let দিয়ে imperative passive: Let the door be shut."
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ মুহূর্তের রিভিশন",
+       "items": [
+        "Active: Rahim wrote a letter. → Passive: A letter was written by Rahim. ★",
+        "Intransitive verb-এর সাধারণত passive হয় না"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "narration",
+     "title": "Narration",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Narration",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-20T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "Narration-এ অন্যের কথা direct থেকে indirect করা হয়; reporting verb past হলে tense, pronoun ও time/place word বদলায়।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "Reporting verb-এর tense দেখুন",
+        "Sentence-এর ধরন অনুযায়ী linker বসান",
+        "Pronoun ও near word বদলান"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে",
+       "rows": [
+        [
+         "Assertive",
+         "that"
+        ],
+        [
+         "Yes/No question",
+         "if / whether"
+        ],
+        [
+         "Wh-question",
+         "wh-word"
+        ],
+        [
+         "Imperative",
+         "to / not to"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "today → that day, tomorrow → the next day ★",
+        "Universal truth হলে tense বদলায় না",
+        "Reporting verb present হলে tense সাধারণত বদলায় না"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ মুহূর্তের রিভিশন",
+       "items": [
+        "today → that day, tomorrow → the next day ★",
+        "Universal truth হলে tense বদলায় না"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "preposition-and-articles",
+     "title": "Preposition and Articles",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Preposition and Articles",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-20T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "Preposition noun/pronoun-এর সঙ্গে বাক্যের অন্য অংশের সম্পর্ক দেখায়; article (a/an/the) noun নির্দিষ্ট না অনির্দিষ্ট তা বোঝায়।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "Fixed preposition জোড়া ধরে শিখুন",
+        "Time/place-এর in, on, at আলাদা করুন",
+        "A/an ধ্বনি দেখে, the নির্দিষ্ট অর্থে বসান"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে",
+       "rows": [
+        [
+         "in",
+         "মাস, বছর, বড় জায়গা"
+        ],
+        [
+         "on",
+         "দিন, তারিখ, surface"
+        ],
+        [
+         "at",
+         "নির্দিষ্ট সময়/বিন্দু"
+        ],
+        [
+         "the",
+         "নির্দিষ্ট বা একমাত্র জিনিস"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "good at, afraid of, depend on, interested in ★",
+        "an hour (h silent), a university (yu ধ্বনি)",
+        "Superlative-এর আগে the: the best"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ মুহূর্তের রিভিশন",
+       "items": [
+        "good at, afraid of, depend on, interested in ★",
+        "an hour (h silent), a university (yu ধ্বনি)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sentence-structure",
+     "title": "Sentence Structure",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Sentence Structure",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-20T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "ভালো sentence-এ subject ও finite verb থাকে; clause যোগ হলে simple, compound ও complex structure তৈরি হয়।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "Finite verb খুঁজুন",
+        "Independent ও dependent clause আলাদা করুন",
+        "Modifier কার পাশে বসেছে দেখুন"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে",
+       "rows": [
+        [
+         "Simple",
+         "একটি independent clause"
+        ],
+        [
+         "Compound",
+         "and/but/or দিয়ে independent clause"
+        ],
+        [
+         "Complex",
+         "subordinating conjunction + dependent clause"
+        ],
+        [
+         "Fragment",
+         "পূর্ণ ভাব নেই"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "Because he was ill. — fragment; Because he was ill, he stayed home. ★",
+        "Parallel structure: reading, writing and speaking",
+        "Dangling modifier এড়ান: Walking home, I saw a dog."
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ মুহূর্তের রিভিশন",
+       "items": [
+        "Because he was ill. — fragment; Because he was ill, he stayed home. ★",
+        "Parallel structure: reading, writing and speaking"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "idioms-and-phrases",
+     "title": "Idioms & Phrases",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Idioms & Phrases",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-20T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "Idiom-এর অর্থ শব্দগুলোর আলাদা অর্থ যোগ করলে মেলে না; পুরো expression-টা একসঙ্গে মনে রাখতে হয়।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রতিদিন ১০টি করে বাক্যে ব্যবহার করুন",
+        "একই অর্থের idiom একসঙ্গে পড়ুন",
+        "বিগত পরীক্ষার idiom আগে শেষ করুন"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে",
+       "rows": [
+        [
+         "break the ice",
+         "জড়তা ভাঙা"
+        ],
+        [
+         "a blessing in disguise",
+         "ছদ্মবেশে আশীর্বাদ"
+        ],
+        [
+         "hit the books",
+         "পড়তে বসা"
+        ],
+        [
+         "once in a blue moon",
+         "কদাচিৎ"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "at sixes and sevens = বিশৃঙ্খল ★",
+        "burn the midnight oil = রাত জেগে পড়া/কাজ করা",
+        "a piece of cake = খুব সহজ"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ মুহূর্তের রিভিশন",
+       "items": [
+        "at sixes and sevens = বিশৃঙ্খল ★",
+        "burn the midnight oil = রাত জেগে পড়া/কাজ করা"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "synonym-and-antonym",
+     "title": "Synonym & Antonym",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Synonym & Antonym",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-20T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "Synonym কাছাকাছি অর্থের শব্দ, antonym বিপরীত অর্থের শব্দ; context দেখে সবচেয়ে মানানসই অর্থ বেছে নিতে হয়।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "Root, prefix, suffix ধরে শব্দ শিখুন",
+        "এক শব্দের একাধিক অর্থ খেয়াল করুন",
+        "Option-এর part of speech মিলিয়ে দেখুন"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে",
+       "rows": [
+        [
+         "candid",
+         "frank"
+        ],
+        [
+         "scarce",
+         "rare"
+        ],
+        [
+         "expand",
+         "enlarge"
+        ],
+        [
+         "rigid",
+         "flexible (antonym)"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "bank, bat, light—context অনুযায়ী অর্থ বদলায় ★",
+        "Prefix un-, in-, dis- অনেক সময় বিপরীত অর্থ দেয়",
+        "শুধু মুখস্থ নয়, বাক্যে ব্যবহার করুন"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ মুহূর্তের রিভিশন",
+       "items": [
+        "bank, bat, light—context অনুযায়ী অর্থ বদলায় ★",
+        "Prefix un-, in-, dis- অনেক সময় বিপরীত অর্থ দেয়"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "spelling-and-correction",
+     "title": "Spelling and Correction",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Spelling and Correction",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-20T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "Correct spelling-এ উচ্চারণের পাশাপাশি letter pattern মনে রাখতে হয়; correction-এ grammar, word choice ও punctuation একসঙ্গে দেখতে হয়।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "বিগত পরীক্ষার spelling তালিকা পড়ুন",
+        "ie/ei, double letter, silent letter আলাদা করুন",
+        "Correction-এ আগে verb ও preposition দেখুন"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে",
+       "rows": [
+        [
+         "necessary",
+         "এক c, দুই s"
+        ],
+        [
+         "occurrence",
+         "দুই c, দুই r"
+        ],
+        [
+         "separate",
+         "মাঝে a"
+        ],
+        [
+         "accommodation",
+         "দুই c, দুই m"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "Neither of them is correct. ★",
+        "He is senior to me. (than নয়)",
+        "Despite of নয়, শুধু despite"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ মুহূর্তের রিভিশন",
+       "items": [
+        "Neither of them is correct. ★",
+        "He is senior to me. (than নয়)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vocabulary",
+     "title": "Vocabulary",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Vocabulary",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-20T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "Vocabulary বাড়াতে শব্দের অর্থ, synonym, antonym, form ও ব্যবহার একসঙ্গে শিখতে হয়।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "Theme ধরে শব্দ পড়ুন",
+        "প্রতিটি শব্দে নিজের বাক্য বানান",
+        "সপ্তাহে একবার পুরোনো শব্দ revision দিন"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে",
+       "rows": [
+        [
+         "analyse (verb)",
+         "analysis (noun)"
+        ],
+        [
+         "decide (verb)",
+         "decision (noun)"
+        ],
+        [
+         "strong (adjective)",
+         "strength (noun)"
+        ],
+        [
+         "economy (noun)",
+         "economic/economical"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "Economic = অর্থনীতি-সংক্রান্ত, economical = সাশ্রয়ী ★",
+        "Affect সাধারণত verb, effect noun",
+        "Principal = প্রধান/অধ্যক্ষ, principle = নীতি"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ মুহূর্তের রিভিশন",
+       "items": [
+        "Economic = অর্থনীতি-সংক্রান্ত, economical = সাশ্রয়ী ★",
+        "Affect সাধারণত verb, effect noun"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "comprehension",
+     "title": "Comprehension",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Comprehension",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-20T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "Comprehension-এ passage-এর মূল ভাব, তথ্য ও লেখকের উদ্দেশ্য ধরে প্রশ্নের উত্তর দিতে হয়; নিজের ধারণা নয়, passage-ই প্রমাণ।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "আগে প্রশ্নগুলো দেখুন",
+        "প্রতি paragraph-এর মূল কথা ধরুন",
+        "উত্তরের line passage-এ খুঁজে নিশ্চিত হোন"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে",
+       "rows": [
+        [
+         "Main idea",
+         "পুরো passage-এর কেন্দ্র"
+        ],
+        [
+         "Detail",
+         "নির্দিষ্ট তথ্য"
+        ],
+        [
+         "Inference",
+         "ইঙ্গিত থেকে সিদ্ধান্ত"
+        ],
+        [
+         "Vocabulary",
+         "context থেকে অর্থ"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "সবচেয়ে লম্বা option মানেই সঠিক নয় ★",
+        "NOT/EXCEPT প্রশ্নে সাবধান থাকুন",
+        "Title হবে পুরো passage-কে ধারণ করে এমন"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ মুহূর্তের রিভিশন",
+       "items": [
+        "সবচেয়ে লম্বা option মানেই সঠিক নয় ★",
+        "NOT/EXCEPT প্রশ্নে সাবধান থাকুন"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "comprehension-and-literature",
+     "title": "Comprehension & Literature",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Comprehension & Literature",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-20T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "এই অংশে passage বোঝার পাশাপাশি লেখক, যুগ, genre ও বিখ্যাত সাহিত্যকর্ম থেকে প্রশ্ন আসে।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "লেখক–কর্ম জোড়া ধরে পড়ুন",
+        "যুগ অনুযায়ী সাহিত্য সাজান",
+        "Comprehension-এর inference অনুশীলন করুন"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে",
+       "rows": [
+        [
+         "Shakespeare",
+         "Hamlet, Macbeth, Othello"
+        ],
+        [
+         "Jane Austen",
+         "Pride and Prejudice"
+        ],
+        [
+         "Charles Dickens",
+         "Oliver Twist, Great Expectations"
+        ],
+        [
+         "George Orwell",
+         "Animal Farm, 1984"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "Poet of Nature = Wordsworth ★",
+        "Bard of Avon = Shakespeare",
+        "Father of English Poetry = Chaucer"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ মুহূর্তের রিভিশন",
+       "items": [
+        "Poet of Nature = Wordsworth ★",
+        "Bard of Avon = Shakespeare"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "writing",
+     "title": "Writing",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Writing",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-20T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "ভালো writing-এ পরিষ্কার structure, সঠিক grammar, উপযুক্ত শব্দ আর পড়তে সহজ উপস্থাপন—সব একসঙ্গে লাগে।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "আগে outline করুন",
+        "প্রতি paragraph-এ একটি মূল ভাব রাখুন",
+        "শেষে spelling, punctuation ও tense মিলিয়ে দেখুন"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে",
+       "rows": [
+        [
+         "Introduction",
+         "বিষয় ও মূল বক্তব্য"
+        ],
+        [
+         "Body",
+         "যুক্তি, উদাহরণ, ব্যাখ্যা"
+        ],
+        [
+         "Conclusion",
+         "সংক্ষেপ ও শেষ কথা"
+        ],
+        [
+         "Precis",
+         "মূল ভাব নিজের ভাষায় সংক্ষেপে"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "Precis-এ নিজের মতামত যোগ করা যাবে না ★",
+        "একই শব্দ বারবার না ব্যবহার করে synonym ব্যবহার করুন",
+        "হাতের লেখা পরিষ্কার ও margin ঠিক রাখুন"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ মুহূর্তের রিভিশন",
+       "items": [
+        "Precis-এ নিজের মতামত যোগ করা যাবে না ★",
+        "একই শব্দ বারবার না ব্যবহার করে synonym ব্যবহার করুন"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
