@@ -1238,5 +1238,39 @@
     "summary": null,
     "source": "collection",
     "priority": 2
+  },
+  {
+    "id": "490f9074e08b",
+    "org": "BD Govt Job (সংকলন)",
+    "title": "১০১৭ পদে বিপিএসসি নন-ক্যাডার নিয়োগ বিজ্ঞপ্তি ২০২৬ – BPSC Non Cadre Job Circular 2026",
+    "positions": "1,017",
+    "posted": "2026-12-21",
+    "startDate": "2026-12-30",
+    "deadline": null,
+    "eligibility": null,
+    "applyMode": null,
+    "applyUrl": "https://bdgovtjob.net/bpsc-non-cadre-job-circular/",
+    "pdfUrl": null,
+    "sourceUrl": "https://bdgovtjob.net/bpsc-non-cadre-job-circular/",
+    "summary": null,
+    "source": "collection",
+    "priority": 2
+  },
+  {
+    "id": "32b3ddd5dccf",
+    "org": "BD Govt Job (সংকলন)",
+    "title": "১০১৭ পদে বাংলাদেশ সরকারী কর্ম কমিশন নিয়োগ বিজ্ঞপ্তি ২০২৬ – BPSC Job Circular 2026",
+    "positions": "1,017",
+    "posted": "2026-12-21",
+    "startDate": "2026-12-30",
+    "deadline": null,
+    "eligibility": null,
+    "applyMode": null,
+    "applyUrl": "https://bdgovtjob.net/bpsc-job-circular/",
+    "pdfUrl": null,
+    "sourceUrl": "https://bdgovtjob.net/bpsc-job-circular/",
+    "summary": null,
+    "source": "collection",
+    "priority": 2
   }
 ]
