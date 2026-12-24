@@ -9756,6 +9756,4448 @@
      "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-16-conjunction.pdf"
     },
     {
+     "id": "modal-auxiliary",
+     "title": "17. Modal Auxiliary",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Modal Auxiliary",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "Modal auxiliary হলো main verb-এর আগে বসে বক্তার মনোভাব — [[সামর্থ্য, অনুমতি, সম্ভাবনা, বাধ্যবাধকতা, উপদেশ, ইচ্ছা বা অনুমান]] — প্রকাশ করা সাহায্যকারী verb; এর পরে সবসময় __verb-এর base form__ বসে, s/es বা to বসে না। ★"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে গঠনের নিয়মটা পাকা করো: modal + base form, modal + be + -ing, modal + have + past participle — এই তিন কাঠামোই প্রায় সব প্রশ্নের ভিত্তি।",
+        "তারপর অর্থভেদ শেখো জোড়ায় জোড়ায়: can/could, may/might, must/have to, should/ought to, will/would, shall/should — পরীক্ষায় এই জোড়াগুলোর সূক্ষ্ম পার্থক্যই আসে।",
+        "Perfect modal (must have, should have, might have, could have) আলাদা করে অনুশীলন করো — অতীত নিয়ে অনুমান, আফসোস আর 'করা উচিত ছিল' এই তিন অর্থ গুলিয়ে যায়।",
+        "semi-modal (need, dare, used to, ought to) আর had better / would rather / be supposed to / be going to — এই গঠনগুলো থেকে প্রতিবারই প্রশ্ন থাকে। ★",
+        "শেষে lest, but for, would that, so that-এর মতো নির্দিষ্ট গঠনে কোন modal বসে তা মুখস্থ রাখো।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Modal কী, কারা modal",
+       "paras": [
+        "**Modal auxiliary**",
+        "যে auxiliary verb main verb-এর আগে বসে কাজটা ঘটার ধরন নয়, বক্তার দৃষ্টিভঙ্গি বোঝায় — পারা, অনুমতি, সম্ভাবনা, জরুরিত্ব, উপদেশ, ইচ্ছা — তাকে modal auxiliary বলে। He runs মানে শুধু দৌড়ায়; He [[can]] run মানে দৌড়াতে পারে — বাড়তি অর্থটা modal-এর।",
+        "**খাঁটি modal**",
+        "can, could, may, might, shall, should, will, would, must — এই নয়টি খাঁটি modal। এদের কোনো s/es হয় না, past form বলতে শুধু could/might/should/would আছে, আর প্রশ্ন/না-বোধক করতে do/does/did লাগে না: Can he swim? He cannot swim। ★",
+        "**Semi-modal**",
+        "need, dare, used to, ought to — কখনো modal-এর মতো, কখনো main verb-এর মতো আচরণ করে বলে semi-modal বা marginal modal। পরীক্ষায় 'Which of the following are semi-modals?' সরাসরি এসেছে — উত্তর __need, dare__। ★",
+        "**Modal-এর মতো গঠন**",
+        "have to, be able to, be going to, be to, be supposed to, had better, would rather — অর্থে modal-এর কাজ করে, কিন্তু গঠনে আলাদা। এগুলোকে অনেক বই semi-modal-এর তালিকাতেও রাখে।",
+        "**সাধারণ গঠন**",
+        "Modal-এর পরে verb-এর [[base form]]: No man can live alone, Birds will chirp, They thought the plan would succeed। (Modal-এর পরে lives/living/lived বা to বসানোই সবচেয়ে সাধারণ ফাঁদ।) ★",
+        "দুটি modal একসঙ্গে বসে না: ((can be able to)) ভুল, শুধু can অথবা be able to। একইভাবে will can, must should হয় না। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে সব modal ও মূল অর্থ",
+       "rows": [
+        [
+         "Modal",
+         "মূল অর্থ",
+         "উদাহরণ"
+        ],
+        [
+         "can",
+         "সামর্থ্য, অনুমতি, সম্ভাবনা",
+         "She can speak English fluently"
+        ],
+        [
+         "could",
+         "অতীত সামর্থ্য, বিনীত অনুরোধ, ক্ষীণ সম্ভাবনা",
+         "Could you lend me TK. 500?"
+        ],
+        [
+         "may",
+         "অনুমতি, সম্ভাবনা, ইচ্ছা/প্রার্থনা",
+         "May I come in, sir?"
+        ],
+        [
+         "might",
+         "ক্ষীণ সম্ভাবনা, may-এর দুর্বল রূপ",
+         "It might rain today"
+        ],
+        [
+         "must",
+         "কঠোর বাধ্যবাধকতা, নিষেধাজ্ঞা, নিশ্চিত অনুমান",
+         "You must not smoke here"
+        ],
+        [
+         "have to",
+         "বাইরের বাধ্যবাধকতা, সব tense-এ চলে",
+         "I had to go to hospital"
+        ],
+        [
+         "should",
+         "উপদেশ, উচিত, প্রত্যাশা",
+         "You should obey your parents"
+        ],
+        [
+         "ought to",
+         "নৈতিক কর্তব্য, উচিত (should-এর কাছাকাছি)",
+         "We ought to love our neighbours"
+        ],
+        [
+         "will",
+         "ভবিষ্যৎ, সিদ্ধান্ত, প্রতিশ্রুতি",
+         "I will help you"
+        ],
+        [
+         "would",
+         "will-এর past, বিনীত অনুরোধ, অভ্যাস (অতীত)",
+         "Would you do me a favour, please?"
+        ],
+        [
+         "shall",
+         "প্রস্তাব/মতামত চাওয়া (I/we), ভবিষ্যৎ",
+         "Shall we go to the park?"
+        ],
+        [
+         "need / dare",
+         "প্রয়োজন / সাহস (semi-modal)",
+         "You need not come; How dare you!"
+        ],
+        [
+         "used to",
+         "অতীতের অভ্যাস, এখন নেই",
+         "He used to ride bicycle"
+        ],
+        [
+         "had better",
+         "বরং উচিত (জোরালো উপদেশ/হুমকি)",
+         "You had better see a doctor"
+        ],
+        [
+         "would rather",
+         "বরং পছন্দ করা",
+         "I would rather starve than beg"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Can ও Could",
+       "paras": [
+        "**Can**",
+        "বর্তমান সামর্থ্য: He can run five miles at a stretch; I am looking for someone who [[can]] play the piano। অনুমতি: Can I use your laptop? সাধারণ সম্ভাবনা: Smoking can cause cancer। প্রস্তাব/অনুরোধ: Can I help you with those bags? Can you tell me where the passport office is? ★",
+        "**Could**",
+        "অতীতের সাধারণ সামর্থ্য: He could play the violin when he was six। Can-এর চেয়ে বিনীত অনুরোধ/অনুমতি: Could I use your phone, please? Could you lend me TK. 500? পরীক্ষায় 'Could I keep my bag on your bag?' — এখানে could মানে [[request]], ability নয়। ★",
+        "ক্ষীণ/অনিশ্চিত সম্ভাবনা: She could arrive at any time। উদ্দেশ্য বোঝাতে so that-এর পরে past-এ could: He studied very hard so that he could get A+; We worked hard so that we [[could]] succeed; He died so that he could save the flag। ★",
+        "**একবারের সাফল্য: was able to**",
+        "অতীতে একটি নির্দিষ্ট কঠিন কাজ সফলভাবে করা বোঝালে could নয়, [[was/were able to]] বা managed to: Jenny was able to leave the hospital only six hours after the baby was born। (সাধারণ সামর্থ্যে could, একবারের কৃতিত্বে was able to — এই পার্থক্য পরীক্ষায় আসে।) ★",
+        "**Be able to**",
+        "Can-এর বিকল্প, কিন্তু সব tense-এ চলে: will be able to (ভবিষ্যৎ সামর্থ্য), has been able to। Some day scientists will [[be able to]] find a cure for cancer — will-এর পরে can বসে না বলে be able to। ★",
+        "**Cannot help + -ing**",
+        "'না করে পারা যায় না' অর্থে cannot help/couldn't help-এর পরে gerund: The old lady cannot help [[having]] a cup of tea। (help-এর পরে to + verb ভেবে ফাঁদে পড়ো না।)"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "May ও Might",
+       "paras": [
+        "**May**",
+        "আনুষ্ঠানিক অনুমতি: May I come in, sir? সম্ভাবনা: It may rain today। ইচ্ছা/প্রার্থনা (optative): May you live long; May Allah give you eternal peace — এখানে may বাক্যের শুরুতে, subject-এর আগে। ★",
+        "**Might**",
+        "May-এর চেয়ে ক্ষীণ সম্ভাবনা: It might rain (হলেও হতে পারে)। Might হলো may-এর past form-ও: He said he might come। 'The sky is cloudy, it might rain' — এখানে might ভবিষ্যৎ সম্ভাবনা বোঝায়। ★",
+        "**চলমান অনুমান**",
+        "Modal + be + -ing: They may/might be watching TV now; He might be leaving the country — এখন ঘটছে বলে অনুমান।",
+        "**Perfect modal: may/might have + past participle**",
+        "অতীত নিয়ে অনুমান: You might have heard about Milton; The rain might have stopped by now; It might [[have]] rained yesterday — yesterday থাকলে might-এর পরে have-ই বসবে, has/had নয়। ★",
+        "**Could not বনাম might not**",
+        "Could not = কিছুতেই হয়নি/পারেনি (নিশ্চিত না-বোধক): He could not get the full marks। Might not = হয়তো হয়নি (অনিশ্চিত): He might not get the full marks।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Must, Have to ও নিশ্চিত অনুমান",
+       "paras": [
+        "**Must — বাধ্যবাধকতা ও নিষেধাজ্ঞা**",
+        "কঠোর নির্দেশ/নিয়ম: Drivers [[must]] stop when the traffic lights are red। নিষেধাজ্ঞা mustn't/must not: It's hospital. You mustn't smoke; You must not drink this, it is poison। ★",
+        "**Must — নিশ্চিত অনুমান (logical certainty)**",
+        "প্রমাণ দেখে প্রায় নিশ্চিত সিদ্ধান্ত: You must be tired after your long journey; He must be living near by (must be + -ing = এখন ঘটছে)। উল্টো দিকে নিশ্চিত না-বোধক অনুমানে mustn't নয়, [[can't]]: She can't be married, she hasn't got a ring। তবে 'There are no lights on... They mustn't be at home' ধরনের প্রশ্নে বইয়ের উত্তর mustn't-ও এসেছে — অপশন দেখে সিদ্ধান্ত নাও। ★",
+        "**Must have + past participle**",
+        "অতীত নিয়ে নিশ্চিত অনুমান: You must have heard of Helen Keller; The streets are wet, it [[must have rained]] last night; Suel's score is the highest, she must have studied regularly। Must-এর past form নেই, অতীত অনুমানে এই গঠনই। ★",
+        "**Have to**",
+        "বাইরের পরিস্থিতির বাধ্যবাধকতা, সব tense-এ হয়: I have to go to London tomorrow; Yesterday we [[had to]] wait twenty minutes for a bus; I had to go to the hospital last Friday। Must সাধারণত বক্তার নিজের জোর, have to বাইরের চাপ — I must be on a diet (আমার সিদ্ধান্ত) বনাম I have to be on a diet (ডাক্তার বলেছেন)। ★",
+        "**Don't have to / needn't বনাম mustn't**",
+        "((Mustn't = করা যাবে না (নিষেধ), don't have to / needn't = করার দরকার নেই (অনুমতি আছে না করার)।)) There is plenty of time, you [[don't have to]] hurry; There are plenty of tomatoes, you needn't buy any। এই পার্থক্য প্রতি বছরই আসে। ★",
+        "**Active বাক্যে passive ফাঁদ**",
+        "All citizens [[have to pay]] their taxes — subject নিজে কর দেয়, তাই should be paid/must be paid-এর passive অপশন ভুল। অর্থ active না passive, আগে দেখো। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Should ও Ought to",
+       "paras": [
+        "**Should — উপদেশ ও উচিত**",
+        "You should obey your parents; That dress doesn't suit you, you [[should]] buy another; Everyone should speak the truth (should + base form)। Ought to-ও একই অর্থ, তবে নৈতিক কর্তব্যে বেশি: We ought to love our neighbours; Children [[ought]] to respect their parents — বাক্যে to থাকলে ought, না থাকলে should। ★",
+        "**Should have + past participle**",
+        "'করা উচিত ছিল (কিন্তু হয়নি)' — আফসোস/সমালোচনা: You should have studied harder, then you wouldn't have failed; My cousins did not help, but they [[should have helped]] me then। না-বোধক: You shouldn't have told her, it was a secret; He shouldn't have driven so fast। ★",
+        "**Ought to have + past participle**",
+        "একই অর্থে ought-এর perfect: She ought not [[to have told]] him but she did। (Ought-এর পরে to থাকবেই, should-এর পরে to নয়।)",
+        "**Should — প্রত্যাশা ও শর্ত**",
+        "প্রত্যাশা: She should be here by now; They should be arriving at any minute। শর্তে if-এর বিকল্প: Should you ever need anything, please don't hesitate (= If you should need)। প্রশ্নে মতামত চাওয়া: Should she tell her boss about the missing equipment?",
+        "**Be supposed to / be meant to**",
+        "Should-এর কাছাকাছি 'কথা আছে/উচিত': The train [[was supposed to]] arrive at 11.30 but it was an hour late; We saw him at New Market when he was supposed to be at office। অতীতের কথা থাকলে was/were supposed to। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Will, Would ও Shall",
+       "paras": [
+        "**Will**",
+        "ভবিষ্যৎ, তাৎক্ষণিক সিদ্ধান্ত, প্রতিশ্রুতি, দৃঢ় সংকল্প: I will face the challenge। Will-এর পরে base form: graduates will [[know]] about English... (knowledge/knowing নয়)।",
+        "**Would — will-এর past (sequence of tense)**",
+        "Reporting verb past হলে will → would: He said that he [[would]] be unable to come; We thought that she would get the job; She told that she would visit London next month। ★",
+        "**Would — বিনীত অনুরোধ ও পছন্দ**",
+        "[[Would]] you do me a favour, please? If we go to the park, would you like to come too? I would like to go to London (would like + to + verb, কিন্তু feel like + -ing)। 'If you please see Salma...' — অনুরোধে if you please গঠনটাও এসেছে। ★",
+        "**Would — অতীতের অভ্যাস ও অনিচ্ছা**",
+        "অতীতে নিয়মিত হতো: Every Sunday he would go fishing। না-বোধকে অনিচ্ছা/অক্ষমতা: Mary wouldn't come out of her room all weekend; This machine wouldn't turn on।",
+        "**Shall**",
+        "I/we-এর সঙ্গে প্রস্তাব বা মতামত চাওয়া: [[Shall]] we go to the park? Shall I associate with you? 'I don't think I shall be able to go' — প্রথম পুরুষে ভবিষ্যতে shall-ও বইয়ে উত্তর হয়েছে। আধুনিক লেখায় will-ই বেশি, কিন্তু প্রস্তাবের প্রশ্নে shall-ই সঠিক। ★",
+        "**Would that**",
+        "অবাস্তব ইচ্ছা: [[Would that]] I could be a young man again! Would that I could enter the palace! গঠন: Would that + subject + could + base form। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Perfect Modal — এক ছকে সব অর্থ",
+       "paras": [
+        "**গঠন**",
+        "Modal + [[have + past participle]]। Have-এর পরে সবসময় past participle: should have done (did/doing নয়), must have dropped, might have heard। 'He should have (do) the work' — উত্তর done। ★",
+        "**Must have**",
+        "অতীত নিয়ে নিশ্চিত অনুমান: The film must have been very funny (সবাই হাসছিল)।",
+        "**Should have / ought to have**",
+        "করা উচিত ছিল, হয়নি — আফসোস: You should have taken this medicine।",
+        "**Might have / may have**",
+        "হয়তো ঘটেছিল — অনিশ্চিত অনুমান: She might not have got your letter, that's why she hasn't replied।",
+        "**Could have**",
+        "করতে পারত কিন্তু করেনি/হয়নি: You could have done the work; The explosion could have been caused by a gas leak। It was a bad accident, we [[could]] have been killed। ★",
+        "**Would have**",
+        "শর্ত পূরণ হলে হতো: But for your help, I [[would have failed]]। But for + noun phrase, subject + would have + past participle। ★",
+        "**Needn't have বনাম didn't need to**",
+        "Needn't have + past participle = দরকার ছিল না, তবু করা হয়েছে: I needn't have bought it। Didn't need to = দরকার ছিল না, তাই করিনি: I didn't need to buy it। অর্থের এই সূক্ষ্ম ভেদ মনে রাখো।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Perfect modal অর্থভেদ",
+       "rows": [
+        [
+         "গঠন",
+         "অর্থ",
+         "উদাহরণ"
+        ],
+        [
+         "must have + Vpp",
+         "নিশ্চিত অনুমান (অতীত)",
+         "It must have rained last night"
+        ],
+        [
+         "can't/couldn't have + Vpp",
+         "নিশ্চিত না-বোধক অনুমান",
+         "He couldn't have been there"
+        ],
+        [
+         "should have + Vpp",
+         "করা উচিত ছিল (আফসোস)",
+         "You should have studied harder"
+        ],
+        [
+         "shouldn't have + Vpp",
+         "করা উচিত হয়নি",
+         "You shouldn't have told her"
+        ],
+        [
+         "might/may have + Vpp",
+         "হয়তো ঘটেছিল",
+         "You might have heard about Milton"
+        ],
+        [
+         "could have + Vpp",
+         "পারত, কিন্তু হয়নি",
+         "We could have been killed"
+        ],
+        [
+         "would have + Vpp",
+         "শর্ত হলে হতো",
+         "But for your help, I would have failed"
+        ],
+        [
+         "needn't have + Vpp",
+         "দরকার ছিল না, তবু হয়েছে",
+         "You need not have gone there"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Need ও Dare — Semi-modal",
+       "paras": [
+        "**Need modal হিসেবে**",
+        "শুধু না-বোধক ও প্রশ্নবোধকে, পরে base form, to নয়, s/es নয়: You [[need not]] come tomorrow; She need not wait for me; Need I go now? Which is correct? — He need not wait for me। ★",
+        "**Need main verb হিসেবে**",
+        "Affirmative-এ সাধারণ verb: He needs your support (s হয়), I need to discuss the matter (to হয়), Do you need to go now? বস্তুবাচক subject হলে need + -ing বা to be + Vpp: This shirt needs washing; Phosphates [[need to be added]] to most farm lands; The furniture does not need to be polished। ★",
+        "**Dare modal হিসেবে**",
+        "না-বোধক/প্রশ্নে, পরে base form: He [[dare not]] go there; How dare you break the rule? How dare he do that! 'How dare you talk to me like that?' — এখানে অনুভূতি [[Anger]]। ★",
+        "**Dare main verb হিসেবে**",
+        "সাধারণ verb হলে to + verb, do/does দিয়ে প্রশ্ন: He dares you (challenge), Don't you dare to call me again? পরীক্ষায় 'He dare not touch me' বাক্যে dare-কে modal verb বলা হয়েছে, কারণ পরে base form touch। ★",
+        "**Need/dare-এর পরীক্ষার ধরন**",
+        "'Which can be used as modal as well as main verb?' — উত্তর [[need]] (dare-ও হয়, অপশনে থাকলে দুটোই খেয়াল করো)। 'Semi-modals কোনগুলো?' — need, dare। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Used to, Be used to, Get used to",
+       "paras": [
+        "**Used to + base form**",
+        "অতীতের অভ্যাস/অবস্থা, এখন নেই: He used to ride bicycle; People [[used to]] believe that the world was flat; My father used to live in Gazipur। না-বোধক: did not use to / didn't used to (আনুষ্ঠানিক লেখায় did not use to), প্রশ্নে Did you use to play with dolls? ★",
+        "**Be used to + -ing**",
+        "'অভ্যস্ত' অর্থে, এখানে to preposition, তাই পরে -ing: I am used to [[drinking]] coffee in the morning now; I'm used to studying in crowded places; Are you used to getting up early? ★",
+        "**Get used to + -ing**",
+        "অভ্যস্ত হয়ে ওঠা: She finally got used to [[eating]] our food; We are getting used to speaking English; It is difficult to get used to sleeping outdoors।",
+        "**অর্থের প্রশ্ন**",
+        "'I am used to living alone' মানে I live alone and I am habituated to it / I don't find it strange at all — অতীতে থাকতাম অর্থ নয়। (Used to আর be used to গুলিয়ে ফেলাই এই টপিকের সবচেয়ে বড় ফাঁদ।) ★",
+        "**Used to-এর জায়গায় would**",
+        "অতীতের পুনরাবৃত্ত কাজে would-ও হয়, কিন্তু অবস্থা (state) বোঝালে শুধু used to: I used to have a cat (would have হয় না)। We [[used to have]] a cat, but one day it disappeared। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Had better ও Would rather",
+       "paras": [
+        "**Had better + base form**",
+        "'বরং উচিত' — should-এর চেয়ে জোরালো উপদেশ, কখনো হুমকির সুর: You had better [[see]] a doctor; Travellers had better get their reservations well in advance। Had এখানে past নয়, অর্থ বর্তমান/ভবিষ্যৎ। (Had better to get, had better got — দুটোই ভুল।) ★",
+        "**Had better-এর না-বোধক ও প্রশ্ন**",
+        "Had better not + base form: You had better not be late। প্রশ্নে Hadn't + subject + better...? 'Had better' বাক্যে attitude হলো [[advice]]।",
+        "**Would rather + base form + than + base form**",
+        "একটির বদলে অন্যটি পছন্দ: I would rather [[starve than beg]]; I would rather die than beg; I would rather have coffee than tea; Mr. Atique would rather not invest that money (না-বোধকে rather-এর পরে not)। ★",
+        "**Would rather + have + past participle**",
+        "অতীতে বরং ভালো হতো: Mr. Kaiser would rather [[have stayed]] home last night।",
+        "**Would rather that + subject + past form**",
+        "অন্যের কাজ নিয়ে ইচ্ছা/পছন্দ: I would rather that my sister [[spoke]] English fluently; He would rather that you came tomorrow; I would rather that you bought this book। কিছু বইয়ে subjunctive base form-ও উত্তর হয়েছে (would rather that he conduct his class) — অপশনে past form থাকলে সেটাই প্রাধান্য পায়। ★",
+        "**Would you rather / Which would you rather**",
+        "Which would you [[rather]] have, tea or coffee? I would rather not go (rather-এর পরে base form, to নয়)।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Be going to, Be to, অন্যান্য গঠন",
+       "paras": [
+        "**Be going to + base form**",
+        "পরিকল্পনা বা আসন্ন ঘটনা: Look at those black clouds, it [[is going to]] rain; I am going to open a shop। (Is going to + স্থান হলে continuous tense, + verb হলে modal-এর কাজ।)",
+        "**Be to + base form**",
+        "আনুষ্ঠানিক নির্দেশ/ব্যবস্থা: You are to report at 10; The patient is to take a pain killer। Was/were to = অতীতে কথা ছিল: She was to attend the final round।",
+        "**Lest + should**",
+        "পাছে/যাতে না অর্থে lest-এর পরে subject + [[should]] + base form, not বসে না: Walk fast lest you should miss the train; Try hard lest you should fail; I told him everything lest he should misunderstand me। ★",
+        "**So that + can/could/may**",
+        "উদ্দেশ্য: We worked hard so that we could succeed (past-এ could, present-এ can)।",
+        "**Should দিয়ে শর্ত ও if you please**",
+        "Should anyone call, tell them I am busy (= If anyone should call)। অনুরোধে: If you [[please]] see Salma, tell her I have booked her air ticket।",
+        "**I wish + would/could**",
+        "ভবিষ্যৎ ইচ্ছায় wish-এর পরে would/could + base form: I wish I [[could]] go travelling around the world; I wish I could play a musical instrument; I wish he would stop talking। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "গঠন অনুযায়ী সিদ্ধান্ত",
+       "rows": [
+        [
+         "গঠন দেখলে",
+         "বসবে",
+         "মনে রাখো"
+        ],
+        [
+         "modal + —",
+         "base form",
+         "can live, will chirp, should speak"
+        ],
+        [
+         "modal + be + —",
+         "-ing / past participle",
+         "must be feeling / must be paid"
+        ],
+        [
+         "modal + have + —",
+         "past participle",
+         "must have rained, should have done"
+        ],
+        [
+         "had better + —",
+         "base form",
+         "had better get (to/got নয়)"
+        ],
+        [
+         "would rather + — + than",
+         "base form দুই পাশে",
+         "would rather starve than beg"
+        ],
+        [
+         "would rather that + sub + —",
+         "past form",
+         "would rather that she spoke"
+        ],
+        [
+         "used to + —",
+         "base form",
+         "used to live in Gazipur"
+        ],
+        [
+         "be/get used to + —",
+         "-ing",
+         "am used to drinking coffee"
+        ],
+        [
+         "need not / dare not + —",
+         "base form",
+         "need not come, dare not go"
+        ],
+        [
+         "ought + —",
+         "to + base form",
+         "ought to respect parents"
+        ],
+        [
+         "lest + sub + —",
+         "should + base form",
+         "lest you should fail"
+        ],
+        [
+         "but for ..., sub + —",
+         "would have + Vpp",
+         "would have failed"
+        ]
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "ফাঁদ",
+         "সঠিক নিয়ম"
+        ],
+        [
+         "can be able to একসঙ্গে",
+         "দুটি modal একসঙ্গে নয় — can অথবা be able to"
+        ],
+        [
+         "mustn't = দরকার নেই",
+         "mustn't = নিষেধ; দরকার নেই = don't have to / needn't"
+        ],
+        [
+         "mustn't be দিয়ে না-বোধক অনুমান",
+         "নিশ্চিত না-বোধক অনুমানে can't be; তবে অপশনভেদে বইয়ে mustn't-ও উত্তর"
+        ],
+        [
+         "should-এর পরে to",
+         "should + base form; to শুধু ought-এর পরে"
+        ],
+        [
+         "had better to / had better got",
+         "had better + base form — to-ও নয়, past-ও নয়"
+        ],
+        [
+         "would rather to go",
+         "would rather + base form; than-এর পরেও base form"
+        ],
+        [
+         "be used to + base form",
+         "be/get used to + -ing; used to + base form"
+        ],
+        [
+         "need not to come",
+         "need not + base form; main verb হলে needs to / doesn't need to"
+        ],
+        [
+         "modal-এর পরে s/es বা -ing",
+         "modal + base form: can live, will know, should speak"
+        ],
+        [
+         "might has/had rained",
+         "might have + Vpp: might have rained yesterday"
+        ],
+        [
+         "all citizens must be paid taxes",
+         "active অর্থে have to pay; passive অপশন ফাঁদ"
+        ],
+        [
+         "could দিয়ে একবারের সাফল্য",
+         "একবারের কঠিন সাফল্যে was able to / managed to"
+        ],
+        [
+         "lest-এর পরে not/may",
+         "lest + subject + should + base form, not নয়"
+        ],
+        [
+         "would rather that + present",
+         "সাধারণত past form: would rather that she spoke"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "★ Modal + base form — No man can live alone, Birds will chirp, Everyone should speak the truth জাতীয় প্রশ্ন প্রতিবার থাকে।",
+        "★ Must have / should have / might have / could have + past participle-এর অর্থভেদ — অতীত অনুমান বনাম আফসোস বনাম পারত-কিন্তু-হয়নি।",
+        "★ Had better + base form (Travellers had better get...) — BCS-এ বারবার এসেছে।",
+        "★ Would rather ... than ... এবং would rather that + past form।",
+        "★ Used to + base form বনাম be/get used to + -ing।",
+        "★ Need not/dare not + base form; semi-modal = need, dare।",
+        "★ Mustn't (নিষেধ) বনাম don't have to/needn't (দরকার নেই)।",
+        "★ Lest + should, but for + would have, would that + could — নির্দিষ্ট গঠন তিনটি।",
+        "★ Sequence of tense-এ will → would (He said that he would be unable to come)।",
+        "★ একবারের সাফল্যে was able to, ভবিষ্যৎ সামর্থ্যে will be able to।"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "Modal + base form; দুটি modal একসঙ্গে নয়; s/es হয় না।",
+        "Can = সামর্থ্য/অনুমতি, could = অতীত সামর্থ্য/বিনীত অনুরোধ/ক্ষীণ সম্ভাবনা, was able to = একবারের সাফল্য।",
+        "May = অনুমতি/সম্ভাবনা/প্রার্থনা, might = ক্ষীণ সম্ভাবনা; might have + Vpp = হয়তো ঘটেছিল।",
+        "Must = কঠোর বাধ্যবাধকতা/নিষেধ/নিশ্চিত অনুমান; must have + Vpp = অতীতের নিশ্চিত অনুমান; can't be = নিশ্চিত না।",
+        "Have to = বাইরের বাধ্যবাধকতা, had to = অতীত; don't have to/needn't = দরকার নেই, mustn't = নিষেধ।",
+        "Should/ought to = উচিত (ought-এর পরে to); should have + Vpp = করা উচিত ছিল।",
+        "Will = ভবিষ্যৎ/সিদ্ধান্ত, would = will-এর past/বিনীত অনুরোধ, shall we = প্রস্তাব।",
+        "Need/dare semi-modal: need not/dare not + base form; main verb হলে needs to, dares।",
+        "Used to + base form = অতীতের অভ্যাস; be/get used to + -ing = অভ্যস্ত।",
+        "Had better + base form = বরং উচিত; would rather + base + than + base; would rather that + past।",
+        "Lest + should, but for + would have + Vpp, would that + could, so that + could (past)।",
+        "Perfect modal মানেই have + past participle — have-এর পরে did/doing কখনো নয়।"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-17-modal-auxiliary.pdf"
+    },
+    {
+     "id": "gerund-participle-infinitive",
+     "title": "18. Gerund, Participle & Infinitive",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Gerund, Participle & Infinitive",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "[[Verb-এর যে রূপ tense/person দিয়ে বাঁধা নয়, সেটাই non-finite verb — তিনটি: gerund (verb+ing, noun-এর কাজ), participle (verb+ing / verb-এর v3 রূপ, adjective-এর কাজ), infinitive (to + base verb বা শুধু base verb)]]। ★ রূপ দেখে নয়, [[বাক্যে কাজ দেখে]] চিনতে হয় — একই -ing শব্দ এক বাক্যে gerund, আরেক বাক্যে participle।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে জায়গাটা দেখো: শব্দটা subject/object/complement/preposition-এর object — অর্থাৎ noun-এর জায়গায় বসলে gerund; noun-কে বর্ণনা করলে (noun-এর আগে বা পরে) participle। ★",
+        "Article + -ing + noun দেখলে দুটি পরীক্ষা: noun-টা নিজে কাজটা করছে (a sleeping baby = baby ঘুমাচ্ছে) হলে participle; noun-টা কাজের জন্য ব্যবহৃত হচ্ছে (a sleeping room = ঘুমানোর ঘর) হলে gerund। ★",
+        "Complement-এ what প্রশ্নে উত্তর মিললে gerund (His profession is teaching — পেশা কী?), how প্রশ্নে মিললে participle (Education is enlightening — শিক্ষা কেমন?)। ★",
+        "শূন্যস্থানে verb বসানোর প্রশ্নে আগের verb-টাই সিদ্ধান্ত: enjoy/avoid/finish/mind-এর পর -ing, want/decide/hope-এর পর to + verb, make/let/modal-এর পর শুধু base verb। ★",
+        "বাক্যের শুরুতে -ing/-ed phrase থাকলে comma-র পরের subject-টা ওই কাজের কর্তা কিনা যাচাই করো — না মিললেই dangling participle, সেটাই ভুল অপশন। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Non-finite verb কী, তিন প্রকার ★",
+       "paras": [
+        "**Finite বনাম non-finite**\n\nFinite verb tense ও subject-এর person/number অনুযায়ী বদলায় (He sings, They sing)। Non-finite verb এভাবে বাঁধা নয় এবং একা বাক্য শেষ করতে পারে না: He is going __to play__ cricket; I saw the girl __dancing__; I enjoy __watching__ TV।",
+        "**তিন প্রকার**\n\n১. __Gerund__: verb + ing, কাজ করে noun-এর মতো — তাই verbal noun-ও বলে। ২. __Participle__: present participle (verb + ing), past participle (verb-এর v3), perfect participle (having + v3) — কাজ করে adjective-এর মতো, তাই verbal adjective। ৩. __Infinitive__: to + base verb (full infinitive) বা to ছাড়া base verb (bare infinitive)।",
+        "পরীক্ষায় সরাসরি আসে: 'A verb that acts as noun is called —' উত্তর [[gerund]]; 'How gerund is formed?' উত্তর [[Verb+ing]]; 'Gerund is similar/related to —' similar হলে [[noun]], related হলে [[verb]] — এই জোড়া ফাঁদটা মনে রাখো। ★",
+        "**Verbal phrase**\n\nGerund/participle/infinitive-এর সঙ্গে তার object বা modifier মিললে gerund phrase, participle phrase, infinitive phrase হয়: __Walking in the morning__ is good; __Hearing the noise__, the boy woke up; He wants __to go home__।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Gerund — noun-এর পাঁচ জায়গায় ★",
+       "paras": [
+        "**Gerund**\n\nVerb + ing হয়ে verb ও noun দুটোর কাজ করে, কিন্তু মূলত noun এবং বাক্যে সর্বদা noun-এর স্থানে ব্যবহৃত হয়। Gerund object নিতে পারে বা adverb দিয়ে modified হতে পারে (verb-এর মতো), তবু পুরো phrase-টা noun হিসেবেই কাজ করে: __Repairing a watch__ is a fiddly job; He is good at __speaking English__।",
+        "**১. Subject হিসেবে**\n\n__Walking__ in the morning is good for health; __Reading__ is an excellent habit; __Swimming__ is a good exercise; __Shoplifting__ is considered a serious crime। Subject অবস্থানে verb+ing মানেই gerund। ★",
+        "**২. Transitive verb-এর object হিসেবে**\n\nHe started __teaching__ Hamlet; Do you enjoy __teaching__?; He avoided __making__ the same mistakes; It has stopped __raining__; He contemplated __marrying__ his cousin। যে verb-এর পরে it বসানো যায় সেটা transitive — I like it, Avoid it, Enjoy it। ★",
+        "**৩. Preposition-এর object হিসেবে**\n\nI have no objection to __walking__; There is no credit in __earning__ money illegally; He is fond of __playing__ cricket; By __working__ hard, you can prosper; The old man is tired of __walking__। Preposition-এর পর verb এলে প্রায় সবসময় -ing রূপ। ★",
+        "**৪. Complement হিসেবে**\n\nকাজের নাম বোঝালে be verb-এর পর gerund complement হয়: Seeing is __believing__; My favourite activity is __reading__; His profession is __teaching__।",
+        "**৫. Compound noun-এর অংশ হিসেবে**\n\nA __walking__ stick (হাঁটার লাঠি), a __swimming__ pool, a __writing__ table, a __sleeping__ room, a __riding__ school, __fishing__ rod, __washing__ machine, __driving__ licence। এখানে -ing শব্দটা noun-এর আগে বসলেও gerund, কারণ noun-টা কাজটা করে না, কাজের জন্য ব্যবহৃত হয়। ★",
+        "**আরও জায়গা**\n\nDeterminer/adjective-এর পর noun-এর স্থানে: No __smoking__, No __parking__, a little __learning__, some/a lot of __shopping__। Possessive-এর পরে: He insisted on my __going__ there; I can't stand his __snoring__। Appositive হিসেবে: I love one outdoor activity: __hiking__।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Gerund-এর বিশেষ গঠন: can't help, worth, busy, used to ★",
+       "paras": [
+        "**can't help / can't bear / can't stand + -ing**\n\nI cannot help __smoking__; I cannot bear/stand __hearing__ her cry। Would you mind __having__ a cup of tea? — mind-এর পরেও -ing। ★",
+        "**It's no use/good, worth + -ing**\n\nIt is no good/use __arguing__; There is nothing worth __reading__ in this newspaper; It is no use __trying__ to escape।",
+        "**Busy + -ing, go + -ing**\n\nShe is busy __writing__ some letters; They were busy __collecting__ the materials; Go __fishing__।",
+        "**With a view to / look forward to / object to + -ing**\n\nএখানে to preposition, infinitive marker নয়: He visited the archive with a view to __finding__ a rare document; I have no objection to __walking__। একই দলে: in addition to, confess to, admit to, oppose to, contribute to, when it comes to। ★",
+        "**Be/get used to + -ing বনাম used to + base verb**\n\nঅভ্যস্ত অর্থে be/get used to-এর পর -ing: I am used to __watching__ that show; I am not used to __travelling__ by bus; Very few are used to __walking__ long distances। কিন্তু অতীত অভ্যাসে used to + base verb: He __used to__ ride bicycle। ★",
+        "**Passive gerund: being + v3 / having been + v3**\n\nকর্তা নিজে কাজ না করে কাজের শিকার হলে: He went to hospital after __being hit__ on the head with a bottle; In fear of __being arrested__ he escaped elsewhere; I am sad about __being slapped__। Active হলে শুধু -ing: sad about __slapping__ her। ★",
+        "**Gerund-এর রূপ**\n\nPresent active loving, present passive being loved, perfect active having loved, perfect passive having been loved: I heard of his __having gained__ a prize; He is desirous of __being praised__।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "কোন verb-এর পর gerund, কোনটার পর infinitive ★",
+       "rows": [
+        [
+         "গঠন",
+         "Verb",
+         "উদাহরণ"
+        ],
+        [
+         "শুধু gerund (-ing)",
+         "admit, appreciate, avoid, can't help, consider, delay, deny, enjoy, finish, mind, miss, postpone, practise, quit, recall, report, resent, resist, resume, risk, suggest, stop, fancy, contemplate, imagine, mention, tolerate, celebrate, anticipate, defend, despise, discuss, dread, involve, keep",
+         "enjoy teaching; avoid making; finished writing; considering building; regret telling"
+        ],
+        [
+         "শুধু infinitive (to + verb)",
+         "agree, attempt, claim, decide, demand, desire, expect, fail, hesitate, hope, intend, learn, need, offer, plan, prepare, pretend, refuse, seem, strive, tend, want, wish, afford, manage, promise, arrange, appear",
+         "want to play; decided to go; hope to pass; refused to help"
+        ],
+        [
+         "দুটোই, অর্থ প্রায় এক",
+         "begin, start, continue, like, love, hate, prefer, cease",
+         "She likes reading / to read adventure books"
+        ],
+        [
+         "দুটোই, অর্থ বদলে যায়",
+         "remember, forget, regret, stop, try, mean, go on, need, want (passive অর্থে)",
+         "remember to lock (করতে মনে রাখা) বনাম remember locking (করেছিলাম মনে আছে)"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "অর্থ বদলানো জোড়া: remember, forget, stop, try, regret ★",
+       "paras": [
+        "**Remember / forget**\n\n+ to-infinitive মানে কাজটা করতে মনে রাখা/ভুলে যাওয়া (কাজ এখনো বাকি): Remember __to lock__ the door। + gerund মানে অতীতে করা কাজের কথা মনে থাকা/ভুলে যাওয়া: I remember __visiting__ France when I was young; I now regret __having sent__ the letter — এখানে regret + gerund অতীত কাজের অনুতাপ। ★",
+        "**Regret**\n\n+ gerund = করা কাজের জন্য দুঃখ: I regret __telling__ Marzina about the wedding। + to-infinitive = খারাপ খবর জানাতে দুঃখ: I regret __to inform__ you।",
+        "**Stop**\n\n+ gerund = কাজটা বন্ধ করা: They stopped __running__ when the bell rang; Stop __writing__ as soon as the bell rings। + to-infinitive = অন্য কাজের উদ্দেশ্যে থামা: He stopped __to smoke__ (ধূমপান করতে থামল)। ★",
+        "**Try**\n\n+ to-infinitive = চেষ্টা করা (সফল নাও হতে পারে): Try __to open__ the window। + gerund = পরীক্ষা করে দেখা: Try __opening__ the window (খুলে দেখো কাজ হয় কিনা)।",
+        "**Mean, go on, need**\n\nMean + gerund = অর্থ দাঁড়ায় (This means __starting__ again), mean + to-infinitive = ইচ্ছা করা (I meant __to call__ you)। Go on + gerund = একই কাজ চালিয়ে যাওয়া, go on + to-infinitive = পরের কাজে যাওয়া। Need/want + gerund-এ passive অর্থ: It needs __cleaning__ = to be cleaned; Phosphates need __to be added__। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Participle — তিন প্রকার ও ব্যবহার ★",
+       "paras": [
+        "**Participle**\n\nযে word একসঙ্গে verb ও adjective-এর কাজ করে। প্রাথমিকভাবে এটি adjective এবং বাক্যে noun-কে qualify করে। তিন প্রকার: present participle (verb + ing), past participle (v3), perfect participle (having + v3)। পরীক্ষায়: 'A participle is a word which is partly a verb and partly an [[adjective]]'। ★",
+        "**Present participle-এর ব্যবহার**\n\nContinuous tense গঠনে: He is __working__। Adjective হিসেবে noun-এর আগে: a __barking__ dog, a __flying__ bird, a __rolling__ stone, a __drowning__ man, the __pressing__ need। Object-এর পরে post-modifier: I found him __sleeping__; We found a child __crying__ for its mother; The boys saw him __walking__ out; I can hear someone __knocking__ at the door। Intransitive verb-এর পরে: She went away __dancing__; The rain came __pouring__ down; The girl entered the room __laughing__। ★",
+        "**দুই কাজ, প্রথমটা participle**\n\nSimple sentence-এ দুটি কাজ থাকলে প্রথম কাজটি present participle হয়: __Riding__ a horse, he went to a distant place; __Hearing__ the noise, the boy woke up; __Going__ there, he found his friend absent; __Suddenly finding__ himself alone, he became frightened (adverb দিয়ে modified -ing-ও participle)।",
+        "**Catch/find/leave/hear/see + object + -ing**\n\nI caught him __stealing__ my books; He watched the boat __floating__ down the river; We often hear her __singing__ at concerts। Sense verb-এর পর bare infinitive-ও হয়: I heard him __say__ so (পুরো কাজ), I heard him __saying__ so (চলমান অবস্থা)। ★",
+        "**Past participle-এর ব্যবহার**\n\nPerfect tense ও passive voice গঠনে, আর adjective হিসেবে: a __burnt__ child, a __retired__ officer, a __lost__ opportunity, __boiled__ eggs, a __written__ order, __drunk__ drivers, __mixed__ reactions। Noun-এর পরে reduced relative clause হিসেবে: The man __injured__ in the accident; Some of the people __invited__ to the party; The bridge __constructed__ recently; The machine __made__ in Japan; Muslin was a fabric __woven__ by the famed weavers। ★",
+        "**Perfect participle: having + v3**\n\nএক কাজ শেষ হওয়ার পর আরেক কাজ হলে আগেরটা perfect participle: __Having gained__ truth, keep truth; __Having finished__ the assignment, I turned on the TV; __Having played__ the game for several years, she understood its challenges; __Having locked__ the door, she went out। Passive হলে having been + v3: __Having been served__ lunch, the committee members discussed the problem। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Present participle বনাম past participle: -ing বনাম -ed অনুভূতি ★",
+       "paras": [
+        "**মূল নিয়ম**\n\nযে অনুভূতি তৈরি করে সে -ing, যে অনুভূতি অনুভব করে সে -ed। Thing/পরিস্থিতি বর্ণনায় present participle, person-এর অনুভূতিতে past participle: It was a very __embarrassing__ situation; She seemed __embarrassed__ and ill at ease; The film is really __boring__; She was __bored__ in the class; He is quite __satisfied__ with my progress; I needed something to read in order not __to be bored__। ★",
+        "**জোড়া শব্দ**\n\nboring/bored, interesting/interested, exciting/excited, surprising/surprised, tiring/tired, frightening/frightened, depressing/depressed, satisfying/satisfied, embarrassing/embarrassed, amazing/amazed, stunning/stunned, appealing (Hamlet is as alive and __appealing__ today...)।",
+        "**Action doer বনাম receiver**\n\nNoun নিজে কাজ করলে তার আগে present participle: an __interesting__ man, a __drowning__ man, __frightening__ noises। Noun কাজের শিকার হলে past participle: a __burnt__ child, a __written__ test, __spoken__ English, __boiled__ eggs।",
+        "**Linking verb-এর পর**\n\nSeem, feel, look, become-এর পর participle adjective complement হয়: She seemed __embarrassed__; The family seemed __taken aback__ by the generosity; Tom is rather __depressed__। Very/really-র পরেও adjective: a very __embarrassing__ situation, really __boring__। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Gerund বনাম present participle — এক নজরে ★",
+       "paras": [
+        "**কাজই পরিচয়**\n\nদুটোই verb + ing। Noun-এর কাজ করলে gerund, adjective-এর কাজ করলে present participle। Continuous tense-এর -ing present participle: I am __working__ now।",
+        "**বাক্যের শুরুতে**\n\n-ing phrase-এর পর অন্য একটি verb থাকলে এবং phrase-টা subject হলে gerund: __Walking__ in the morning __is__ good for health; __Riding__ a horse __is__ my passionate hobby। কিন্তু comma-র পর আলাদা subject থাকলে participle: __Walking__ a long way, I found the shop; __Riding__ a horse, he went to a distant place। ★",
+        "**Transitive বনাম intransitive verb-এর পর**\n\nTransitive verb-এর object হিসেবে -ing gerund: He started __teaching__; I enjoy __walking__। Intransitive verb-এর পর -ing participle: The rain came __pouring__ down; She went away __dancing__; Go __fishing__।",
+        "**Preposition-এর পর বনাম object-এর পর**\n\nPreposition-এর object হলে gerund: no credit in __earning__ money; fond of __playing__। কিন্তু noun/pronoun object-এর পরে -ing participle: I found him __sleeping__; I saw a woman __speaking__ to him; The girl __dancing__ is my daughter। Possessive-এর পর gerund: Excuse my __interrupting__ you; doubts about this __happening__ — এখানে this-এর possessive না থাকায় happening participle ধরা হয় পরীক্ষায়। ★",
+        "**Complement-এ what বনাম how**\n\nকাজের নাম (what) বোঝালে gerund: My favourite activity is __reading__; Seeing is __believing__। গুণ/অবস্থা (how) বোঝালে participle, আগে very বসানো যায়: The scenery looks __charming__; It is (very) __interesting__; Education is __enlightening__। ★",
+        "**Article ও noun-এর মাঝে**\n\nNoun নিজে কাজ করলে participle: a __drowning__ man (মানুষটা ডুবছে), a __sleeping__ baby, a __singing__ bird, a __running__ train। Noun কাজের জন্য হলে gerund: a __sleeping__ room (ঘুমানোর ঘর), a __writing__ table, a __swimming__ pool। পরীক্ষা: article + noun + is + verb+ing অর্থপূর্ণ হলে participle, article + noun + for + verb+ing হলে gerund। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Verbal noun বনাম gerund ★",
+       "paras": [
+        "**Verbal noun**\n\nVerb থেকে তৈরি হলেও শুধু noun-এর কাজ করে। চেনার চিহ্ন: আগে the/article, পরে of + object: __The reading of__ history is interesting; __The writing of__ a good letter is difficult; We went to see __the launching of__ the ship। ★",
+        "**Gerund-এর সঙ্গে তফাত**\n\nGerund সরাসরি object নেয়: __Writing a good letter__ is difficult (gerund)। Verbal noun of দিয়ে object নেয়: __The writing of a good letter__ is difficult (verbal noun)। Suffix দিয়েও verbal noun হয়: refuse + al = refusal, discover + y = discovery, judge + ment = judgement।",
+        "পরীক্ষায় আসে: 'Which is the example of verbal noun?' — উত্তর the writing of...; 'Verbal noun is close to —' উত্তর [[gerund]]; 'I like travelling... verbal noun is—' বইয়ের উত্তর travelling (এখানে gerund অর্থেই ব্যবহৃত)। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Infinitive — প্রকার ও ব্যবহার ★",
+       "paras": [
+        "**Infinitive**\n\nVerb-এর base/basic form। To-সহ হলে to-infinitive/full infinitive, to ছাড়া হলে bare infinitive। To এখানে preposition নয়, infinitive marker: We want __to__ take legal action — এখানে to হলো [[infinitive marker]]। বাংলায় অর্থ সাধারণত 'তে': to return = ফেরত দিতে, to say = বলতে। ★",
+        "**Simple (noun-এর কাজ) infinitive**\n\nSubject: __To err__ is human; __To help__ others is a great deed। Object: He likes __to swim__; She loves __to cook__; I loved __to play__ chess। Complement: To see is __to believe__; His plan is __to keep__ the affair secret। Object complement: We want you __to go__ there; I saw him __go__ (bare)। Preposition-এর object: He is about __to die__। A simple infinitive does the work of a [[noun]]। ★",
+        "**Gerundial/qualifying infinitive**\n\nAdjective হিসেবে noun-কে qualify করে: This house is __to let__; Here is a house __to let__; This is not the time __to play__। Adverb হিসেবে verb/adjective-কে qualify করে উদ্দেশ্য বোঝায়: We eat __to live__; He called __to see__ my brother; I went to shop __to buy__ a book; Figs are good __to eat__; The boys are anxious __to learn__; He is too ill __to do__ any work। পুরো বাক্যকে qualify করে (absolute): __To tell the truth__, I don't trust you।",
+        "**Infinitive-এর রূপ**\n\nSimple: to play; continuous: to be playing; perfect: to have played; perfect continuous: to have been playing। Passive: to be played, to have been played। ব্যবহার: He seems __to have been reading__ since morning; The criminal seems __to have been punished__ for treason; I am sorry __to have disturbed__ you last night; He appears __to have tried__ his best; Phosphates need __to be added__। ★",
+        "**Wh-word + infinitive**\n\nHow/what/where/when + to + verb: I don't know how __to tackle__ the problem; A good student must know how __to study__ effectively; A bird has to learn __to use__ its wings (how to use-ও হয়)।",
+        "**Too/enough + infinitive**\n\nToo + adjective/adverb + to: You are too weak __to walk__। Adjective + enough + to: You are weak enough __to walk__। Enough + noun + to: You have enough money __to buy__ a car।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Bare infinitive — to কোথায় বসে না ★",
+       "paras": [
+        "**Modal-এর পর**\n\nCan, could, may, might, shall, should, will, would, must-এর পর bare infinitive: I can __do__ the work; We must __obey__ our teachers; He will __help__ me। ব্যতিক্রম ought to, have to, be able to, be going to — এদের পর to থাকে: Children __ought to__ respect their parents। ★",
+        "**Make, let, bid, help (causative)**\n\nI will not let you __go__ — এখানে go হলো [[infinitive]] (bare); He made me __laugh__; The teacher __let__ everyone go home; Mother made the child __eat__; Help me __do__ the sum (help-এর পর to-ও চলে)। কিন্তু passive-এ make-এর পর to ফিরে আসে: He was made __to do__ so; Hot weather makes me __feel__ tired (makes me to feel ভুল)। ★",
+        "**Sense verb: see, hear, watch, feel, notice**\n\nObject-এর পর bare infinitive (পুরো কাজ) বা -ing (চলমান): I heard him __say__ so; He watched the boat __floating__ down the river।",
+        "**Had better, would rather, rather than, sooner than**\n\nYou had better __go__ home now; Tourists __had better get__ their reservations; I __would rather__ starve than beg; Mr. Atique __would rather__ not invest that money; You had better __leave__ me alone। ★",
+        "**Need/dare (modal হিসেবে)**\n\nYou need not __do__ it; You dare not __do__ it। কিন্তু main verb হিসেবে need/dare-এর পর to: He needs __to go__।",
+        "**Split infinitive**\n\nTo আর verb-এর মাঝে adverb বসালে split infinitive: to __boldly__ go, to __really__ understand। পুরনো ব্যাকরণে নিষেধ থাকলেও আধুনিক ব্যবহারে গ্রহণযোগ্য; পরীক্ষায় সাধারণত adverb verb-এর আগে/পরে রাখা নিরাপদ, তবে অর্থের জোর দরকার হলে split-ই স্বাভাবিক।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Causative: make/let/have/get/help + infinitive/participle ★",
+       "paras": [
+        "**Make/let/have + person + bare infinitive**\n\nThe manager made him __work__ overtime; My father let me __go__ to the party; I had the mechanic __repair__ the car; They hope they will soon have you __walk__ again।",
+        "**Get + person + to-infinitive**\n\nShe got the student __to write__ the essay; I'll get an electrician __to mend__ the heating; I must __get__ you to clean this floor; She got her servant __to help__ her। Get-এর পর to বসে, make/let/have-এর পর বসে না — এটাই ফাঁদ। ★",
+        "**Have/get + thing + past participle (passive causative)**\n\nকাজটা অন্য কেউ করে দিলে: I had my hair __cut__; She got the car __washed__; We are going to have our car __fixed__; They had the house __painted__; I got my leg __broken__ in an accident; Masuma got her transcripts __sent__; Lina had her reading desk __repaired__। ★",
+        "**Help + bare বা to-infinitive দুটোই**\n\nHe helped me __carry__ the box / __to carry__ the box।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Absolute phrase ও participle clause ★",
+       "paras": [
+        "**Nominative absolute**\n\nParticiple phrase-এর নিজের subject মূল বাক্যের subject থেকে আলাদা হলে absolute phrase: __The weather being fine__, I went out; __The sun having set__, they went home; __The sun being set__ নয়, having set; __The marriage ceremony being over__, the guests were going to the feast; __God willing__, we shall meet again; __Spring advancing__, the swallows appear। ★",
+        "**Impersonal absolute**\n\nকোনো নির্দিষ্ট subject ছাড়া পুরো বাক্যকে qualify করে: __Considering__ his abilities, he should have done better; __Roughly speaking__, the distance is two miles; __Taking everything into consideration__, the Magistrate was justified।",
+        "**Participle clause-এর অর্থ**\n\nসময়: __Having done__ his lesson, he went out to play (= after he had done)। কারণ: __Being overpowered__, he surrendered (= because)। ছাড়: __Possessing__ all the advantages of education and wealth, he never made a name (= although)। শর্ত: __Following__ my advice, you will gain your object (= if you follow)।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Dangling participle / misplaced modifier ★",
+       "paras": [
+        "**Dangling participle**\n\nবাক্যের শুরুতে participle phrase থাকলে comma-র পরের subject-টাই ওই কাজের কর্তা হতে হয়। না মিললে modifier-টা ঝুলে থাকে (dangling) এবং বাক্য ভুল: ((Crossing the street, a car almost struck us)) — গাড়ি রাস্তা পার হচ্ছিল মনে হয়। ঠিক: As we crossed the street, a car almost struck us। ★",
+        "**সঠিক বাক্য চেনার কৌশল**\n\nপ্রথম অংশের কাজটা কে করছে বের করে comma-র পর সেই subject আছে কিনা দেখো: __Hearing the good news, I was happy__ (আমি শুনেছি); __While going to class, I was bitten by a dog__ (আমি যাচ্ছিলাম); __Having been served lunch, the committee members discussed the problem__; __Being in haste, she left the door open__; __Knowing little algebra, I found it difficult to solve the problem__; __Young and inexperienced, I thought the task easy__। ★",
+        "**Passive দিয়ে ঠিক করা**\n\nকাঙ্ক্ষিত subject আনা না গেলে বাক্য passive করো: While going to class, __I was bitten__ by a dog; Flying out the window, __the papers were grabbed__ by him (কাগজ উড়ছিল); Not looking where he was going, __he was hit__ by a car।",
+        "**Misplaced modifier**\n\nModifier ভুল জায়গায় বসলে অর্থ বদলে যায়: The clerk sold the scarf __with the red print__ to the woman (scarf-এর পাশে modifier ঠিক); The man __who stole my bag__ was tall (who-clause man-এর পরে)। __Worn out__ by a long walk, she fainted — এখানে worn out-কে পরীক্ষায় dangling participle বলা হয় কারণ কর্তা অস্পষ্ট ধরা হয়।",
+        "**While/after + -ing**\n\nReduced adverbial clause-এও subject মিলতে হয়: While __biking__ home before the storm, __Jahan__ had an accident; After __seeing__ the movie, __many people__ wanted to read the book; __Plunging__ into water, __he__ rescued the drowning child।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Participle preposition ও conjunction ★",
+       "paras": [
+        "**Participial preposition**\n\nকিছু participle noun phrase-এর আগে বসে preposition-এর কাজ করে: regarding, considering, following, including, excluding, barring, excepting, concerning, respecting, given, pending, saving, touching, notwithstanding, counting। উদাহরণ: Call me if you have any problems __regarding__ your work — regarding এখানে [[preposition]]; There was a small reception __following__ the wedding — following [[preposition]]; __Barring__ accident, the parcel will arrive tomorrow; He was released on bail __pending__ further inquiries; All cases __concerning__ children...। ★",
+        "**Participle conjunction**\n\nAssuming, considering, providing/provided, supposing-এর পর clause বসলে conjunction: I shall help you __provided__ you obey me — provided এখানে [[conjunction]]।",
+        "একই শব্দের কাজ অবস্থান অনুযায়ী বদলায়: following the wedding (preposition), a following car (participle/adjective), following him, I entered (participle phrase)।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে ফাঁদ-ছক ★",
+       "rows": [
+        [
+         "জোড়া",
+         "কখন কোনটা",
+         "মনে রাখো"
+        ],
+        [
+         "gerund / present participle",
+         "noun-এর কাজ / adjective-এর কাজ",
+         "Walking is good (gerund); a walking man (participle)"
+        ],
+        [
+         "a sleeping baby / a sleeping room",
+         "baby ঘুমাচ্ছে participle / ঘুমানোর ঘর gerund",
+         "noun কাজ করলে participle, কাজের জন্য হলে gerund"
+        ],
+        [
+         "gerund / verbal noun",
+         "সরাসরি object / the + -ing + of + object",
+         "Writing a letter; The writing of a letter"
+        ],
+        [
+         "-ing / -ed অনুভূতি",
+         "অনুভূতি তৈরি করে -ing / অনুভব করে -ed",
+         "boring film; bored student"
+        ],
+        [
+         "enjoy/avoid/finish + -ing",
+         "gerund-verb-এর পর to-infinitive নয়",
+         "enjoy teaching (to teach নয়)"
+        ],
+        [
+         "want/decide/hope + to",
+         "infinitive-verb-এর পর -ing নয়",
+         "want to play"
+        ],
+        [
+         "make/let + bare / get + to",
+         "causative-এর ফাঁদ",
+         "made me laugh; got him to clean"
+        ],
+        [
+         "have/get + thing + v3",
+         "অন্যে করে দিলে past participle",
+         "had my hair cut"
+        ],
+        [
+         "remember to / remember -ing",
+         "করতে মনে রাখা / করেছিলাম মনে আছে",
+         "remember to lock; remember visiting"
+        ],
+        [
+         "stop -ing / stop to",
+         "বন্ধ করা / উদ্দেশ্যে থামা",
+         "stopped running; stopped to smoke"
+        ],
+        [
+         "with a view to + -ing",
+         "to এখানে preposition",
+         "with a view to finding"
+        ],
+        [
+         "be used to -ing / used to + verb",
+         "অভ্যস্ত / অতীত অভ্যাস",
+         "am used to watching; used to ride"
+        ],
+        [
+         "regarding/following",
+         "noun phrase-এর আগে preposition",
+         "regarding your work"
+        ],
+        [
+         "provided + clause",
+         "conjunction",
+         "provided you obey me"
+        ]
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "ফাঁদ",
+         "কেন ভুল",
+         "ঠিকটা"
+        ],
+        [
+         "I enjoy to teach",
+         "enjoy-এর পর gerund",
+         "I enjoy teaching"
+        ],
+        [
+         "He wants playing cricket (সাধারণ অর্থে)",
+         "want-এর পর to-infinitive",
+         "He wants to play cricket"
+        ],
+        [
+         "He made me to laugh",
+         "make-এর পর bare infinitive",
+         "He made me laugh"
+        ],
+        [
+         "He was made laugh",
+         "passive-এ make-এর পর to ফিরে আসে",
+         "He was made to laugh"
+        ],
+        [
+         "I got him clean the room",
+         "get + person-এর পর to-infinitive",
+         "I got him to clean the room"
+        ],
+        [
+         "I had my hair cut by myself অর্থে have + person + v3",
+         "have + thing + v3 মানে অন্যে করেছে",
+         "I had my hair cut (নাপিত কেটেছে)"
+        ],
+        [
+         "With a view to find",
+         "with a view to-এর পর -ing",
+         "with a view to finding"
+        ],
+        [
+         "I am used to watch TV",
+         "be used to-এর পর -ing",
+         "I am used to watching TV"
+        ],
+        [
+         "Crossing the street, a car struck us",
+         "dangling participle — কর্তা মেলে না",
+         "As we crossed the street, a car struck us"
+        ],
+        [
+         "The film was bored",
+         "film অনুভূতি তৈরি করে, -ing",
+         "The film was boring; I was bored"
+        ],
+        [
+         "A rolling stone-এ rolling gerund",
+         "stone নিজে গড়াচ্ছে, participle/adjective",
+         "rolling = participle (verbal adjective)"
+        ],
+        [
+         "Despite of / regarding of",
+         "participial preposition-এর পর of নয়",
+         "regarding your work"
+        ],
+        [
+         "To shoplifting is a crime",
+         "subject-এ gerund বা to + base verb",
+         "Shoplifting is a crime / To shoplift is a crime"
+        ],
+        [
+         "He is fond of to play",
+         "preposition-এর পর -ing",
+         "He is fond of playing"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "Gerund = verb+ing, noun-এর কাজ (verbal noun); participle = verb+ing/v3/having+v3, adjective-এর কাজ (verbal adjective); infinitive = to + base verb বা bare base verb। ★",
+        "Gerund-এর পাঁচ জায়গা: subject, transitive verb-এর object, preposition-এর object, complement, compound noun-এর অংশ। ★",
+        "Article + -ing + noun: noun কাজ করলে participle (sleeping baby), কাজের জন্য হলে gerund (sleeping room)। Complement-এ what = gerund, how = participle। ★",
+        "Verb-এর তালিকা: enjoy/avoid/finish/mind/suggest + -ing; want/decide/hope/refuse + to; make/let/modal/had better/would rather + bare; get + person + to; have/get + thing + v3। ★",
+        "অর্থ বদলানো জোড়া: remember/forget/regret/stop/try/mean + -ing বনাম + to-infinitive। ★",
+        "-ing বনাম -ed অনুভূতি: boring/bored, embarrassing/embarrassed, satisfying/satisfied।",
+        "Dangling participle: শুরুর phrase-এর কর্তা comma-র পরের subject হতে হবে; না মিললে ভুল। ★",
+        "Verbal noun: the + -ing + of + object (the reading of history); participial preposition: regarding/following/considering + noun phrase।"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "Non-finite তিনটি: gerund (noun), participle (adjective), infinitive (to + verb / bare verb)। রূপ নয়, কাজ দেখে চেনো।",
+        "Subject/object/preposition-এর object/complement/compound noun-এ -ing = gerund; noun বর্ণনায় -ing/-ed = participle।",
+        "Enjoy, avoid, finish, mind, suggest, consider, postpone + -ing; want, decide, hope, refuse, agree, learn + to-infinitive।",
+        "Make/let/bid/modal/had better/would rather + bare infinitive; get + person + to; have/get + thing + past participle।",
+        "Remember to lock = করতে মনে রাখো; remember visiting = করেছিলাম মনে আছে। Stop running = বন্ধ; stop to smoke = উদ্দেশ্যে থামা।",
+        "Boring situation, bored student; embarrassing situation, embarrassed person — তৈরি করে -ing, অনুভব করে -ed।",
+        "Having + v3 = perfect participle, আগের কাজ শেষ; having been + v3 = passive perfect।",
+        "শুরুর participle phrase-এর কর্তা পরের subject না হলে dangling — সেটাই ভুল অপশন।",
+        "The reading of history = verbal noun; regarding/following + noun = preposition; provided + clause = conjunction।",
+        "With a view to, look forward to, be used to-এর পর -ing; used to + base verb অতীত অভ্যাস।"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-18-gerund-participle-infinitive.pdf"
+    },
+    {
+     "id": "causative-verb",
+     "title": "19. Causative Verb",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Causative Verb",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "[[Causative verb মানে নিজে কাজ না করে অন্য কাউকে দিয়ে করানো, করতে দেওয়া বা করিয়ে নেওয়া]] — প্রধান পাঁচটি __make, have, get, let, help__; কে কাজটা করছে (ব্যক্তি) আর কীসের ওপর কাজ হচ্ছে (বস্তু) দেখলেই পরের verb-এর রূপ ঠিক হয়ে যায়। ★"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে causative verb-টা চেনো: make / have / get / let / help। তারপর ঠিক তার পরের object-টা দেখো — ((ব্যক্তি (doer) নাকি বস্তু (receiver)))। এই এক সিদ্ধান্তেই bare infinitive, to-infinitive আর past participle আলাদা হয়ে যায়। ★",
+        "ব্যক্তি থাকলে: make/have/let + ব্যক্তি + __bare infinitive (V1)__, get + ব্যক্তি + __to + V1__, help + ব্যক্তি + __V1 বা to + V1__ (দুটোই)।",
+        "বস্তু থাকলে: have/get + বস্তু + __past participle (V3)__ — অর্থ passive, কে করল তা বলা নেই বা দরকার নেই: I had my hair cut, I got the work done। ★",
+        "অর্থের জোর মাপো: make = বাধ্য করা (সবচেয়ে জোর), get = বুঝিয়ে-রাজি করিয়ে করানো, have = দায়িত্ব দিয়ে/স্বাভাবিকভাবে করানো, let = অনুমতি দেওয়া, help = সাহায্য করা। অর্থ মিললে কোন verb বসবে তা ধরা যায়।",
+        "শেষে voice যাচাই: active-এ make + ব্যক্তি + V1, কিন্তু passive-এ ((be made + to + V1)) — to ফিরে আসে। Let-এর passive: let + বস্তু + be + V3। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Causative verb কী, কেন লাগে",
+       "paras": [
+        "**Causative verb**\n\nযে verb দিয়ে বোঝায় subject নিজে কাজটা না করে অন্য কাউকে দিয়ে করায়, করতে বাধ্য করে, অনুমতি দেয় বা সাহায্য করে — সেটাই causative verb (প্রযোজক ক্রিয়া)। I washed my car মানে আমি নিজে ধুয়েছি; [[I had my car washed]] মানে আমি গাড়িটা ধুইয়ে নিয়েছি — কাজটা অন্যে করেছে, আমি করিয়েছি। ★",
+        "গঠনের কঙ্কালটা সবসময় এক: __Subject + causative verb + object + মূল verb__। যেমন The teacher made the children read the book — এখানে made causative, children object (যাদের দিয়ে পড়ানো হলো), read মূল কাজ। পরীক্ষায় শূন্যস্থান সাধারণত মূল verb-এর জায়গায় থাকে, তাই object-টা ব্যক্তি না বস্তু — সেটাই আসল পরীক্ষা।",
+        "**দুই ধরনের causative**\n\nএক, কিছু verb জন্মগতভাবেই causative অর্থ বহন করে: rise (ওঠা) → __raise__ (ওঠানো), eat (খাওয়া) → __feed__ (খাওয়ানো), see (দেখা) → __show__ (দেখানো), know (জানা) → __inform__ (জানানো), learn (শেখা) → __teach__ (শেখানো), remember → __remind__, drink → __drench__, fall → __fell__, dive → __dip__, sit → __set__। 'He raised his hand — raised কোন verb?' উত্তর [[causative]]। ★ দুই, যেসব সাধারণ verb-এর এমন জোড়া নেই, তাদের আগে make/have/get/let/help বসিয়ে causative করা হয়: understand (বোঝা) → make him understand (বোঝানো)।",
+        "মনে রাখো, এই পাঁচটি verb সবসময় causative নয়। পরে object-এর পর আরেকটা verb না থাকলে এরা সাধারণ main verb: I make tea (বানাই), I have a car (আছে), Let me think-এ let causative হলেও I let the house মানে ভাড়া দিই। ((কাজটা অন্যে করছে কিনা)) — এটাই চেনার উপায়।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "পাঁচ causative এক ছকে ★",
+       "rows": [
+        [
+         "Verb",
+         "অর্থের জোর",
+         "ব্যক্তি (doer) থাকলে",
+         "বস্তু (receiver) থাকলে"
+        ],
+        [
+         "make",
+         "বাধ্য করা, জোর করে করানো",
+         "make + ব্যক্তি + V1",
+         "make + বস্তু + V1 (machine work)"
+        ],
+        [
+         "have",
+         "দায়িত্ব দিয়ে করানো, স্বাভাবিক ব্যবস্থা",
+         "have + ব্যক্তি + V1",
+         "have + বস্তু + V3 ★"
+        ],
+        [
+         "get",
+         "বুঝিয়ে/রাজি করিয়ে করানো",
+         "get + ব্যক্তি + to + V1 ★",
+         "get + বস্তু + V3 ★"
+        ],
+        [
+         "let",
+         "অনুমতি দেওয়া, করতে দেওয়া",
+         "let + ব্যক্তি + V1",
+         "let + বস্তু + be + V3 (passive)"
+        ],
+        [
+         "help",
+         "সাহায্য করা",
+         "help + ব্যক্তি + V1 / to + V1",
+         "— (ব্যক্তিই থাকে)"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Make — বাধ্য করে করানো ★",
+       "paras": [
+        "**Make**\n\nকাঠামো: __Subject + make + ব্যক্তি/বস্তু + bare infinitive (V1)__। to বসে না। The mother made her baby take the medicine, He made me do the unpleasant thing, The speaker failed to make the audience listen to him patiently। ★ অপশনে to take / taking / took থাকলে সব বাদ — শুধু base form।",
+        "Make-এর জোর সবচেয়ে বেশি: ইচ্ছার বিরুদ্ধে বা বাধ্য হয়ে করা। Fear of the police made the thief run away, An irritation in his throat made him cough — এখানে ব্যক্তি নয়, অনুভূতি/কারণও subject হতে পারে, তবু কাঠামো একই: made him cough (to cough নয়)। বস্তু/যন্ত্রের ক্ষেত্রেও V1: I made the machine work।",
+        "**Make + adjective**\n\nMake-এর পর ব্যক্তি + adjective-ও হয়, তখন মাঝে verb থাকে না: A good person never makes others feel awkward-এর পাশাপাশি money makes one happy, The smell of fish makes me ill / makes my mouth water। ((makes me to feel)) ভুল।",
+        "**Passive-এ to ফিরে আসে**\n\nActive: She made us laugh। Passive: [[We were made to laugh by her]]। অর্থাৎ be made-এর পর to + V1 বাধ্যতামূলক — এটা এই অধ্যায়ের সবচেয়ে বড় ফাঁদগুলোর একটা। ★ একইভাবে He was made to do so ঠিক, কিন্তু active-এ He made me to do so ভুল।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Have — দায়িত্ব দিয়ে করানো, আর have something done ★",
+       "paras": [
+        "**Have + ব্যক্তি + V1**\n\nকাঠামো: __Subject + have + ব্যক্তি + bare infinitive__। Mary had John wash the car, Anis had Rafique clean the floor, My mother had me drink milk every day, The Principal had his teachers plan their lessons in advance। এখানে জোর নয় — দায়িত্ব/নির্দেশ দিয়ে স্বাভাবিকভাবে করানো বোঝায়। ((had John to wash / washed)) দুটোই ভুল। ★",
+        "**Have + বস্তু + V3 (have something done)**\n\nকাঠামো: __Subject + have + বস্তু + past participle__। I couldn't mend the computer myself, so I had it mended; He had his hair cut; They had the house painted; It costs 50 dollars to have a tooth filled। অর্থ: কাজটা অন্যে করেছে, subject ব্যবস্থা করেছে মাত্র। 'Jamil had the roof repaired' মানে [[Jamil arranged for somebody else to repair the roof]] — নিজে মেরামত করেনি। ★",
+        "দুই কাঠামোর তফাত object-এ: had John wash (John ব্যক্তি, কাজ করে) বনাম had the car washed (car বস্তু, কাজটা তার ওপর হয়)। পরীক্ষায় এই জোড়া উল্টে দেওয়াই প্রধান ফাঁদ: ((had it mend, had his hair to cut, had the house paint)) — সব ভুল।",
+        "**ব্যতিক্রম: have + ব্যক্তি + verb-ing**\n\nকারো প্রচেষ্টায় কেউ কোনো কাজে লেগে গেছে/চলমান আছে বোঝালে have + ব্যক্তি + -ing হয়: The film soon had us crying, He had us laughing all through the meal, They hope they will soon have you walking again। ★ সাধারণ নির্দেশে V1, চলমান অবস্থায় -ing — অর্থ দেখে ঠিক করতে হয়।",
+        "Have-এর tense অনুযায়ী রূপ বদলায় (have/has/had), কিন্তু পরের মূল verb-এর রূপ বদলায় না: I have had a number of pages Xeroxed — এখানে প্রথম had perfect-এর, Xeroxed-ই V3। My mother had her photo taken by a photographer — by দিয়ে কর্তা যোগ করা যায়।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Get — বুঝিয়ে করানো, আর get something done ★",
+       "paras": [
+        "**Get + ব্যক্তি + to + V1**\n\nকাঠামো: __Subject + get + ব্যক্তি + to-infinitive__। এটাই get-এর আলাদা চিহ্ন — make/have/let-এর মতো bare infinitive নয়। I'll get an electrician to mend the heating, Ellen got Marvin to type her paper, My parents got me to stay inside, I must get you to clean this floor। ★ ((got Marvin type, got me stay)) ভুল।",
+        "অর্থে get মাঝামাঝি জোরের: বুঝিয়ে, রাজি করিয়ে, চেষ্টা করে করানো। My father had me go there (নির্দেশ দিলেন) বনাম My father got me to go there (বলে-কয়ে পাঠালেন) — সূক্ষ্ম তফাত, কিন্তু কাঠামোর তফাতটা পরীক্ষায় সরাসরি আসে।",
+        "**Get + বস্তু + V3 (get something done)**\n\nকাঠামো: __Subject + get + বস্তু + past participle__। I got the work done, I got my car repaired, Babul got his transcripts sent to the university, We must get the house cleaned before mother comes। Have something done-এর সঙ্গে অর্থ প্রায় এক; get-এ চেষ্টা/তাগিদের ভাব একটু বেশি: I will get it completed by tonight-এ দৃঢ় প্রতিশ্রুতি বোঝায়। ★",
+        "**দুর্ঘটনা/অনিচ্ছাকৃত ক্ষতিতেও get + বস্তু + V3**\n\nI got my leg broken in an accident, She got her hand cut, While cooking she got her hand burnt — এখানে কেউ করায়নি, subject-এর ক্ষতি হয়েছে; তবু কাঠামো একই। ((got my leg broke / was broken)) ভুল, broken-ই হবে। ★",
+        "Get-এর অন্য ব্যবহারের সঙ্গে গুলিয়ো না: get + noun (পাওয়া: get a ticket), get + adjective (হয়ে যাওয়া: getting older), get to + place (পৌঁছানো), have got to (বাধ্যবাধকতা)। Causative চিনবে object-এর পর আরেকটা verb দেখে।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Let — অনুমতি দেওয়া ★",
+       "paras": [
+        "**Let**\n\nকাঠামো: __Subject + let + ব্যক্তি/বস্তু + bare infinitive (V1)__। My mother let me stay out late, He did not let me play the guitar / see what she was painting, Don't let that bother you, Let him choose what he likes। to কখনোই নয়: ((let me to go home)) ভুল, Let me go home ঠিক। ★",
+        "অর্থ সবসময় অনুমতি/বাধা না দেওয়া: The teacher let the students think for five minutes, The teacher let everyone go home early — এখানে permit/allowed বসালে কাঠামো ভাঙে, কারণ permit/allow-এর পর to লাগে; শূন্যস্থানের পর bare verb থাকলেই let।",
+        "**Let-এর passive রূপ**\n\nবস্তু দিয়ে passive অর্থে: __let + বস্তু + be + V3__ — Let the task be done as directed, Let the house be sold, Let him be arrested। আর ব্যক্তির passive-এ let থেকে যায়: [[He was let go]] ঠিক, ((was let to go)) ভুল। ★",
+        "Let-এর তিন রূপই let (let–let–let), -ing রূপ letting। প্রস্তাব বোঝাতে Let's + V1: Let's get Rana to perform properly — এখানে let's-এর পর get causative, তারপর আবার to-infinitive; দুই স্তরের কাঠামো একসঙ্গে আসতে পারে।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Help — দুটোই চলে ★",
+       "paras": [
+        "**Help**\n\nকাঠামো: __Subject + help + ব্যক্তি + V1 অথবা to + V1__ — দুটোই শুদ্ধ, bare infinitive বেশি প্রচলিত। We helped him finish the work / to finish the work, Help me do the sum, We have to help her find her keys। পরীক্ষায় দুটো অপশনই থাকলে বইয়ের key সাধারণত bare form-এর দিকে যায়, কিন্তু to-ওয়ালাটা ব্যাকরণে ভুল নয় — এটা জেনে রাখো। ★",
+        "Help-এর পর ব্যক্তি ছাড়া সরাসরি verb-ও হয়: Help lift the box, Can you help find my keys? আর help with + noun: help with the household work। কিন্তু She got her servant to help her — এখানে get-এর কারণে to এসেছে, help-এর কারণে নয়।",
+        "কোনটা causative verb — এমন প্রশ্নে help-ই উত্তর হয় do/cause/happen-এর বিপরীতে: Which one of the following is a causative verb? — [[help]]। Cause শব্দটা অর্থে কাছাকাছি হলেও এই পাঁচের তালিকায় নেই। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "অর্থের জোর: make, get, have, let, help",
+       "paras": [
+        "একই কাজ পাঁচভাবে বললে জোরের ক্রমটা এমন: __make__ (বাধ্য করলাম) > __get__ (বুঝিয়ে রাজি করালাম) > __have__ (দায়িত্ব দিয়ে করালাম) > __let__ (করতে দিলাম) > __help__ (করতে সাহায্য করলাম)। The teacher made us work (জোর), got us to work (বুঝিয়ে), had us work (নির্দেশে), let us work (অনুমতি), helped us work (সাহায্য)।",
+        "পরীক্ষায় অর্থ দিয়ে verb বাছাই আসে শূন্যস্থানের পরের রূপ দেখে: পরের verb-এ to থাকলে get (I must — you to clean: get), bare verb থাকলে make/have/let-এর যেকোনো, V3 থাকলে have/get। অর্থাৎ ((কাঠামোই উত্তর বলে দেয়)) — আগে পরের রূপটা দেখো, তারপর অর্থ মেলাও। ★",
+        "কিছু verb causative-এর মতো আচরণ করলেও তালিকার বাইরে: force, persuade, allow, permit, order, ask, tell — এদের সবার পর __to + V1__ লাগে (forced him to go, allowed him to go)। Make/let-এর bare infinitive-এর সঙ্গে এগুলো গুলিয়ো না।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Active বনাম passive কাঠামো ★",
+       "paras": [
+        "**Active**\n\nMake/have/let + ব্যক্তি + V1; get + ব্যক্তি + to + V1; help + ব্যক্তি + (to) V1; have/get + বস্তু + V3। শেষেরটা দেখতে passive-এর মতো হলেও বাক্যটা active — subject-ই ব্যবস্থা করেছে: I had my car repaired (আমি মেরামত করিয়েছি)।",
+        "**Passive**\n\nMake-এর passive-এ to ফেরে: We were made to laugh। Let-এর passive: He was let go; Let the task be done। Have/get something done-কে সাধারণত passive করা হয় না, কারণ অর্থটাই passive-ঘেঁষা। 'Lina called a repairer and he fixed the desk' = [[Lina had her reading desk repaired]] — এই রূপান্তরটাই পরীক্ষার প্রিয় প্রশ্ন। ★",
+        "**কর্তা যোগ করা**\n\nHave/get + বস্তু + V3-এর পর by + কর্তা বসতে পারে: Karim had his car repaired by a mechanic, I got the work done by him। by থাকলেও V3-ই থাকে, ((done by him-এর বদলে doing by him)) ভুল।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে ফাঁদ-ছক ★",
+       "rows": [
+        [
+         "জোড়া",
+         "কখন কোনটা",
+         "মনে রাখো"
+        ],
+        [
+         "make/have/let + ব্যক্তি",
+         "bare infinitive (V1)",
+         "made him do, had John wash, let me go"
+        ],
+        [
+         "get + ব্যক্তি",
+         "to + V1",
+         "got Marvin to type ★"
+        ],
+        [
+         "have/get + বস্তু",
+         "past participle (V3)",
+         "had it mended, got the work done ★"
+        ],
+        [
+         "help + ব্যক্তি",
+         "V1 বা to + V1",
+         "helped him (to) finish"
+        ],
+        [
+         "be made (passive)",
+         "to + V1",
+         "were made to laugh ★"
+        ],
+        [
+         "let + বস্তু (passive)",
+         "be + V3",
+         "let the task be done"
+        ],
+        [
+         "have + ব্যক্তি + -ing",
+         "চলমান অবস্থা",
+         "had us laughing, have you walking"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "পাঁচ verb-এর রূপ ★",
+       "rows": [
+        [
+         "Verb",
+         "Present",
+         "Past",
+         "Past participle",
+         "-ing"
+        ],
+        [
+         "make",
+         "make / makes",
+         "made",
+         "made",
+         "making"
+        ],
+        [
+         "have",
+         "have / has",
+         "had",
+         "had",
+         "having"
+        ],
+        [
+         "get",
+         "get / gets",
+         "got",
+         "got / gotten",
+         "getting"
+        ],
+        [
+         "let",
+         "let / lets",
+         "let",
+         "let",
+         "letting"
+        ],
+        [
+         "help",
+         "help / helps",
+         "helped",
+         "helped",
+         "helping"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Causative বনাম factitive, copulative ও want/need",
+       "paras": [
+        "**Factitive verb**\n\nThey elected him captain — এখানে elected causative নয়, [[factitive verb]], কারণ object-এর পর objective complement (captain) বসেছে, আরেকটা verb নয়। Make, name, elect, select, call, appoint, choose, crown, consider, deem — এরা factitive হতে পারে। পরীক্ষায় causative অপশন দিয়ে এই ফাঁদটা দেওয়া হয়। ★",
+        "**Copulative / linking verb**\n\nThe dog went mad — went এখানে [[copulative verb]], causative নয়; mad adjective complement। River flows, She sleeps — এগুলো intransitive। Causative চেনার শর্ত একটাই: ((object-এর পর আরেকটা verb, আর কাজটা অন্যে করছে))।",
+        "**Want / need + বস্তু + V3**\n\nHave/get-এর মতো want, need, would like-এর পরও বস্তু + past participle হয়: My boss wants the work finished before long, I want to have it done within a week, The car needs repairing / needs to be repaired। ব্যক্তি থাকলে want + ব্যক্তি + to + V1: I want you to do it — এখানে bare infinitive হয় না। ★",
+        "**Tense বদলালেও কাঠামো এক**\n\nCausative verb-টাই tense অনুযায়ী বদলায়, মূল verb-এর রূপ স্থির থাকে: makes us work, made us work, will make us work; has his hair cut, had his hair cut, will have his hair cut। Yesterday থাকলে got his car repaired, ((gets / have got)) নয় — সময়ের শব্দ দেখে causative-এর tense ঠিক করো।"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "ফাঁদ",
+         "কেন ভুল",
+         "ঠিকটা"
+        ],
+        [
+         "He made me to do it",
+         "active make-এর পর to হয় না",
+         "He made me do it"
+        ],
+        [
+         "We were made laugh",
+         "passive-এ to ফিরে আসে",
+         "We were made to laugh ★"
+        ],
+        [
+         "I got him do so",
+         "get + ব্যক্তির পর to লাগে",
+         "I got him to do so"
+        ],
+        [
+         "Let me to go home",
+         "let-এর পর bare infinitive",
+         "Let me go home"
+        ],
+        [
+         "I had it mend / had his hair to cut",
+         "বস্তুর পর V3",
+         "had it mended; had his hair cut ★"
+        ],
+        [
+         "Kathy had John fixed her car",
+         "ব্যক্তির পর V1, V3 নয়",
+         "Kathy had John fix her car"
+        ],
+        [
+         "I got my leg broke",
+         "বস্তুর পর past participle",
+         "I got my leg broken"
+        ],
+        [
+         "He got the work to be done",
+         "get + বস্তু + V3, to be নয়",
+         "He got the work done"
+        ],
+        [
+         "allowed him go / forced him go",
+         "allow/force-এর পর to লাগে",
+         "allowed/forced him to go"
+        ],
+        [
+         "cause = causative verb তালিকায়",
+         "তালিকা পাঁচটি: make have get let help",
+         "help-ই উত্তর ★"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "চার shortcut মুখস্থ: ১) make/have/let/help + ব্যক্তি + V1; ২) have/get + বস্তু + V3; ৩) make/let + বস্তু + V1; ৪) get + ব্যক্তি + to + V1। ★",
+        "Object ব্যক্তি না বস্তু — এটাই পুরো অধ্যায়ের চাবি। ব্যক্তি কাজ করে (V1/to+V1), বস্তুর ওপর কাজ হয় (V3)।",
+        "Passive make-এ to ফেরে (were made to laugh), let-এর passive-এ be + V3 (let the task be done) আর He was let go। ★",
+        "Have/get something done-এর অর্থ: নিজে নয়, অন্যে দিয়ে করানো — I couldn't mend it, so I had it mended (37th BCS)। ★",
+        "জন্মগত causative জোড়া: rise–raise, eat–feed, see–show, know–inform, learn–teach, fall–fell, dive–dip, sit–set। 'Dip, feed, fell, raise, set' সবই causative। ★",
+        "Help-এর পর V1 ও to + V1 দুটোই শুদ্ধ; force/allow/permit/persuade-এর পর শুধু to + V1।"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "Make = বাধ্য করা, get = বুঝিয়ে করানো, have = দায়িত্ব দিয়ে করানো, let = অনুমতি, help = সাহায্য।",
+        "ব্যক্তি থাকলে: make/have/let + V1, get + to + V1, help + (to) V1।",
+        "বস্তু থাকলে: have/get + V3 — had his hair cut, got the work done, got my leg broken।",
+        "Passive: be made + to + V1; let + বস্তু + be + V3; He was let go।",
+        "Have + ব্যক্তি + -ing = চলমান অবস্থা: had us laughing, have you walking again।",
+        "শূন্যস্থানের পরের রূপ দেখে verb বাছো: to থাকলে get, V3 থাকলে have/get, bare থাকলে make/have/let।"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-19-causative-verb.pdf"
+    },
+    {
+     "id": "group-verb",
+     "title": "20. Group Verb / Phrasal Verb",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Group Verb",
+      "Phrasal Verb",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "[[Group verb বা phrasal verb মানে একটি মূল verb-এর সঙ্গে adverb/preposition (particle) জুড়ে তৈরি হওয়া নতুন অর্থের verb]] — put মানে রাখা, কিন্তু __put off__ মানে স্থগিত করা, __put out__ মানে নেভানো, __put up with__ মানে সহ্য করা। অর্থটা verb দেখে নয়, [[verb + particle মিলিয়ে]] বুঝতে হয়। ★"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে মূল verb ধরে পরিবার আকারে পড়ো: break, bring, call, come, get, give, go, look, make, put, run, set, take, turn — এক পরিবারের সব particle একসঙ্গে পড়লে অর্থের তফাত চোখে পড়ে এবং পরীক্ষায় অপশনগুলো সাধারণত একই পরিবার থেকেই আসে। ★",
+        "তারপর particle-এর সাধারণ ভাব ধরো: __up__ = সম্পূর্ণ/বৃদ্ধি, __out__ = বাইরে/শেষ/প্রকাশ, __off__ = বিচ্ছিন্ন/বন্ধ/শুরু, __down__ = নিচে/কমে যাওয়া, __over__ = উপর দিয়ে/আবার/শেষ, __through__ = ভিতর দিয়ে/শেষ পর্যন্ত, __away__ = দূরে/অদৃশ্য, __back__ = ফিরে/প্রত্যাহার। তবে এটা শুধু আন্দাজ — ((শেষ অর্থটা মুখস্থই করতে হয়)), কারণ সব জায়গায় particle-এর ভাব খাটে না।",
+        "শূন্যস্থানের প্রশ্নে আগে পুরো বাক্যের বাংলা অর্থ ধরো, তারপর ভাবো কোন group verb সেই অর্থ দেয়। অপশনে শুধু particle থাকলে আগের verb-টাই মূল verb; অপশনে পুরো group verb থাকলে বাক্যের subject/object-এর সঙ্গে মিলিয়ে দেখো। ★",
+        "একই group verb-এর একাধিক অর্থ আলাদা করে মনে রাখো: __take off__ = খুলে ফেলা আবার বিমান ওড়া; __go off__ = বিস্ফোরিত হওয়া আবার অ্যালার্ম বাজা আবার খাবার নষ্ট হওয়া; __make out__ = বুঝতে পারা আবার কোনোমতে দেখা/শোনা। বাক্যের প্রসঙ্গই ঠিক করে কোন অর্থ। ★",
+        "Separable কিনা খেয়াল করো: object pronoun (it/them/him) হলে separable verb-এ pronoun মাঝখানে বসে — turn __it__ off (turn off it নয়)। Inseparable-এ কখনোই মাঝখানে নয় — look after __him__। ★",
+        "শেষে বিপরীত জোড়াগুলো একসঙ্গে ঝালাই করো: put on ↔ take off, turn on ↔ turn off, bring up ↔ bring down, go up ↔ go down, look up to ↔ look down on, give in ↔ hold out।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Group Verb কী, কেন আলাদা করে পড়তে হয় ★",
+       "paras": [
+        "**Group verb / phrasal verb**\n\nএকটি সাধারণ verb-এর পরে adverb বা preposition বসে যখন পুরো জুটিটা একটি নতুন, অনেক সময় সম্পূর্ণ আলাদা অর্থ দেয়, তখন তাকে group verb বা phrasal verb বলে। যেমন look মানে তাকানো, কিন্তু __look after__ মানে দেখাশোনা করা, __look for__ মানে খোঁজা, __look into__ মানে তদন্ত করা, __look up to__ মানে শ্রদ্ধা করা। ★",
+        "পেছনের ছোট শব্দটাকে বলে __particle__। Particle কখনো adverb-এর মতো কাজ করে (turn the light __off__), কখনো preposition-এর মতো object নেয় (look __after__ the baby), কখনো দুটোই থাকে (put __up with__ noise, look __forward to__ meeting) — এগুলো three-word phrasal verb।",
+        "**কেন পরীক্ষায় এত আসে**\n\nকারণ এখানে ব্যাকরণের নিয়মের চেয়ে শব্দভাণ্ডার যাচাই হয়, আর একটি verb দিয়েই অনেক প্রশ্ন বানানো যায়। প্রশ্ন আসে মূলত চারভাবে: শূন্যস্থানে particle/group verb, underlined group verb-এর অর্থ, অর্থের সঙ্গে মেলে এমন group verb বাছাই, আর সঠিক বাক্য বাছাই। অনুবাদভিত্তিক প্রশ্নও আসে — 'ছেলেটি দেখতে তার বাবার মতো' = The boy __takes after__ his father। ★",
+        "**Verbal idiom-এর সঙ্গে সম্পর্ক**\n\nকিছু group verb আবার idiom-এর মতো: __come to light__ (প্রকাশ পাওয়া), __fall flat__ (ব্যর্থ হওয়া), __stand on end__ (ভয়ে লোম খাড়া হওয়া), __go back on one's word__ (কথা না রাখা)। এগুলোর অর্থ শব্দ ধরে ধরে বের করা যায় না, পুরোটা একসঙ্গে মনে রাখতে হয়।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "গঠন: separable, inseparable, transitive, intransitive ★",
+       "paras": [
+        "**Transitive বনাম intransitive**\n\nযে group verb-এর পরে object লাগে তা transitive: put __off__ the meeting, look __up__ the word। যার পরে object লাগে না তা intransitive: The plane took __off__; Cholera broke __out__। একই verb দুই রকমই হতে পারে: The meeting broke __up__ (intransitive), They broke __up__ the meeting (transitive)।",
+        "**Separable phrasal verb**\n\nTransitive group verb-এর object-কে verb ও particle-এর মাঝখানে বা particle-এর পরে — দুই জায়গাতেই বসানো যায়: turn __off__ the light = turn the light __off__; put __on__ your coat = put your coat __on__। কিন্তু object pronoun হলে ((মাঝখানে বসাতেই হয়)): turn __it__ off, put __it__ on, fill __it__ in, call __him__ up। ★",
+        "**Inseparable phrasal verb**\n\nএদের object সবসময় পুরো group verb-এর পরে বসে, মাঝখানে কখনো নয়: look after __the children__ (look the children after নয়), put up with __the noise__, run into __an old friend__, come across __a letter__, get over __the shock__, take after __her mother__। Three-word phrasal verb (look forward to, put up with, get away with, live up to, run out of, make up for) সবসময় inseparable। ★",
+        "**Particle নাকি preposition — চেনার পরীক্ষা**\n\nParticle হলে object মাঝখানে আনা যায় (bring __the topic__ up), preposition হলে যায় না (look __after__ the baby — look the baby after হয় না)। আরেক পরীক্ষা: adverbial particle-এ জোর পড়ে (turn it __OFF__), preposition-এ সাধারণত পড়ে না। পরীক্ষায় 'কোন বাক্যটি সঠিক' ধরনের প্রশ্নে এই পার্থক্যই যাচাই হয়: Please __take off__ your shoes সঠিক, take of/out of your shoes নয়। ★",
+        "**Tense ও form**\n\nGroup verb-এর tense মূল verb-এই বদলায়, particle অপরিবর্তিত থাকে: take off → took off → taken off; bring up → brought up; put up with → put up with (put-এর সব form একই)। Gerund/infinitive-ও হয়: I look forward to __seeing__ you — এখানে to preposition বলে পরে verb+ing, ((to see নয়))। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Particle বদলালেই অর্থ বদলায় — particle-এর সাধারণ ভাব ★",
+       "paras": [
+        "**Up — উপরে, বৃদ্ধি, সম্পূর্ণ শেষ**\n\nদাম/তাপ বাড়া: prices go __up__। সম্পূর্ণ করা: fill __up__, use __up__, eat __up__। হাজির হওয়া: turn __up__, show __up__, come __up__। লালন/তোলা: bring __up__ a child, put __up__ a notice। হাল ছাড়া: give __up__। ★",
+        "**Out — বাইরে, প্রকাশ, শেষ হয়ে যাওয়া**\n\nপ্রকাশ/বের হওয়া: come __out__, bring __out__, break __out__, find __out__। শেষ: run __out__ of money, die __out__, sell __out__। নেভানো/মোছা: put __out__ the lamp, blow __out__, cross __out__। বণ্টন: give __out__, hand __out__। ★",
+        "**Off — বিচ্ছিন্ন, বন্ধ, দূরে, শুরু**\n\nখুলে/ছেড়ে: take __off__ shoes, cut __off__, break __off__। বন্ধ/স্থগিত: turn __off__, put __off__, call __off__। যাত্রা শুরু: set __off__, take __off__ (বিমান)। হঠাৎ: go __off__ (বোমা/অ্যালার্ম)। ★",
+        "**Down — নিচে, কমা, লেখা, ভেঙে পড়া**\n\nকমা: cut __down__, bring __down__, die __down__। লিখে রাখা: write __down__, put __down__, take __down__, note __down__। ভেঙে/নষ্ট: break __down__, burn __down__, knock __down__। প্রত্যাখ্যান: turn __down__ an offer, let __down__। ★",
+        "**Over — উপর দিয়ে, আবার, শেষ, হস্তান্তর**\n\nপরীক্ষা/পড়া: go __over__, look __over__, read __over__, think __over__। শেষ/অতিক্রম: get __over__ (সেরে ওঠা), tide __over__। হস্তান্তর: hand __over__, take __over__, turn __over__। উল্টে যাওয়া: fall __over__, knock __over__। ★",
+        "**Through — ভিতর দিয়ে, শেষ পর্যন্ত, সফল**\n\nঅভিজ্ঞতা: go __through__ sufferings। শেষ করা/পাস: get __through__ the exam, read __through__। যোগাযোগ: get __through__ to someone। ভেদ করে ঢোকা: break __through__। ★",
+        "**Away — দূরে, অদৃশ্য, বিলিয়ে দেওয়া**\n\nপালানো: run __away__, get __away__। মারা যাওয়া: pass __away__। দান/বিলি: give __away__। সরিয়ে রাখা: put __away__, throw __away__ (ফেলে দেওয়া)। মিলিয়ে যাওয়া: die __away__, fade __away__।",
+        "**Back — ফিরে, প্রত্যাহার, আটকে রাখা**\n\nফেরত: give __back__, bring __back__, call __back__। কথা ফেরানো: go __back__ on one's word, take __back__। আটকে রাখা: hold __back__, keep __back__। আগের অবস্থায় ফেরা: bounce __back__, come __back__।",
+        "**On / in / for / after / by / into / across**\n\n__On__ = চালিয়ে যাওয়া (carry on, go on, keep on), পরা (put on), নির্ভর (depend on)। __In__ = ভিতরে ঢোকা/জমা (hand in, fill in, give in = হার মানা)। __For__ = উদ্দেশ্য/খোঁজ (look for, call for, send for, stand for)। __After__ = পেছনে/যত্ন (run after, look after, take after = সদৃশ হওয়া)। __By__ = পাশ দিয়ে/মেনে চলা (pass by, go by, abide by, stand by)। __Into__ = ভিতরে প্রবেশ/রূপান্তর (break into, run into, turn into)। __Across__ = হঠাৎ পাওয়া (come across, run across)। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Act, Bear, Blow, Break, Bring, Burst ★",
+       "rows": [
+        [
+         "Group Verb",
+         "অর্থ",
+         "মনে রাখার উদাহরণ-ভাব"
+        ],
+        [
+         "act for",
+         "পক্ষে কাজ করা (on behalf of)",
+         "act for the clients"
+        ],
+        [
+         "act on / act upon",
+         "অনুসারে কাজ করা",
+         "act on/upon advice ★"
+        ],
+        [
+         "act under",
+         "আদেশ অনুসারে কাজ করা",
+         "act under orders"
+        ],
+        [
+         "act up",
+         "খারাপ আচরণ করা, ঝামেলা করা",
+         "kids act up"
+        ],
+        [
+         "act up to",
+         "অনুসারে কাজ করা, প্রত্যাশা পূরণ করা",
+         "act up to father's advice"
+        ],
+        [
+         "bear away / bear off",
+         "জয় করে নেওয়া",
+         "bear off the trophy"
+        ],
+        [
+         "bear on / bear upon",
+         "সম্পর্কিত হওয়া, প্রভাব ফেলা",
+         "comment bears on the subject"
+        ],
+        [
+         "bear out",
+         "সমর্থন করা, সত্য প্রমাণ করা (confirm)",
+         "evidence bears out ★"
+        ],
+        [
+         "bear with",
+         "সহ্য করা (tolerate)",
+         "bear with such insult ★"
+        ],
+        [
+         "blow away",
+         "উড়িয়ে নেওয়া, সহজে হারানো",
+         "storm blew away"
+        ],
+        [
+         "blow off",
+         "নির্গত করা, ছেড়ে দেওয়া",
+         "engine blows off CO2"
+        ],
+        [
+         "blow out",
+         "নেভানো, নিভে যাওয়া",
+         "blow out the lamp ★"
+        ],
+        [
+         "blow over",
+         "কেটে যাওয়া (ঝড়/বিতর্ক)",
+         "storm will blow over"
+        ],
+        [
+         "blow up",
+         "বিস্ফোরণে উড়িয়ে দেওয়া, ফুলানো",
+         "blew up the building"
+        ],
+        [
+         "break away",
+         "ছিন্ন হয়ে পালানো, সম্পর্ক ছিন্ন করা",
+         "break away from"
+        ],
+        [
+         "break down",
+         "ভেঙে পড়া, নষ্ট হওয়া, কান্নায় ভেঙে পড়া",
+         "car broke down ★"
+        ],
+        [
+         "break in / break on",
+         "কথার মাঝে বাধা দেওয়া",
+         "don't break in"
+        ],
+        [
+         "break into",
+         "ভেঙে/বলপূর্বক প্রবেশ করা",
+         "thieves broke into ★"
+        ],
+        [
+         "break off",
+         "হঠাৎ থেমে যাওয়া, সম্পর্ক ছিন্ন করা",
+         "broke off in the middle"
+        ],
+        [
+         "break out",
+         "হঠাৎ ছড়িয়ে পড়া, প্রাদুর্ভাব (outbreak)",
+         "cholera broke out ★"
+        ],
+        [
+         "break through",
+         "ভেদ করে ঢোকা, বাধা অতিক্রম করা",
+         "break through the gate"
+        ],
+        [
+         "break up",
+         "শেষ/ছুটি হওয়া, ভেঙে যাওয়া, ছত্রভঙ্গ",
+         "school breaks up ★"
+        ],
+        [
+         "bring about",
+         "ঘটানো, ঘটার কারণ হওয়া (cause)",
+         "bring about his ruin ★"
+        ],
+        [
+         "bring back",
+         "ফিরিয়ে আনা",
+         "bring back memories"
+        ],
+        [
+         "bring down",
+         "কমানো, নামানো",
+         "bring down prices"
+        ],
+        [
+         "bring forth",
+         "উৎপন্ন করা, জন্ম দেওয়া (produce)",
+         "bring forth good crops ★"
+        ],
+        [
+         "bring forward",
+         "আগে আনা, উপস্থাপন করা",
+         "bring forward the date"
+        ],
+        [
+         "bring in",
+         "আনা, প্রবর্তন করা, আয় করা",
+         "bring in a bill"
+        ],
+        [
+         "bring off",
+         "সফলভাবে সম্পন্ন করা",
+         "bring off a deal"
+        ],
+        [
+         "bring out",
+         "প্রকাশ করা, বের করে আনা (publish)",
+         "book was brought out ★"
+        ],
+        [
+         "bring round",
+         "জ্ঞান ফেরানো, মত বদলাতে রাজি করানো",
+         "bring round the patient"
+        ],
+        [
+         "bring through",
+         "সুস্থ করে তোলা, উদ্ধার করা (cure)",
+         "doctors bring him through"
+        ],
+        [
+         "bring up",
+         "লালন-পালন করা, প্রসঙ্গ তোলা (rear)",
+         "brought up by grandmother ★"
+        ],
+        [
+         "burst into",
+         "হঠাৎ শুরু করা (কান্না/হাসি)",
+         "burst into tears ★"
+        ],
+        [
+         "burst out",
+         "হঠাৎ ফেটে পড়া/বলে ওঠা",
+         "burst out laughing"
+        ],
+        [
+         "burst upon",
+         "হঠাৎ দৃষ্টিগোচর হওয়া",
+         "burst upon the view"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Call, Carry, Cast, Catch, Come, Cut ★",
+       "rows": [
+        [
+         "Group Verb",
+         "অর্থ",
+         "মনে রাখার উদাহরণ-ভাব"
+        ],
+        [
+         "call at",
+         "কোথাও থামা/যাওয়া (স্থান)",
+         "call at the station"
+        ],
+        [
+         "call back",
+         "ফিরে ফোন করা, ফেরত ডাকা",
+         "call me back"
+        ],
+        [
+         "call for",
+         "দাবি করা, প্রয়োজন হওয়া, ডেকে আনা",
+         "call for an explanation ★"
+        ],
+        [
+         "call in",
+         "ডেকে পাঠানো (ডাক্তার/বিশেষজ্ঞ), প্রত্যাহার",
+         "call in a doctor ★"
+        ],
+        [
+         "call off",
+         "প্রত্যাহার/বাতিল করা (cancel)",
+         "call off the strike ★"
+        ],
+        [
+         "call on / call upon",
+         "দেখা করতে যাওয়া, আহ্বান জানানো",
+         "call on me yesterday ★"
+        ],
+        [
+         "call out",
+         "চিৎকার করে ডাকা",
+         "call out his name"
+        ],
+        [
+         "call up",
+         "ফোন করা, স্মরণ করা",
+         "call up the man ★"
+        ],
+        [
+         "carry away",
+         "বয়ে নিয়ে যাওয়া, আবেগে ভাসানো",
+         "carried away by emotion"
+        ],
+        [
+         "carry forward",
+         "এগিয়ে নেওয়া (হিসাব)",
+         "carry forward the balance"
+        ],
+        [
+         "carry off",
+         "জয় করা, মেরে ফেলা (রোগে)",
+         "carry off the prize"
+        ],
+        [
+         "carry on",
+         "চালিয়ে যাওয়া (continue)",
+         "carry on your study ★"
+        ],
+        [
+         "carry out",
+         "পালন/কার্যকর করা (execute)",
+         "carry out orders ★"
+        ],
+        [
+         "carry over",
+         "স্থগিত রাখা, পরের পৃষ্ঠায় নেওয়া",
+         "carry over to next year"
+        ],
+        [
+         "carry through",
+         "শেষ পর্যন্ত সফল করা",
+         "carry through the plan"
+        ],
+        [
+         "cast aside",
+         "একপাশে সরিয়ে রাখা",
+         "cast aside doubts"
+        ],
+        [
+         "cast away",
+         "ফেলে দেওয়া",
+         "cast away old clothes"
+        ],
+        [
+         "cast down",
+         "বিষণ্ণ করা",
+         "cast down by failure"
+        ],
+        [
+         "cast off",
+         "ত্যাগ করা, ছেড়ে দেওয়া",
+         "cast off old habits"
+        ],
+        [
+         "catch on",
+         "বুঝতে পারা, জনপ্রিয় হওয়া",
+         "catch on quickly"
+        ],
+        [
+         "catch out",
+         "ভুল ধরতে পারা",
+         "catch out the liar"
+        ],
+        [
+         "catch up",
+         "ধরে ফেলা, পিছিয়ে পড়া পূরণ করা",
+         "catch up with others ★"
+        ],
+        [
+         "come about",
+         "ঘটা (happen)",
+         "how did it come about ★"
+        ],
+        [
+         "come across",
+         "হঠাৎ পেয়ে যাওয়া/দেখা হওয়া",
+         "came across an old friend ★"
+        ],
+        [
+         "come along",
+         "এগিয়ে চলা, সঙ্গে আসা",
+         "come along with me"
+        ],
+        [
+         "come by",
+         "পাওয়া (কষ্টে), পাশ দিয়ে যাওয়া",
+         "hard to come by"
+        ],
+        [
+         "come down",
+         "নেমে আসা, কমা",
+         "prices came down"
+        ],
+        [
+         "come down on",
+         "কঠোর শাস্তি/ভর্ৎসনা করা",
+         "come down on the culprit"
+        ],
+        [
+         "come down with",
+         "অসুখে পড়া",
+         "came down with flu"
+        ],
+        [
+         "come for",
+         "আক্রমণ করতে আসা, নিতে আসা",
+         "came for me"
+        ],
+        [
+         "come forward",
+         "এগিয়ে আসা (সাহায্যে)",
+         "come forward to help"
+        ],
+        [
+         "come from",
+         "থেকে আসা, বংশোদ্ভূত হওয়া",
+         "come from a noble family"
+        ],
+        [
+         "come in",
+         "ভিতরে আসা, কাজে লাগা",
+         "come in, please"
+        ],
+        [
+         "come into",
+         "উত্তরাধিকার পাওয়া",
+         "come into property"
+        ],
+        [
+         "come of",
+         "ফল হওয়া, বংশ থেকে আসা",
+         "nothing came of it"
+        ],
+        [
+         "come off",
+         "সফল হওয়া, খুলে যাওয়া",
+         "plan came off"
+        ],
+        [
+         "come on",
+         "এগিয়ে যাও, শুরু হওয়া, তাড়াতাড়ি করো",
+         "come on!"
+        ],
+        [
+         "come out",
+         "প্রকাশিত হওয়া, বেরিয়ে আসা",
+         "book came out ★"
+        ],
+        [
+         "come over",
+         "এসে দেখা করা, প্রভাব ফেলা",
+         "come over to my house"
+        ],
+        [
+         "come round",
+         "সেরে ওঠা, মত বদলানো, ঘুরে আসা",
+         "patient will come round ★"
+        ],
+        [
+         "come through",
+         "সফলভাবে পার হওয়া, পৌঁছানো",
+         "come through difficulties"
+        ],
+        [
+         "come to",
+         "জ্ঞান ফেরা, মোট হওয়া",
+         "come to senses"
+        ],
+        [
+         "come up",
+         "উঠে আসা, হাজির হওয়া, প্রসঙ্গ ওঠা",
+         "question came up"
+        ],
+        [
+         "come up with",
+         "প্রস্তাব/সমাধান নিয়ে আসা",
+         "come up with an idea ★"
+        ],
+        [
+         "come upon",
+         "হঠাৎ পাওয়া",
+         "come upon a treasure"
+        ],
+        [
+         "cut across",
+         "আড়াআড়ি যাওয়া, সবার ক্ষেত্রে প্রযোজ্য",
+         "cut across the field"
+        ],
+        [
+         "cut back",
+         "কমানো (খরচ)",
+         "cut back on spending"
+        ],
+        [
+         "cut down",
+         "কেটে ফেলা, কমানো",
+         "cut down trees"
+        ],
+        [
+         "cut down on",
+         "কমিয়ে দেওয়া (ব্যয়/অভ্যাস)",
+         "cut down on smoking ★"
+        ],
+        [
+         "cut in",
+         "কথার মাঝে বাধা দেওয়া, সামনে ঢুকে পড়া",
+         "don't cut in ★"
+        ],
+        [
+         "cut off",
+         "বিচ্ছিন্ন করা, কেটে ফেলা, সংযোগ ছিন্ন",
+         "cut off electricity ★"
+        ],
+        [
+         "cut out",
+         "বাদ দেওয়া, কেটে বের করা, উপযুক্ত হওয়া",
+         "cut out for the job"
+        ],
+        [
+         "cut short",
+         "সংক্ষিপ্ত করা, মাঝপথে থামানো",
+         "cut short the speech"
+        ],
+        [
+         "cut up",
+         "টুকরো করা, মর্মাহত হওয়া",
+         "cut up into pieces"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Die, Do, Draw, Fall, Get ★",
+       "rows": [
+        [
+         "Group Verb",
+         "অর্থ",
+         "মনে রাখার উদাহরণ-ভাব"
+        ],
+        [
+         "die away",
+         "মিলিয়ে যাওয়া (শব্দ)",
+         "sound died away"
+        ],
+        [
+         "die down",
+         "কমে আসা, শান্ত হওয়া",
+         "controversy died down ★"
+        ],
+        [
+         "die for",
+         "জন্য প্রাণ দেওয়া/ব্যাকুল হওয়া",
+         "die for the country"
+        ],
+        [
+         "die from",
+         "কারণে মারা যাওয়া (ক্ষত/অতিরিক্ত)",
+         "died from his wounds ★"
+        ],
+        [
+         "die in",
+         "অবস্থায় মারা যাওয়া",
+         "die in harness/peace"
+        ],
+        [
+         "die of",
+         "রোগে/ক্ষুধায় মারা যাওয়া",
+         "died of cancer/hunger ★"
+        ],
+        [
+         "die off",
+         "এক এক করে মারা যাওয়া",
+         "cattle died off"
+        ],
+        [
+         "die out",
+         "বিলুপ্ত হওয়া",
+         "species died out ★"
+        ],
+        [
+         "do away with",
+         "বাতিল/উচ্ছেদ করা (abolish)",
+         "do away with the system ★"
+        ],
+        [
+         "do for",
+         "কাজে লাগা, সর্বনাশ করা",
+         "done for"
+        ],
+        [
+         "do in",
+         "ক্লান্ত করা, মেরে ফেলা",
+         "done in"
+        ],
+        [
+         "do out",
+         "পরিষ্কার করা, সাজানো",
+         "do out the room"
+        ],
+        [
+         "do over",
+         "আবার করা",
+         "do it over"
+        ],
+        [
+         "do up",
+         "বাঁধা/লাগানো, মেরামত/সাজানো",
+         "do up buttons ★"
+        ],
+        [
+         "do with",
+         "কাজ চালানো, দরকার হওয়া",
+         "could do with help"
+        ],
+        [
+         "do without",
+         "ছাড়াই চলা",
+         "do without sugar"
+        ],
+        [
+         "draw back",
+         "পিছিয়ে আসা, প্রত্যাহার",
+         "draw back from promise"
+        ],
+        [
+         "draw in",
+         "আকর্ষণ করা, ছোট হয়ে আসা (দিন)",
+         "days draw in"
+        ],
+        [
+         "draw on",
+         "নিকটবর্তী হওয়া, ব্যবহার করা",
+         "night draws on"
+        ],
+        [
+         "draw out",
+         "দীর্ঘ করা, বের করা",
+         "draw out money"
+        ],
+        [
+         "draw up",
+         "খসড়া/তৈরি করা (draft), থামা",
+         "draw up a contract ★"
+        ],
+        [
+         "fall apart",
+         "ভেঙে পড়া",
+         "fall apart"
+        ],
+        [
+         "fall away",
+         "ঝরে পড়া, কমে যাওয়া",
+         "fall away"
+        ],
+        [
+         "fall back",
+         "পিছু হটা",
+         "fall back"
+        ],
+        [
+         "fall back on",
+         "বিকল্প হিসেবে নির্ভর করা",
+         "fall back on savings"
+        ],
+        [
+         "fall behind",
+         "পিছিয়ে পড়া, বকেয়া হওয়া",
+         "fall behind in payments ★"
+        ],
+        [
+         "fall down",
+         "পড়ে যাওয়া, ব্যর্থ হওয়া",
+         "fall down"
+        ],
+        [
+         "fall flat",
+         "সম্পূর্ণ ব্যর্থ হওয়া (joke/plan)",
+         "joke fell flat ★"
+        ],
+        [
+         "fall for",
+         "প্রেমে পড়া, ফাঁদে পড়া",
+         "fall for her"
+        ],
+        [
+         "fall in",
+         "ভেঙে পড়া, সারিতে দাঁড়ানো",
+         "roof fell in"
+        ],
+        [
+         "fall in with",
+         "একমত হওয়া, সঙ্গ দেওয়া",
+         "fall in with the plan ★"
+        ],
+        [
+         "fall into",
+         "পড়ে যাওয়া, ভাগ হওয়া, অভ্যাসে পড়া",
+         "fall into debt"
+        ],
+        [
+         "fall off",
+         "পড়ে যাওয়া, কমে যাওয়া",
+         "fell off his bike ★"
+        ],
+        [
+         "fall on / fall upon",
+         "আক্রমণ করা, উপর পড়া",
+         "fall upon the enemy"
+        ],
+        [
+         "fall out",
+         "ঝগড়া করে সম্পর্ক ছিন্ন, ঝরে পড়া",
+         "friends fell out ★"
+        ],
+        [
+         "fall over",
+         "উল্টে পড়া",
+         "fall over"
+        ],
+        [
+         "fall through",
+         "ব্যর্থ হওয়া (পরিকল্পনা)",
+         "plan fell through ★"
+        ],
+        [
+         "fall to",
+         "শুরু করা, দায়িত্ব পড়া",
+         "fall to work"
+        ],
+        [
+         "get about",
+         "চলাফেরা করা, ছড়িয়ে পড়া (খবর)",
+         "get about"
+        ],
+        [
+         "get across",
+         "বোঝাতে পারা, পার হওয়া",
+         "get across the idea"
+        ],
+        [
+         "get ahead",
+         "এগিয়ে যাওয়া, উন্নতি করা",
+         "get ahead in life"
+        ],
+        [
+         "get along",
+         "মিলেমিশে চলা, এগোনো",
+         "get along with others ★"
+        ],
+        [
+         "get around",
+         "এড়িয়ে যাওয়া, ছড়ানো",
+         "get around the rule"
+        ],
+        [
+         "get at",
+         "পৌঁছানো, বোঝাতে চাওয়া, সত্য বের করা",
+         "get at the truth ★"
+        ],
+        [
+         "get away",
+         "পালিয়ে যাওয়া",
+         "thief got away"
+        ],
+        [
+         "get away with",
+         "শাস্তি না পেয়ে পার পাওয়া",
+         "get away with it ★"
+        ],
+        [
+         "get back",
+         "ফিরে পাওয়া/আসা",
+         "get back home"
+        ],
+        [
+         "get by",
+         "কোনোমতে চলা, পার পাওয়া",
+         "get by on a dollar ★"
+        ],
+        [
+         "get down",
+         "নামা, লেখা, মন খারাপ করা",
+         "get down to work"
+        ],
+        [
+         "get down to",
+         "মন দিয়ে শুরু করা",
+         "get down to business"
+        ],
+        [
+         "get in",
+         "ভিতরে ঢোকা, পৌঁছানো",
+         "get in the car"
+        ],
+        [
+         "get in with",
+         "বন্ধুত্ব করা, ঘনিষ্ঠ হওয়া",
+         "get in with him ★"
+        ],
+        [
+         "get into",
+         "ঢোকা, জড়িয়ে পড়া",
+         "get into trouble"
+        ],
+        [
+         "get off",
+         "নামা (যান থেকে), রেহাই পাওয়া",
+         "got off their horses ★"
+        ],
+        [
+         "get on",
+         "ওঠা (যানে), এগোনো, মিলা",
+         "get on the bus"
+        ],
+        [
+         "get on with",
+         "মিলেমিশে চলা, চালিয়ে যাওয়া",
+         "get on with him ★"
+        ],
+        [
+         "get out",
+         "বের হওয়া, প্রকাশ পাওয়া",
+         "get out of the room"
+        ],
+        [
+         "get over",
+         "সেরে ওঠা, অতিক্রম করা (overcome)",
+         "get over the shock ★"
+        ],
+        [
+         "get rid of",
+         "মুক্তি পাওয়া",
+         "get rid of bad habits"
+        ],
+        [
+         "get round",
+         "রাজি করানো, এড়ানো",
+         "get round him"
+        ],
+        [
+         "get through",
+         "পাস করা, শেষ করা, যোগাযোগ হওয়া",
+         "get through the exam ★"
+        ],
+        [
+         "get to",
+         "পৌঁছানো",
+         "get to Dhaka"
+        ],
+        [
+         "get together",
+         "একত্র হওয়া",
+         "get together"
+        ],
+        [
+         "get up",
+         "ওঠা (ঘুম থেকে), সাজা",
+         "get up early"
+        ],
+        [
+         "get up to",
+         "কুকীর্তি করা, পৌঁছানো",
+         "get up to mischief"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Give, Go, Hand, Hang, Hold, Keep ★",
+       "rows": [
+        [
+         "Group Verb",
+         "অর্থ",
+         "মনে রাখার উদাহরণ-ভাব"
+        ],
+        [
+         "give away",
+         "দান করা, বিলিয়ে দেওয়া, ফাঁস করা",
+         "give away prizes ★"
+        ],
+        [
+         "give back",
+         "ফেরত দেওয়া",
+         "give back the book"
+        ],
+        [
+         "give forth",
+         "নির্গত করা, প্রকাশ করা",
+         "give forth light"
+        ],
+        [
+         "give in",
+         "হার মানা, আত্মসমর্পণ করা (yield)",
+         "rebels gave in ★"
+        ],
+        [
+         "give off",
+         "নির্গত করা (গন্ধ/তাপ/আলো)",
+         "give off smoke ★"
+        ],
+        [
+         "give out",
+         "বণ্টন করা, শেষ হয়ে যাওয়া, ঘোষণা",
+         "give out papers"
+        ],
+        [
+         "give over",
+         "ত্যাগ করা, হস্তান্তর করা",
+         "give over smoking ★"
+        ],
+        [
+         "give up",
+         "ছেড়ে দেওয়া, হাল ছাড়া, ত্যাগ করা",
+         "give up smoking ★"
+        ],
+        [
+         "give up to",
+         "সমর্পণ করা",
+         "give himself up to"
+        ],
+        [
+         "go about",
+         "ঘুরে বেড়ানো, কাজ শুরু করা",
+         "go about his work"
+        ],
+        [
+         "go across",
+         "পার হওয়া",
+         "go across the river"
+        ],
+        [
+         "go after",
+         "পেছনে ধাওয়া করা",
+         "go after money"
+        ],
+        [
+         "go against",
+         "বিরুদ্ধে যাওয়া",
+         "go against the rule"
+        ],
+        [
+         "go ahead",
+         "এগিয়ে যাওয়া, শুরু করা",
+         "go ahead"
+        ],
+        [
+         "go along",
+         "সঙ্গে যাওয়া, এগোনো",
+         "go along with"
+        ],
+        [
+         "go away",
+         "চলে যাওয়া",
+         "go away"
+        ],
+        [
+         "go back",
+         "ফিরে যাওয়া",
+         "go back home"
+        ],
+        [
+         "go back on",
+         "কথা/প্রতিশ্রুতি না রাখা",
+         "go back on his word ★"
+        ],
+        [
+         "go by",
+         "পাশ দিয়ে যাওয়া, অনুসারে চলা, অতিবাহিত",
+         "go by the rules ★"
+        ],
+        [
+         "go down",
+         "নামা, কমা, ডুবে যাওয়া, গৃহীত হওয়া",
+         "prices go down"
+        ],
+        [
+         "go for",
+         "আক্রমণ করা, পছন্দ করা, নিতে যাওয়া",
+         "go for a walk"
+        ],
+        [
+         "go in for",
+         "অংশ নেওয়া, পেশা হিসেবে নেওয়া",
+         "go in for teaching"
+        ],
+        [
+         "go into",
+         "তদন্ত/আলোচনা করা, ঢোকা",
+         "go into details"
+        ],
+        [
+         "go off",
+         "বিস্ফোরিত হওয়া, অ্যালার্ম বাজা, নষ্ট হওয়া, চলে যাওয়া",
+         "bomb went off ★"
+        ],
+        [
+         "go on",
+         "চালিয়ে যাওয়া, ঘটা",
+         "go on reading ★"
+        ],
+        [
+         "go out",
+         "বাইরে যাওয়া, নিভে যাওয়া, প্রচলন শেষ",
+         "lights went out ★"
+        ],
+        [
+         "go over",
+         "পরীক্ষা/পর্যালোচনা করা (review)",
+         "go over the figures ★"
+        ],
+        [
+         "go round",
+         "ঘুরে বেড়ানো, সবার জন্য যথেষ্ট হওয়া",
+         "go round"
+        ],
+        [
+         "go through",
+         "অভিজ্ঞতা লাভ, খুঁটিয়ে পড়া, শেষ করা",
+         "go through sufferings ★"
+        ],
+        [
+         "go through with",
+         "শেষ পর্যন্ত কার্যকর করা (implement)",
+         "go through with his plan ★"
+        ],
+        [
+         "go up",
+         "বাড়া, ওঠা",
+         "prices go up"
+        ],
+        [
+         "go with",
+         "মিলে যাওয়া, সঙ্গে যাওয়া",
+         "go with the dress"
+        ],
+        [
+         "go without",
+         "ছাড়াই থাকা",
+         "go without food"
+        ],
+        [
+         "hand down",
+         "উত্তরাধিকার সূত্রে দেওয়া, রায় দেওয়া",
+         "hand down tradition"
+        ],
+        [
+         "hand in",
+         "জমা দেওয়া (submit)",
+         "hand in the paper ★"
+        ],
+        [
+         "hand on",
+         "পৌঁছে দেওয়া",
+         "hand on the message"
+        ],
+        [
+         "hand out",
+         "বণ্টন করা",
+         "hand out leaflets"
+        ],
+        [
+         "hand over",
+         "হস্তান্তর করা",
+         "hand over charge"
+        ],
+        [
+         "hang about / hang around",
+         "ঘোরাঘুরি করা, অপেক্ষা করা",
+         "hang around"
+        ],
+        [
+         "hang back",
+         "পিছিয়ে থাকা, ইতস্তত করা",
+         "hang back"
+        ],
+        [
+         "hang down",
+         "ঝুলিয়ে দেওয়া",
+         "hang down head"
+        ],
+        [
+         "hang on",
+         "ধরে থাকা, নির্ভর করা, অপেক্ষা করা",
+         "hang on a minute"
+        ],
+        [
+         "hang out",
+         "আড্ডা দেওয়া, বাইরে ঝোলানো",
+         "hang out with friends"
+        ],
+        [
+         "hang over",
+         "ঝুলে থাকা (বিপদ)",
+         "danger hangs over"
+        ],
+        [
+         "hang up",
+         "ঝোলানো, ফোন রেখে দেওয়া",
+         "hang up the picture"
+        ],
+        [
+         "hold back",
+         "আটকে রাখা, গোপন রাখা",
+         "hold back the truth ★"
+        ],
+        [
+         "hold down",
+         "নিয়ন্ত্রণে রাখা, চাকরি ধরে রাখা",
+         "hold down a job"
+        ],
+        [
+         "hold forth",
+         "বক্তৃতা দেওয়া",
+         "hold forth"
+        ],
+        [
+         "hold in",
+         "সংযত রাখা",
+         "hold in anger"
+        ],
+        [
+         "hold off",
+         "দূরে রাখা, বিলম্ব করা",
+         "hold off rain"
+        ],
+        [
+         "hold on",
+         "অপেক্ষা করা, ধরে থাকা",
+         "hold on, please ★"
+        ],
+        [
+         "hold out",
+         "টিকে থাকা, বাড়িয়ে দেওয়া",
+         "hold out hope"
+        ],
+        [
+         "hold over",
+         "স্থগিত রাখা (postpone)",
+         "meeting held over ★"
+        ],
+        [
+         "hold up",
+         "দেরি করানো, তুলে ধরা, ডাকাতি করা",
+         "bus held up ★"
+        ],
+        [
+         "keep away",
+         "দূরে থাকা/রাখা",
+         "keep away from bad company"
+        ],
+        [
+         "keep back",
+         "আটকে রাখা, গোপন রাখা",
+         "keep back information ★"
+        ],
+        [
+         "keep down",
+         "নিয়ন্ত্রণে রাখা, কম রাখা",
+         "keep down his temper ★"
+        ],
+        [
+         "keep from",
+         "বিরত থাকা/রাখা",
+         "keep from smoking"
+        ],
+        [
+         "keep in",
+         "ভিতরে আটকে রাখা",
+         "keep in after school"
+        ],
+        [
+         "keep off",
+         "দূরে থাকা, এড়ানো",
+         "keep off the grass ★"
+        ],
+        [
+         "keep on",
+         "চালিয়ে যাওয়া (continue)",
+         "keep on trying ★"
+        ],
+        [
+         "keep out",
+         "বাইরে রাখা/থাকা",
+         "keep out"
+        ],
+        [
+         "keep to",
+         "মেনে চলা, লেগে থাকা",
+         "keep to the rules"
+        ],
+        [
+         "keep up",
+         "বজায় রাখা, চালিয়ে যাওয়া",
+         "keep up his honesty ★"
+        ],
+        [
+         "keep up with",
+         "তাল মিলিয়ে চলা",
+         "keep up with others ★"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Lay, Look, Make, Pass, Put ★",
+       "rows": [
+        [
+         "Group Verb",
+         "অর্থ",
+         "মনে রাখার উদাহরণ-ভাব"
+        ],
+        [
+         "lay aside",
+         "সরিয়ে রাখা, সঞ্চয় করা",
+         "lay aside money"
+        ],
+        [
+         "lay by",
+         "সঞ্চয় করা (save)",
+         "lay by for rainy days"
+        ],
+        [
+         "lay down",
+         "শুইয়ে রাখা, নির্ধারণ করা, ত্যাগ করা",
+         "lay down rules"
+        ],
+        [
+         "lay in",
+         "জমিয়ে রাখা (store)",
+         "lay in potatoes"
+        ],
+        [
+         "lay off",
+         "সাময়িকভাবে কর্মচ্যুত করা",
+         "workers were laid off ★"
+        ],
+        [
+         "lay on",
+         "রাখা, ব্যবস্থা করা",
+         "lay on a party"
+        ],
+        [
+         "lay out",
+         "সাজানো, খরচ করা",
+         "lay out the garden"
+        ],
+        [
+         "lay up",
+         "জমা করা, শয্যাশায়ী হওয়া",
+         "laid up with fever"
+        ],
+        [
+         "look after",
+         "দেখাশোনা করা (take care of)",
+         "look after parents ★"
+        ],
+        [
+         "look ahead",
+         "ভবিষ্যৎ ভাবা",
+         "look ahead"
+        ],
+        [
+         "look at",
+         "তাকানো",
+         "look at the picture ★"
+        ],
+        [
+         "look back",
+         "পেছনে তাকানো, স্মরণ করা",
+         "look back on"
+        ],
+        [
+         "look down on / upon",
+         "ঘৃণা/অবজ্ঞা করা (hate)",
+         "look down upon the poor ★"
+        ],
+        [
+         "look for",
+         "খোঁজা (search)",
+         "look for his pen ★"
+        ],
+        [
+         "look forward to",
+         "আগ্রহে প্রতীক্ষা করা",
+         "look forward to seeing you ★"
+        ],
+        [
+         "look in",
+         "অল্পক্ষণের জন্য দেখা করা",
+         "look in on him"
+        ],
+        [
+         "look into",
+         "তদন্ত করা (investigate)",
+         "police look into the case ★"
+        ],
+        [
+         "look like",
+         "মতো দেখতে হওয়া (resemble)",
+         "looks like her mother"
+        ],
+        [
+         "look on / upon",
+         "গণ্য করা, দর্শক হয়ে দেখা",
+         "look upon as"
+        ],
+        [
+         "look out",
+         "সতর্ক হওয়া, খেয়াল রাখা",
+         "look out! ★"
+        ],
+        [
+         "look out for",
+         "খুঁজতে থাকা, সতর্ক থাকা",
+         "look out for a job ★"
+        ],
+        [
+         "look over",
+         "পরীক্ষা/যাচাই করা (examine)",
+         "look over the script ★"
+        ],
+        [
+         "look round",
+         "চারদিকে দেখা, ঘুরে দেখা",
+         "look round the house"
+        ],
+        [
+         "look through",
+         "যত্নে পড়া/পরীক্ষা করা",
+         "look through the papers"
+        ],
+        [
+         "look to",
+         "নির্ভর করা, যত্ন নেওয়া",
+         "look to him for help"
+        ],
+        [
+         "look up",
+         "খুঁজে বের করা (অভিধানে), উন্নতি হওয়া",
+         "look up the word ★"
+        ],
+        [
+         "look up to",
+         "শ্রদ্ধা করা (revere/respect)",
+         "look up to the old ★"
+        ],
+        [
+         "make away",
+         "পালানো, মেরে ফেলা",
+         "make away with"
+        ],
+        [
+         "make away with",
+         "চুরি করে পালানো, হত্যা করা",
+         "made away with ornaments"
+        ],
+        [
+         "make for",
+         "দিকে যাওয়া, সাহায্য করা",
+         "train made for Dhaka"
+        ],
+        [
+         "make into",
+         "রূপান্তর করা",
+         "make into a store"
+        ],
+        [
+         "make of",
+         "তৈরি (উপাদান), বোঝা",
+         "made of wood ★"
+        ],
+        [
+         "make off",
+         "পালিয়ে যাওয়া (escape)",
+         "robbers made off ★"
+        ],
+        [
+         "make off with",
+         "নিয়ে পালানো",
+         "make off with money"
+        ],
+        [
+         "make out",
+         "বুঝতে পারা, কোনোমতে দেখা/শোনা, লেখা",
+         "cannot make out ★"
+        ],
+        [
+         "make over",
+         "হস্তান্তর করা, রূপ বদলানো",
+         "make over property"
+        ],
+        [
+         "make up",
+         "তৈরি/গঠন করা, মনস্থ করা, সাজা, মিটমাট",
+         "make up a story ★"
+        ],
+        [
+         "make up for",
+         "ক্ষতিপূরণ করা (compensate)",
+         "make up for the loss ★"
+        ],
+        [
+         "make up of",
+         "গঠিত হওয়া (composed of)",
+         "made up of five members ★"
+        ],
+        [
+         "make up to",
+         "খুশি করতে চেষ্টা করা",
+         "make up to the boss"
+        ],
+        [
+         "pass away",
+         "মারা যাওয়া (die)",
+         "passed away peacefully ★"
+        ],
+        [
+         "pass by",
+         "পাশ দিয়ে যাওয়া, উপেক্ষা করা",
+         "passed by but didn't notice ★"
+        ],
+        [
+         "pass for",
+         "হিসেবে গণ্য হওয়া",
+         "pass for a scholar"
+        ],
+        [
+         "pass off",
+         "ঘটে যাওয়া, চালিয়ে দেওয়া",
+         "pass off well"
+        ],
+        [
+         "pass on",
+         "পৌঁছে দেওয়া, এগিয়ে যাওয়া",
+         "pass on the message"
+        ],
+        [
+         "pass out",
+         "অজ্ঞান হওয়া, বণ্টন করা",
+         "pass out"
+        ],
+        [
+         "pass over",
+         "উপেক্ষা করা, লাফিয়ে যাওয়া",
+         "pass over mistakes"
+        ],
+        [
+         "pass through",
+         "অতিক্রম/অভিজ্ঞতা করা",
+         "pass through difficulties"
+        ],
+        [
+         "put aside",
+         "সরিয়ে রাখা, সঞ্চয় করা",
+         "put aside money"
+        ],
+        [
+         "put away",
+         "সরিয়ে/গুছিয়ে রাখা",
+         "put away books"
+        ],
+        [
+         "put back",
+         "ফিরিয়ে রাখা, পিছিয়ে দেওয়া",
+         "put back the clock"
+        ],
+        [
+         "put by",
+         "সঞ্চয় করা",
+         "put by for rainy days"
+        ],
+        [
+         "put down",
+         "লিখে রাখা, দমন করা, নামিয়ে রাখা",
+         "put down what I say ★"
+        ],
+        [
+         "put forth",
+         "প্রয়োগ করা, প্রস্তাব করা",
+         "put forth effort"
+        ],
+        [
+         "put forward",
+         "প্রস্তাব করা, এগিয়ে দেওয়া",
+         "put forward a proposal"
+        ],
+        [
+         "put in",
+         "ঢোকানো, জমা দেওয়া, আবেদন করা",
+         "put in an application ★"
+        ],
+        [
+         "put off",
+         "স্থগিত করা, খুলে ফেলা (জামা), বিরত রাখা",
+         "put off the meeting ★"
+        ],
+        [
+         "put on",
+         "পরা, চালু করা, ভান করা, বাড়ানো (ওজন)",
+         "put on your dress ★"
+        ],
+        [
+         "put out",
+         "নেভানো, প্রকাশ করা, বিরক্ত করা",
+         "put out the lamp ★"
+        ],
+        [
+         "put through",
+         "সম্পন্ন করা, সংযোগ দেওয়া",
+         "put through the call"
+        ],
+        [
+         "put together",
+         "জোড়া দেওয়া, তৈরি করা",
+         "put together"
+        ],
+        [
+         "put up",
+         "টাঙানো, তৈরি করা, থাকতে দেওয়া, বাড়ানো",
+         "put up a notice ★"
+        ],
+        [
+         "put up at",
+         "অবস্থান/থাকা (হোটেলে)",
+         "put up at a hotel"
+        ],
+        [
+         "put up to",
+         "প্ররোচিত করা",
+         "put him up to it"
+        ],
+        [
+         "put up with",
+         "সহ্য করা (tolerate/endure)",
+         "put up with insult ★"
+        ],
+        [
+         "put us up",
+         "থাকার জায়গা দেওয়া (board and lodging)",
+         "friends will put us up ★"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Run, Set, See, Send, Sit, Sort, Stand ★",
+       "rows": [
+        [
+         "Group Verb",
+         "অর্থ",
+         "মনে রাখার উদাহরণ-ভাব"
+        ],
+        [
+         "run about",
+         "ছোটাছুটি করা",
+         "run about"
+        ],
+        [
+         "run across",
+         "হঠাৎ পাওয়া",
+         "run across an old friend"
+        ],
+        [
+         "run after",
+         "পেছনে ছোটা, ধাওয়া করা",
+         "run after money ★"
+        ],
+        [
+         "run away",
+         "পালিয়ে যাওয়া (flee)",
+         "thief ran away ★"
+        ],
+        [
+         "run away with",
+         "নিয়ে পালানো, আবেগে ভাসা",
+         "run away with"
+        ],
+        [
+         "run down",
+         "কমে যাওয়া, নিন্দা করা, ধাক্কা দেওয়া",
+         "battery ran down"
+        ],
+        [
+         "run for",
+         "প্রার্থী হওয়া, দৌড়ানো",
+         "run for election"
+        ],
+        [
+         "run in",
+         "গ্রেপ্তার করা, ঢুকে পড়া",
+         "run in by police"
+        ],
+        [
+         "run into",
+         "ঋণে পড়া, হঠাৎ দেখা, ধাক্কা খাওয়া",
+         "ran into debt/teacher ★"
+        ],
+        [
+         "run off",
+         "পালানো, ছাপানো",
+         "run off copies"
+        ],
+        [
+         "run on",
+         "চালিয়ে যাওয়া, বয়ে চলা",
+         "run on your study"
+        ],
+        [
+         "run out",
+         "শেষ হয়ে যাওয়া (finish)",
+         "fuel ran out ★"
+        ],
+        [
+         "run out of",
+         "শেষ হয়ে যাওয়া (কিছু)",
+         "ran out of patience ★"
+        ],
+        [
+         "run over",
+         "চাপা দেওয়া, দ্রুত পড়া",
+         "run over by a car ★"
+        ],
+        [
+         "run through",
+         "ভেদ করা, দ্রুত পড়া, শেষ করা",
+         "run through money"
+        ],
+        [
+         "run to",
+         "পৌঁছানো, পরিমাণ হওয়া",
+         "run to lakhs"
+        ],
+        [
+         "run up",
+         "বাড়ানো (বিল), দ্রুত ওঠা",
+         "run up a bill"
+        ],
+        [
+         "run up against",
+         "সম্মুখীন হওয়া",
+         "run up against difficulties"
+        ],
+        [
+         "set about",
+         "শুরু করা",
+         "set about the work"
+        ],
+        [
+         "set against",
+         "বিরুদ্ধে যাওয়া, তুলনা করা",
+         "set against the proposal"
+        ],
+        [
+         "set apart",
+         "পৃথক করে রাখা (reserve)",
+         "set apart for children"
+        ],
+        [
+         "set aside",
+         "সরিয়ে রাখা, বাতিল করা",
+         "set aside the verdict"
+        ],
+        [
+         "set back",
+         "বিলম্ব করানো, পিছিয়ে দেওয়া",
+         "set back the plan"
+        ],
+        [
+         "set down",
+         "লিখে রাখা, নামিয়ে দেওয়া, নির্ধারণ",
+         "set down the objection ★"
+        ],
+        [
+         "set forth",
+         "যাত্রা শুরু করা, বর্ণনা করা",
+         "set forth at dawn"
+        ],
+        [
+         "set in",
+         "শুরু হওয়া (ঋতু/অবস্থা)",
+         "winter has set in ★"
+        ],
+        [
+         "set off",
+         "যাত্রা শুরু করা, বিস্ফোরণ ঘটানো, মানানসই করা",
+         "set off for Dhaka ★"
+        ],
+        [
+         "set on / set upon",
+         "আক্রমণ করা, প্ররোচিত করা",
+         "set you on to do it ★"
+        ],
+        [
+         "set out",
+         "যাত্রা শুরু করা, ব্যাখ্যা করা, সাজানো",
+         "set out her points ★"
+        ],
+        [
+         "set to",
+         "মন দিয়ে শুরু করা",
+         "set to work"
+        ],
+        [
+         "set up",
+         "প্রতিষ্ঠা করা, তৈরি করা (establish)",
+         "set up a school ★"
+        ],
+        [
+         "see about",
+         "ব্যবস্থা করা, খোঁজ নেওয়া",
+         "see about it"
+        ],
+        [
+         "see into",
+         "বুঝতে পারা, তদন্ত করা",
+         "see into the matter"
+        ],
+        [
+         "see off",
+         "বিদায় জানাতে যাওয়া",
+         "see him off"
+        ],
+        [
+         "see through",
+         "ধরে ফেলা (ভান), শেষ পর্যন্ত সাহায্য",
+         "see through his trick"
+        ],
+        [
+         "see to",
+         "দেখাশোনা/ব্যবস্থা করা",
+         "see to the arrangements"
+        ],
+        [
+         "send for",
+         "ডেকে পাঠানো, তলব করা (summon)",
+         "send for a doctor ★"
+        ],
+        [
+         "send in",
+         "জমা পাঠানো",
+         "send in application"
+        ],
+        [
+         "send off",
+         "বিদায় দেওয়া, পাঠানো",
+         "send off"
+        ],
+        [
+         "send out",
+         "পাঠানো, নির্গত করা",
+         "send out invitations"
+        ],
+        [
+         "sit for",
+         "পরীক্ষায় বসা (appear at)",
+         "sit for the final exam"
+        ],
+        [
+         "sit in for",
+         "বদলি হিসেবে কাজ করা",
+         "sit in for him"
+        ],
+        [
+         "sit on",
+         "কমিটিতে থাকা, চেপে রাখা",
+         "sit on a committee"
+        ],
+        [
+         "sit out",
+         "শেষ পর্যন্ত থাকা, অংশ না নেওয়া",
+         "sit out the dance"
+        ],
+        [
+         "sit up",
+         "সোজা হয়ে বসা, জেগে থাকা",
+         "sit up late"
+        ],
+        [
+         "sort out",
+         "বাছাই/সমাধান করা",
+         "sort out luggage ★"
+        ],
+        [
+         "stand against",
+         "বিরুদ্ধে দাঁড়ানো, প্রতিরোধ (resist)",
+         "stand against injustice ★"
+        ],
+        [
+         "stand aside",
+         "সরে দাঁড়ানো",
+         "stand aside"
+        ],
+        [
+         "stand by",
+         "পাশে দাঁড়ানো, সমর্থন, প্রস্তুত থাকা",
+         "stand by the honest ★"
+        ],
+        [
+         "stand down",
+         "সরে দাঁড়ানো, পদত্যাগ করা",
+         "stand down"
+        ],
+        [
+         "stand for",
+         "প্রতীক হওয়া, সহ্য করা, প্রার্থী হওয়া",
+         "stand for peace"
+        ],
+        [
+         "stand in for",
+         "বদলি হিসেবে দাঁড়ানো",
+         "stand in for him"
+        ],
+        [
+         "stand off",
+         "দূরে থাকা",
+         "stand off"
+        ],
+        [
+         "stand on / stand upon",
+         "নির্ভর করা, জোর দেওয়া, খাড়া হওয়া",
+         "hair stood on ends ★"
+        ],
+        [
+         "stand out",
+         "বিশিষ্ট হওয়া, স্পষ্ট দেখা যাওয়া",
+         "stand out in a crowd"
+        ],
+        [
+         "stand over",
+         "স্থগিত থাকা, তত্ত্বাবধান করা",
+         "stand over"
+        ],
+        [
+         "stand to",
+         "অটল থাকা, প্রস্তুত থাকা",
+         "stand to reason ★"
+        ],
+        [
+         "stand up",
+         "উঠে দাঁড়ানো",
+         "stand up when teacher comes"
+        ],
+        [
+         "stand up for",
+         "পক্ষে দাঁড়ানো, সমর্থন করা",
+         "stand up for rights"
+        ],
+        [
+         "stand up to",
+         "মুখোমুখি দাঁড়ানো, প্রতিরোধ করা",
+         "stand up to him"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Take, Talk, Tell, Think, Turn, Watch, Work ★",
+       "rows": [
+        [
+         "Group Verb",
+         "অর্থ",
+         "মনে রাখার উদাহরণ-ভাব"
+        ],
+        [
+         "take aback",
+         "অবাক/হতবাক করা",
+         "taken aback"
+        ],
+        [
+         "take after",
+         "সদৃশ হওয়া (resemble)",
+         "takes after her mother ★"
+        ],
+        [
+         "take apart",
+         "খুলে আলাদা করা",
+         "take apart the machine"
+        ],
+        [
+         "take away",
+         "সরিয়ে নেওয়া, কেড়ে নেওয়া",
+         "take away"
+        ],
+        [
+         "take back",
+         "ফিরিয়ে নেওয়া, কথা প্রত্যাহার",
+         "take back words"
+        ],
+        [
+         "take by",
+         "ধরা (হাত ধরা)",
+         "took me by the hand ★"
+        ],
+        [
+         "take down",
+         "লিখে রাখা, নামানো",
+         "take down notes ★"
+        ],
+        [
+         "take for",
+         "মনে করা, বিবেচনা করা (consider)",
+         "take him for a fool"
+        ],
+        [
+         "take in",
+         "বোঝা, ঠকানো/ভুল বোঝানো, ভিতরে নেওয়া",
+         "completely taken in ★"
+        ],
+        [
+         "take off",
+         "খুলে ফেলা, বিমান ওড়া, ছুটি নেওয়া",
+         "take off shoes; plane takes off ★"
+        ],
+        [
+         "take on",
+         "দায়িত্ব নেওয়া, নিয়োগ করা, মোকাবিলা",
+         "take on new staff"
+        ],
+        [
+         "take out",
+         "বের করা, তুলে নেওয়া",
+         "take out money"
+        ],
+        [
+         "take over",
+         "দায়িত্ব গ্রহণ করা, দখল নেওয়া",
+         "take over the class ★"
+        ],
+        [
+         "take over for",
+         "বদলি হিসেবে দায়িত্ব নেওয়া (substitute for)",
+         "take over for him ★"
+        ],
+        [
+         "take to",
+         "অভ্যাস করা, পছন্দ করা, আশ্রয় নেওয়া",
+         "took to painting ★"
+        ],
+        [
+         "take up",
+         "শুরু করা (শখ/কাজ), জায়গা/সময় নেওয়া",
+         "took up the guitar ★"
+        ],
+        [
+         "take up with",
+         "বন্ধুত্ব করা, মগ্ন হওয়া",
+         "take up with"
+        ],
+        [
+         "take upon",
+         "দায়িত্ব নেওয়া",
+         "take upon himself"
+        ],
+        [
+         "talk about",
+         "সম্পর্কে কথা বলা",
+         "talking about a matter ★"
+        ],
+        [
+         "talk back",
+         "মুখে মুখে জবাব দেওয়া",
+         "talk back"
+        ],
+        [
+         "talk down to",
+         "তুচ্ছ করে কথা বলা",
+         "talk down to"
+        ],
+        [
+         "talk into",
+         "রাজি করানো",
+         "talk him into it"
+        ],
+        [
+         "talk of",
+         "উল্লেখ করা",
+         "talk of going"
+        ],
+        [
+         "talk on",
+         "বিষয়ে বক্তৃতা দেওয়া",
+         "talk on dengue ★"
+        ],
+        [
+         "talk out of",
+         "বিরত করতে রাজি করানো",
+         "talk out of smoking"
+        ],
+        [
+         "talk over",
+         "আলোচনা করা (discuss)",
+         "talked over the matter"
+        ],
+        [
+         "talk to / talk with",
+         "কারো সঙ্গে কথা বলা",
+         "talked to the PM"
+        ],
+        [
+         "tell apart",
+         "আলাদা করে চেনা",
+         "tell apart"
+        ],
+        [
+         "tell of",
+         "বর্ণনা করা (describe)",
+         "told me of his plan"
+        ],
+        [
+         "tell on / tell upon",
+         "ক্ষতি করা, প্রভাব ফেলা (affect/harm)",
+         "tells upon health ★"
+        ],
+        [
+         "think about",
+         "ভাবা",
+         "think about it"
+        ],
+        [
+         "think of",
+         "মনে করা, ভাবা",
+         "think of a plan"
+        ],
+        [
+         "think out",
+         "ভেবে বের করা, সমাধান করা",
+         "think out a plan"
+        ],
+        [
+         "think over",
+         "বিবেচনা করা",
+         "think over the proposal"
+        ],
+        [
+         "think through",
+         "ভালো করে ভাবা",
+         "think through"
+        ],
+        [
+         "think up",
+         "উদ্ভাবন করা, ভেবে বের করা",
+         "think up a new idea ★"
+        ],
+        [
+         "turn about",
+         "ঘুরে দাঁড়ানো",
+         "turn about"
+        ],
+        [
+         "turn against",
+         "বিরুদ্ধে যাওয়া, শত্রু হওয়া",
+         "turn against him"
+        ],
+        [
+         "turn away",
+         "ফিরিয়ে দেওয়া, মুখ ফেরানো",
+         "turned away"
+        ],
+        [
+         "turn back",
+         "ফিরে যাওয়া, ফেরানো",
+         "turn back"
+        ],
+        [
+         "turn down",
+         "প্রত্যাখ্যান করা, কমানো (শব্দ)",
+         "turned down the offer ★"
+        ],
+        [
+         "turn in",
+         "জমা দেওয়া, ঘুমাতে যাওয়া",
+         "turn in the paper"
+        ],
+        [
+         "turn into",
+         "রূপান্তরিত হওয়া/করা",
+         "turn into Bangla"
+        ],
+        [
+         "turn off",
+         "বন্ধ করা (stop)",
+         "turn off the switch ★"
+        ],
+        [
+         "turn on",
+         "চালু করা (start), নির্ভর করা, আক্রমণ",
+         "turn on the oven ★"
+        ],
+        [
+         "turn out",
+         "হয়ে ওঠা/প্রমাণিত হওয়া, বিতাড়িত করা, উপস্থিতি",
+         "turned out to be right ★"
+        ],
+        [
+         "turn over",
+         "উল্টানো, হস্তান্তর, ব্যবসার পরিমাণ",
+         "turn over the page"
+        ],
+        [
+         "turn to",
+         "আশ্রয়/সাহায্য চাওয়া, দিকে ফেরা",
+         "turn to him for help"
+        ],
+        [
+         "turn up",
+         "হাজির হওয়া, বাড়ানো (শব্দ), পাওয়া যাওয়া",
+         "never turns up on time ★"
+        ],
+        [
+         "watch out",
+         "সতর্ক হওয়া",
+         "watch out"
+        ],
+        [
+         "watch over",
+         "তত্ত্বাবধান/পাহারা দেওয়া",
+         "watch over children"
+        ],
+        [
+         "work in",
+         "ঢোকানো, মানিয়ে নেওয়া",
+         "work in"
+        ],
+        [
+         "work off",
+         "ঝেড়ে ফেলা, শোধ করা",
+         "work off debt"
+        ],
+        [
+         "work on",
+         "কাজ করা, প্রভাব ফেলা",
+         "work on the project"
+        ],
+        [
+         "work out",
+         "হিসাব করা, সমাধান করা, ব্যায়াম করা",
+         "work out exactly ★"
+        ],
+        [
+         "work up",
+         "উত্তেজিত করা, গড়ে তোলা",
+         "work up courage"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "আরও বারবার আসা group verb ★",
+       "rows": [
+        [
+         "Group Verb",
+         "অর্থ",
+         "মনে রাখার উদাহরণ-ভাব"
+        ],
+        [
+         "abide by",
+         "মেনে চলা",
+         "abide by the rules ★"
+        ],
+        [
+         "account for",
+         "কারণ ব্যাখ্যা করা, হিসাব দেওয়া",
+         "account for the delay"
+        ],
+        [
+         "ask after",
+         "খোঁজখবর নেওয়া",
+         "ask after his health"
+        ],
+        [
+         "ask for",
+         "চাওয়া, ডেকে আনা",
+         "ask for help"
+        ],
+        [
+         "back down",
+         "পিছু হটা, দাবি ছাড়া",
+         "back down"
+        ],
+        [
+         "back out",
+         "প্রতিশ্রুতি থেকে সরে আসা",
+         "back out of deal"
+        ],
+        [
+         "back up",
+         "সমর্থন করা, ব্যাকআপ রাখা",
+         "back up"
+        ],
+        [
+         "belong to",
+         "অধিকারভুক্ত হওয়া",
+         "belong to me"
+        ],
+        [
+         "bite off",
+         "কামড়ে ছিঁড়া",
+         "bite off"
+        ],
+        [
+         "bounce back",
+         "ঘুরে দাঁড়ানো (recover)",
+         "bounced back ★"
+        ],
+        [
+         "break even",
+         "লাভ-ক্ষতি সমান হওয়া",
+         "break even"
+        ],
+        [
+         "breathe in / out",
+         "শ্বাস নেওয়া/ছাড়া",
+         "breathe in"
+        ],
+        [
+         "brush up",
+         "ঝালাই করা (জ্ঞান)",
+         "brush up English"
+        ],
+        [
+         "build up",
+         "গড়ে তোলা, জমা হওয়া",
+         "build up"
+        ],
+        [
+         "call it a day",
+         "আজকের মতো শেষ করা",
+         "call it a day"
+        ],
+        [
+         "calm down",
+         "শান্ত হওয়া/করা",
+         "calm down"
+        ],
+        [
+         "check in / check out",
+         "হোটেলে ওঠা/ছাড়া, যাচাই করা",
+         "check in"
+        ],
+        [
+         "check up on",
+         "যাচাই করা",
+         "check up on him"
+        ],
+        [
+         "cheer up",
+         "উৎসাহ দেওয়া, মন ভালো হওয়া",
+         "cheer up"
+        ],
+        [
+         "clean up",
+         "পরিষ্কার করা",
+         "clean up"
+        ],
+        [
+         "clear away",
+         "সরিয়ে ফেলা",
+         "clear away"
+        ],
+        [
+         "clear off",
+         "চলে যাওয়া, শোধ করা",
+         "clear off debt"
+        ],
+        [
+         "clear out",
+         "খালি করা, চলে যাওয়া",
+         "clear out"
+        ],
+        [
+         "clear up",
+         "পরিষ্কার হওয়া (আবহাওয়া), মিটিয়ে ফেলা",
+         "clear up"
+        ],
+        [
+         "close down",
+         "বন্ধ করে দেওয়া (ব্যবসা)",
+         "close down"
+        ],
+        [
+         "come to light",
+         "প্রকাশ পাওয়া",
+         "came to light"
+        ],
+        [
+         "crack down",
+         "কঠোর ব্যবস্থা নেওয়া",
+         "crack down on crime ★"
+        ],
+        [
+         "cross out",
+         "কেটে বাদ দেওয়া",
+         "cross out the word"
+        ],
+        [
+         "deal in",
+         "ব্যবসা করা",
+         "deal in rice"
+        ],
+        [
+         "deal with",
+         "মোকাবিলা করা, বিষয়ে আলোচনা",
+         "deal with the problem ★"
+        ],
+        [
+         "depend on / upon",
+         "নির্ভর করা",
+         "depend on him"
+        ],
+        [
+         "doze off",
+         "ঝিমিয়ে পড়া",
+         "doze off"
+        ],
+        [
+         "draw near",
+         "নিকটবর্তী হওয়া",
+         "draw near"
+        ],
+        [
+         "dress up",
+         "সেজেগুজে ওঠা",
+         "dress up"
+        ],
+        [
+         "drop in",
+         "হঠাৎ দেখা করতে আসা",
+         "drop in"
+        ],
+        [
+         "drop off",
+         "নামিয়ে দেওয়া, ঘুমিয়ে পড়া, কমা",
+         "drop off"
+        ],
+        [
+         "drop out",
+         "ঝরে পড়া, ছেড়ে দেওয়া",
+         "drop out of school"
+        ],
+        [
+         "dwell on / upon",
+         "বিস্তারিত ভাবা/বলা",
+         "dwell on the topic ★"
+        ],
+        [
+         "eat out",
+         "বাইরে খাওয়া",
+         "eat out ★"
+        ],
+        [
+         "end up",
+         "শেষ পর্যন্ত হওয়া/পৌঁছানো",
+         "ended up ★"
+        ],
+        [
+         "face up to",
+         "মুখোমুখি হওয়া",
+         "face up to reality"
+        ],
+        [
+         "figure out",
+         "বুঝে বের করা (understand)",
+         "figure out ★"
+        ],
+        [
+         "fill in",
+         "পূরণ করা (ফর্ম), বদলি কাজ করা",
+         "fill it in ★"
+        ],
+        [
+         "fill out",
+         "পূরণ করা (ফর্ম)",
+         "fill out the form"
+        ],
+        [
+         "fill up",
+         "ভরে ফেলা",
+         "fill up the tank ★"
+        ],
+        [
+         "find out",
+         "জানতে পারা, আবিষ্কার করা",
+         "find out the truth ★"
+        ],
+        [
+         "follow up",
+         "অনুসরণ করে এগিয়ে নেওয়া",
+         "follow up"
+        ],
+        [
+         "get hold of",
+         "ধরতে/পেতে পারা",
+         "get hold of"
+        ],
+        [
+         "give rise to",
+         "জন্ম দেওয়া, কারণ হওয়া",
+         "give rise to"
+        ],
+        [
+         "grow up",
+         "বড় হওয়া",
+         "grow up"
+        ],
+        [
+         "hold one's own",
+         "টিকে থাকা",
+         "hold his own"
+        ],
+        [
+         "insist on",
+         "জোর দেওয়া",
+         "insist on going"
+        ],
+        [
+         "join in",
+         "যোগ দেওয়া",
+         "join in the game"
+        ],
+        [
+         "jump at",
+         "সাগ্রহে গ্রহণ করা",
+         "jump at the offer"
+        ],
+        [
+         "let down",
+         "হতাশ করা, নামিয়ে দেওয়া",
+         "let me down ★"
+        ],
+        [
+         "let in",
+         "ভিতরে ঢুকতে দেওয়া",
+         "let him in"
+        ],
+        [
+         "let off",
+         "রেহাই দেওয়া, বিস্ফোরণ ঘটানো",
+         "let off"
+        ],
+        [
+         "let out",
+         "বের হতে দেওয়া, ফাঁস করা",
+         "let out the secret"
+        ],
+        [
+         "live on",
+         "বেঁচে থাকা (খেয়ে), চলা",
+         "live on rice"
+        ],
+        [
+         "live up to",
+         "প্রত্যাশা পূরণ করা, অনুযায়ী চলা",
+         "live up to expectations ★"
+        ],
+        [
+         "look down one's nose",
+         "অবজ্ঞা করা",
+         "look down nose"
+        ],
+        [
+         "make a point of",
+         "অবশ্যই করা",
+         "make a point of"
+        ],
+        [
+         "make do with",
+         "যা আছে তাই দিয়ে চালানো",
+         "make do with"
+        ],
+        [
+         "make good",
+         "ক্ষতি পূরণ করা, সফল হওয়া",
+         "make good the loss"
+        ],
+        [
+         "make headway",
+         "অগ্রগতি করা",
+         "make headway"
+        ],
+        [
+         "make sense of",
+         "অর্থ বোঝা",
+         "make sense of"
+        ],
+        [
+         "make sure",
+         "নিশ্চিত করা",
+         "make sure"
+        ],
+        [
+         "make the most of",
+         "সর্বোচ্চ সদ্ব্যবহার করা",
+         "make the most of"
+        ],
+        [
+         "pass judgement",
+         "রায় দেওয়া",
+         "pass judgement"
+        ],
+        [
+         "pay back",
+         "ফেরত দেওয়া, প্রতিশোধ নেওয়া",
+         "pay back"
+        ],
+        [
+         "pay off",
+         "শোধ করা, সফল হওয়া",
+         "pay off debt"
+        ],
+        [
+         "pick on",
+         "হয়রানি করা",
+         "pick on him"
+        ],
+        [
+         "pick out",
+         "বেছে নেওয়া, চিনতে পারা",
+         "pick out"
+        ],
+        [
+         "pick up",
+         "তুলে নেওয়া, শিখে নেওয়া, গতি বাড়ানো",
+         "pick up the word"
+        ],
+        [
+         "play down",
+         "গুরুত্ব কমিয়ে দেখানো",
+         "play down"
+        ],
+        [
+         "point out",
+         "দেখিয়ে দেওয়া, উল্লেখ করা",
+         "point out mistakes"
+        ],
+        [
+         "pop in",
+         "হঠাৎ ঢুকে পড়া/দেখা করা",
+         "popped in"
+        ],
+        [
+         "pore over",
+         "মন দিয়ে পড়া",
+         "pore over books"
+        ],
+        [
+         "pull down",
+         "ভেঙে ফেলা, দুর্বল করা",
+         "pull down"
+        ],
+        [
+         "pull in",
+         "আকর্ষণ করা, পৌঁছানো",
+         "pull in"
+        ],
+        [
+         "pull off",
+         "সফলভাবে করা",
+         "pull off a deal"
+        ],
+        [
+         "pull out",
+         "বের করে আনা, সরে আসা",
+         "pull out"
+        ],
+        [
+         "pull through",
+         "সেরে ওঠা, উদ্ধার পাওয়া",
+         "pull through illness ★"
+        ],
+        [
+         "pull up",
+         "থামা, তিরস্কার করা",
+         "pull up"
+        ],
+        [
+         "push on",
+         "এগিয়ে চলা",
+         "push on"
+        ],
+        [
+         "put a stop to",
+         "বন্ধ করা",
+         "put a stop to"
+        ],
+        [
+         "put into practice",
+         "কার্যে পরিণত করা",
+         "put into practice"
+        ],
+        [
+         "reach out to",
+         "সাহায্যের হাত বাড়ানো",
+         "reach out to victims ★"
+        ],
+        [
+         "read out",
+         "জোরে পড়া",
+         "read out"
+        ],
+        [
+         "read over / read through",
+         "পড়ে দেখা",
+         "read through"
+        ],
+        [
+         "rely on / upon",
+         "নির্ভর করা",
+         "rely on him"
+        ],
+        [
+         "ring up",
+         "ফোন করা",
+         "ring up"
+        ],
+        [
+         "rule out",
+         "বাদ দেওয়া, অসম্ভব করা",
+         "rule out"
+        ],
+        [
+         "save up",
+         "সঞ্চয় করা",
+         "save up"
+        ],
+        [
+         "search for",
+         "খোঁজা",
+         "search for"
+        ],
+        [
+         "sell out",
+         "সব বিক্রি হয়ে যাওয়া",
+         "sell out"
+        ],
+        [
+         "set an example",
+         "দৃষ্টান্ত স্থাপন করা",
+         "set an example"
+        ],
+        [
+         "set fire to",
+         "আগুন ধরানো",
+         "set fire to"
+        ],
+        [
+         "set foot in",
+         "পা রাখা",
+         "set foot in"
+        ],
+        [
+         "set free",
+         "মুক্ত করা",
+         "set free"
+        ],
+        [
+         "set in motion",
+         "চালু করা",
+         "set in motion"
+        ],
+        [
+         "show off",
+         "জাঁক দেখানো",
+         "show off"
+        ],
+        [
+         "show up",
+         "হাজির হওয়া",
+         "show up"
+        ],
+        [
+         "shut down",
+         "বন্ধ করা",
+         "shut down"
+        ],
+        [
+         "sign in / sign out",
+         "সই করে ঢোকা/বের হওয়া",
+         "sign in"
+        ],
+        [
+         "sit back",
+         "আরামে বসা, নিষ্ক্রিয় থাকা",
+         "sit back"
+        ],
+        [
+         "slow down",
+         "গতি কমানো",
+         "slow down"
+        ],
+        [
+         "speak out / speak up",
+         "স্পষ্ট করে বলা, জোরে বলা",
+         "speak up"
+        ],
+        [
+         "spell out",
+         "স্পষ্ট করে বোঝানো",
+         "spell out"
+        ],
+        [
+         "stand a chance",
+         "সম্ভাবনা থাকা",
+         "stand a chance"
+        ],
+        [
+         "start off / start out",
+         "যাত্রা শুরু করা",
+         "start out"
+        ],
+        [
+         "stay away",
+         "দূরে থাকা",
+         "stay away"
+        ],
+        [
+         "stay up",
+         "জেগে থাকা",
+         "stay up late"
+        ],
+        [
+         "step down",
+         "পদত্যাগ করা",
+         "step down"
+        ],
+        [
+         "step in",
+         "হস্তক্ষেপ করা",
+         "step in"
+        ],
+        [
+         "stick to",
+         "লেগে থাকা, মেনে চলা",
+         "stick to the plan"
+        ],
+        [
+         "strike off",
+         "কেটে বাদ দেওয়া (নাম)",
+         "name struck off ★"
+        ],
+        [
+         "switch off / switch on",
+         "বন্ধ/চালু করা",
+         "switch off the light ★"
+        ],
+        [
+         "take advantage of",
+         "সুযোগ নেওয়া",
+         "take advantage of"
+        ],
+        [
+         "take care of",
+         "যত্ন নেওয়া",
+         "take care of"
+        ],
+        [
+         "take charge of",
+         "দায়িত্ব নেওয়া",
+         "take charge of"
+        ],
+        [
+         "take into account",
+         "বিবেচনায় নেওয়া",
+         "take into account"
+        ],
+        [
+         "take note of",
+         "খেয়াল করা",
+         "take note of"
+        ],
+        [
+         "take part in",
+         "অংশ নেওয়া",
+         "take part in"
+        ],
+        [
+         "take place",
+         "ঘটা",
+         "takes place ★"
+        ],
+        [
+         "take pride in",
+         "গর্ব করা",
+         "take pride in"
+        ],
+        [
+         "take sides",
+         "পক্ষ নেওয়া",
+         "take sides"
+        ],
+        [
+         "throw away",
+         "ফেলে দেওয়া, নষ্ট করা",
+         "throw away"
+        ],
+        [
+         "throw out",
+         "বের করে দেওয়া, বাতিল করা",
+         "throw out"
+        ],
+        [
+         "throw up",
+         "বমি করা, ছেড়ে দেওয়া",
+         "throw up"
+        ],
+        [
+         "tide over",
+         "বাধা অতিক্রম করা (overcome)",
+         "tide over difficulties ★"
+        ],
+        [
+         "try on",
+         "পরে দেখা (জামা)",
+         "try on"
+        ],
+        [
+         "try out",
+         "পরীক্ষা করে দেখা",
+         "try out"
+        ],
+        [
+         "turn a deaf ear to",
+         "কান না দেওয়া",
+         "turn a deaf ear"
+        ],
+        [
+         "wake up",
+         "জেগে ওঠা",
+         "wake up"
+        ],
+        [
+         "wash up",
+         "ধোয়া, তীরে ভেসে আসা",
+         "wash up"
+        ],
+        [
+         "wear out",
+         "জীর্ণ হওয়া, ক্লান্ত করা",
+         "wear out"
+        ],
+        [
+         "wind up",
+         "শেষ করা, গুটিয়ে ফেলা",
+         "wind up"
+        ],
+        [
+         "wipe out",
+         "মুছে ফেলা, ধ্বংস করা",
+         "wipe out"
+        ],
+        [
+         "write down",
+         "লিখে রাখা",
+         "write down"
+        ],
+        [
+         "write off",
+         "বাদ দেওয়া, মাফ করা (ঋণ)",
+         "write off debt"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "একই verb, particle বদলেই পুরো অর্থ বদল — তুলনা করে পড়ো ★",
+       "paras": [
+        "**Look পরিবার**\n\n__look after__ দেখাশোনা, __look for__ খোঁজা, __look into__ তদন্ত, __look over__ যাচাই, __look up__ অভিধানে খোঁজা, __look up to__ শ্রদ্ধা, __look down on__ অবজ্ঞা, __look forward to__ প্রতীক্ষা, __look out__ সতর্ক হওয়া, __look like__ মতো দেখতে। অপশনে এই পরিবারই সবচেয়ে বেশি ঘোরে। ★",
+        "**Put পরিবার**\n\n__put off__ স্থগিত, __put out__ নেভানো, __put on__ পরা/চালু, __put up__ টাঙানো/থাকতে দেওয়া, __put up with__ সহ্য, __put down__ লিখে রাখা/দমন, __put aside/by__ সঞ্চয়, __put forward__ প্রস্তাব, __put in__ আবেদন/জমা। ★",
+        "**Take পরিবার**\n\n__take after__ সদৃশ, __take off__ খোলা/ওড়া, __take over__ দায়িত্ব নেওয়া, __take up__ শুরু করা, __take in__ বোঝা/ঠকা, __take to__ অভ্যাস করা, __take down__ লিখে রাখা, __take for__ মনে করা, __take by__ ধরা (হাত)। ★",
+        "**Come পরিবার**\n\n__come about__ ঘটা, __come across__ হঠাৎ পাওয়া, __come round__ সেরে ওঠা, __come out__ প্রকাশ, __come up with__ প্রস্তাব আনা, __come down with__ অসুখে পড়া, __come of/from__ বংশ, __come through__ পার হওয়া। ★",
+        "**Get পরিবার**\n\n__get over__ সেরে ওঠা, __get through__ পাস/শেষ, __get on with__ মিলা, __get in with__ বন্ধুত্ব, __get by__ কোনোমতে চলা, __get away with__ পার পাওয়া, __get at__ সত্য বের করা, __get off__ নামা/রেহাই, __get up__ ওঠা। ★",
+        "**Make / Go / Turn পরিবার**\n\n__make out__ বোঝা, __make up__ গঠন/মনস্থ, __make up for__ ক্ষতিপূরণ, __make off with__ নিয়ে পালানো। __go through__ অভিজ্ঞতা, __go through with__ কার্যকর করা, __go over__ পর্যালোচনা, __go off__ বিস্ফোরণ/বাজা, __go back on__ কথা না রাখা। __turn down__ প্রত্যাখ্যান, __turn up__ হাজির, __turn out__ হয়ে ওঠা, __turn on/off__ চালু/বন্ধ, __turn into__ রূপান্তর। ★",
+        "**Break / Bring / Call / Carry পরিবার**\n\n__break down__ নষ্ট/ভেঙে পড়া, __break out__ প্রাদুর্ভাব, __break into__ ভেঙে ঢোকা, __break up__ ছুটি/শেষ। __bring about__ ঘটানো, __bring up__ লালন, __bring out__ প্রকাশ, __bring forth__ উৎপন্ন। __call off__ বাতিল, __call on__ দেখা করা, __call for__ দাবি, __call in__ ডেকে পাঠানো, __call up__ ফোন। __carry on__ চালিয়ে যাওয়া, __carry out__ পালন করা — এই জোড়া গুলিয়ে ফেলা সবচেয়ে সাধারণ ভুল। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "পরীক্ষার প্রশ্নের ধরন ও কৌশল ★",
+       "paras": [
+        "**১. শূন্যস্থানে particle**\n\nআগের verb + শূন্যস্থান + পরের object মিলিয়ে অর্থ ধরো: The police is looking — the case (তদন্ত = into); The rich should not look down — the poor (upon); He called — me yesterday (on = দেখা করা, at = স্থানে থামা)। Object মানুষ না বস্তু, স্থান না বিষয় — এতেই অনেক উত্তর মিলে যায়। ★",
+        "**২. শূন্যস্থানে পুরো group verb**\n\nবাক্যের অর্থের সঙ্গে মেলে এমন group verb বাছো: Everybody should — their old parents (look after); Our friends will — for two nights (put us up)। Subject-verb agreement দেখো: She takes after (takes, take নয়)।",
+        "**৩. অর্থ বাছাই (means)**\n\nUnderlined group verb-এর synonym বাছতে হয়: put up with = tolerate/endure, give in = yield/surrender/admit defeat, look up to = revere, take after = resemble, go over = review/examine, make out = understand/discern, bear out = confirm, tell upon = harm/affect। এই synonym জোড়াগুলো মুখস্থ থাকলেই অর্ধেক প্রশ্ন শেষ। ★",
+        "**৪. সঠিক বাক্য বাছাই**\n\nPronoun-এর অবস্থান, particle-এর সঠিক রূপ যাচাই হয়: Look up the word in the dictionary (pick up/see/find out the word নয়); Please take off your shoes; I like to get at the truth। Fill in it নয়, fill it in। ★",
+        "**৫. অনুবাদ ও প্রসঙ্গভিত্তিক**\n\nবাংলা বাক্যের ইংরেজি বা উল্টোটা: 'ছেলেটি দেখতে তার বাবার মতো' = takes after; 'সে আমার মায়ের মতো দেখতে' = She looks like her mother / takes after her mother — দুটোই হতে পারে, অপশন দেখে বাছতে হয়।",
+        "**সময় বাঁচানোর কৌশল**\n\nঅপশনের চারটি group verb-এর অর্থ মনে মনে বসিয়ে বাক্যটা বাংলায় পড়ো; যেটা বসালে বাক্যটা স্বাভাবিক শোনায় সেটাই উত্তর। দুটি অপশন কাছাকাছি হলে object-এর ধরন দেখো: look over the script (কাগজ যাচাই) বনাম look into the case (বিষয় তদন্ত); go through sufferings (অভিজ্ঞতা) বনাম go over figures (পর্যালোচনা)। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে ফাঁদ-ছক ★",
+       "rows": [
+        [
+         "গুলিয়ে ফেলা জোড়া",
+         "তফাত",
+         "উদাহরণ"
+        ],
+        [
+         "look after / look for",
+         "দেখাশোনা / খোঁজা",
+         "look after parents; look for pen"
+        ],
+        [
+         "look into / look over",
+         "তদন্ত / যাচাই করে পড়া",
+         "look into case; look over script"
+        ],
+        [
+         "look up / look up to",
+         "অভিধানে খোঁজা / শ্রদ্ধা",
+         "look up word; look up to teacher"
+        ],
+        [
+         "look down on / look up to",
+         "অবজ্ঞা / শ্রদ্ধা",
+         "look down on poor; look up to old"
+        ],
+        [
+         "put off / put out / put up with",
+         "স্থগিত / নেভানো / সহ্য",
+         "put off meeting; put out lamp; put up with noise"
+        ],
+        [
+         "put on / take off",
+         "পরা / খোলা",
+         "put on dress; take off shoes"
+        ],
+        [
+         "take after / look after",
+         "সদৃশ হওয়া / দেখাশোনা",
+         "takes after mother; look after mother"
+        ],
+        [
+         "take over / take up / take in",
+         "দায়িত্ব নেওয়া / শুরু করা / বোঝা-ঠকা",
+         "take over class; take up guitar; taken in"
+        ],
+        [
+         "come round / come about / come across",
+         "সেরে ওঠা / ঘটা / হঠাৎ পাওয়া",
+         "patient comes round; how came about; came across friend"
+        ],
+        [
+         "get over / get through / get by",
+         "সেরে ওঠা / পাস করা / কোনোমতে চলা",
+         "get over shock; get through exam; get by on little"
+        ],
+        [
+         "give in / give up / give away",
+         "হার মানা / ছেড়ে দেওয়া / দান করা",
+         "rebels gave in; give up smoking; give away prizes"
+        ],
+        [
+         "go through / go over / go through with",
+         "অভিজ্ঞতা / পর্যালোচনা / কার্যকর করা",
+         "go through sufferings; go over figures; go through with plan"
+        ],
+        [
+         "carry on / carry out",
+         "চালিয়ে যাওয়া / পালন করা",
+         "carry on study; carry out orders"
+        ],
+        [
+         "call on / call at / call for",
+         "দেখা করা (মানুষ) / থামা (স্থান) / দাবি",
+         "call on me; call at station; call for explanation"
+        ],
+        [
+         "break down / break out / break into",
+         "নষ্ট-ভেঙে পড়া / প্রাদুর্ভাব / ভেঙে ঢোকা",
+         "car broke down; cholera broke out; broke into house"
+        ],
+        [
+         "bring about / bring up / bring out",
+         "ঘটানো / লালন / প্রকাশ",
+         "bring about ruin; bring up child; bring out book"
+        ],
+        [
+         "turn down / turn up / turn out",
+         "প্রত্যাখ্যান / হাজির / হয়ে ওঠা",
+         "turn down offer; turn up on time; turned out right"
+        ],
+        [
+         "run into / run over / run out of",
+         "হঠাৎ দেখা-ঋণ / চাপা দেওয়া / শেষ হওয়া",
+         "ran into teacher/debt; run over by car; ran out of patience"
+        ],
+        [
+         "set out / set up / set in / set off",
+         "ব্যাখ্যা-যাত্রা / প্রতিষ্ঠা / শুরু (ঋতু) / যাত্রা শুরু",
+         "set out points; set up school; winter set in; set off for Dhaka"
+        ],
+        [
+         "stand by / stand for / stand against",
+         "সমর্থন / প্রতীক-সহ্য / বিরোধিতা",
+         "stand by honest; stand for peace; stand against injustice"
+        ],
+        [
+         "die of / die from / die for",
+         "রোগ-ক্ষুধা / ক্ষত-কারণ / জন্য প্রাণ",
+         "died of cancer; died from wounds; die for country"
+        ],
+        [
+         "fall through / fall flat / fall out",
+         "ব্যর্থ (পরিকল্পনা) / ব্যর্থ (রসিকতা) / ঝগড়া",
+         "plan fell through; joke fell flat; friends fell out"
+        ],
+        [
+         "make out / make up / make up for",
+         "বোঝা / গঠন-মনস্থ / ক্ষতিপূরণ",
+         "make out writing; make up story; make up for loss"
+        ],
+        [
+         "act on/upon / act for / act up",
+         "অনুসারে কাজ / পক্ষে কাজ / খারাপ আচরণ",
+         "act on advice; act for clients; kids act up"
+        ],
+        [
+         "bear out / bear with / bear off",
+         "সমর্থন / সহ্য / জয়",
+         "evidence bears out; bear with insult; bear off trophy"
+        ]
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "ভুল",
+         "কেন ভুল",
+         "সঠিক"
+        ],
+        [
+         "look forward to see you",
+         "to এখানে preposition, পরে verb+ing",
+         "look forward to seeing you ★"
+        ],
+        [
+         "turn off it / fill in it",
+         "pronoun separable verb-এর মাঝখানে",
+         "turn it off; fill it in ★"
+        ],
+        [
+         "look the children after",
+         "inseparable, object পরে",
+         "look after the children"
+        ],
+        [
+         "put up noise with",
+         "three-word verb ভাঙা যায় না",
+         "put up with noise"
+        ],
+        [
+         "take of your shoes",
+         "খোলা অর্থে off, of নয়",
+         "take off your shoes ★"
+        ],
+        [
+         "died from cancer (সাধারণত)",
+         "রোগে die of; ক্ষতে die from",
+         "died of cancer; died from wounds ★"
+        ],
+        [
+         "go through with = review",
+         "go through with মানে কার্যকর করা; review = go over",
+         "go through with his plan = implement ★"
+        ],
+        [
+         "carry out = continue",
+         "continue = carry on; carry out = পালন",
+         "carry on reading; carry out orders ★"
+        ],
+        [
+         "call at me (দেখা করা অর্থে)",
+         "মানুষের কাছে call on, স্থানে call at",
+         "call on me; call at the office"
+        ],
+        [
+         "look up to the dictionary",
+         "অভিধানে look up, শ্রদ্ধায় look up to",
+         "look up the word; look up to teacher"
+        ],
+        [
+         "break out = ভেঙে ঢোকা",
+         "ভেঙে ঢোকা break into; প্রাদুর্ভাব break out",
+         "broke into house; cholera broke out"
+        ],
+        [
+         "give up = হার মানা (সবসময়)",
+         "হার মানা give in; ছেড়ে দেওয়া give up",
+         "rebels gave in; give up smoking"
+        ],
+        [
+         "put off your coat (খোলা অর্থে সবসময়)",
+         "আধুনিক ব্যবহারে take off; put off মূলত স্থগিত",
+         "take off your coat; put off meeting"
+        ],
+        [
+         "get in with = মিলেমিশে চলা",
+         "মিলা get on with; বন্ধুত্ব get in with",
+         "get on with him; get in with him"
+        ],
+        [
+         "stand to reason-এ to বাদ",
+         "stand to reason নির্দিষ্ট phrase",
+         "argument does not stand to reason ★"
+        ],
+        [
+         "hair stood off ends",
+         "নির্দিষ্ট idiom stood on end/ends",
+         "hair stood on ends ★"
+        ],
+        [
+         "act on বনাম act upon একটাই সঠিক",
+         "দুটোই সঠিক, upon একটু formal",
+         "act on/upon advice দুটোই চলে ★"
+        ],
+        [
+         "make up for = তৈরি করা",
+         "ক্ষতিপূরণ make up for; গঠন make up of",
+         "make up for loss; made up of members"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "__put up with__ = tolerate/endure, __put off__ = postpone, __put out__ = extinguish, __put on__ ↔ __take off__, __put us up__ = থাকতে দেওয়া — put পরিবার থেকে প্রায় প্রতি পরীক্ষায় প্রশ্ন থাকে। ★",
+        "__look after, look for, look into, look over, look up, look up to, look down on/upon, look forward to__ — look পরিবারের আটটি অর্থ আলাদা করে মুখস্থ করো। ★",
+        "__take after__ = resemble, __take off__ = খোলা/ওড়া, __take over__ = দায়িত্ব নেওয়া, __take up__ = শুরু করা, __take in__ = ঠকা/বোঝা, __take to__ = অভ্যাস করা। ★",
+        "__give in__ = yield/surrender, __give up__ = ছেড়ে দেওয়া, __give away__ = দান, __give off__ = নির্গত করা, __give over__ = ত্যাগ করা। ★",
+        "__go through__ = অভিজ্ঞতা, __go over__ = review, __go through with__ = implement, __go off__ = বিস্ফোরণ/বাজা, __go back on one's word__ = কথা না রাখা, __go by__ = মেনে চলা। ★",
+        "__come about, come across, come round, come out, come up with, come down with__ আর __get over, get through, get on with, get in with, get away with, get by, get at__। ★",
+        "__break down, break out, break into, break up__; __bring about, bring up, bring out, bring forth__; __call off, call on, call for, call in, call up__; __carry on__ বনাম __carry out__। ★",
+        "__turn down__ = refuse, __turn up__ = arrive/appear, __turn out__ = প্রমাণিত হওয়া, __turn on/off__; __run into, run over, run out of, run after__; __set up, set out, set in, set off, set down__। ★",
+        "__make out__ = understand, __make up for__ = compensate, __make up of__ = composed of, __make off with__ = নিয়ে পালানো; __die of/from/for/down/out__; __fall through, fall flat, fall behind, fall out, fall in with__। ★",
+        "__bear out__ = confirm, __bear with__ = tolerate, __tell upon__ = harm, __act on/upon__ = অনুসারে কাজ, __act for__ = পক্ষে, __stand against/by/for, stand to reason__, __sort out, work out, think up, figure out, tide over, crack down, reach out to, live up to, abide by, deal with, dwell on, hand in, let down, strike off__। ★",
+        "গঠন: pronoun মাঝখানে (turn it off, fill it in), inseparable-এ object পরে (look after him, put up with it), look forward to + verb-ing। ★"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "Put: off স্থগিত, out নেভানো, on পরা/চালু, up টাঙানো/থাকতে দেওয়া, up with সহ্য, down লেখা, aside/by সঞ্চয়, forward প্রস্তাব। ★",
+        "Look: after দেখাশোনা, for খোঁজা, into তদন্ত, over যাচাই, up অভিধান, up to শ্রদ্ধা, down on অবজ্ঞা, forward to প্রতীক্ষা, out সতর্ক, like মতো। ★",
+        "Take: after সদৃশ, off খোলা/ওড়া, over দায়িত্ব, up শুরু, in ঠকা/বোঝা, to অভ্যাস, down লেখা, for মনে করা। ★",
+        "Give: in হার মানা, up ছাড়া, away দান, off নির্গত, over ত্যাগ, out বণ্টন/শেষ। Go: through অভিজ্ঞতা, over review, through with implement, off বিস্ফোরণ, back on কথা না রাখা, by মেনে চলা, out নেভা। ★",
+        "Come: about ঘটা, across হঠাৎ পাওয়া, round সেরে ওঠা, out প্রকাশ, up with প্রস্তাব, down with অসুখ। Get: over সেরে ওঠা, through পাস, on with মিলা, in with বন্ধুত্ব, away with পার পাওয়া, by কোনোমতে চলা, at সত্য বের করা। ★",
+        "Break: down নষ্ট, out প্রাদুর্ভাব, into ভেঙে ঢোকা, up ছুটি, off হঠাৎ থামা। Bring: about ঘটানো, up লালন, out প্রকাশ, forth উৎপন্ন, down কমানো, through সুস্থ করা। ★",
+        "Call: off বাতিল, on দেখা, at স্থানে থামা, for দাবি, in ডেকে পাঠানো, up ফোন। Carry: on চালিয়ে যাওয়া, out পালন, off জয়, away আবেগে ভাসা। ★",
+        "Turn: down প্রত্যাখ্যান, up হাজির, out হয়ে ওঠা, on চালু, off বন্ধ, into রূপান্তর। Run: into হঠাৎ দেখা/ঋণ, over চাপা, out of শেষ, after ধাওয়া, away পালানো। ★",
+        "Set: up প্রতিষ্ঠা, out ব্যাখ্যা/যাত্রা, in শুরু (ঋতু), off যাত্রা শুরু, down লেখা/খারিজ, on/upon প্ররোচনা/আক্রমণ। Stand: by সমর্থন, for প্রতীক/সহ্য, against বিরোধিতা, to reason যুক্তিসংগত, out বিশিষ্ট। ★",
+        "Make: out বোঝা, up গঠন/মনস্থ, up for ক্ষতিপূরণ, up of গঠিত, off পালানো। Die: of রোগে, from ক্ষতে, for জন্য, down কমা, out বিলুপ্ত। Fall: through ব্যর্থ, flat ব্যর্থ, behind পিছিয়ে/বকেয়া, out ঝগড়া, in with একমত, off পড়ে যাওয়া। ★",
+        "একক গুরুত্বপূর্ণ: bear out confirm, bear with tolerate, tell upon harm, act on অনুসারে, act for পক্ষে, sort out বাছাই/সমাধান, work out হিসাব/সমাধান, think up উদ্ভাবন, figure out বোঝা, tide over অতিক্রম, crack down কঠোর ব্যবস্থা, reach out to সাহায্যের হাত, live up to প্রত্যাশা পূরণ, abide by মেনে চলা, deal with মোকাবিলা, hand in জমা, let down হতাশ করা, pass away মারা যাওয়া, keep up with তাল মেলানো, hold up দেরি, hold back গোপন, hang on অপেক্ষা, lay off কর্মচ্যুত, fill in/up পূরণ/ভরা, find out জানা, point out দেখানো, pick up তোলা/শেখা, pull through সেরে ওঠা, strike off কেটে বাদ, switch off/on বন্ধ/চালু, take place ঘটা। ★",
+        "গঠন ঝালাই: turn it off (pronoun মাঝে), look after him (object পরে), put up with it (ভাঙা যায় না), look forward to seeing (verb-ing)। ★"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-20-group-verb.pdf"
+    },
+    {
      "id": "english-grammar-overview",
      "title": "English Grammar Overview",
      "book": "",
