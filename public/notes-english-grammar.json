@@ -5,6 +5,2798 @@
    "name": "English Grammar",
    "topics": [
     {
+     "id": "preposition",
+     "title": "1. Preposition",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Preposition",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "Preposition হলো noun/pronoun-এর আগে বসে তার সঙ্গে বাক্যের অন্য শব্দের [[সম্পর্ক]] দেখানো শব্দ — স্থান, সময়, দিক, কারণ, মাধ্যম বা অবস্থা; আর Appropriate Preposition হলো নির্দিষ্ট verb/adjective/noun-এর সঙ্গে __মুখস্থ জুটি__।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে অর্থভিত্তিক নিয়ম শেখো: at/in/on (সময়-স্থান), by/with (কর্তা-যন্ত্র), since/for (শুরু-ব্যাপ্তি), between/among, beside/besides — এই পাঁচ জোড়া থেকেই সবচেয়ে বেশি প্রশ্ন আসে। ★",
+        "তারপর ছবি দিয়ে শেখো: in = ভেতরে স্থির, into = বাইরে থেকে ভেতরে, on = ছুঁয়ে উপরে, over = না ছুঁয়ে উপরে, through = ভেতর দিয়ে, across = এক পাশ থেকে অন্য পাশে।",
+        "Appropriate Preposition অর্থ দিয়ে আন্দাজ করা যায় না — verb/adjective/noun-এর সঙ্গে জুটি হিসেবে পড়ো, যেমন __depend on__, __good at__, __congratulations on__। প্রতিদিন এক অক্ষরের ছক শেষ করো।",
+        "প্রশ্নে আগে দেখো শূন্যস্থানের আগের শব্দটা verb/adjective/noun কিনা — হলে জুটি খোঁজো; না হলে সময়/স্থান/দিকের অর্থ খোঁজো।",
+        "ভুলগুলো আলাদা খাতায় জুটি আকারে লেখো (accused of, married to) — একই ভুল বারবার আসে পরীক্ষায়।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Preposition কী, কোথায় বসে",
+       "paras": [
+        "Preposition সাধারণত [[noun (phrase) বা pronoun-এর আগে]] বসে এবং সেই noun/pronoun-এর সঙ্গে বাক্যের অন্য অংশের সম্পর্ক তৈরি করে। যেমন: The book is __on__ the table. এখানে on বই আর টেবিলের সম্পর্ক (উপরে থাকা) বুঝিয়েছে। She lives __in__ Dhaka. এখানে in থাকার স্থান বুঝিয়েছে।",
+        "Preposition-এর পরের noun/pronoun-কে বলে তার __object__। Object সবসময় objective form-এ থাকে: for me, with him, between you and me — ((between you and I ভুল))। Preposition-এর পরে verb এলে verb-এর __-ing__ form হয়: Thank you for helping me. I am tired of waiting.",
+        "একই শব্দ object থাকলে preposition, object না থাকলে adverb হতে পারে। He is __in__ the room — এখানে in-এর object the room, তাই preposition। Come __in__ — এখানে object নেই, তাই adverb। পরীক্ষায় এই পার্থক্য এসেছে: “A preposition used with a verb is an adverb.” ★",
+        "সাধারণত preposition object-এর আগে বসে, কিন্তু প্রশ্নবোধক ও relative বাক্যে শেষে যেতে পারে: What are you talking __about__? That is the girl (whom) I was speaking __of__. What is your new job __like__? — এখানে like preposition। ★",
+        "মনে রাখো, preposition নিজে অর্থ বহন করে; শুধু বাংলা বিভক্তি দিয়ে মেলালে ভুল হবে। একই বাংলা “এ/তে” কখনো at, কখনো in, কখনো on হয় — নির্ভর করে সময়/স্থান কতটা নির্দিষ্ট তার উপর।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "বাংলা বিভক্তি দিয়ে প্রাথমিক ধারণা",
+       "rows": [
+        [
+         "কর্তায় প্রথমা",
+         "কোনো preposition নয়",
+         "Alamgir is a student."
+        ],
+        [
+         "কর্মে দ্বিতীয়া (কে, রে, প্রতি, দিকে)",
+         "to",
+         "We are going to town. Send the message to Manik. Allah is kind to us."
+        ],
+        [
+         "করণে তৃতীয়া (দ্বারা, দিয়ে, কর্তৃক)",
+         "by = কর্তা, with = যন্ত্র",
+         "The bear was killed by a man with a gun. ★"
+        ],
+        [
+         "নিমিত্তে চতুর্থী (জন্য)",
+         "for",
+         "I waited for her. I am sorry for getting angry."
+        ],
+        [
+         "অপাদানে পঞ্চমী (হতে, থেকে, চেয়ে)",
+         "from / than",
+         "He took a handkerchief from his pocket. Rahim has not come back from the bazar."
+        ],
+        [
+         "সম্বন্ধে ষষ্ঠী (র, এর)",
+         "of",
+         "None of this money is mine. What is the name of your father?"
+        ],
+        [
+         "অধিকরণে সপ্তমী (এ, য়, তে)",
+         "in, at, on",
+         "I live at Sagorpara in Rajshahi. I do not drive in the fog / in the rain."
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "title": "Preposition-এর প্রকারভেদ",
+       "items": [
+        "__Simple preposition:__ এক শব্দের — at, by, for, from, of, off, in, on, out, through, to, till, up, with।",
+        "__Compound preposition:__ about, above, across, along, amidst, among, around, before, behind, below, beneath, beside, between, beyond, inside, outside, underneath, within, without।",
+        "__Phrase / phrasal preposition (দুই শব্দ):__ according to, along with, because of, owing to, instead of, apart from, due to, prior to, regardless of, contrary to, except for।",
+        "__Phrase preposition (তিন শব্দ):__ in front of, in spite of, on behalf of, in lieu of, by dint of, with regard to, in addition to, with a view to, in accordance with, by means of। “On account of” হলো phrasal preposition। ★",
+        "__Participle preposition:__ -ing/-ed আকারের — considering, concerning, following, pending, regarding, respecting, given, barring, notwithstanding, during।",
+        "__Disguised preposition:__ ছদ্মবেশে থাকা — He went a-hunting (a = on), Tk. 100 a day, seven o’clock (o’ = of)।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "সময়: at, in, on — সবচেয়ে বেশি আসা নিয়ম ★",
+       "paras": [
+        "মূল ছবিটা হলো [[at = নির্দিষ্ট বিন্দু, on = নির্দিষ্ট দিন/তারিখ, in = বড় সময়ের ভেতরে]]। ঘড়ির সময়ে at: at six, at 6 p.m., at 10:30। খাবারের সময়ে at: at lunch, at breakfast। কিন্তু দিনের অংশে in: in the morning, in the afternoon, in the evening — ((কিন্তু at night))।",
+        "দিন ও তারিখে on: on Monday, on 15 August 1975, on 1st May। দিনের অংশ দিনের সঙ্গে এলে on: on Friday morning, on Saturday night। তারিখের সঙ্গে দিনের অংশ এলে on the evening of the 1st May।",
+        "মাস, বছর, ঋতু, শতাব্দীতে in: in April, in November 1993, in 1971, in spring, in the 21st century। জন্মের তারিখে দুটোই একসঙ্গে আসে: Jamal was born __on__ 13 April __in__ 1992. ★",
+        "ব্যতিক্রমগুলো মুখস্থ করো: at dawn, at noon, at night, at the moment, at the weekend, at Christmas/Eid (উৎসবের সময়কাল), at the age of seventeen। আবার in a moment (একটু পরেই), in the next few days, in the summer holidays।",
+        "ভবিষ্যতে “কতক্ষণের মধ্যে” বোঝালে in/within + সময়ের ব্যাপ্তি: Dinner will be ready __in__ ten minutes. Hurry up! We have to go __in__ five minutes. ★ কিন্তু “নির্দিষ্ট সময়ের মধ্যে শেষ করতে হবে” (deadline) বোঝালে by: Complete this work __by__ Thursday. You must be back __by__ four o’clock. আর ঠিক সেই মুহূর্তে শুরু বোঝালে at: The meeting starts __at__ three.",
+        "Until/till মানে কোনো সময় পর্যন্ত চলতে থাকা: I will be away __until__ Friday. He slept __till__ eight o’clock. By মানে তার আগেই শেষ: I will be back __by__ Friday. During মানে কোনো ঘটনা চলাকালীন: during the exam, during the film, during the 1990s। Before মানে আগে: leave your keys __before__ departure।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "সময়ে at / in / on এক নজরে",
+       "rows": [
+        [
+         "at",
+         "ঘড়ির সময়, খাবারের সময়, নির্দিষ্ট মুহূর্ত",
+         "at 7 o’clock, at lunch, at noon, at night, at dawn, at the moment"
+        ],
+        [
+         "on",
+         "দিন, তারিখ, দিন+অংশ",
+         "on Monday, on 15 August, on Friday morning"
+        ],
+        [
+         "in",
+         "দিনের অংশ, মাস, বছর, ঋতু, শতাব্দী",
+         "in the morning, in April, in 1971, in spring"
+        ],
+        [
+         "by",
+         "deadline — এর মধ্যে শেষ",
+         "by Thursday, by the end of the year, by the time you get back"
+        ],
+        [
+         "in / within",
+         "এখন থেকে কতক্ষণ পরে/মধ্যে",
+         "in five minutes, in an hour, within a week"
+        ],
+        [
+         "until / till",
+         "পর্যন্ত চলমান",
+         "away until Friday, slept till eight"
+        ],
+        [
+         "during",
+         "চলাকালীন",
+         "during the exam, during the summer"
+        ],
+        [
+         "since / for",
+         "শুরুর বিন্দু / ব্যাপ্তি",
+         "since 2000, since morning; for three months, for ages"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "স্থান: at, in, on",
+       "paras": [
+        "ছোট/নির্দিষ্ট জায়গায় at, বড় জায়গায় in: He lives __at__ Mirpur __in__ Dhaka. ★ at home, at school, at university, at the bus stop, at the station, at reception; কিন্তু in Dhaka, in Rajshahi, in Asia, in a forest, in a desert। বিশ্ববিদ্যালয়/বিমানবন্দর/স্টেশনকে বিন্দু ধরা হয় বলে at: He studies sociology __at__ Oxford University. There was a long queue __at__ the bus stop.",
+        "পৃষ্ঠতল ছুঁয়ে থাকলে on: on the table, on the floor (11th floor), on the wall, on the map, on page 10, on the screen, on the Internet, on an island, on the beach, on campus, on the platform। পৃষ্ঠায় থাকা বোঝালে on page 13, কিন্তু পৃষ্ঠাটিকে নির্দিষ্ট করে খুলতে বললে at page 14 (Open your books at page 14)। ★",
+        "সীমানার ভেতরে in: in the room, in the garden, in the picture, in the river (মাছ ধরা), in the rain/fog। পোশাক/রং/কালি/ভাষায় in: dressed __in__ a suit, the girl __in__ blue, written __in__ blue ink, a lecture __in__ English। ((কিন্তু paint করা রঙের আগে preposition বসে না: paint it blue))।",
+        "ঠিকানায়: রাস্তার নামের আগে in (UK) / on (US) — He lives on Mirpur Road; বাড়ির নম্বর থাকলে at — He lives at 45 Bailey Road, at 75 Ranking Street। নদীর তীরে শহর on: Dhaka is __on__ the Buriganga, London lies __on__ the Thames।",
+        "দিক বোঝাতে: সীমানার ভেতরে in (Kashmir is in the north of India), সীমানার উপর/ধারে on (The Himalayas are on the north of India), সীমানার বাইরে to (Sri Lanka is to the south of India, The Sundarbans is to the south of the country)। কিন্তু দেশের ভেতরের অংশ হলে in: The Buriganga is __in__ the south of Dhaka city। ★",
+        "মাত্রা/হার/দাম/তাপমাত্রায় at: Water boils __at__ 100°C, travels __at__ 200 miles an hour, priced __at__ four hundred taka, drive __at__ 70 km per hour।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "By বনাম With — কর্তা বনাম যন্ত্র ★",
+       "paras": [
+        "Passive বাক্যে কাজটা যে করেছে সে __by__, আর যে যন্ত্র/বস্তু দিয়ে করেছে সেটা __with__: Ariyan was stabbed __by__ a lunatic __with__ a dagger. I finally killed the fly __with__ a rolled-up newspaper. The pedestrian was killed __by__ a falling tree (গাছটাই কর্তা)। ★",
+        "With মানে সঙ্গে/কাছে/দিয়ে: She lives with her parents. Cut it with a knife. Leave it with me (আমার কাছে রাখো). I left the book with him — ((to him নয়))। With all his riches, he is unhappy (থাকা সত্ত্বেও)।",
+        "By-এর আরও ব্যবহার: পাশে — He sat by me, Our house is by the river, Della stood by the window; অনুসারে — What is the time by your watch? ★; মাধ্যম — by phone, by email, by post; যানবাহন — by bus/train/plane/boat/bike/car; ধরে ধরা — catch him by the ear/hand; জীবিকা — earns his livelihood by catching fish; পরিমাণে ব্যবধান — won by four goals।",
+        "যানবাহনের ফাঁদ: determiner না থাকলে by bus, কিন্তু নির্দিষ্ট যান হলে on the bus / on the 6:45 train, আর car/taxi-তে in: come home __in__ the taxi, I went there __on__ my bike, come __on__ foot, on horseback। বাসে যাত্রী থাকা বোঝালে on: There are fifty passengers __on__ the bus. ★",
+        "ফোনে: মাধ্যম বোঝালে by phone / over the phone — I will talk to you __by__ telephone; কথা চলছে বোঝালে on the phone — Munna is __on__ the phone right now।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "গতি ও অবস্থানের ছবি",
+       "rows": [
+        [
+         "to",
+         "কোনো দিকে গতি",
+         "going to town, walked to the end of the road"
+        ],
+        [
+         "from",
+         "কোথা থেকে গতি (to-এর বিপরীত)",
+         "came from London, back from the bazar"
+        ],
+        [
+         "into",
+         "বাইরে থেকে ভেতরে / অবস্থার পরিবর্তন",
+         "went into the room, sliding into depression, water turns into vapour"
+        ],
+        [
+         "out of",
+         "ভেতর থেকে বাইরে",
+         "hand out of the car window, a lion jumped out of the trees"
+        ],
+        [
+         "in",
+         "ভেতরে স্থির অবস্থা",
+         "in the room, in Dhaka"
+        ],
+        [
+         "outside",
+         "বাইরে স্থির অবস্থা",
+         "outside the house"
+        ],
+        [
+         "on",
+         "ছুঁয়ে উপরে",
+         "on the table, bird on the branch"
+        ],
+        [
+         "over",
+         "না ছুঁয়ে উপরে / ঢেকে / পার হয়ে",
+         "umbrella over her head, bridge over the river, all over the world"
+        ],
+        [
+         "above",
+         "উপরে স্থির, তুলনামূলক উঁচুতে",
+         "sign your name above the dotted line"
+        ],
+        [
+         "under",
+         "নিচে / অধীনে / প্রক্রিয়াধীন",
+         "under the table, under UN control, under trial"
+        ],
+        [
+         "below",
+         "তুলনামূলক নিচে",
+         "below the surface, below me in the class"
+        ],
+        [
+         "through",
+         "ভেতর দিয়ে এক প্রান্ত থেকে অন্য প্রান্তে",
+         "road through the village, view through the window, solved through violence"
+        ],
+        [
+         "across",
+         "এক পাশ থেকে অন্য পাশে / সর্বত্র",
+         "ran across the road, voting across the country"
+        ],
+        [
+         "along",
+         "ধার বরাবর পাশ দিয়ে",
+         "dog ran along the road, deployed along the border"
+        ],
+        [
+         "towards",
+         "দিকে (পৌঁছানো নিশ্চিত নয়)",
+         "moving slowly towards the town"
+        ],
+        [
+         "off",
+         "থেকে বিচ্ছিন্ন হয়ে",
+         "cat jumped off the chair, fell off his bike"
+        ],
+        [
+         "against",
+         "বিরুদ্ধে / ঠেকিয়ে",
+         "swimming against the current, lean the ladder against the wall"
+        ],
+        [
+         "opposite",
+         "মুখোমুখি অপর পাশে",
+         "clinic opposite to the police station"
+        ],
+        [
+         "beyond",
+         "সীমার বাইরে",
+         "beyond our reach, beyond the range of sound"
+        ],
+        [
+         "beside / near / next to",
+         "পাশে",
+         "standing beside the table, near the park"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Since বনাম For ★",
+       "paras": [
+        "[[Since + point of time]] — শুরুর নির্দিষ্ট বিন্দু: since morning, since yesterday, since last Sunday, since Friday last, since 2000, since five o’clock, since half past three। [[For + period of time]] — কতক্ষণ ধরে তার ব্যাপ্তি: for six months, for three years, for two days, for twenty minutes, for a long time, for ages।",
+        "Julia has been ill __for__ three months. ★ I have been living in Dhaka __since__ 2000. ★ He has been ill __since__ Friday last. ★ We haven’t seen him __for__ almost a year।",
+        "Tense-এর সঙ্গে জোড়া মনে রাখো: since/for থাকলে সাধারণত present perfect continuous/perfect হয় — She __has been sleeping for__ six hours; ((She is sleeping for six hours ভুল))। For ages / for hours / for years মানে দীর্ঘদিন ধরে: He has been living in Italy for ages. I haven’t seen you for ages।",
+        "ফাঁদ: “last” থাকলেই since নয় — for the last twenty days (ব্যাপ্তি বলে for), কিন্তু since last Sunday (বিন্দু বলে since)। সংখ্যা+একক (three months) দেখলেই for, তারিখ/বার/ঘড়ির সময় দেখলেই since।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Between বনাম Among ★",
+       "paras": [
+        "সাধারণ নিয়ম: [[দুটির মধ্যে between, দুইয়ের বেশি/ভিড়ের মধ্যে among]]। Divide the money __between__ the two boys. Divide the apples __among__ the boys. He was happy to be __among__ friends. “Among” is used when more than two people are involved. ★",
+        "কিন্তু ব্যতিক্রমই পরীক্ষায় আসে: একাধিক নির্দিষ্ট/আলাদা নাম থাকলে between — Nepal lies __between__ India, China and Bhutan. Switzerland lies between France, Germany, Italy and Austria. পারস্পরিক সম্পর্ক বোঝালে between — a treaty of friendship between the five great powers, difference between butter and margarine, settle it among yourselves (নিজেদের মধ্যে — এখানে among)।",
+        "ভাগাভাগিতে: নির্দিষ্ট ব্যক্তিদের নাম থাকলে between (shared between his wife, his son and his daughter), অনির্দিষ্ট দল হলে among (divided among all his children)। Distribute দুজনের মধ্যে হলে between, বেশি হলে among/to। সময়ের ব্যবধানেও between: arrive sometime __between__ 8 and 9 a.m.।",
+        "Collective noun-এর আগে among: standing among a crowd of children। আর “between … and …” জুটি — ((between … to … ভুল))।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Beside বনাম Besides ★",
+       "paras": [
+        "[[Beside = পাশে]] (near, next to, by): Farin was standing __beside__ the table. We sat __beside__ the teacher. The bank is __beside__ the restaurant।",
+        "[[Besides = ছাড়াও/ব্যতীত]] (in addition to, apart from): We need two hundred dollars __besides__ this. ★ __Besides__ many lands, he has a big business. You need other interests __besides__ studying. Do you play any other sports besides cricket?",
+        "মনে রাখার কৌশল: besides-এর শেষে s = “extra/something more”। পাশে বসা বোঝালে s ছাড়া beside, বাড়তি কিছু বোঝালে s-সহ besides। ((Beside myself with joy — আনন্দে আত্মহারা, এটা idiom))।",
+        "Except/without/but-ও গুলিয়ে যায়: Everyone __except__ Ruma wants milk (বাদে). Nobody __but__ Alam knew the matter (ছাড়া). There can be no invention __without__ an inventor (না থাকলে). I must not condemn her __without__ knowing।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Against, About, For, Like, Of-এর বিশেষ ব্যবহার",
+       "paras": [
+        "__Against:__ বিরুদ্ধে — vaccine against diseases, discrimination against women, legal action against him, swimming against the current; ঠেকিয়ে — lean the ladder against the wall, push the bed against the wall। অভিযোগে against: lodge a complaint against the cashier।",
+        "__About:__ সম্পর্কে — writing a book about them, know nothing about the matter; প্রায় — about six feet; ঘটতে যাচ্ছে — The train is __about__ to leave. All __of__ a sudden (হঠাৎ) — ((all on a sudden নয়))।",
+        "__For:__ জন্য/পক্ষে/বিনিময়ে/সত্ত্বেও — a book for children, vote for you (= in favour of), a cheque for Tk. 500 (বিনিময়), For all his wealth, he is unhappy (= in spite of)। Too…for: The matter is too serious __for__ him to handle।",
+        "__Like:__ মতো — What is he like? He looks like his father; ইচ্ছে করা — feel like going for a walk, You may go for a walk if you feel __like__ it. ★ ((feel like-এর পরে verb-ing))।",
+        "__Of:__ এর/থেকে/দিয়ে তৈরি — name of your father, none of this money, a ring of gold, a man of action, a boy of fifteen; superlative-এর পরে দলের আগে of — Sumon is the best __of__ all the students; কিন্তু স্থানের আগে in — the longest river __in__ Europe। Professor __of__ English, scholar __of__ repute, house built __of__ stone।",
+        "__On-এর বাড়তি ব্যবহার:__ সদস্য — on the committee; বিষয়ে — a book on pregnancy, a book on New York; মাধ্যম — on TV, on the radio, on the phone, on the Internet; শরীরে ছুঁয়ে — dog bit her on the leg, sari on her।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Collocation: at / by / for দিয়ে গঠিত বাগধারা",
+       "rows": [
+        [
+         "at first, at last, at least, at once",
+         "প্রথমে, অবশেষে, কমপক্ষে, সঙ্গে সঙ্গে"
+        ],
+        [
+         "at home, at work, at school, at university",
+         "বাড়িতে, কাজে, স্কুলে, বিশ্ববিদ্যালয়ে"
+        ],
+        [
+         "at the age of, at the beginning/end of",
+         "বয়সে, শুরুতে/শেষে"
+        ],
+        [
+         "at a glance, at first sight, at heart",
+         "এক নজরে, প্রথম দেখায়, অন্তরে"
+        ],
+        [
+         "at all costs, at a loss, at times",
+         "যেকোনো মূল্যে, ক্ষতিতে/হতবুদ্ধি, মাঝে মাঝে"
+        ],
+        [
+         "by accident, by chance, by mistake",
+         "দুর্ঘটনাক্রমে, হঠাৎ, ভুলবশত"
+        ],
+        [
+         "by heart, by far, by the way, by all means",
+         "মুখস্থ, অনেক বেশি, যাহোক, অবশ্যই"
+        ],
+        [
+         "by birth, by nature, by law, by marriage",
+         "জন্মসূত্রে, স্বভাবত, আইনত, বিয়ের মাধ্যমে"
+        ],
+        [
+         "by means of, by dint of, by virtue of",
+         "উপায়ে, জোরে/বলে, গুণে"
+        ],
+        [
+         "for ages, for ever, for good, for certain",
+         "যুগ যুগ ধরে, চিরতরে, চিরতরে, নিশ্চিতভাবে"
+        ],
+        [
+         "for sale, for hire, for fun, for instance",
+         "বিক্রির জন্য, ভাড়ার জন্য, মজা করে, উদাহরণস্বরূপ"
+        ],
+        [
+         "for the time being, for a while, for the sake of",
+         "আপাতত, কিছুক্ষণের জন্য, জন্য/খাতিরে"
+        ],
+        [
+         "in time / on time",
+         "সময়ের আগেই পৌঁছানো / ঠিক সময়ে ★"
+        ],
+        [
+         "on purpose, on duty, on leave, on foot",
+         "ইচ্ছে করে, দায়িত্বে, ছুটিতে, পায়ে হেঁটে"
+        ],
+        [
+         "in fact, in general, in particular, in advance",
+         "আসলে, সাধারণভাবে, বিশেষভাবে, আগাম"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Appropriate Preposition: Verb + Preposition (বড় ছক)",
+       "rows": [
+        [
+         "abide by (মেনে চলা)",
+         "abstain from (বিরত থাকা)",
+         "accuse of (অভিযুক্ত করা)"
+        ],
+        [
+         "acquaint with (পরিচিত করা)",
+         "adapt to (খাপ খাওয়ানো)",
+         "add to (যোগ করা)"
+        ],
+        [
+         "adhere to (লেগে থাকা)",
+         "admit to / into (ভর্তি করা)",
+         "agree with (ব্যক্তির সঙ্গে একমত)"
+        ],
+        [
+         "agree to (প্রস্তাবে রাজি)",
+         "agree on (বিষয়ে একমত)",
+         "aim at (লক্ষ্য করা)"
+        ],
+        [
+         "allow for (হিসাবে ধরা)",
+         "apologize to / for (ক্ষমা চাওয়া)",
+         "appeal to / for (আবেদন)"
+        ],
+        [
+         "apply to / for (আবেদন করা)",
+         "approve of (অনুমোদন)",
+         "argue with / about (তর্ক)"
+        ],
+        [
+         "arrange for (ব্যবস্থা করা)",
+         "arrive at / in (পৌঁছানো)",
+         "ask for (চাওয়া)"
+        ],
+        [
+         "aspire after / to (আকাঙ্ক্ষা)",
+         "associate with (জড়িত)",
+         "assure of (আশ্বাস দেওয়া)"
+        ],
+        [
+         "attach to (সংযুক্ত করা)",
+         "attend to (মনোযোগ দেওয়া)",
+         "attend on/upon (সেবা করা)"
+        ],
+        [
+         "believe in (বিশ্বাস করা)",
+         "belong to (অধিকারভুক্ত)",
+         "beware of (সাবধান)"
+        ],
+        [
+         "blame for (দোষ দেওয়া)",
+         "boast of/about (বড়াই)",
+         "borrow from (ধার নেওয়া)"
+        ],
+        [
+         "care for / about (যত্ন/পরোয়া)",
+         "charge with (অভিযোগ আনা)",
+         "compare with / to (তুলনা)"
+        ],
+        [
+         "compete with / for (প্রতিযোগিতা)",
+         "complain to / about / against",
+         "comply with (মেনে চলা)"
+        ],
+        [
+         "conceal from (লুকানো)",
+         "confide in / to (বিশ্বাস করে বলা)",
+         "congratulate on (অভিনন্দন)"
+        ],
+        [
+         "consent to (সম্মতি)",
+         "consist of / in (গঠিত / নিহিত)",
+         "contribute to (অবদান)"
+        ],
+        [
+         "convict of (দোষী সাব্যস্ত)",
+         "cope with (সামলানো)",
+         "count on/upon (নির্ভর করা)"
+        ],
+        [
+         "crave for (আকাঙ্ক্ষা করা)",
+         "cure of (আরোগ্য)",
+         "deal in (ব্যবসা) / deal with (আচরণ/সামলানো)"
+        ],
+        [
+         "depend on/upon (নির্ভর)",
+         "deprive of (বঞ্চিত করা)",
+         "desist from (বিরত)"
+        ],
+        [
+         "deviate from (বিচ্যুত)",
+         "die of (রোগে) / die from (কারণে)",
+         "differ from / with (ভিন্ন / মতভেদ)"
+        ],
+        [
+         "distinguish from / between",
+         "divide into / between / among",
+         "dream of/about (স্বপ্ন দেখা)"
+        ],
+        [
+         "enter into (চুক্তিতে ঢোকা)",
+         "entrust with / to (দায়িত্ব দেওয়া)",
+         "escape from (পালানো)"
+        ],
+        [
+         "excel in/at (দক্ষ হওয়া)",
+         "excuse for (ক্ষমা)",
+         "fail in (অকৃতকার্য)"
+        ],
+        [
+         "familiarize with",
+         "feed on (খেয়ে বাঁচা)",
+         "fight against / for"
+        ],
+        [
+         "fill with (পূর্ণ করা)",
+         "focus on (মনোযোগ)",
+         "forbid to (নিষেধ) ★"
+        ],
+        [
+         "get rid of (মুক্তি পাওয়া)",
+         "glance at (এক নজর)",
+         "graduate from (স্নাতক)"
+        ],
+        [
+         "grieve for/over (শোক)",
+         "guard against (রক্ষা)",
+         "hear of/about/from"
+        ],
+        [
+         "hide from (লুকানো)",
+         "hinder from (বাধা)",
+         "hope for (আশা)"
+        ],
+        [
+         "impose on/upon (চাপিয়ে দেওয়া)",
+         "indulge in (মেতে ওঠা)",
+         "infer from (অনুমান)"
+        ],
+        [
+         "inform of/about (জানানো)",
+         "insist on (জোর দেওয়া)",
+         "interfere with/in"
+        ],
+        [
+         "introduce to (পরিচয় করানো)",
+         "invest in (বিনিয়োগ)",
+         "invite to (আমন্ত্রণ)"
+        ],
+        [
+         "jeer at (বিদ্রূপ)",
+         "knock at (দরজায় টোকা)",
+         "laugh at (হাসা)"
+        ],
+        [
+         "lead to (পরিণতি)",
+         "lean against/on (হেলান)",
+         "listen to (শোনা)"
+        ],
+        [
+         "live on (খেয়ে বাঁচা) / live in/at",
+         "look at / for / after / into",
+         "marry to (বিয়ে দেওয়া)"
+        ],
+        [
+         "object to (আপত্তি)",
+         "occur to (মনে আসা)",
+         "operate on (অস্ত্রোপচার)"
+        ],
+        [
+         "participate in (অংশ নেওয়া)",
+         "pay for (দাম দেওয়া)",
+         "persist in (লেগে থাকা)"
+        ],
+        [
+         "point at/to (ইশারা)",
+         "prefer to (বেশি পছন্দ) ★",
+         "prepare for (প্রস্তুতি)"
+        ],
+        [
+         "prevent from (বাধা দেওয়া)",
+         "pride oneself on",
+         "prohibit from (নিষেধ)"
+        ],
+        [
+         "provide with / for",
+         "recover from (সেরে ওঠা)",
+         "refer to (উল্লেখ)"
+        ],
+        [
+         "refrain from (বিরত থাকা)",
+         "regard as (মনে করা)",
+         "rely on/upon (নির্ভর)"
+        ],
+        [
+         "remind of (মনে করানো)",
+         "replace with/by",
+         "resign from (পদত্যাগ)"
+        ],
+        [
+         "respond to (সাড়া)",
+         "result in / from (ফল / কারণ)",
+         "search for (খোঁজা)"
+        ],
+        [
+         "sentence to (সাজা দেওয়া)",
+         "share with / between",
+         "smile at (হাসা)"
+        ],
+        [
+         "stare at (তাকানো)",
+         "stick to (লেগে থাকা)",
+         "submit to (জমা/বশ্যতা)"
+        ],
+        [
+         "subscribe to (গ্রাহক হওয়া)",
+         "succeed in (সফল)",
+         "suffer from (ভোগা)"
+        ],
+        [
+         "supply with / to",
+         "suspect of (সন্দেহ)",
+         "sympathize with"
+        ],
+        [
+         "take part in",
+         "talk to/with/about",
+         "thank for (ধন্যবাদ)"
+        ],
+        [
+         "think of/about (ভাবা)",
+         "translate into (অনুবাদ)",
+         "treat as / with"
+        ],
+        [
+         "trust in (বিশ্বাস)",
+         "vote for/against",
+         "wait for / on (অপেক্ষা/সেবা)"
+        ],
+        [
+         "warn of/against (সতর্ক)",
+         "wish for (কামনা)",
+         "wonder at (অবাক)"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Appropriate Preposition: Adjective + Preposition",
+       "rows": [
+        [
+         "absent from",
+         "accustomed to",
+         "acquainted with"
+        ],
+        [
+         "addicted to",
+         "afraid of",
+         "angry with (ব্যক্তি) / at (বিষয়)"
+        ],
+        [
+         "annoyed with/at",
+         "anxious about/for",
+         "ashamed of"
+        ],
+        [
+         "astonished at",
+         "attached to",
+         "attentive to"
+        ],
+        [
+         "aware of",
+         "based on",
+         "beneficial to"
+        ],
+        [
+         "blessed with",
+         "blind in (চোখে) / to (দোষে)",
+         "busy with/in"
+        ],
+        [
+         "capable of",
+         "careful of/about",
+         "certain of/about"
+        ],
+        [
+         "clever at",
+         "close to",
+         "committed to"
+        ],
+        [
+         "comparable to/with",
+         "compatible with",
+         "concerned about/for/with"
+        ],
+        [
+         "confident of",
+         "conscious of",
+         "consistent with"
+        ],
+        [
+         "content with",
+         "contrary to",
+         "covetous of"
+        ],
+        [
+         "crazy about",
+         "curious about",
+         "deaf to"
+        ],
+        [
+         "deficient in",
+         "dependent on",
+         "deserving of"
+        ],
+        [
+         "detached from",
+         "detrimental to",
+         "devoid of"
+        ],
+        [
+         "different from",
+         "disappointed with/in",
+         "doubtful of/about"
+        ],
+        [
+         "eager for",
+         "eligible for",
+         "engaged in/to"
+        ],
+        [
+         "envious of",
+         "equal to",
+         "essential for/to"
+        ],
+        [
+         "exempt from",
+         "expert in/at",
+         "faithful to"
+        ],
+        [
+         "familiar with/to",
+         "famous for",
+         "fond of"
+        ],
+        [
+         "free from/of",
+         "full of",
+         "glad of/about"
+        ],
+        [
+         "good at",
+         "grateful to/for",
+         "guilty of"
+        ],
+        [
+         "harmful to",
+         "identical with/to",
+         "ignorant of"
+        ],
+        [
+         "impressed with/by",
+         "indifferent to",
+         "inferior to ★"
+        ],
+        [
+         "innocent of",
+         "interested in",
+         "involved in"
+        ],
+        [
+         "jealous of",
+         "junior to",
+         "keen on"
+        ],
+        [
+         "known for/to",
+         "liable to/for",
+         "loyal to"
+        ],
+        [
+         "married to",
+         "negligent in/of",
+         "obedient to"
+        ],
+        [
+         "opposite to",
+         "parallel to",
+         "particular about"
+        ],
+        [
+         "patient with",
+         "pleased with",
+         "popular with"
+        ],
+        [
+         "preferable to",
+         "prepared for",
+         "proud of"
+        ],
+        [
+         "qualified for",
+         "ready for",
+         "related to"
+        ],
+        [
+         "relevant to",
+         "responsible for/to",
+         "rich in"
+        ],
+        [
+         "satisfied with",
+         "senior to",
+         "sensitive to"
+        ],
+        [
+         "short of",
+         "similar to",
+         "sorry for/about"
+        ],
+        [
+         "successful in",
+         "superior to",
+         "sure of/about"
+        ],
+        [
+         "surprised at",
+         "suspicious of",
+         "thankful to/for"
+        ],
+        [
+         "tired of/with",
+         "true to",
+         "useful for/to"
+        ],
+        [
+         "weak in",
+         "worthy of",
+         "zealous for"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Appropriate Preposition: Noun + Preposition",
+       "rows": [
+        [
+         "ability in/at",
+         "access to",
+         "affection for"
+        ],
+        [
+         "ambition for",
+         "answer to",
+         "apology for"
+        ],
+        [
+         "appetite for",
+         "aptitude for",
+         "attention to"
+        ],
+        [
+         "attraction to/for",
+         "belief in",
+         "benefit of/from"
+        ],
+        [
+         "candidate for",
+         "capacity for",
+         "care of/for"
+        ],
+        [
+         "cause of/for",
+         "chance of",
+         "charge of/against"
+        ],
+        [
+         "claim to/on",
+         "clue to",
+         "comment on"
+        ],
+        [
+         "compassion for",
+         "complaint against/about",
+         "confidence in"
+        ],
+        [
+         "congratulations on ★",
+         "connection with/to",
+         "consent to"
+        ],
+        [
+         "control over",
+         "cure for",
+         "damage to"
+        ],
+        [
+         "danger of/to",
+         "demand for",
+         "dependence on"
+        ],
+        [
+         "desire for",
+         "devotion to",
+         "difference between/in"
+        ],
+        [
+         "difficulty in/with",
+         "dislike of/for",
+         "duty to"
+        ],
+        [
+         "effect on",
+         "exception to",
+         "excuse for"
+        ],
+        [
+         "faith in",
+         "fear of",
+         "fondness for"
+        ],
+        [
+         "grief for/over",
+         "hatred of/for",
+         "hope of/for"
+        ],
+        [
+         "influence on/over",
+         "interest in",
+         "invitation to"
+        ],
+        [
+         "jealousy of",
+         "key to",
+         "knowledge of/about"
+        ],
+        [
+         "lack of",
+         "liking for",
+         "limit to/on"
+        ],
+        [
+         "love of/for",
+         "need for/of",
+         "objection to"
+        ],
+        [
+         "opinion of/about",
+         "opportunity for/of",
+         "pity for"
+        ],
+        [
+         "preference for",
+         "preparation for",
+         "pride in"
+        ],
+        [
+         "profit from",
+         "prohibition against/on",
+         "protection from/against"
+        ],
+        [
+         "reason for",
+         "regard for",
+         "relation with/to"
+        ],
+        [
+         "relief from",
+         "reliance on",
+         "remedy for"
+        ],
+        [
+         "reply to",
+         "request for",
+         "respect for"
+        ],
+        [
+         "responsibility for",
+         "result of",
+         "right to"
+        ],
+        [
+         "satisfaction with",
+         "search for",
+         "solution to"
+        ],
+        [
+         "success in",
+         "sympathy for/with",
+         "taste for/in"
+        ],
+        [
+         "thirst for",
+         "trust in",
+         "use of/for"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "একই শব্দ, preposition বদলালে অর্থ বদলায়",
+       "rows": [
+        [
+         "abide by / in / with",
+         "মেনে চলা / বাস করা / সঙ্গে থাকা"
+        ],
+        [
+         "agree with / to / on",
+         "ব্যক্তির সঙ্গে একমত / প্রস্তাবে রাজি / বিষয়ে একমত"
+        ],
+        [
+         "angry with / at",
+         "ব্যক্তির উপর রাগ / বিষয়/আচরণে রাগ"
+        ],
+        [
+         "arrive at / in",
+         "ছোট জায়গায় পৌঁছানো / বড় জায়গায় পৌঁছানো"
+        ],
+        [
+         "attend to / on",
+         "মনোযোগ দেওয়া / সেবা করা"
+        ],
+        [
+         "blind in / to",
+         "এক চোখে অন্ধ / দোষের প্রতি অন্ধ"
+        ],
+        [
+         "concerned about / for / with / in",
+         "উদ্বিগ্ন / কারো জন্য উদ্বিগ্ন / জড়িত / অংশগ্রহণকারী"
+        ],
+        [
+         "confide in / to",
+         "বিশ্বাস রাখা / বিশ্বাস করে গোপন কথা বলা"
+        ],
+        [
+         "consist of / in",
+         "উপাদানে গঠিত / মূল কথা নিহিত"
+        ],
+        [
+         "deal in / with",
+         "পণ্যের ব্যবসা / ব্যক্তি-সমস্যা সামলানো"
+        ],
+        [
+         "die of / from / for / by",
+         "রোগে / আঘাত-কারণে / দেশের জন্য / সহিংসতায়"
+        ],
+        [
+         "differ from / with",
+         "ভিন্ন হওয়া / মতভেদ করা"
+        ],
+        [
+         "entrust somebody with something / something to somebody",
+         "কাউকে দায়িত্ব দেওয়া / কিছু কারো হাতে দেওয়া"
+        ],
+        [
+         "good at / for / to",
+         "দক্ষ / উপকারী / কারো প্রতি ভালো"
+        ],
+        [
+         "look at / for / after / into / over",
+         "তাকানো / খোঁজা / যত্ন নেওয়া / তদন্ত / পরীক্ষা করা"
+        ],
+        [
+         "result in / from",
+         "ফলে পরিণত হওয়া / কারণ থেকে উদ্ভূত"
+        ],
+        [
+         "suffer from / for",
+         "রোগে ভোগা / কর্মের ফল ভোগা"
+        ],
+        [
+         "tired of / with",
+         "বিরক্ত / ক্লান্ত"
+        ],
+        [
+         "wait for / on",
+         "অপেক্ষা করা / সেবা করা"
+        ],
+        [
+         "by phone / on the phone",
+         "মাধ্যমে / কথা চলছে"
+        ],
+        [
+         "in time / on time",
+         "আগেই পৌঁছানো / ঠিক সময়ে"
+        ],
+        [
+         "at the end / in the end",
+         "শেষ প্রান্তে / অবশেষে"
+        ],
+        [
+         "made of / made from",
+         "উপাদান দেখা যায় / রূপান্তরিত উপাদান"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "যেখানে preposition বসে না",
+       "paras": [
+        "কিছু verb-এর পরে সরাসরি object বসে, preposition নয়: discuss the matter ((discuss about নয়)), reach Dhaka, enter the room, resemble his father, order a cup of tea, request him, sign the paper। কিন্তু enter into an agreement, reach at? — না, reach-এর পরে at হয় না।",
+        "Home, abroad, here, there-এর আগে সাধারণত to বসে না: go home, go abroad। Yesterday, today, tomorrow, last/next + সময়ের আগে at/in/on বসে না: I went there last Monday, See you next week।",
+        "Comparative-এর পরে than, কিন্তু Latin comparative (senior, junior, superior, inferior, prior, anterior, posterior)-এর পরে [[to]]: He is senior __to__ me. Prefer-এর পরেও to: I prefer tea __to__ coffee. ((than নয়)) ★",
+        "Forbid-এর পরে to + verb: This law forbids any citizen __to vote__ twice; কিন্তু prevent/prohibit/hinder-এর পরে from + -ing: prevent him from going। এই জোড়া পরীক্ষায় বারবার আসে।"
+       ]
+      },
+      {
+       "type": "memory",
+       "title": "মনে রাখার কৌশল",
+       "items": [
+        "সময়: __at__ = ঘড়ির কাঁটা, __on__ = ক্যালেন্ডারের দিন, __in__ = বড় বাক্স (মাস/বছর)।",
+        "স্থান: __at__ = মানচিত্রের বিন্দু, __in__ = সীমানার ভেতর, __on__ = পৃষ্ঠতল।",
+        "by = কে করল, with = কী দিয়ে করল।",
+        "since = কবে থেকে শুরু, for = কতক্ষণ ধরে।",
+        "between = নির্দিষ্ট দুই/নাম ধরে, among = ভিড়ের মধ্যে।",
+        "beside = পাশে (s নেই), besides = বাড়তি (s = extra)।",
+        "in time = আগেই, on time = ঠিক সময়ে; at the end = শেষে, in the end = অবশেষে।",
+        "Latin comparative + to: senior/junior/superior/inferior/preferable/prefer + to।",
+        "বিশ্বাসের শব্দে in (believe/faith/trust/confidence in), অবিশ্বাসে of (doubtful/distrust of), বিচ্ছেদে from (absent/abstain/refrain/different from)।"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "((in the morning কিন্তু at night))",
+         "দিনের অংশে in, শুধু night-এ at। on Friday night (দিন থাকলে on)।"
+        ],
+        [
+         "((on 13 April in 1992))",
+         "তারিখে on, বছরে in — দুটো একসঙ্গে আসে।"
+        ],
+        [
+         "((by bus কিন্তু on the bus, in the taxi, on foot))",
+         "নির্দিষ্ট যান/পায়ে হাঁটা আলাদা নিয়ম।"
+        ],
+        [
+         "((killed by a man with a gun))",
+         "by = কর্তা, with = যন্ত্র; উল্টালে ভুল।"
+        ],
+        [
+         "((since three months নয়))",
+         "ব্যাপ্তিতে for three months; since + বিন্দু।"
+        ],
+        [
+         "((between you and I নয়))",
+         "preposition-এর পরে objective: between you and me।"
+        ],
+        [
+         "((discuss about নয়))",
+         "discuss, reach, enter, resemble-এর পরে preposition নয়।"
+        ],
+        [
+         "((senior than নয়))",
+         "senior/junior/superior/inferior/prefer + to।"
+        ],
+        [
+         "((married with নয়))",
+         "married to; engaged to; addicted to।"
+        ],
+        [
+         "((congratulations for নয়))",
+         "congratulations on; good at; interested in; afraid of।"
+        ],
+        [
+         "((in the committee নয়))",
+         "সদস্য বোঝালে on the committee।"
+        ],
+        [
+         "((at Dhaka University কিন্তু in Dhaka))",
+         "প্রতিষ্ঠান বিন্দু = at, শহর বড় = in।"
+        ],
+        [
+         "((all on a sudden নয়))",
+         "all of a sudden।"
+        ],
+        [
+         "((feel like to go নয়))",
+         "feel like + verb-ing: feel like going।"
+        ],
+        [
+         "((forbid from going নয়))",
+         "forbid + to; prevent/prohibit + from -ing।"
+        ],
+        [
+         "((go to home নয়))",
+         "go home, go abroad — to বসে না।"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "He lives at Mirpur in Dhaka. ★ (at ছোট, in বড়)",
+        "Jamal was born on 13 April in 1992. ★",
+        "Please put the vase on the table. [৩৮তম বিসিএস] ★",
+        "Would you please find out Bangladesh on the map? [৪২তম বিসিএস] ★",
+        "“Among” is used when more than two people are involved. [৩৮তম বিসিএস] ★",
+        "Julia has been ill for three months. [২৮তম বিসিএস] ★",
+        "I have been living in Dhaka since 2000. [৩৬তম বিসিএস] ★",
+        "We need two hundred dollars besides this. [২৪তম বিসিএস] ★",
+        "You may go for a walk if you feel like it. [৪০তম বিসিএস] ★",
+        "What is the time by your watch? [১২তম বিসিএস] ★",
+        "Hurry up! We have to go in five minutes. [২৭তম বিসিএস] ★",
+        "I should appreciate it if you could complete this work by Thursday. [২৬তম বিসিএস] ★",
+        "Rizvi requested Rini by telephone to attend the meeting. [২৮তম বিসিএস] ★",
+        "Congratulations on your success; deviation from the code; cure for AIDS; clue to the mystery।"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "at = বিন্দু (ঘড়ি, ছোট জায়গা), on = দিন/তারিখ/পৃষ্ঠতল, in = বড় সময়/স্থান। at night ব্যতিক্রম।",
+        "by = কর্তা/মাধ্যম/deadline, with = যন্ত্র/সঙ্গে। by bus, on the bus, in the taxi, on foot।",
+        "since + শুরু, for + ব্যাপ্তি; until = পর্যন্ত চলমান, during = চলাকালীন, in five minutes = মধ্যে, by Thursday = deadline।",
+        "between নির্দিষ্ট/দুই, among ভিড়/বেশি; beside পাশে, besides ছাড়াও।",
+        "into ভেতরে গতি/পরিবর্তন, out of বাইরে, through ভেতর দিয়ে, across পার, along ধার বরাবর, over না ছুঁয়ে উপরে, under অধীনে।",
+        "জুটি: depend on, congratulations on, good at, interested in, afraid of, married to, senior to, prefer to, accused of, absent from, refrain from, consist of/in, deal in/with।",
+        "preposition বসে না: discuss, reach, enter, go home, last Monday।",
+        "preposition-এর পরে objective pronoun ও verb-ing: for me, between you and me, thank you for helping।"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-01-preposition.pdf"
+    },
+    {
+     "id": "right-form-of-verb",
+     "title": "2. Right Form of Verb",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Right Form of Verb",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "Right Form of Verb মানে বাক্যের [[signal word, আগের verb আর অর্থ]] দেখে verb-এর ঠিক রূপটা বসানো — base (V1), s/es, V2, V3, verb+ing, নাকি to+V1।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে verb-এর ৬টা রূপ চিনো: go / goes / going / to go / went / gone — কোনটা কখন বসে সেটাই এই অধ্যায়।",
+        "তারপর 'কার পরে কী বসে' মুখস্থ করো: modal-এর পর base, preposition-এর পর ing, কিছু verb-এর পর gerund, কিছু verb-এর পর infinitive।",
+        "এরপর জোড়া-clause-এর নিয়ম শেখো: since, as if, wish, it is time, if, while/when, before/after, no sooner — এক পাশের tense দেখে অন্য পাশ ঠিক হয়।",
+        "শেষে passive চেনা আর irregular verb-এর V1–V2–V3 ছকটা ঝালাই করো; পরীক্ষায় ভুল হয় মূলত এই জায়গাগুলোতেই।",
+        "প্রতিটা নিয়ম পড়ে নিজে একটা করে বাক্য বানাও; শুধু চোখ বুলালে পরীক্ষার হলে signal word চোখে পড়বে না।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "১. Verb-এর ছয়টা রূপ — আগে এটা পরিষ্কার করো",
+       "paras": [
+        "একটা verb-এর মূলত [[ছয়টা রূপ]] থাকে। go দিয়ে দেখো: **go** (base form / V1), **goes** (s/es-যুক্ত present), **going** (verb+ing), **to go** (infinitive), **went** (past form / V2), **gone** (past participle / V3)। Right Form of Verb-এর সব প্রশ্নই আসলে জিজ্ঞেস করে — এই ছয়টার কোনটা এখানে বসবে?",
+        "V1 হলো verb-এর খাঁটি রূপ, যেটা dictionary-তে পাওয়া যায়। Subject third person singular (he, she, it, একজনের নাম) হলে present indefinite-এ V1-এর সঙ্গে s/es যোগ হয়: He __goes__ to school every day। কিন্তু I, you, we, they বা plural subject হলে শুধু V1: They __go__ to school।",
+        "Verb+ing দুই কাজে লাগে। Noun-এর কাজ করলে সেটা __gerund__: **Swimming** is good exercise (এখানে swimming subject)। Adjective-এর কাজ করলে বা চলমান কাজ বোঝালে __participle__: a **rolling** stone; I saw him **running**। রূপ একই, কাজ আলাদা — পরীক্ষায় এই পার্থক্যটাই ধরতে চায়।",
+        "To+V1 হলো __infinitive__: I want **to go** home। আর V2 শুধু অতীতের নির্দিষ্ট সময়ে বসে: He **went** yesterday। V3 একা বসে না; তার আগে have/has/had, be verb বা having লাগে: He has **gone**; The work was **done**; **Having finished**, he left।",
+        "((ফাঁদ:)) V2 আর V3 গুলিয়ে ফেলা সবচেয়ে সাধারণ ভুল। I have **went** কখনোই হয় না — have-এর পর সবসময় V3 (gone)। আবার yesterday থাকলে has gone নয়, শুধু **went**। ★",
+        "আরেকটা রূপ মনে রাখো — __perfect infinitive__: to have + V3। আগের সম্পন্ন কাজ বোঝাতে: He is said **to have left** the country (বলা হয়, তিনি আগেই চলে গেছেন)। সাধারণ infinitive (to leave) দিয়ে এই 'আগে হয়ে গেছে' ভাবটা আসে না। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "২. Irregular verb-এর V1–V2–V3 ছক (পরীক্ষায় বারবার আসে)",
+       "rows": [
+        [
+         "V1 (base)",
+         "V2 (past)",
+         "V3 (past participle)",
+         "খেয়াল করো"
+        ],
+        [
+         "go",
+         "went",
+         "gone",
+         "have gone ✓, have went ✗"
+        ],
+        [
+         "be (am/is/are)",
+         "was/were",
+         "been",
+         "wish/as if-এ were ★"
+        ],
+        [
+         "have",
+         "had",
+         "had",
+         "having had = perfect participle"
+        ],
+        [
+         "do",
+         "did",
+         "done",
+         "did-এর পর আবার V1"
+        ],
+        [
+         "see",
+         "saw",
+         "seen",
+         "saw him go/going"
+        ],
+        [
+         "take",
+         "took",
+         "taken",
+         ""
+        ],
+        [
+         "come",
+         "came",
+         "come",
+         "V1 আর V3 একই"
+        ],
+        [
+         "run",
+         "ran",
+         "run",
+         "V1 আর V3 একই"
+        ],
+        [
+         "write",
+         "wrote",
+         "written",
+         ""
+        ],
+        [
+         "speak",
+         "spoke",
+         "spoken",
+         ""
+        ],
+        [
+         "break",
+         "broke",
+         "broken",
+         "broke = V2, broken = V3 ★"
+        ],
+        [
+         "choose",
+         "chose",
+         "chosen",
+         ""
+        ],
+        [
+         "forget",
+         "forgot",
+         "forgotten",
+         ""
+        ],
+        [
+         "begin",
+         "began",
+         "begun",
+         "began ≠ begun ★"
+        ],
+        [
+         "sing",
+         "sang",
+         "sung",
+         "sang ≠ sung"
+        ],
+        [
+         "drink",
+         "drank",
+         "drunk",
+         ""
+        ],
+        [
+         "swim",
+         "swam",
+         "swum",
+         ""
+        ],
+        [
+         "know",
+         "knew",
+         "known",
+         "have known for ten years ★"
+        ],
+        [
+         "meet",
+         "met",
+         "met",
+         "since I met you"
+        ],
+        [
+         "leave",
+         "left",
+         "left",
+         ""
+        ],
+        [
+         "feel",
+         "felt",
+         "felt",
+         "felt humiliated"
+        ],
+        [
+         "sleep",
+         "slept",
+         "slept",
+         "slept like an angel"
+        ],
+        [
+         "catch",
+         "caught",
+         "caught",
+         "caught fire (passive নয়)"
+        ],
+        [
+         "teach",
+         "taught",
+         "taught",
+         ""
+        ],
+        [
+         "buy",
+         "bought",
+         "bought",
+         ""
+        ],
+        [
+         "think",
+         "thought",
+         "thought",
+         ""
+        ],
+        [
+         "bring",
+         "brought",
+         "brought",
+         ""
+        ],
+        [
+         "rise",
+         "rose",
+         "risen",
+         "prices have risen (raise নয়) ★"
+        ],
+        [
+         "raise",
+         "raised",
+         "raised",
+         "raise = তোলা, rise = ওঠা"
+        ],
+        [
+         "lie (শোয়া)",
+         "lay",
+         "lain",
+         "lie–lay–lain"
+        ],
+        [
+         "lay (রাখা)",
+         "laid",
+         "laid",
+         "lay–laid–laid ★"
+        ],
+        [
+         "fall",
+         "fell",
+         "fallen",
+         ""
+        ],
+        [
+         "die",
+         "died",
+         "died",
+         "die কখনো passive হয় না"
+        ],
+        [
+         "found (স্থাপন করা)",
+         "founded",
+         "founded",
+         "find–found–found-এর সঙ্গে গুলিয়ো না ★"
+        ],
+        [
+         "hang (ঝোলানো)",
+         "hung",
+         "hung",
+         "ফাঁসি অর্থে hanged"
+        ],
+        [
+         "bear",
+         "bore",
+         "born/borne",
+         "born = জন্ম, borne = বহন"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "৩. Modal-এর পর সবসময় base form",
+       "paras": [
+        "[[Modal verb]] — can, could, may, might, shall, should, will, would, must — এদের পরে verb-এর [[base form (V1)]] বসে, s/es-ও নয়, ing-ও নয়, to-ও নয়: No man can **live** alone; You must **go** now; He may **come**। ★",
+        "Semi-modal গুলোও একই দলে: __had better__, __would rather__, ought to, have to/has to, be going to, used to (অতীত অভ্যাস), need not, dare not। যেমন: We had better **plant** trees; You need not **come** tomorrow; I used to **play** with dolls।",
+        "কিন্তু modal-এর পর চলমান কাজ বোঝালে [[modal + be + verb+ing]] হয়: The phone is busy; somebody **must be using** it। আর অতীতে নিশ্চিত অনুমান বোঝালে [[modal + have + V3]]: It **must have rained** last night (রাস্তা ভেজা, নিশ্চয়ই বৃষ্টি হয়েছিল)। ★",
+        "Passive অর্থ হলে modal-এর পর [[be + V3]]: The work must **be done** today। অর্থাৎ modal-এর পরের রূপটা ঠিক হয় কাজটা active, continuous, perfect নাকি passive — সেটা দেখে।",
+        "((ফাঁদ:)) mustn't আর needn't/don't have to এক নয়। **Mustn't** = নিষেধ (করো না): It's a hospital. You **mustn't** smoke। **Needn't** = দরকার নেই (করলেও ক্ষতি নেই): You **needn't** come tomorrow। পরীক্ষায় এই অর্থের ফাঁদটা খুব আসে। ★",
+        "Do/does/did-ও একই নিয়ম মানে — এদের পরে base form: **Does** he **help** you? **Did** you **go**? Does/did নিজেই tense বহন করে, তাই মূল verb আর বদলায় না। একইভাবে **How dare** he **do** that! — dare-এর পর base।"
+       ]
+      },
+      {
+       "type": "chain",
+       "title": "৪. Base form কোথায় কোথায় বসে — এক লাইনে",
+       "items": [
+        "modal (can/could/may/might/shall/should/will/would/must) + V1",
+        "had better / would rather / need not / dare not + V1",
+        "do/does/did + subject + V1 (প্রশ্ন ও না-বোধকে)",
+        "make / let + object + V1 (causative)",
+        "see / hear / watch / feel / notice + object + V1 বা verb+ing",
+        "cannot but / could not but + V1 — কিন্তু cannot help + verb+ing ★",
+        "lest + subject + should/might + V1",
+        "subjunctive: suggest/insist/recommend that + subject + V1"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "৫. To-এর পর base, কিন্তু preposition 'to'-এর পর gerund",
+       "paras": [
+        "সাধারণ নিয়ম: [[to + V1]] = infinitive। উদ্দেশ্য বোঝাতে: I went to the shop **to buy** a book। কোনো verb-এর object হিসেবে: I want **to go**। Adjective-এর পর: It is necessary **to govern** people well। Know how-এর পর: He knows **how to sing**। ★",
+        "কিন্তু কিছু phrase-এ to হলো [[preposition]], infinitive-এর to নয় — সেখানে to-এর পর verb+ing (gerund) বসে। এই তালিকাটা মুখস্থ না করলে উপায় নেই: __look forward to__, __with a view to__, __be/get used to__, __addicted to__, __devoted to__, __object to__, __confess to__, __prior to__, __prefer … to …__। যেমন: We look forward **to receiving** a response; He is addicted **to gambling**; Zannat visited the library with a view **to finding** a rare document। ★",
+        "পরীক্ষার কৌশল: to-এর আগে phrase-টা দেখো। Look forward, with a view, used, addicted, devoted, object, prior — এগুলো থাকলেই ing। না থাকলে সাধারণত to+V1।",
+        "((সবচেয়ে বড় ফাঁদ — used to বনাম be used to:)) **used to + V1** = অতীতের অভ্যাস, এখন আর নেই: I **used to play** with dolls। **be/get used to + verb+ing** = কোনো কিছুতে অভ্যস্ত: I am used **to studying** in crowded places। দুটো সম্পূর্ণ আলাদা অর্থ, পরীক্ষায় পাশাপাশি option দিয়ে ফাঁদ পাতে। ★",
+        "আরেকটা জোড়া: **prefer + verb+ing + to + verb+ing** — I prefer **swimming to walking**। কিন্তু **would prefer + to+V1** — I would prefer **to pay** by cash। Prefer-এর to preposition, would prefer-এর to infinitive।",
+        "সব preposition-এর পরেই verb এলে gerund হয়, শুধু to-এর ক্ষেত্রে সাবধান: after **solving**, without **asking**, instead of **playing**, before **leaving**, by **working** hard, in spite of **being** ill। Preposition-এর পর noun বসে, তাই verb-কে noun-রূপ (gerund) নিতে হয় — এটাই যুক্তি।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "৬. কোন verb-এর পর gerund, কোন verb-এর পর infinitive",
+       "rows": [
+        [
+         "শুধু gerund (verb+ing) নেয়",
+         "শুধু infinitive (to+V1) নেয়"
+        ],
+        [
+         "enjoy, mind, avoid, finish, keep, practise",
+         "want, wish, hope, decide, agree, refuse"
+        ],
+        [
+         "admit, deny, suggest, recommend, consider",
+         "promise, offer, plan, intend, expect, fail"
+        ],
+        [
+         "postpone, delay, risk, miss, escape",
+         "learn, manage, afford, pretend, seem, appear"
+        ],
+        [
+         "can't help, feel like, worth, no use/no good",
+         "advise/request/order + object + to+V1"
+        ],
+        [
+         "give up, put off, carry on, insist on",
+         "would like / would love / would prefer + to+V1"
+        ],
+        [
+         "discuss, mention, report, imagine, recall",
+         "be able to, be about to, be going to + V1"
+        ],
+        [
+         "resent, tolerate, anticipate, appreciate",
+         "too … to+V1, enough to+V1, in order to+V1"
+        ],
+        [
+         "উদাহরণ: I enjoy **reading**; Would you mind **opening** the gate?; He gave up **playing** football।",
+         "উদাহরণ: He failed **to pass**; She decided **to go**; He advised me **to give up** smoking।"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "৭. দুটোই বসে, কিন্তু অর্থ বদলে যায়",
+       "paras": [
+        "কিছু verb-এর পর gerund আর infinitive দুটোই বসে, কিন্তু অর্থ আলাদা হয়ে যায় — এখান থেকে সরাসরি প্রশ্ন আসে। **Stop + gerund** = কাজটা বন্ধ করা: He stopped **talking** (কথা বলা থামাল)। **Stop + infinitive** = অন্য কাজ করতে থামা: He stopped **to talk** to me (কথা বলার জন্য থামল); I wanted to stop **to buy** some presents। ★",
+        "**Remember/forget + gerund** = অতীতের ঘটনা মনে পড়া/ভুলে যাওয়া: I remember **visiting** France when I was young। **Remember/forget + infinitive** = ভবিষ্যতে করার কথা মনে রাখা: Remember **to lock** the door। **Regret + gerund** = করে ফেলা কাজের জন্য দুঃখ: I regret **telling** Marzina। **Regret + infinitive** = দুঃখের সঙ্গে জানানো: I regret **to inform** you…।",
+        "**Try + gerund** = পরীক্ষা করে দেখা: Try **opening** the window। **Try + infinitive** = চেষ্টা করা: Try **to open** the window। **Need + gerund**-এ subject নিজে কাজ করে না, কাজটা তার ওপর হয় (passive ভাব): This room needs **cleaning** (= needs to be cleaned)।",
+        "Begin, start, continue, like, love, hate, prefer — এদের পর সাধারণত দুটোই চলে, অর্থ প্রায় একই: It began **to rain / raining**। তবে continuous tense-এ থাকলে infinitive পছন্দনীয়: It is beginning **to rain**।",
+        "((ফাঁদ:)) **mind**-এর পর কখনো to+V1 নয়: Would you mind **opening** the gate? (to open ✗)। একইভাবে **worth**-এর পর ing: It is worth **mentioning**। আর **can't help**-এর পর ing, কিন্তু **can't but**-এর পর base: She couldn't help **laughing**; They could not but **leave**। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "৮. Would rather আর had better",
+       "paras": [
+        "[[Would rather + V1 + than + V1]] — দুটোর মধ্যে একটাকে বেশি পছন্দ করা: I would rather **read than talk**; We would rather **die than tell** a lie; I would rather **take** a taxi than walk home। Than-এর দুই পাশেই base form, to বসে না। ★",
+        "অন্য কারো কাজ নিয়ে পছন্দ বোঝালে would rather-এর পর past form আসে: I would rather you **went** now (আমি চাই তুমি এখন যাও)। নিজের কাজ হলে base, অন্যের কাজ হলে past — এই সূক্ষ্ম পার্থক্যটা মাঝে মাঝে আসে।",
+        "[[Had better + V1]] — সতর্কবাণী বা জোরালো পরামর্শ, না মানলে খারাপ হবে এমন ভাব: You had better **go** home; We had better **plant** trees। Had দেখে past ভাবলে ভুল হবে — অর্থ present/future, আর পরের verb সবসময় base। Negative: had better **not** go।",
+        "((ফাঁদ:)) would rather-এর সঙ্গে **to** বসানো (would rather to read ✗) আর had better-এর পর **to** বসানো (had better to plant ✗) — দুটোই পরীক্ষার প্রিয় ভুল option।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "৯. Since, as if/as though, wish, it is time — এক পাশ present, অন্য পাশ past",
+       "paras": [
+        "এই চারটা structure-এর মূল কথা একটাই: বাক্যের এক অংশ বর্তমানে থাকলেও অন্য অংশে [[past form]] বসে, কারণ সেটা হয় অতীতের ঘটনা, নয়তো কল্পনা।",
+        "**Since:** [[present indefinite/perfect + since + past indefinite]] — It is two years **since** I **had** a holiday; Ten years **have passed since** I last **visited** the museum; They've lived here **since** they **were** children। Since-এর আগের অংশ past হলে পরের অংশ past perfect: It was not long **since** I **had seen** her last। ★",
+        "Since-এর আরেক ব্যবহার: নির্দিষ্ট সময় (point of time) বোঝাতে since, সময়ের ব্যাপ্তি (duration) বোঝাতে for — I have been living in Dhaka **since 2000**, কিন্তু **for five years**। Stative verb (know, be, belong) continuous হয় না: I **have known** him for ten years (have been knowing ✗)। ★",
+        "**As if / as though:** আগের অংশ present হলে পরের অংশ past indefinite, be verb হলে সবার জন্য [[were]]: They treat me **as if I were** a child; She talks **as if she were** the leader; He speaks **as though he knew** everything। আগের অংশ past হলে পরের অংশ past perfect: The stranger talked **as if he had known** everything। ★",
+        "**Wish:** বর্তমানের অবাস্তব ইচ্ছায় wish + past form, be verb হলে were: I wish I **were** a bird; I wish I **knew** the answer; I wish I **lived** in Rajshahi। অতীতের আফসোসে wish + past perfect: I wish I **had never said** those words। ভবিষ্যতে অন্যের আচরণ বদলের ইচ্ছায় wish + would: I wish he **would stop** talking। Would that-ও একই: Would that I **could** fly! ★",
+        "**It is (high) time:** subject থাকলে past form — It is high time we **changed** our attitude; It is time you **looked** for a new job। Subject না থাকলে infinitive — It is time **to do** the work। এই দুই রূপ পাশাপাশি option-এ দিয়ে ফাঁদ পাতা হয়। ★",
+        "((ফাঁদ:)) wish/as if-এর পর **was** বসানো। I, he, she যেই হোক, কল্পনার বাক্যে **were**: If I **were** a king! I wish I **were** taller। Was দিলেই ভুল ধরা হবে।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "১০. Conditional — if-এর চার রূপ",
+       "rows": [
+        [
+         "ধরন",
+         "If-clause",
+         "Main clause",
+         "উদাহরণ"
+        ],
+        [
+         "Zero (চিরন্তন সত্য)",
+         "present indefinite",
+         "present indefinite",
+         "If you heat ice, it **melts**।"
+        ],
+        [
+         "First (সম্ভাব্য ভবিষ্যৎ)",
+         "present indefinite",
+         "will/can/may + V1",
+         "If it **rains**, I **will stay** home।"
+        ],
+        [
+         "Second (কল্পনা/অসম্ভাব্য)",
+         "past indefinite (be = were)",
+         "would/could/might + V1",
+         "If I **were** rich, I **would help** the poor।"
+        ],
+        [
+         "Third (অতীত, আর সম্ভব নয়)",
+         "past perfect (had+V3)",
+         "would/could/might have + V3",
+         "If I **had known**, I **would have told** you।"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "১১. Conditional-এর বাড়তি নিয়ম",
+       "paras": [
+        "First conditional-এ if-clause-এ [[will বসে না]]: If he **comes**, I will go (if he will come ✗)। একই নিয়ম when, until, unless, as soon as, before, after-এর ক্ষেত্রেও — ভবিষ্যৎ অর্থ হলেও clause-টা present indefinite: I will phone you **when I get** the news; Stay here **until I return**; Don't come **unless I phone**। ★",
+        "Unless মানে if … not, তাই unless-এর clause-এ আবার not বসে না। In case-এর পরেও present: I always carry an umbrella **in case it rains**।",
+        "Third conditional-এ if বাদ দিয়ে **Had** সামনে আনা যায়: **Had I known** in advance, I would have helped you। একইভাবে second conditional-এ Were I you…। But for দিয়ে third conditional-এর অর্থ আসে: **But for your help**, I **would have failed**। ★",
+        "((ফাঁদ:)) দুই পাশে would বসানো: If I **would know**… ✗। Would শুধু main clause-এ, if-clause-এ নয়। আর third conditional-এ would have-এর পর V3: would have **helped** (would have help ✗)।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "১২. Causative verb — অন্যকে দিয়ে কাজ করানো",
+       "rows": [
+        [
+         "Structure",
+         "অর্থ",
+         "উদাহরণ"
+        ],
+        [
+         "make + ব্যক্তি + V1",
+         "বাধ্য করা",
+         "The teacher **made** us **work** hard।"
+        ],
+        [
+         "let + ব্যক্তি + V1",
+         "অনুমতি দেওয়া",
+         "**Let** me **go**; Don't let that **bother** you।"
+        ],
+        [
+         "help + ব্যক্তি + V1 / to+V1",
+         "সাহায্য করা",
+         "She **helped** me **(to) carry** the bag।"
+        ],
+        [
+         "have + ব্যক্তি + V1",
+         "কাজ করিয়ে নেওয়া",
+         "I **had** him **repair** the car।"
+        ],
+        [
+         "get + ব্যক্তি + to+V1",
+         "রাজি করিয়ে করানো",
+         "They **got** me **to stay** here।"
+        ],
+        [
+         "have/get + বস্তু + V3",
+         "কাজটা করানো হয়েছে (passive ভাব)",
+         "I **had** my hair **cut**; I **got** my car **repaired**। ★"
+        ],
+        [
+         "have + ব্যক্তি + verb+ing",
+         "কাজে লাগিয়ে রাখা",
+         "They hope to **have** you **walking** again।"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "১৩. Causative-এ সবচেয়ে বেশি ভুল হয় কোথায়",
+       "paras": [
+        "Object ব্যক্তি নাকি বস্তু — এটাই নির্ণায়ক। ব্যক্তি হলে সে নিজে কাজ করে, তাই V1 বা to+V1। বস্তু হলে কাজটা তার ওপর হয়, তাই [[V3]]: I had **it mended** at a shop; I want to have **it done** within a week; The zoo animals must have their teeth **filled**। ★",
+        "((ফাঁদ:)) I am going to **cut** my hair মানে আমি নিজে নাপিত হয়ে চুল কাটব। চুল কাটাতে যাচ্ছি বলতে হবে I am going to **have my hair cut**। একইভাবে have the house **painted**, get the work **done**।",
+        "Make-এর passive হলে to ফিরে আসে: Active — He made me **do** it। Passive — I was made **to do** it। Let-এর passive সাধারণত হয় না, তার বদলে be allowed to বসে।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "১৪. Participle — present, past, perfect",
+       "paras": [
+        "**Present participle (verb+ing)** চলমান বা একই সঙ্গে ঘটা কাজ বোঝায়। দুটো কাজ একসঙ্গে হলে দ্বিতীয়টা participle হয়: She came here **dancing**; I saw the baby **weeping**; **Walking** along the road, I saw a blind man। While-এর পর subject না থাকলে সরাসরি ing: He found the coin **while cleaning** the floor। ★",
+        "দেখা/শোনার verb (see, hear, watch, feel, notice)-এর পর পুরো কাজটা দেখলে base, চলমান অবস্থায় দেখলে ing: I saw him **enter** the room (পুরোটা); I saw him **entering** the room (ঢুকতে দেখলাম)। দুটোই শুদ্ধ, অর্থের তফাত সূক্ষ্ম।",
+        "**Past participle (V3)** adjective হিসেবে বসে: a **broken** chair, the **stolen** money, a **written** letter। Having-এর পর সবসময় V3, তাকে বলে __perfect participle__: **Having had** lunch, I took a nap; **Having finished** the work, he left। ★",
+        "((ফাঁদ — dangling participle:)) participle-এর কাজটা যার, তাকেই subject হতে হবে। **Walking** along the road, a snake bit him — এখানে হাঁটছে সাপ, ভুল। ঠিক: **While he was walking** along the road, a snake bit him।",
+        "Adjective হিসেবে -ing আর -ed-এর তফাত: **interesting** book (বইটা আকর্ষণীয়), **interested** reader (পাঠক আগ্রহী); **tiring** work, **tired** worker। জিনিস/ঘটনায় -ing, মানুষের অনুভূতিতে -ed।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "১৫. Passive form চেনা",
+       "paras": [
+        "Passive-এর চিহ্ন হলো [[be verb + V3]]: English **is spoken** across the world; This book **was published** in 1995; The police **were informed** yesterday; Mandela **was sentenced** to life imprisonment in 1964। Subject নিজে কাজ করে না, কাজটা তার ওপর হয় — এটা বুঝলেই passive ধরা যায়। ★",
+        "Tense অনুযায়ী be verb বদলায়, V3 বদলায় না: am/is/are + V3 (present), was/were + V3 (past), has/have been + V3 (present perfect), will be + V3 (future), is being + V3 (present continuous), was being + V3 (past continuous): I saw your brother when he **was being taken** to hospital।",
+        "Modal passive: modal + be + V3 — It must **be done**। Perfect passive infinitive: is said **to have been** + V3 — The Taj Mahal is said **to have been built** by Shahjahan; The Parthenon is said **to have been erected** in the age of Pericles। ★",
+        "((ফাঁদ:)) সব verb passive হয় না। Intransitive verb (arrive, go, fall, die, occur, happen, sleep) passive হয় না: The accident **occurred** last night (was occurred ✗); He **died** peacefully (was died ✗)। আবার belong-ও passive নয়: These books **belong to** me (are belonged by ✗)। ★",
+        "আরেকটা চেনার উপায়: বাক্যে doer না থাকলে বা doer অজানা/অগুরুত্বপূর্ণ হলে passive আসে। Quite a few measures **have been taken** — কে নিয়েছে সেটা মুখ্য নয়, ব্যবস্থা নেওয়া হয়েছে সেটাই কথা।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "১৬. Tense marker — signal word দেখেই tense",
+       "rows": [
+        [
+         "Signal word",
+         "Tense",
+         "উদাহরণ"
+        ],
+        [
+         "always, often, usually, regularly, daily, every day, seldom, hardly",
+         "present indefinite",
+         "He **gets** up at 7 every morning।"
+        ],
+        [
+         "now, at present, at this moment, today, look!, listen!",
+         "present continuous",
+         "Jamil **is not going** to school today।"
+        ],
+        [
+         "just, already, yet, ever, never, recently, lately, so far",
+         "present perfect",
+         "He has just **gone** out; Have you **finished** yet?"
+        ],
+        [
+         "since/for + সময়, how long",
+         "present perfect continuous (stative হলে perfect)",
+         "I **have been waiting** since five o'clock।"
+        ],
+        [
+         "yesterday, ago, last night/year, once, in 1989",
+         "past indefinite",
+         "The building **caught** fire in 1989।"
+        ],
+        [
+         "while/when + চলমান অতীত কাজ",
+         "past continuous + past indefinite",
+         "While he **was walking**, a snake **bit** him।"
+        ],
+        [
+         "before-এর আগে, after-এর পরে (অতীতের দুই কাজ)",
+         "past perfect",
+         "My father **had left** before I came।"
+        ],
+        [
+         "tomorrow, next week/year",
+         "future indefinite",
+         "He **will come** tomorrow।"
+        ],
+        [
+         "by + ভবিষ্যৎ সময় (by next year)",
+         "future perfect",
+         "We **will have finished** by next year।"
+        ],
+        [
+         "this time tomorrow / at 10 tomorrow",
+         "future continuous",
+         "This time tomorrow I **will be travelling**।"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "১৭. জোড়া-clause-এর tense মিল",
+       "paras": [
+        "**While/when:** একটা কাজ চলছিল, মাঝখানে আরেকটা ঘটল — চলমানটা past continuous, ঘটনাটা past indefinite: We **were watching** TV when the telephone **rang**; Neela **burnt** her hand when she **was cooking**; It **was raining** when I **reached** home। While-এর পর সাধারণত continuous, when-এর পর দুটোই হতে পারে। ★",
+        "**Before/after:** আগের কাজটা past perfect, পরেরটা past indefinite। সাজানোটা মনে রাখো — [[past perfect + before + past indefinite]] আর [[past indefinite + after + past perfect]]: The show **had started** before we arrived; He **had finished** his work before he called me। By the time + past indefinite থাকলে মূল clause past perfect: By the time we arrived, the lecture **had already begun**। ★",
+        "**No sooner … than / Hardly … when / Scarcely … when:** [[No sooner had + subject + V3 + than + past indefinite]] — No sooner **had** I **shut** the door than the telephone **rang**; No sooner had the teacher **entered** the class than the students stood up। No sooner-এর সঙ্গে than, hardly/scarcely-এর সঙ্গে when — উল্টালে ভুল। ★",
+        "**As soon as:** দুই পাশেই একই tense-এর ধারা — অতীতে দুটোই past: I **opened** the door as soon as I **heard** the bell। ভবিষ্যতে main clause future, as soon as clause present: I will phone you as soon as I **hear** any news।",
+        "**Sequence of tense:** main clause past হলে subordinate clause-ও past-এর দিকে সরে: He said that he **had come** the previous day; We prayed that she **would be** able to return; The thief said he was ashamed of what he **had done**। তবে চিরন্তন সত্য হলে বদলায় না: Teacher said, \"The earth **moves** round the sun\"।",
+        "**Lest:** [[lest + subject + should/might + V1]] — He ran fast **lest he should miss** the train। Lest মানেই 'যাতে না', তাই এর clause-এ আবার not বসে না। ★",
+        "**Subjunctive:** suggest, insist, recommend, demand, propose, essential, necessary, important + that + subject + [[base form]] (s/es নয়): The doctor suggested that the patient **lose** weight; He insisted **on my going** there (insist on + possessive + gerund)। ★"
+       ]
+      },
+      {
+       "type": "memory",
+       "title": "মনে রাখার কৌশল",
+       "items": [
+        "Modal দেখলেই base — can live, must go, had better plant, would rather read।",
+        "Preposition দেখলেই ing — after solving, instead of playing, look forward to receiving।",
+        "To দেখলে থামো: phrase-টা look forward / with a view / used / addicted / devoted / object / prior হলে ing, নইলে to+V1।",
+        "Wish, as if, it is time — present-এর বাক্যে past, be verb হলে were।",
+        "Since-এর আগে present/perfect, পরে past; since = নির্দিষ্ট সময়, for = ব্যাপ্তি।",
+        "If-clause-এ will নয়; third conditional-এ would have + V3।",
+        "বস্তু object হলে have/get + V3 — have my hair cut, get the car repaired।",
+        "Have/has/had/having-এর পর সবসময় V3; yesterday/ago থাকলে শুধু V2।"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "((used to + V1)) বনাম ((be used to + ing))",
+         "I used to **play** (আগে খেলতাম) ≠ I am used to **playing** (খেলায় অভ্যস্ত)। ★"
+        ],
+        [
+         "((cannot help + ing)) বনাম ((cannot but + V1))",
+         "couldn't help **laughing**; could not but **leave**।"
+        ],
+        [
+         "((stop + gerund)) বনাম ((stop + infinitive))",
+         "stopped **talking** (বন্ধ করল) ≠ stopped **to talk** (বলতে থামল)।"
+        ],
+        [
+         "((wish/as if-এ was))",
+         "সবার জন্য **were**: I wish I **were** a king। ★"
+        ],
+        [
+         "((if-clause-এ will))",
+         "If he **comes** (will come ✗), I will go।"
+        ],
+        [
+         "((have + V2))",
+         "have **gone** ✓, have **went** ✗; have **done** ✓, have **did** ✗।"
+        ],
+        [
+         "((intransitive-এর passive))",
+         "occurred, died, arrived, belonged — was occurred / was died হয় না। ★"
+        ],
+        [
+         "((mustn't বনাম needn't))",
+         "mustn't = নিষেধ; needn't = দরকার নেই।"
+        ],
+        [
+         "((prefer … to + ing)) বনাম ((would prefer + to+V1))",
+         "prefer **reading to writing**; would prefer **to pay**।"
+        ],
+        [
+         "((it is time + subject + V2)) বনাম ((it is time + to+V1))",
+         "It is time we **went**; It is time **to go**। ★"
+        ],
+        [
+         "((rise বনাম raise))",
+         "prices **rise / have risen**; **raise** your hand।"
+        ],
+        [
+         "((found বনাম find))",
+         "school was **founded** in 1868 (স্থাপিত); **found** = খুঁজে পেল। ★"
+        ],
+        [
+         "((lest-এর পর not))",
+         "lest মানেই যাতে না — should-এর পর not বসে না।"
+        ],
+        [
+         "((mind/worth-এর পর to))",
+         "mind **opening**, worth **mentioning** — to নয়।"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "No man can **live** alone — modal + base। ★",
+        "We look forward **to receiving** a response — look forward to + gerund। ★",
+        "I am used **to studying** in crowded places; I used **to play** with dolls। ★",
+        "They treat me **as if I were** a child — as if + were। ★",
+        "It is high time we **acted** on the matter — it is high time + subject + past। ★",
+        "Ten years **have passed since** I last visited the museum। ★",
+        "I wish I **were** taller; I wish he **would stop** talking। ★",
+        "If I **were** a king! / If I **had known**, I would have helped। ★",
+        "I had it **mended** at a shop; have my hair **cut** — causative + V3। ★",
+        "English **is spoken** across the world; the accident **occurred** (passive নয়)। ★",
+        "No sooner **had** he **entered** than the students stood up। ★",
+        "He ran fast **lest he should miss** the train।",
+        "Would you mind **opening** the gate? He gave up **playing** football।",
+        "My father **had left** before I came — past perfect + before + past। ★"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "ছয় রূপ: go–goes–going–to go–went–gone। Have/had/having/be-এর পর V3।",
+        "Modal, had better, would rather, do/does/did, make/let + object — সবের পর base (V1)।",
+        "Preposition-এর পর gerund; look forward to / with a view to / be used to / addicted to / devoted to / object to / prior to + ing।",
+        "Gerund নেয়: enjoy, mind, avoid, finish, keep, suggest, deny, admit, give up, can't help, worth। Infinitive নেয়: want, decide, hope, fail, promise, refuse, manage, seem।",
+        "Stop/remember/regret + gerund বনাম infinitive — অর্থ বদলায়।",
+        "Since: present/perfect + since + past; as if/wish/it is time + past (be = were)।",
+        "Conditional: zero present+present; first present+will; second past+would; third had+V3 + would have+V3। If-clause-এ will নয়।",
+        "Causative: ব্যক্তি object হলে V1/to+V1, বস্তু object হলে V3।",
+        "Passive = be + V3; occur/die/arrive/belong-এর passive হয় না।",
+        "Signal: always→present indefinite; now→continuous; just/already/yet→perfect; yesterday/ago→past; by next year→future perfect।",
+        "No sooner had + V3 + than + past; lest + should + V1; suggest that + base।"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-02-right-form-of-verb.pdf"
+    },
+    {
+     "id": "subject-verb-agreement",
+     "title": "3. Subject-Verb Agreement",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Subject-Verb Agreement",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "[[Subject-এর number (singular/plural) ও person (1st/2nd/3rd) অনুযায়ী verb-এর form বসানোই Subject-Verb Agreement]] — verb কখনো পাশের শব্দ দেখে নয়, আসল subject (headword) দেখে বসে। ★"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে প্রতিটি বাক্যে আসল subject/headword খুঁজে বের করার অভ্যাস করো — of-phrase, as well as, along with-এর পরের অংশ বাদ দিয়ে পড়ো।",
+        "তারপর তিন ভাগে মনে রাখো: (১) সবসময় singular, (২) সবসময় plural, (৩) পরের noun অনুযায়ী বদলায় (all/some/fraction/percent/none/there)।",
+        "প্রতিটি নিয়মের পাশের ★ উদাহরণগুলো মুখস্থ করো — পরীক্ষায় একই বাক্য বারবার ঘুরে আসে (Slow and steady, Arabian Nights, police, bread and butter)।",
+        "শেষে proximity (either...or) আর relative clause-এর verb আলাদা করে অনুশীলন করো, কারণ এখানেই সবচেয়ে বেশি ভুল হয়।",
+        "উত্তর বাছার আগে tense-ও মেলাও: yesterday থাকলে was/were, every day থাকলে present form।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "১. মূল ভিত্তি: number ও person",
+       "paras": [
+        "Subject singular হলে verb singular, plural হলে verb plural — এটাই ভিত্তি। Present indefinite tense-এ third person singular subject-এর পর মূল verb-এর সঙ্গে __s/es__ যোগ হয়: He __goes__, She __has__, It __is__।",
+        "কিন্তু I-এর সঙ্গে am/have, you/we/they-এর সঙ্গে are/have বসে। অর্থাৎ শুধু singular/plural নয়, [[person-ও verb ঠিক করে]]। ★ পরীক্ষায় সরাসরি এসেছে: 'Subject-Verb Agreement' refers to — __number and person__।",
+        "উল্টো দিক থেকে মনে রাখো: noun-এ s থাকলে সাধারণত plural (boys), কিন্তু verb-এ s থাকলে singular (goes)। ((এই উল্টো সম্পর্কটাই নতুনদের সবচেয়ে বড় ফাঁদ।))",
+        "উদাহরণ: The big room __is__ air-conditioned. ★ / These grapes __taste__ sour. ★ / The headmaster __wants__ to speak to you. ★ — want, like, belong জাতীয় verb-এর সাধারণত continuous form হয় না।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "২. Headword: preposition-এর আগের শব্দই আসল subject",
+       "paras": [
+        "Subject-এর সঙ্গে of, in, for ইত্যাদি preposition দিয়ে লম্বা phrase জুড়ে থাকলেও verb বসে [[preposition-এর আগের noun/pronoun (headword) অনুযায়ী]]। মাঝখানের plural শব্দ দেখে verb plural করা যাবে না।",
+        "The colour of her eyes __is__ blue. — headword colour (singular), eyes নয়। ★",
+        "The list of items __is__ on the desk. ★ / The prices of rice __are__ rising. — এখানে headword prices plural, তাই are। ★",
+        "A basket of apples __has__ been sold. — basket singular। ★ / The files of any computer __are__ vulnerable... — files plural।",
+        "The cause of the series of disasters __is__ not yet known... — দুটো of-phrase থাকলেও প্রথম headword cause-ই নির্ণায়ক। ★",
+        "কৌশল: বাক্য পড়ার সময় of... অংশটা মনে মনে বন্ধনীতে রেখে বাদ দাও, তারপর verb মেলাও।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে: কোনটা singular, কোনটা plural",
+       "rows": [
+        [
+         "সবসময় singular",
+         "each, every, either, neither, one of, everybody, nobody, someone, gerund/infinitive subject, news, mathematics, a/the title, amount-distance-time (একক হিসেবে)"
+        ],
+        [
+         "সবসময় plural",
+         "both, many, few, several, police, people, cattle, the + adjective (the poor), memoranda/data জাতীয় foreign plural"
+        ],
+        [
+         "পরের noun অনুযায়ী",
+         "all, some, most, any, none, fraction, percent, a lot of, half of, the majority of, no + noun, there is/are"
+        ],
+        [
+         "কাছের subject অনুযায়ী",
+         "either...or, neither...nor, not only...but also, or, nor (proximity)"
+        ],
+        [
+         "প্রথম subject অনুযায়ী",
+         "as well as, along with, together with, with, including, excluding, not (Rahim and not you)"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "৩. Each / Every / Either / Neither / One of",
+       "paras": [
+        "[[Each, every, either, neither]] — এরা প্রত্যেকে আলাদা আলাদা একজনকে বোঝায়, তাই verb সবসময় singular। Each boy __has__ a pen. Every member __has__ his own set of priorities. ★",
+        "Each of / either of / neither of / one of-এর পর noun plural হয়, কিন্তু verb singular: One of my friends __is__ a poet. ★ Neither of the books __is__ interesting. ★ Either of the two girls __is__ to blame. ★",
+        "And দিয়ে যুক্ত দুই singular noun-এর প্রতিটির আগে each/every/no থাকলেও verb singular: Each boy and each girl __was__ given a prize. ★ Every man, woman and child __has__ suffered... ★ No boy and no girl __performs__ well. ★",
+        "((ফাঁদ:)) They each __were__ informed last night. — এখানে each-এর antecedent they plural, তাই verb plural। each subject-এর আগে বসলে singular, plural subject-এর পরে বসলে সেই subject অনুযায়ী।",
+        "Each and every student and instructor __hopes__ for a new facility. ★ — each and every একসঙ্গে থাকলেও singular।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "৪. Everybody, Nobody, Someone জাতীয় indefinite pronoun",
+       "paras": [
+        "Everybody, everyone, nobody, no one, somebody, someone, anybody, anyone, everything, something, nothing, anything — সবগুলোই [[singular verb]] নেয়, যদিও অর্থে অনেক মানুষ বোঝায়।",
+        "Everybody __has__ gone there. ★ Everybody __loves__ flowers. ★ Nobody __is__ willing to pay. Everything __has__ been arranged.",
+        "Everybody who __has__ a fever must go home immediately. ★ — relative clause-এর verb-ও everybody অনুযায়ী singular।",
+        "Possessive pronoun-এ আধুনিক ব্যবহারে their চললেও পরীক্ষার পুরোনো নিয়মে his/her দেখা যায়; verb কিন্তু সবসময় singular-ই থাকবে।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "৫. And দিয়ে যুক্ত subject: সাধারণত plural, ব্যতিক্রমে singular",
+       "paras": [
+        "দুই বা ততোধিক আলাদা ব্যক্তি/বস্তু and দিয়ে যুক্ত হলে verb plural: Coffee and tea __are__ served in the evening. ★ Jamal and I __walk__ to school. My family and I __are__ well. ★",
+        "কিন্তু দুটি noun মিলে [[একটাই ভাব/একটাই জিনিস]] বোঝালে verb singular: Bread and butter __is__ my favourite breakfast. ★ Slow and steady __wins__ the race. ★ The horse and carriage __is__ ready. Rice and curry __is__ my favourite dish.",
+        "একই ব্যক্তি দুই পদে থাকলে শুধু প্রথম পদের আগে the বসে, verb singular: The headmaster and secretary __was__ present. ★ The poet and novelist __is__ dead. ★ My friend and benefactor __has__ come. ★",
+        "দুজন আলাদা ব্যক্তি হলে দুই পদের আগেই the বসে, verb plural: The headmaster and the principal __were__ present at the last meeting. ★ ((the কয়টা আছে, সেটাই সংকেত।))",
+        "Time and tide __wait/waits__ for none — প্রবাদে দুই রূপই বইয়ে পাওয়া যায়; পরীক্ষায় অপশন দেখে বাছতে হবে। Fire and water __do not__ agree — আলাদা জিনিস বলে plural।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "৬. Collective noun: দল একক হলে singular, সদস্যরা আলাদা হলে plural",
+       "paras": [
+        "Committee, government, crowd, audience, team, family, class, jury, mob, council, company, group — দলটাকে [[একটা unit]] হিসেবে দেখলে singular verb: The committee __has__ approved the bill. The mob __has__ dispersed. ★ The jury __was__ unanimous in its decision. ★",
+        "সদস্যদের আলাদা আলাদা কাজ/মত বোঝালে plural হতে পারে: The committee __were__ divided in their opinion. Our team __are__ wearing their new jerseys. The family __have__ a history of mental disorder.",
+        "((সবসময় plural:)) police, people, cattle — এরা collective হলেও verb plural: The police __were__ informed yesterday. ★ Cattle __are__ grazing in the field. ★ People __want__ fresh food.",
+        "দেশের নাম খেলার দল বোঝালে British ধাঁচে plural দেখা যায়: Brazil __have__ won the World Cup five times. ★ কিন্তু দেশ হিসেবে singular: Brazil __is__ a large country.",
+        "Majority: একা থাকলে সাধারণত singular (The majority __believes__...), the majority of + plural noun হলে plural (The majority of the students __believe__ him innocent)। Majority __are__ present — এমন ব্যবহারও পরীক্ষায় এসেছে, তাই অপশন ও অর্থ দেখে সিদ্ধান্ত নাও।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "৭. Uncountable ও s-ওয়ালা singular noun: news, mathematics, economics",
+       "paras": [
+        "[[News, mathematics, physics, economics, politics, ethics, civics, statistics, athletics, measles, mumps, innings, machinery, furniture, advice, information, scenery, luggage, poetry, hair]] — শেষে s থাকলেও বা পরিমাণে অনেক হলেও verb singular।",
+        "No news __is__ good news. ★ Ill news __runs__ apace. ★ Physics __is__ a difficult subject. ★ Mathematics __requires__ reasonable thinking. ★ The machinery __is__ working well. ★",
+        "কিন্তু এসব শব্দের আগে determiner (his, the, no) বসে বিশেষ অর্থ/গুণ বোঝালে plural হতে পারে: His mathematics __are__ weak (তার গাণিতিক দক্ষতা দুর্বল)। ★ The economics of the project __are__ very encouraging. His politics __are__ not practical.",
+        "The wages of sin __is__ death — প্রবাদে wages পরিমাণ বোঝায় বলে singular; কিন্তু বেতন অর্থে His wages __are__ barely enough।",
+        "উল্টো দিকে foreign plural-এ verb plural: memoranda, data, errata, phenomena, criteria, bacteria, teeth, mice, deer/sheep (form একই হলেও অর্থে plural)। The memoranda __are__ not important. ★ Bacteria __grow__ in warm soil."
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "৮. বই/সিনেমা/দেশের নাম (title) singular",
+       "paras": [
+        "বই, সিনেমা, নাটক, পত্রিকা, দেশ বা সংগঠনের নাম দেখতে plural হলেও [[একটাই নাম]] বলে verb singular।",
+        "The Arabian Nights __is__ still a great favourite. ★ Gulliver's Travels __is__ wonderful to read. Cultural Studies __gives__ a new meaning of culture. ★ (বিষয়ের নাম)",
+        "The United States of America __is__ a rich country. ★ The United States __has__ a big Navy. ★ The United Nations __was__ set up to settle conflicts.",
+        "Mars __is__ a planet in our solar system. ★ — গ্রহের নাম একটাই। The Sundarbans __is__ a mangrove forest.",
+        "((ব্যতিক্রম:)) The Olympic Games সামগ্রিক অনুষ্ঠান বোঝালে singular (The Olympics __is__ the biggest sporting event), আয়োজন/খেলাগুলো বোঝালে plural (The Olympics __take place__ every four years)।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "৯. A number of বনাম The number of",
+       "paras": [
+        "[[A number of + plural noun + plural verb]] — অর্থ 'অনেকগুলো': A number of students __are__ absent today. ★ A number of refugees __have__ been turned back.",
+        "[[The number of + plural noun + singular verb]] — এখানে subject আসলে সংখ্যাটা নিজে: The number of boys present __was__ satisfactory. ★ The number of people __was__ very high. ★ The number of students seeking admission __has__ increased. ★",
+        "A large/small/growing number of-ও সাধারণত a number-এর মতো plural verb নেয়, কিন্তু There __is__ an equal number of boys and girls in the class ★ — there-এর পর an equal number একক হিসেবে singular।",
+        "((ফাঁদ:)) A few number of বলা ভুল; সঠিক a small number of + plural noun + plural verb। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "১০. Either...or / Neither...nor / Not only...but also: proximity rule",
+       "paras": [
+        "Either...or, neither...nor, not only...but also, or, nor দিয়ে দুই subject যুক্ত হলে verb বসে [[verb-এর কাছের (দ্বিতীয়) subject অনুযায়ী]] — এটাই proximity rule।",
+        "Neither Rini nor Simi __is__ qualified for the job. ★ Neither the teacher nor the students __want__ to use this book again. ★ Neither Jane nor her brothers __need__ a consent form. ★",
+        "Either you or I __am__ wrong. ★ Neither Sufia nor I __am__ capable... — কাছের subject I বলে am।",
+        "Not only you but also he __has__ rejected the program. Not only the students but also the teacher __is__... — দ্বিতীয় subject-ই নির্ণায়ক।",
+        "ভালো বাক্যে plural subject-টাকে verb-এর কাছে রাখা হয়: Neither the teacher nor the students __want__ it (students nor the teacher wants — এমন সাজানো এড়ানো হয়)।",
+        "((আলাদা করো:)) as well as-এ প্রথম subject, কিন্তু not only...but also-তে দ্বিতীয় subject। এই দুটো গুলিয়ে ফেলাই পরীক্ষার প্রিয় ফাঁদ।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "১১. As well as / Along with / Together with: প্রথম subject অনুযায়ী",
+       "paras": [
+        "With, along with, together with, as well as, accompanied by, in addition to, including, excluding, and not — এগুলো দিয়ে জোড়া অংশ subject-এর অংশ নয়; verb বসে [[প্রথম subject অনুযায়ী]]।",
+        "He as well as his parents __is__ spending vacation abroad. ★ Karim as well as Rahim __deserves__ praise. ★ The father with his three sons __has__ left the place. ★",
+        "Lima along with her friends __goes__ to school every day. ★ The principal along with his students __has been__ planting trees. ★",
+        "প্রথম subject plural হলে verb-ও plural: My parents as well as I __were__ present. They as well as he __are__ incorrect (বাক্যটিতে are-ই সঠিক form)।",
+        "Rahim and not you __has__ won the prize. ★ — and not-এর পরের you verb বদলায় না।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "১২. There is / There are ও Here",
+       "paras": [
+        "There/here দিয়ে বাক্য শুরু হলে আসল subject থাকে verb-এর পরে; verb বসে [[পরের noun অনুযায়ী]]: There __is__ a book on the table. There __are__ twelve months in a year. ★",
+        "Here __are__ the note book and report that I promised you last week. ★ — and দিয়ে যুক্ত দুটি জিনিস বলে are।",
+        "There __have been__ some changes recently. ★ There __are__ a lot of people here waiting for the leader. ★ (a lot of + plural)",
+        "প্রশ্নে: __Are__ there any cars on the street? — cars plural বলে are। __Is__ there any nursing school...? একবচন হলে is।",
+        "((ফাঁদ:)) কথ্য ভাষায় There's many... শোনা গেলেও পরীক্ষায় there are-ই সঠিক plural-এর জন্য।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "১৩. Relative clause-এর verb: antecedent অনুযায়ী",
+       "paras": [
+        "Who/which/that relative pronoun subject হলে তার verb বসে [[antecedent (আগের noun/pronoun) অনুযায়ী]]।",
+        "It is you who __are__ to blame. ★ It is I who __am__ to blame. ★ I, who __am__ your friend, will help you. You are the man who __has__ always troubled me.",
+        "One of + plural noun + who/that হলে relative clause-এর verb plural, কারণ who পুরো দলটাকে নির্দেশ করে: She is one of the students who always __come__ late. ★ He is one of the boys who __have written__ the letter. ★",
+        "কিন্তু the only one of + plural noun + who হলে verb singular: He is the only one of the applicants who __is__ fully qualified.",
+        "A reward has been announced for the employees who __have worked__ hard. ★ — antecedent employees plural।",
+        "সাধারণ who (কে না অর্থে) singular: Who __does__ not know that two and two __makes__ four? ★ It is the students who __have__ decorated the room — it-এর পর plural noun থাকলে who-এর verb plural।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "১৪. Amount, distance, time, weight: একক হিসেবে singular",
+       "paras": [
+        "টাকার পরিমাণ, দূরত্ব, সময়, ওজন, বয়স — সংখ্যা plural দেখালেও [[একটা একক/পরিমাণ]] বোঝালে verb singular।",
+        "Fifty miles __is__ a long distance. ★ Ninety miles __is__ a long distance. ★ Ten years __is__ a long time to wait. ★ Ten thousand dollars __is__ a lot of money. ★ Fifty kg __is__ really a heavy weight to carry. ★",
+        "কিন্তু আলাদা আলাদা একক/অতিবাহিত সময় বোঝালে plural: Twenty years __have passed__ since my father died. ★ Ten hours __were spent__ on the project. There __are__ ten dollars in my wallet.",
+        "গণিতের হিসাবেও singular: Two and two __makes__ four. ★ Twenty divided by ten __is__ two. ★",
+        "One and a half hours __is__ a long time — পরিমাণ একক বলে singular; কিন্তু One and a half years __have passed__ — অতিবাহিত বছর বোঝালে plural। অর্থই শেষ কথা।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "১৫. Many a, More than one, One or two",
+       "paras": [
+        "[[Many a/an + singular noun + singular verb]] — অর্থ অনেক, কিন্তু গঠন singular: Many a man __has__ tried to complete the work. ★ Many a flower __is__ born to blush unseen. ★ Many a student __wastes__ his/her time. ★",
+        "Many + plural noun হলে verb plural: Many men __were__ there. Many leading members __have tried__ to justify the decision. ★",
+        "[[More than one + singular noun + singular verb]]: More than one person __is__ going to have to find a new job. কিন্তু More than two general people __were__ killed in the fighting. ★ — সংখ্যা দুইয়ের বেশি ও noun plural হলে verb plural।",
+        "One or two / one or more + plural noun হলে verb plural: One or two students __have__ won prizes. One or more cars __were__ parked...",
+        "At least one of the students __gets__ full marks every time. ★ — at least থাকলেও one-ই subject।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "১৬. None, All, Some, Most, Any: পরের noun-ই নির্ণায়ক",
+       "paras": [
+        "All/some/most/any/none/half of-এর পর uncountable বা singular noun হলে verb singular, plural noun হলে plural: All of it __depends__ on you. ★ Most of the scenery __was__ attractive. Most of the people __were__ from abroad.",
+        "None of + plural noun-এর পর পরীক্ষার নিয়মে সাধারণত singular verb ধরা হয়: None of the students __has__ a car. ★ None of the pens __writes__ well (সঠিক বাক্য হিসেবে)।",
+        "কিন্তু none যখন স্পষ্টভাবে plural antecedent নির্দেশ করে, plural-ও হয়: None __are__ helpless because they can always try. ★ All the books have been sold; there __are none__ left.",
+        "No + singular/uncountable noun + singular verb; No + plural noun + plural verb: No news __is__ good news. There __are__ no lessons today. ★",
+        "Fraction/percent-ও একই নিয়মে: Three-fourths of the work __has been__ finished. ★ Three-fourths of the books __have been__ sold. One-third of the students __are__ present. ★ Fifty percent of the land __is__ cultivated.",
+        "ভগ্নাংশ লেখার নিয়ম: লব one-এর বেশি হলে হর plural — two-thirds, three-fourths; one-third-এ s হয় না।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "১৭. Gerund, infinitive ও clause subject হলে singular",
+       "paras": [
+        "Verb+ing (gerund), to+verb (infinitive), বা পুরো clause subject হলে verb [[singular]] — পেছনে plural object থাকলেও।",
+        "Telling lies __is__ a great sin. ★ Educating all people __is__ a mammoth task. ★ Reading novels __is__ my passion. ★ Studying lots of books __makes__ a person knowledgeable. ★",
+        "To err __is__ human. To speak English __is__ my passion. What you say __is__ true. That you are nervous __is__ known to all.",
+        "Peeling onions __makes__ me cry — onions plural হলেও subject peeling (একটা কাজ)।",
+        "দুটি gerund and দিয়ে যুক্ত হয়ে এক ভাব দিলে singular (Breaking and entering __is__ against the law), আলাদা কাজ বোঝালে plural হতে পারে।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "১৮. The + adjective, pair, আর অন্যান্য ছোট নিয়ম",
+       "paras": [
+        "The + adjective শ্রেণির সবাইকে বোঝায়, verb plural: The poor __are__ not always dishonest. ★ The virtuous __are__ always happy. ★ The rich __plan__ for tomorrow. ((Poors বলা ভুল — adjective-এ s যোগ হয় না।))",
+        "Pair/dozen/hundred/thousand-এর আগে নির্দিষ্ট সংখ্যা থাকলে singular ধাঁচ: This pair of socks __is__ too small for me. ★ The pair of scissors __is__ dull. কিন্তু These socks __are__ too small।",
+        "দুই অংশওয়ালা জিনিস (pants, scissors, spectacles, trousers) একা plural verb নেয়: The pants __are__ in the drawer; a pair of pants __is__ in the drawer।",
+        "বাক্যের শুরুতে adjective এসে inversion হলে verb পরের subject অনুযায়ী: Sweet __are__ the uses of adversity. ★ Loud __were__ the cries of the victim.",
+        "I অক্ষর/চিহ্ন বোঝালে I __is__ the 9th letter of the English alphabet. ★ — 'আমি' বোঝালে am।",
+        "If I __were__ a king / I wish I __were__ rich — অবাস্তব কল্পনায় সব person-এর সঙ্গে were। ★"
+       ]
+      },
+      {
+       "type": "chain",
+       "title": "পরীক্ষায় উত্তর বাছার ধাপ",
+       "items": [
+        "ধাপ ১: বাক্যের আসল subject/headword চিহ্নিত করো (of-phrase ও as well as-অংশ বাদ দাও)।",
+        "ধাপ ২: either...or / not only...but also আছে কিনা দেখো — থাকলে কাছের subject ধরো।",
+        "ধাপ ৩: each/every/one of/news/mathematics/title/gerund আছে কিনা দেখো — থাকলে singular।",
+        "ধাপ ৪: all/some/fraction/percent/none/there থাকলে পরের noun-এর number দেখো।",
+        "ধাপ ৫: শেষে tense মেলাও (yesterday → was/were; every day → present form; yet → present perfect)।"
+       ]
+      },
+      {
+       "type": "memory",
+       "title": "মুখস্থের তালিকা",
+       "items": [
+        "Singular-চিরকাল: news, mathematics, physics, economics, politics, ethics, civics, statistics, measles, mumps, machinery, furniture, advice, information, scenery, luggage, innings।",
+        "Plural-চিরকাল: police, people, cattle, both, many, few, several, memoranda, data, phenomena, criteria, bacteria।",
+        "এক-ভাবের জুটি: bread and butter, slow and steady, horse and carriage, rice and curry, bed and breakfast, truth and honesty।",
+        "প্রথম-subject দল: as well as, along with, together with, with, including, excluding, accompanied by, in addition to।",
+        "কাছের-subject দল: either...or, neither...nor, not only...but also, or, nor।"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "((One of my friends are...))",
+         "One of + plural noun হলেও verb singular: One of my friends is... ★"
+        ],
+        [
+         "((The number of students are...))",
+         "The number of + singular verb; a number of + plural verb। ★"
+        ],
+        [
+         "((Neither of the books are...))",
+         "Neither of/either of/each of + singular verb। ★"
+        ],
+        [
+         "((His mathematics is weak))",
+         "Determiner-সহ বিশেষ অর্থে mathematics plural হতে পারে: His mathematics are weak। ★"
+        ],
+        [
+         "((The police was informed))",
+         "Police সবসময় plural: The police were informed। ★"
+        ],
+        [
+         "((Many a men have...))",
+         "Many a + singular noun + singular verb: Many a man has... ★"
+        ],
+        [
+         "((Ten years are a long time))",
+         "পরিমাণ একক হলে singular: Ten years is a long time; কিন্তু Twenty years have passed। ★"
+        ],
+        [
+         "((It is you who is to blame))",
+         "Relative verb antecedent অনুযায়ী: It is you who are to blame। ★"
+        ],
+        [
+         "((She is one of the students who comes late))",
+         "One of + plural + who হলে who-এর verb plural: who come late। ★"
+        ],
+        [
+         "((He as well as his brothers are...))",
+         "As well as-এ প্রথম subject: He as well as his brothers is... ★"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "'Subject-Verb Agreement' refers to — number and person ★",
+        "Slow and steady wins the race. ★ / Bread and butter is my favourite breakfast. ★",
+        "The Arabian Nights is still a great favourite. ★ / Cultural Studies gives a new meaning of culture. ★",
+        "The police were informed yesterday. ★ / Cattle are grazing in the field. ★",
+        "At least one of the students gets full marks every time. ★",
+        "Neither Rini nor Simi is qualified for the job. ★ / Either you or I am wrong. ★",
+        "Three-fourths of the work has been finished. ★ / One-third of the students are present. ★",
+        "All of it depends on you. ★ / Everybody has gone there. ★",
+        "He as well as his parents is spending vacation abroad. ★",
+        "Two and two makes four. ★ / No news is good news. ★"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "Headword ধরো: The colour of her eyes is blue; The prices of rice are rising।",
+        "Each/every/either/neither/one of + singular verb, noun plural।",
+        "A number of + plural verb; the number of + singular verb।",
+        "Either...or/neither...nor/not only...but also = কাছের subject; as well as/along with = প্রথম subject।",
+        "News/mathematics/economics/title/gerund/amount-distance-time (একক) = singular।",
+        "Police/people/cattle/the poor/both = plural।",
+        "All/some/most/none/fraction/percent/there = পরের noun অনুযায়ী।",
+        "Many a + singular; more than one + singular; more than two + plural।",
+        "Relative who-এর verb antecedent অনুযায়ী; one of + plural + who = plural verb।",
+        "The headmaster and secretary was (একজন); the headmaster and the principal were (দুজন)।"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-03-subject-verb-agreement.pdf"
+    },
+    {
+     "id": "tense",
+     "title": "4. Tense",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Tense",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "[[Tense মানে সময়]] — verb-এর form বদলে বোঝানো হয় কাজটা কখন ঘটে, চলছে, শেষ হয়েছে, নাকি ভবিষ্যতের কোনো মুহূর্তের আগে শেষ হয়ে যাবে। ★"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে ১২টি tense-এর গঠন ছকটা মুখস্থ করো — auxiliary verb দেখলেই tense চেনা যাবে।",
+        "তারপর signal word-এর ছক পড়ো: পরীক্ষার বেশিরভাগ প্রশ্নে সময়-নির্দেশক শব্দই উত্তর বলে দেয়।",
+        "Present perfect বনাম past indefinite, আর before/after/by the time — এই তিন জায়গায় সবচেয়ে বেশি প্রশ্ন আসে, আলাদা করে অনুশীলন করো।",
+        "Stative verb-এর তালিকা আর future বোঝানোর নানা উপায় (going to, about to, present continuous) শেষে পড়ো।",
+        "Sequence of tense ও conditional-কে tense-এরই ধারাবাহিকতা ভেবে পড়ো — আলাদা অধ্যায় মনে করলে ভুল হবে।",
+        "প্রতিটা নিয়মের পাশের English উদাহরণটা নিজে বদলে নতুন বাক্য বানাও; শুধু পড়লে পরীক্ষায় ধরা পড়বে না।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Tense আসলে কী",
+       "paras": [
+        "Tense শব্দটা এসেছে লাতিন tempus থেকে, যার অর্থ সময়। তাই পরীক্ষায় সরাসরি প্রশ্ন আসে — [[The tense of a verb is related to time]] ★। Person, place বা degree-র সঙ্গে tense-এর সম্পর্ক নেই।",
+        "সময় তিনটি: present (এখন), past (আগে), future (পরে)। প্রতিটির আবার চারটি রূপ: indefinite/simple (সাধারণভাবে ঘটে), continuous/progressive (চলছে), perfect (শেষ হয়েছে, ফল আছে), perfect continuous (আগে শুরু হয়ে এখনো চলছে)। ৩ × ৪ = [[১২টি tense]] ★।",
+        "একই কাজ দিয়ে দেখো: I do it. / I am doing it. / I have done it. / I have been doing it. — বদলেছে শুধু verb অংশটা। Past-এ I did / was doing / had done / had been doing; future-এ I will do / will be doing / will have done / will have been doing।",
+        "তাই tense চেনার প্রথম কৌশল: বাক্যে আগে __verb অংশটা খুঁজো__, তারপর auxiliary (am/is/are, was/were, have/has, had, will/shall) দেখে সিদ্ধান্ত নাও। Subject বা object দেখে tense হয় না।",
+        "Verb-এর তিনটি form জানা ছাড়া tense শেখা অসম্পূর্ণ: V1 (do), V2 (did), V3 বা past participle (done)। Perfect মানেই V3, continuous মানেই V-ing — এই দুটো মিললেই অর্ধেক ছক মনে থাকে।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "১২টি Tense-এর গঠন ছক ★",
+       "rows": [
+        [
+         "Tense",
+         "গঠন",
+         "উদাহরণ"
+        ],
+        [
+         "Present Indefinite",
+         "Subject + V1 (he/she/it হলে V1+s/es)",
+         "He reads every day."
+        ],
+        [
+         "Present Continuous",
+         "Subject + am/is/are + V-ing",
+         "He is reading now."
+        ],
+        [
+         "Present Perfect",
+         "Subject + have/has + V3",
+         "He has read the book."
+        ],
+        [
+         "Present Perfect Continuous",
+         "Subject + have/has + been + V-ing",
+         "He has been reading since morning."
+        ],
+        [
+         "Past Indefinite",
+         "Subject + V2",
+         "He read the book yesterday."
+        ],
+        [
+         "Past Continuous",
+         "Subject + was/were + V-ing",
+         "He was reading at that time."
+        ],
+        [
+         "Past Perfect",
+         "Subject + had + V3",
+         "He had read it before I came."
+        ],
+        [
+         "Past Perfect Continuous",
+         "Subject + had + been + V-ing",
+         "He had been reading for two hours."
+        ],
+        [
+         "Future Indefinite",
+         "Subject + will/shall + V1",
+         "He will read it tomorrow."
+        ],
+        [
+         "Future Continuous",
+         "Subject + will/shall + be + V-ing",
+         "He will be reading at this time tomorrow."
+        ],
+        [
+         "Future Perfect",
+         "Subject + will/shall + have + V3",
+         "He will have read it by then."
+        ],
+        [
+         "Future Perfect Continuous",
+         "Subject + will/shall + have + been + V-ing",
+         "He will have been reading for two hours by then."
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "ছকটা মনে রাখার কৌশল",
+       "paras": [
+        "সারি ধরে পড়ো: indefinite-এ শুধু মূল verb, continuous-এ be + ing, perfect-এ have + V3, perfect continuous-এ have + been + ing। এই চারটি pattern তিন কালেই একই, শুধু auxiliary-র কাল বদলায়।",
+        "Present-এ be হয় am/is/are, past-এ was/were, future-এ will be। Present-এ have হয় have/has, past-এ had, future-এ will have। অর্থাৎ ছকের প্রতিটা ঘর আসলে দুটো সিদ্ধান্তের যোগফল: কোন কাল + কোন রূপ।",
+        "((ফাঁদ:)) 'I have been doing' দেখে অনেকে present continuous বলে ফেলে। Been থাকলেই perfect-এর গন্ধ আছে — have/has + been + ing মানেই [[present perfect continuous]] ★। একইভাবে had been + ing = past perfect continuous, will have been + ing = future perfect continuous।",
+        "Negative ও interrogative-এও গঠন একই থাকে, শুধু auxiliary সামনে আসে বা not বসে: He does not read. / Does he read? / He has not read. / Has he read? Present indefinite-এ do/does এলে মূল verb আবার V1 হয়ে যায়, s/es উঠে যায় — He does not reads কখনোই নয়।",
+        "Past indefinite-এ did এলে মূল verb V1: Did he go? (went নয়)। এই 'এক বাক্যে দুবার past নয়' নিয়মটা right form of verb-এর অর্ধেক প্রশ্নের উত্তর।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Signal Word-এর ছক — শব্দ দেখেই Tense ★",
+       "rows": [
+        [
+         "Signal word",
+         "Tense",
+         "উদাহরণ"
+        ],
+        [
+         "always, often, usually, regularly, every day, generally, seldom, hardly",
+         "Present Indefinite",
+         "Alam always speaks the truth. ★"
+        ],
+        [
+         "now, at this moment, at present, still, Look!, Listen!",
+         "Present Continuous",
+         "Maria is in the kitchen. She is cooking lunch. ★"
+        ],
+        [
+         "already, just, just now, yet, ever, never, recently, lately, so far",
+         "Present Perfect",
+         "I have already read this book twice. ★"
+        ],
+        [
+         "since / for + সময়, how long",
+         "Present Perfect Continuous (stative হলে Perfect)",
+         "It has been raining since morning. ★"
+        ],
+        [
+         "yesterday, ago, long ago, last night/week/year, in 1979",
+         "Past Indefinite",
+         "He left for Dhaka yesterday. ★"
+        ],
+        [
+         "at that time, while/when + চলমান কাজ",
+         "Past Continuous",
+         "We were watching the news when the telephone rang."
+        ],
+        [
+         "before-এর আগে / after-এর পরে (অতীতের দুই কাজ)",
+         "Past Perfect",
+         "My father had left before I came. ★"
+        ],
+        [
+         "tomorrow, next week/month, coming, ensuing",
+         "Future Indefinite",
+         "Tomorrow the sun will rise at 5:15 am. ★"
+        ],
+        [
+         "by the time, by next month, by this time",
+         "Future Perfect / Perfect Continuous",
+         "By the time they arrive, he'll have left. ★"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Present Indefinite — অভ্যাস, সত্য, রুটিন",
+       "paras": [
+        "যা নিয়মিত ঘটে, অভ্যাস, চিরন্তন বা বৈজ্ঞানিক সত্য — সব present indefinite। Galileo taught that the earth [[revolves]] around the sun ★ — taught past হলেও বৈজ্ঞানিক সত্য present-এই থাকে। এটা sequence of tense-এর সবচেয়ে বড় ব্যতিক্রম।",
+        "Always, often, usually, seldom, every day থাকলেই present indefinite প্রায় নিশ্চিত: He often reads newspaper but he has never read a novel ★ — একই বাক্যে often দেখে reads, never + has দেখে read (V3)।",
+        "Third person singular (he, she, it, একজনের নাম) হলে verb-এ s/es: He goes, She speaks, The sun rises। কিন্তু plural subject-এ s/es নেই: Rabindranath's stories often [[have]] surprise endings ★ — stories plural বলে have, has নয়।",
+        "সময়সূচি বা নির্দিষ্ট program বোঝাতে ভবিষ্যতের কাজও present indefinite-এ হয়: The train leaves at 6 pm. The college opens on 20th June। এটাকে timetable future বলে।",
+        "((ফাঁদ:)) 'It is interesting' — is-এর পর interesting adjective, verb নয়; তাই এটা [[present indefinite]] ★, present continuous নয়। Be verb + adjective মানেই সাধারণত present/past indefinite।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Present Continuous — এখন চলছে, আর ভবিষ্যতের পরিকল্পনা",
+       "paras": [
+        "কথা বলার মুহূর্তে চলছে এমন কাজ: Don't disturb me. I am doing my homework. The baby is crying because it is hungry now। Now, at this moment, still, Look!, Listen! থাকলে present continuous ধরো।",
+        "সাময়িক অবস্থা বোঝাতেও হয়: The auditorium is not available this week. It [[is being refurbished]] ★ — এই সপ্তাহে সংস্কার চলছে, স্থায়ী নয়। এখানে passive continuous (is being + V3) এসেছে কারণ auditorium নিজে কাজটা করছে না।",
+        "ঠিক করা পরিকল্পনা বা arrangement বোঝাতে present continuous দিয়ে ভবিষ্যৎ বোঝানো যায়: I am tired. I [[am going]] to bed now ★। John is flying for Germany next week ★ — verb present continuous, অর্থ future। পরীক্ষায় প্রশ্ন আসে 'কোন বাক্যে verb future না হয়েও অর্থ future?'",
+        "বিরক্তি বোঝাতে always + present continuous: He is always losing his keys। সাধারণ অভ্যাসে always + present indefinite, কিন্তু অভিযোগের সুরে continuous — অর্থের এই সূক্ষ্ম পার্থক্য মাঝে মাঝে আসে।",
+        "((ফাঁদ:)) সব verb-এর continuous হয় না — stative verb-এর অংশটা আলাদা করে পড়ো, নিচে আছে।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Stative Verb — যাদের Continuous হয় না ★",
+       "paras": [
+        "কিছু verb কাজ নয়, অবস্থা বা অনুভূতি বোঝায়: like, love, hate, want, need, know, understand, believe, remember, forget, mean, belong, own, seem, contain, consist, prefer, wish। এদের সাধারণত continuous হয় না: I want to go home (I am wanting নয়), I don't understand (I am not understanding নয়)।",
+        "ইন্দ্রিয়ের verb-ও তাই: see, hear, smell, taste, feel — I see a bird, These grapes taste sour। তবে অর্থ বদলালে continuous হতে পারে: The cook is tasting the soup (চেখে দেখছে — কাজ), I am seeing the doctor tomorrow (দেখা করছি — arrangement)।",
+        "Be verb-ও সাধারণত continuous হয় না: Mina has been ill for about a month ★ — for থাকায় perfect continuous মনে হলেও be-এর ing হয় না বলে present perfect। একইভাবে I'm a teacher. I [[have been]] a teacher for 12 years ★।",
+        "Know, believe জাতীয় verb perfect continuous-এও বসে না, perfect-এ বসে: We have known each other since 1995 (have been knowing নয়)। Next month I [[will have known]] John for 20 years ★ — future perfect, continuous নয়, কারণ know stative।",
+        "Have যখন 'খাওয়া/অভিজ্ঞতা' অর্থে, তখন continuous হয়: I am having lunch। কিন্তু মালিকানা অর্থে হয় না: I have a car (I am having a car নয়)। Think যখন মতামত, continuous নয়: I think he is right; ভাবনা চললে: I am thinking about it।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Present Perfect — শেষ হয়েছে, কিন্তু ফল এখনো আছে ★",
+       "paras": [
+        "কাজ শেষ, কিন্তু তার ফল বা প্রাসঙ্গিকতা বর্তমানে আছে — এটাই present perfect-এর প্রাণ: I have lost my key (এখনো পাইনি), She has lost her passport again. This is the second time this [[has happened]] ★।",
+        "Signal: already, just, just now, yet, ever, never, recently, lately, so far, till now। Just now he [[has had]] his dinner ★ — just now থাকলেই present perfect। প্রশ্নে yet শেষে বসে: Haven't you met him yet? নাবোধকে yet, হ্যাঁবোধকে already।",
+        "Already বসে have/has আর V3-এর মাঝে: I have already read this book twice ★। Twice, three times জাতীয় অভিজ্ঞতার সংখ্যাও present perfect টানে: After this performance I will have seen Hamlet five times — ভবিষ্যতের হিসাব বলে future perfect।",
+        "Ever দিয়ে জীবনের অভিজ্ঞতা: Have you ever [[been]] to the Sunderbans? ★ Gone আর been-এর পার্থক্য মনে রাখো: He has gone to Spain = সে এখন স্পেনে (ফেরেনি); He has been to Spain = গিয়ে ফিরে এসেছে।",
+        "This is the first/second time + present perfect: This is the second time this has happened। কিন্তু It was the first time that I [[had read]] the book ★ — was থাকলে past perfect। Is → perfect, was → past perfect, এই জোড়াটা মুখস্থ রাখো।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Present Perfect বনাম Past Indefinite — সবচেয়ে বড় ফাঁদ ★",
+       "paras": [
+        "((মূল নিয়ম:)) নির্দিষ্ট অতীত সময় (yesterday, last week, ago, in 1992, long ago) উল্লেখ থাকলে [[past indefinite]], present perfect কখনোই নয়। He left yesterday, Ariha bought a new phone last week, An accident happened last week ★ — has happened বললে ভুল।",
+        "সময় উল্লেখ না থাকলে বা সময়কাল এখন পর্যন্ত চললে present perfect: I have visited Rajshahi (কখন, বলা নেই) বনাম I visited Rajshahi last year (সময় নির্দিষ্ট)। পরীক্ষায় এই জোড়া দিয়েই correct sentence বাছতে দেয়।",
+        "Since last year, I have seen him once — since দিয়ে সময়কাল বর্তমান পর্যন্ত টানা হলে perfect। কিন্তু I saw him long ago — ago মানেই past indefinite। একই বাক্যে দুটোও আসতে পারে: I went to England two years ago, but I haven't gone anywhere since then ★।",
+        "মৃত ব্যক্তি বা শেষ হয়ে যাওয়া যুগের কাজ past indefinite: David Hockney was born in 1937, The Times began its life in 1785, Iron was generally used for weapons in the Bronze Age ★। জীবিত বা চলমান হলে perfect হতে পারত।",
+        "খবরের headline-এ present perfect-এর চল বেশি: Britain has won another Olympic Gold Medal। কিন্তু বিস্তারিত বিবরণে গেলেই past indefinite: The prosecution began their closing arguments yesterday ★।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Since বনাম For — point বনাম period ★",
+       "paras": [
+        "[[Since + point of time]] (কোন মুহূর্ত থেকে): since morning, since 1980, since last June, since five o'clock, since Wednesday। [[For + period of time]] (কতক্ষণ ধরে): for five months, for a week, for a long time, for 12 years।",
+        "She has been the principal of the school [[for]] the last five years ★ — five years সময়ের ব্যাপ্তি, তাই for। কিন্তু since the last five years ভুল; since last Monday ঠিক, for the last four weeks ঠিক — last-এর পর point না period, সেটাই দেখো।",
+        "I haven't seen you [[for]] a week ★; I have not heard from him [[for a long time]] ★; They have lived in the house since 2010। Negative বাক্যেও একই নিয়ম।",
+        "Since দিয়ে clause-ও আসে: It is many years since I met him first ★ — since-এর আগে present, পরে past indefinite। It was long since he had retired — আগে past থাকলে পরে past perfect।",
+        "((ফাঁদ:)) From দিয়ে duration হয় না: I have been living in Dhaka since 2000 (from 2000 নয়)। Ago-এর সঙ্গে since/for বসে না: two years ago আলাদা, for two years আলাদা।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Present Perfect Continuous — আগে শুরু, এখনো চলছে",
+       "paras": [
+        "অতীতে শুরু হয়ে এখনো চলছে এবং সময়ের উল্লেখ আছে: It [[has been raining]] since morning ★, He has been living here for five months ★, How long [[have you been learning]] English? ★ — how long মানেই প্রায় সবসময় perfect continuous।",
+        "Present perfect-এর সঙ্গে পার্থক্য: কাজটা শেষ না চলমান, সেটাই বিচার। I have read the book (শেষ) বনাম I have been reading the book since morning (চলছে, শেষ হয়নি)। ফলাফল চোখে পড়লে perfect, প্রক্রিয়া চললে perfect continuous।",
+        "সাম্প্রতিক চলমান কাজের চিহ্ন থাকলেও হয়: I am tired as I have been working since 5 o'clock in the morning ★। চোখ লাল, মাটি ভেজা — এসব দেখে বোঝা যায় কাজটা চলছিল।",
+        "Stative verb এখানেও বাধা: Mina has been ill, We have known each other — be/know-এর ing হয় না বলে এক ধাপ নেমে present perfect। এই 'এক ধাপ নামা' পরীক্ষার প্রিয় ফাঁদ।",
+        "What have you been doing for the last four hours? ★ — for + period থাকলে প্রশ্নেও perfect continuous। What are you doing for the last four hours ভুল, কারণ are doing বর্তমান মুহূর্তের, last four hours অতীত থেকে টানা।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Past Indefinite — নির্দিষ্ট অতীতে শেষ",
+       "paras": [
+        "অতীতের নির্দিষ্ট সময়ে শুরু ও শেষ: I saw Paula yesterday, He gave a lecture yesterday, The criminal was arrested last night, Three people were injured in an accident last night ★। Yesterday, ago, last + সময়, in + সাল দেখলেই past indefinite।",
+        "কিছু verb-এর V1 আর V2 একই: read, put, cut, set। তখন signal word-ই ভরসা: I read an interesting book a few days ago ★ — ago থাকায় read এখানে past। He put the pen on the table yesterday।",
+        "অতীতের অভ্যাসে used to / would: He used to climb trees, I would take coffee at late night। Used to অবস্থা ও অভ্যাস দুটোতেই, would শুধু কাজে — He used to be a teacher ঠিক, He would be a teacher (অভ্যাস অর্থে) ঠিক নয়।",
+        "Did এলে মূল verb V1: Did you stay here before? Did Jashim go to Barishal by bus yesterday? — did went, did jashim went দুটোই ভুল গঠন।",
+        "Passive-এও একই কাল: This book was first published in 1985, In 1989 this building was caught fire নয় — was caught-এর বদলে caught fire বা was on fire; পরীক্ষার option অনুযায়ী was caught-ই দেওয়া থাকে অনেক বইয়ে, অর্থ দেখে বাছো।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Past Continuous — অতীতের মুহূর্তে চলছিল",
+       "paras": [
+        "অতীতের কোনো মুহূর্তে কাজ চলছিল: I was dancing on the stage, She was riding her bike when...। লম্বা চলমান কাজ past continuous, মাঝখানে ছোট ঘটনা past indefinite: We were watching the news when the telephone rang; My uncle arrived while I was cooking the dinner।",
+        "While-এর পর সাধারণত continuous, when-এর পর দুটোই হতে পারে: When I saw the gardener, he was cutting down a tree ★। দুটো লম্বা কাজ একসঙ্গে চললে দুটোই continuous: While I was reading, she was cooking।",
+        "As the sun was shining, I decided to go out ★ — as/when/while দিয়ে পটভূমি continuous, মূল ঘটনা past indefinite। Sequence-এর প্রশ্নে এই জোড়াটা বারবার আসে।",
+        "অতীতের পরিকল্পনা যা হয়নি বা বদলেছে: We were supposed to arrive before sunset, but the storm delayed us। Was/were supposed to, was/were going to দিয়ে অপূর্ণ পরিকল্পনা বোঝায়।",
+        "((ফাঁদ:)) 'I was there' past indefinite (অবস্থা), 'I was sleeping there' past continuous (চলমান কাজ)। Be verb একা থাকলে indefinite, be + ing থাকলে continuous।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Past Perfect — অতীতের আগের অতীত ★",
+       "paras": [
+        "অতীতের দুটো কাজের মধ্যে যেটা আগে ঘটেছে, সেটা past perfect (had + V3), পরেরটা past indefinite: My father [[had left]] before I came ★, The patient had died before the doctor came, I had finished my homework before my parents came home ★।",
+        "সূত্র দুটো: [[Past perfect + before + past indefinite]] এবং [[Past indefinite + after + past perfect]]। She told me his name after he had left ★; I came home after the rain had stopped ★; Sumon went to bed after he had learnt his lessons ★।",
+        "Before/after ছাড়াও অর্থে আগে বোঝালে past perfect: Rahim had finished his work by the time his friends arrived ★; When we arrived at the shop, we noticed that someone had broken into the place ★; He bought a new car because his old one had broken down।",
+        "Hardly/scarcely + had + subject + V3 + when + past indefinite: Hardly had we reached school when the bell rang ★। No sooner had... than একই গঠন। Than শুধু no sooner-এর সঙ্গে, hardly-এর সঙ্গে when — এই জোড়া গুলিয়ে ফেলাই ফাঁদ।",
+        "একটাই অতীত কাজ হলে past perfect নয়: He had left for Dhaka yesterday ভুল, He left yesterday ঠিক। Had দেখলেই perfect নয় — আগে-পরে দুটো ঘটনা থাকতে হবে, নইলে সাধারণ past। তবে reported speech-এ এক ধাপ পেছানোতে had আসতে পারে, সেটা sequence-এ দেখো।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Past Perfect Continuous — অতীতে চলছিল, তারপর আরেক ঘটনা",
+       "paras": [
+        "অতীতের কোনো মুহূর্তের আগে থেকে কাজটা চলছিল: The boys had been playing before the teacher came ★, She had ridden / had been riding her bike 12 miles; now she was sore — ক্লান্তির কারণ আগের চলমান কাজ।",
+        "Present perfect continuous-এরই অতীত সংস্করণ: have/has been-এর জায়গায় had been। Since/for দিয়ে সময়কালও থাকতে পারে: He had been working there for five years before he retired।",
+        "পরীক্ষায় এই tense চেনার প্রশ্ন বেশি আসে, বসানোর প্রশ্ন কম। Had been + ing দেখলেই [[past perfect continuous]] — had + V3 (past perfect) থেকে আলাদা করো।",
+        "কারণ বোঝাতে খুব কাজের: His eyes were red because he had been crying। ফল অতীতে, কারণ তারও আগের চলমান কাজ।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Future বোঝানোর নানা উপায় ★",
+       "paras": [
+        "Will/shall + V1 সাধারণ ভবিষ্যৎ: Tomorrow the sun will rise, I shall leave tomorrow, The parcel will be delivered tomorrow। তাৎক্ষণিক সিদ্ধান্তে will: I am tired. I will go to bed — তবে ঠিক করা সিদ্ধান্তে am going বেশি স্বাভাবিক, পরীক্ষায় দুটোর পার্থক্য অর্থ দেখে বুঝতে হয়।",
+        "[[Be going to + V1]] — আগেই ঠিক করা সিদ্ধান্ত বা চিহ্ন দেখে ভবিষ্যদ্বাণী: I am going to buy a car, The pressure cooker is going to explode ★, Look at the clouds — it is going to rain।",
+        "[[Be about to + V1]] — একদম এখনই ঘটতে যাচ্ছে: The train is about to leave, We are about to have lunch। About to-র পর verb-এর base form, ing নয়।",
+        "Present continuous দিয়ে arrangement: John is flying for Germany next week, We aren't taking the car to Sylhet next month ★, Such is getting married in May ★। সময়ের উল্লেখ (next week, in May) থাকলেই বোঝা যায় অর্থ future।",
+        "Present indefinite দিয়ে timetable: The film starts at 6.30, The college opens on 20th June। [[Be to + V1]] দিয়ে অফিসিয়াল পরিকল্পনা: The Prime Minister is to visit America next month, The queen is said to visit Australia next year ★।",
+        "((ফাঁদ:)) If/when/unless/as soon as/before/after/till-এর পর ভবিষ্যৎ বোঝালেও will বসে না, present indefinite বসে: I won't go out if it rains, Please ring me up as soon as he comes, I shall meet my friend when he comes ★। এই নিয়মটা conditional আর time clause দুটোতেই খাটে।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Future Continuous, Future Perfect, Future Perfect Continuous",
+       "paras": [
+        "Future continuous (will be + ing): ভবিষ্যতের নির্দিষ্ট মুহূর্তে চলতে থাকবে — I shall be eating at that time, আমি বইটি পড়তে থাকিব = I shall be reading the book ★। ভদ্রভাবে পরিকল্পনা জানতেও হয়: Will you be using the car tonight?",
+        "Future perfect (will have + V3): ভবিষ্যতের কোনো মুহূর্তের আগেই শেষ হয়ে যাবে — He will have gone home, By next month Shroboni will have worked in the bank for five years ★, By this time next month the government will have resigned ★। Signal হলো [[by + ভবিষ্যৎ সময়]]।",
+        "By the time + present indefinite, মূল clause-এ future perfect: By the time they arrive, he'll have left ★; By the time we get to the cinema, the film will already have started ★; She will have recovered from her surgery by the time we visit her next Saturday ★।",
+        "Future perfect continuous (will have been + ing): ভবিষ্যতের মুহূর্ত পর্যন্ত কতক্ষণ ধরে চলতে থাকবে — By the time I go to Khulna this evening, I [[will have been driving]] more than three hundred miles ★। দূরত্ব/সময়ের হিসাব থাকলে continuous, শুধু শেষ বোঝালে perfect: By the time the guests arrive, I will have cleaned the room।",
+        "Stative verb এখানেও continuous হয় না: Next month I will have known John for 20 years (will have been knowing নয়) ★। Know, be, own জাতীয় verb সব perfect continuous-এই এক ধাপ নেমে perfect হয়।",
+        "By the middle of the twenty-first century, the computer will have become a necessity in every home ★ — by + দূর ভবিষ্যৎ মানেই future perfect-এর শক্ত signal।"
+       ]
+      },
+      {
+       "type": "chain",
+       "title": "Before / After / By the time — শৃঙ্খল মনে রাখো",
+       "items": [
+        "Past Perfect → before → Past Indefinite: The examination had started before I reached the hall.",
+        "Past Indefinite → after → Past Perfect: The teacher entered the class after the students had arrived.",
+        "By the time + Present Indefinite → Future Perfect: By the time they arrive, he'll have left.",
+        "By the time + Past Indefinite → Past Perfect: Rahim had finished his work by the time his friends arrived.",
+        "Hardly had + Subject + V3 → when + Past Indefinite: Hardly had we reached school when the bell rang.",
+        "As soon as / when + Present Indefinite → Future (main clause): I shall meet my friend when he comes."
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Sequence of Tense — প্রধান clause অনুযায়ী অধীন clause ★",
+       "paras": [
+        "মূল নিয়ম এক: principal clause past tense হলে subordinate clause-ও সাধারণত past হয়: He said that he [[would]] be unable to come, He promised that he would come next Monday, Nobody knew that she would face a crisis, I never thought I would see you again ★। Will-এর past রূপ would, can-এর could, may-এর might।",
+        "Present perfect-এর reported রূপ past perfect: She reassured me that she had posted the card ★, He thanked me for what I had done, I thought that I had seen her before, The passer-by said that he had travelled a lot the previous day।",
+        "Principal clause present বা future হলে subordinate clause অর্থ অনুযায়ী যেকোনো tense হতে পারে: He says that he will come / came / is coming — এখানে বাধ্যবাধকতা নেই।",
+        "ব্যতিক্রম — চিরন্তন/বৈজ্ঞানিক সত্য সবসময় present: Galileo taught that the earth revolves around the sun, The teacher told us the sun rises in the east, Ancient people believed that the earth is the center of the universe (তাদের বিশ্বাসের সত্য হিসেবে present-ও দেখা যায়, তবে পরীক্ষায় বৈজ্ঞানিক সত্যে present-ই উত্তর)।",
+        "অভ্যাসগত সত্যও present-এ থাকে: He said that honesty is the best policy। আর এখনো সত্য এমন কথা reported speech-এ present-এ রাখা যায়, যদিও পরীক্ষার বইয়ে সাধারণত past-এ নামানোই উত্তর ধরা হয় — option দেখে বিচার করো।",
+        "As/since/when/though দিয়ে যুক্ত দুই clause সাধারণত একই কালের হয়: As the teacher came in, the students stood up ★; As the sun was shining, I decided to go out। একটা past হলে অন্যটাও past-এর কোনো রূপ।",
+        "It is high time / it is time + subject + past indefinite: It is high time we made the people conscious about our national interest ★, It is high time we acted on the matter। অর্থ বর্তমানের তাগিদ, গঠন past — wish/as if-এর মতোই unreal past। I wish I were a millionaire, If I were you — were সব person-এই।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Conditional-এ Tense — চার প্রকার ★",
+       "rows": [
+        [
+         "প্রকার",
+         "If clause",
+         "Main clause",
+         "উদাহরণ"
+        ],
+        [
+         "Zero",
+         "Present Indefinite",
+         "Present Indefinite",
+         "If you hit ice, it melts. / When water freezes, it turns into ice. ★"
+        ],
+        [
+         "First",
+         "Present Indefinite",
+         "will/can/may + V1",
+         "If it rains, we will play ludo. / I will help him if he asks. ★"
+        ],
+        [
+         "Second",
+         "Past Indefinite (be হলে were)",
+         "would/could/might + V1",
+         "If I were you, I would accept their offer. ★"
+        ],
+        [
+         "Third",
+         "Past Perfect (had + V3)",
+         "would/could/might + have + V3",
+         "If we had taken a taxi, we wouldn't have missed the train. ★"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Conditional-এর খুঁটিনাটি",
+       "paras": [
+        "Zero conditional চিরন্তন/বৈজ্ঞানিক সত্য ও অভ্যাসে: If he has time, he visits us next Friday; If you buy one t-shirt, you get the second one free; If a ruby is heated, it will temporarily lose its colour — শেষটায় will এসেছে কারণ ফলাফল ভবিষ্যতের, বইয়ে এটাকে first-এর কাছাকাছি ধরা হয়। অর্থ দেখো, নাম মুখস্থ নয়।",
+        "First conditional সম্ভাব্য ভবিষ্যৎ: If Alex asks me, I will email the documents ★ — if clause-এ will নয়, asks। Unless = if not: Unless he comes, we won't have much to talk about ★; unless-এর পর আবার not বসে না।",
+        "Second conditional বর্তমানের অবাস্তব কল্পনা: If I knew the answer, I'd tell you; If cigarettes were banned, life would become healthier ★; Were she my daughter, I would not allow that — if বাদ দিয়ে were সামনে আনা inversion। Be verb হলে সব subject-এ were: If I were a king! ★",
+        "Third conditional অতীতের অপূর্ণ শর্ত, এখন আর বদলানো যাবে না: If Rina had seen me, I would have called her ★; Had I not wasted time, I might have made a good result ★; If Rana had not been imprisoned, he would not have become a hero ★। Had + subject + V3 দিয়ে if ছাড়াও একই অর্থ।",
+        "Mixed conditional-এ অতীতের শর্তের ফল বর্তমানে: If you had studied well, you would be successful now। পরীক্ষায় কম আসে, কিন্তু would have আর would-এর পার্থক্য বুঝলে ধরা যায় — ফল অতীতে হলে would have + V3, বর্তমানে হলে would + V1।",
+        "But for দিয়ে শর্ত: But for your help, we would have been in trouble; But for your help, I would fail in my attempt — but for = if it were not for / had it not been for, কাল অর্থ অনুযায়ী।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "As soon as / When / Till / Until-এর পর Present ★",
+       "paras": [
+        "ভবিষ্যতের time clause-এ will বসে না: I shall meet my friend when he [[comes]] ★ (will come নয়), Please ring me up as soon as he comes, I won't go out until it stops raining, Let's wait till he finishes his work।",
+        "একই নিয়ম if, unless, before, after, as long as, in case-এর পরেও: If it rains tomorrow, we will stay home; Take an umbrella in case it rains। Main clause-এ future, subordinate-এ present — এই ভাগটা মনে রাখো।",
+        "কিন্তু when দিয়ে প্রশ্ন হলে will হয়: When will he come? — এটা time clause নয়, সরাসরি প্রশ্ন। I don't know when he will come — noun clause-এও will হয়। পার্থক্যটা clause-এর কাজে।",
+        "অতীতে as soon as + past indefinite, মূল clause-ও past: I opened the door as soon as I heard the bell। দুটো কাজ প্রায় একসঙ্গে — আগেরটায় past perfect বসানো যায়, তবে as soon as থাকলে সাধারণত দুটোই past indefinite।",
+        "By the time-এর পর present, আগে future perfect — উপরে শৃঙ্খলে দেওয়া আছে। By the time I get to Khulna... get present, will have been driving future perfect continuous ★।"
+       ]
+      },
+      {
+       "type": "list",
+       "title": "যে জায়গাগুলোতে Tense-এর প্রশ্ন সবচেয়ে বেশি আসে",
+       "items": [
+        "Since/for বাছাই — point বনাম period ★",
+        "Yesterday/ago/last থাকলে past indefinite, already/just/yet থাকলে present perfect ★",
+        "Before-এর আগে ও after-এর পরে past perfect ★",
+        "By the time / by next month থাকলে future perfect ★",
+        "Often/always/usually থাকলে present indefinite, now থাকলে present continuous ★",
+        "Stative verb (know, be, want) continuous হয় না — perfect-এ নামে ★",
+        "Sequence: said/promised/thought-এর পর would, had + V3 ★",
+        "Conditional: if + present → will; if + past → would; if + had + V3 → would have + V3 ★",
+        "It is high time / wish / as if-এর পর past, be হলে were ★",
+        "Tense চেনা: have been doing = present perfect continuous, had died = past perfect, will have gone = future perfect ★"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "((I have visited Rajshahi last year.))",
+         "Last year নির্দিষ্ট অতীত — I visited Rajshahi last year. Present perfect-এর সঙ্গে last/yesterday/ago বসে না।"
+        ],
+        [
+         "((He has left for Dhaka yesterday.))",
+         "Yesterday থাকলে past indefinite: He left yesterday."
+        ],
+        [
+         "((I am knowing him for years.))",
+         "Know stative — I have known him for years."
+        ],
+        [
+         "((Mina has been being ill.))",
+         "Be-এর ing হয় না — Mina has been ill for about a month."
+        ],
+        [
+         "((I shall meet him when he will come.))",
+         "When-এর পর present: when he comes."
+        ],
+        [
+         "((If he will ask, I will help.))",
+         "If clause-এ will নয়: If he asks, I will help."
+        ],
+        [
+         "((Did he went there?))",
+         "Did-এর পর V1: Did he go there?"
+        ],
+        [
+         "((He does not reads.))",
+         "Does-এর পর V1: He does not read."
+        ],
+        [
+         "((It is interesting = present continuous))",
+         "Interesting adjective — present indefinite."
+        ],
+        [
+         "((Since five years / for 1980))",
+         "Since + point (since 1980), for + period (for five years) — উল্টালে ভুল।"
+        ],
+        [
+         "((Hardly had we reached than...))",
+         "Hardly-এর সঙ্গে when, no sooner-এর সঙ্গে than।"
+        ],
+        [
+         "((He said that he will come.))",
+         "Sequence অনুযায়ী would come (চিরন্তন সত্য ছাড়া)।"
+        ]
+       ]
+      },
+      {
+       "type": "memory",
+       "title": "মনে রাখার সূত্র",
+       "items": [
+        "Perfect = have + V3, Continuous = be + ing, Perfect Continuous = have + been + ing।",
+        "Since = থেকে (point), For = ধরে (period)।",
+        "Ago/yesterday/last = past indefinite; already/just/yet/ever = present perfect।",
+        "Before-এর আগে past perfect, after-এর পরে past perfect।",
+        "By the time দেখলেই future perfect (বা past হলে past perfect) খোঁজো।",
+        "If-এর সিঁড়ি: present → will, past → would, had + V3 → would have + V3।",
+        "Said-এর পর will হয় would, present perfect হয় past perfect — কিন্তু সূর্য ওঠে present-এই।"
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "My father had left before I came. [44th BCS] ★",
+        "Galileo taught that the earth revolves around the sun. ★",
+        "By the time I go to Khulna this evening, I will have been driving more than three hundred miles. ★",
+        "She has been the principal for the last five years. (for + period) ★",
+        "It has been raining since morning. (since + point) ★",
+        "Next month I will have known John for 20 years. (know stative) ★",
+        "I have already read this book twice. ★",
+        "He often reads newspaper but he has never read a novel. ★",
+        "If we had taken a taxi, we wouldn't have missed the train. ★",
+        "It is high time we acted on the matter. ★"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "১২ tense-এর ছক: indefinite / be+ing / have+V3 / have+been+ing — তিন কালে auxiliary বদলায়।",
+        "Signal: always/often → present indefinite; now → present continuous; already/just/yet → present perfect; yesterday/ago → past indefinite; tomorrow → future; by the time → future perfect।",
+        "Since + point, for + period; how long → perfect continuous।",
+        "Stative (know, want, be, believe) continuous হয় না — এক ধাপ নেমে perfect।",
+        "Present perfect-এর সঙ্গে নির্দিষ্ট অতীত সময় বসে না।",
+        "Past perfect + before + past indefinite; past indefinite + after + past perfect।",
+        "Future-এর রূপ: will, going to, about to, present continuous (arrangement), present indefinite (timetable), be to।",
+        "When/as soon as/if-এর পর ভবিষ্যৎ অর্থেও present indefinite, will নয়।",
+        "Sequence: principal past হলে subordinate past (would, had+V3); বৈজ্ঞানিক সত্য present-এই থাকে।",
+        "Conditional সিঁড়ি: If+present→will, If+past/were→would, If+had+V3→would have+V3; zero-তে দুটোই present।"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-04-tense.pdf"
+    },
+    {
      "id": "english-grammar-overview",
      "title": "English Grammar Overview",
      "book": "",
