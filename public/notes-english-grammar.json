@@ -4856,6 +4856,3254 @@
      "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-08-sentence-correction.pdf"
     },
     {
+     "id": "synonym-antonym",
+     "title": "9. Synonym-Antonym",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Synonym-Antonym",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "[[Synonym মানে কাছাকাছি অর্থ, Antonym মানে ঠিক উল্টো অর্থ]] — শব্দটা না জানলেও __prefix, root আর option-এর tone__ দেখে উত্তর বের করা যায়, এটাই এই অধ্যায়ের আসল কৌশল। ★"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে প্রশ্নের ধরন চেনো: synonym চাইছে, antonym চাইছে, নাকি বাক্যের underlined শব্দের অর্থ — antonym-এ তাড়াহুড়ো করে synonym বেছে ফেলাই সবচেয়ে বড় ভুল। ★",
+        "শব্দ ধরে ধরে মুখস্থ না করে __জোড়ায় পড়ো__: প্রতিটা শব্দের synonym-এর পাশাপাশি antonym-টাও শেখো, এক পড়ায় দুই ধরনের প্রশ্ন তৈরি হয়।",
+        "__Prefix–suffix–root-এর ছকটা__ আগে শেষ করো; অজানা শব্দের অর্ধেক অর্থ এখান থেকেই বেরিয়ে আসে।",
+        "প্রতিটা শব্দকে __ইতিবাচক, নেতিবাচক বা নিরপেক্ষ__ — এই তিন ভাগে চিহ্নিত করে পড়ো; পরীক্ষায় option-এর tone মেলানোই অনেক সময় যথেষ্ট।",
+        "Confusing pair (affect–effect, principal–principle জাতীয়) আলাদা খাতায় লিখে বারবার দেখো — এগুলো ঘুরে ঘুরে আসে। ★",
+        "বিগত প্রশ্নের শব্দগুলোই আসল সিলেবাস: যে শব্দ একবার এসেছে, অন্য পরীক্ষায় আবার আসার সম্ভাবনা সবচেয়ে বেশি।",
+        "শেষে ছকগুলো ঢেকে রেখে নিজে নিজে synonym–antonym বলার অভ্যাস করো; চোখে পড়া আর মুখে বলা এক নয়।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Synonym-Antonym আসলে কী, প্রশ্ন আসে কীভাবে ★",
+       "paras": [
+        "Synonym হলো [[কাছাকাছি অর্থের শব্দ]] — হুবহু এক অর্থ নয়, বরং একই ভাব প্রকাশ করে এমন শব্দ। যেমন abundant মানে প্রচুর, তার synonym plentiful; দুটোই 'প্রচুর' বোঝায়, যদিও ব্যবহারের জায়গা সামান্য আলাদা হতে পারে। ★",
+        "Antonym হলো [[ঠিক বিপরীত অর্থের শব্দ]]। Abundant-এর antonym scarce বা scanty — অর্থাৎ অপ্রতুল। মনে রাখো, antonym মানে শুধু 'না' যোগ করা নয়; শব্দটার অর্থের উল্টো প্রান্তে যেতে হয়।",
+        "প্রশ্ন আসে মূলত চার রূপে। এক: সরাসরি 'The synonym of X is—' বা 'What is the antonym of X?'। দুই: বাক্যের মধ্যে underlined শব্দের অর্থ। তিন: 'closest in meaning' বা 'opposite in meaning' বলে বাক্যের ভাব ধরতে দেওয়া। চার: কোন শব্দটা বাকিদের থেকে আলাদা (odd one out) বা কোন জোড়াটা synonymous।",
+        "বাক্যে দেওয়া প্রশ্নে শব্দটার অর্থ বাক্যের প্রসঙ্গ অনুযায়ী বদলাতে পারে। যেমন 'Sweet are uses of adversity' বাক্যে adversity মানে দুর্দশা; আবার 'minutes of the meeting'-এ minutes মানে মিনিট নয়, [[সভার কার্যবিবরণী]]। ★",
+        "এই অধ্যায়ে ব্যাকরণের নিয়ম প্রায় নেই বললেই চলে; আছে শব্দভান্ডার আর অনুমানের কৌশল। তাই প্রতিদিন অল্প অল্প করে শব্দ জমানোই একমাত্র পথ — এক রাতে পুরো অধ্যায় শেষ হয় না।",
+        "ভালো খবর হলো, পরীক্ষায় আসা শব্দের তালিকা সীমিত। BCS, ব্যাংক, বিশ্ববিদ্যালয় ভর্তি — সব জায়গায় ঘুরেফিরে একই কয়েকশো শব্দ আসে। এই নোটের ছকগুলো সেই শব্দগুলো দিয়েই সাজানো। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "উত্তর বের করার কৌশল — শব্দ না জানলেও ★",
+       "paras": [
+        "প্রথম ধাপ: প্রশ্নটা synonym নাকি antonym, সেটা [[দুইবার পড়ে]] নিশ্চিত হও। পরীক্ষার হলে সবচেয়ে বেশি নম্বর যায় এই একটা ভুলে — antonym চাইতে গিয়ে synonym দাগিয়ে ফেলা। ((antonym-এর প্রশ্নে synonym বাছা)) ★",
+        "দ্বিতীয় ধাপ: শব্দটার tone ধরো — ইতিবাচক, নেতিবাচক, নাকি নিরপেক্ষ। Synonym হলে একই tone-এর option, antonym হলে উল্টো tone-এর option টিকবে। যেমন benevolent (দয়ালু, ইতিবাচক)-এর antonym হবে malevolent বা hostile জাতীয় নেতিবাচক শব্দ।",
+        "তৃতীয় ধাপ: prefix–suffix ভাঙো। Un-, in-, dis-, mis- থাকলে অর্থ সাধারণত নেতিবাচক; -less থাকলে 'ছাড়া', -ful থাকলে 'ভরা'। এই ভাঙন থেকেই অজানা শব্দের দিক বোঝা যায়।",
+        "চতুর্থ ধাপ: option গুলোর মধ্যে যেগুলো পরস্পরের synonym, সেগুলো একসঙ্গে বাদ দাও — কারণ সঠিক উত্তর একটাই হবে, দুটো একই অর্থের option দুটোই সঠিক হতে পারে না। এই [[elimination কৌশল]] অজানা শব্দেও কাজ করে। ★",
+        "পঞ্চম ধাপ: parts of speech মেলাও। প্রশ্নের শব্দ adjective হলে উত্তরও সাধারণত adjective হবে; verb হলে verb। Option-এ noun থাকলে সেটা প্রায়ই ফাঁদ।",
+        "ষষ্ঠ ধাপ: মাত্রা মেলাও। শব্দটা যদি 'খুব বেশি' বোঝায় (যেমন enormous), উত্তরও সেই মাত্রার হবে (huge), মাঝারি মাত্রার (big) নয়। Degree-র এই মিল পরীক্ষায় বারবার যাচাই করা হয়।",
+        "সবশেষে, কোনো option-ই না চিনলে সবচেয়ে 'কঠিন' দেখতে option-টা নয়, বরং tone ও prefix মিলিয়ে যেটা সবচেয়ে যুক্তিসংগত সেটা বাছো। অনুমানেও নিয়ম থাকলে নম্বর ওঠে।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "প্রশ্ন চেনার ছক — কোন কথায় কী চাইছে ★",
+       "rows": [
+        [
+         "প্রশ্নের ভাষা",
+         "আসলে কী চাইছে",
+         "সাবধানতা"
+        ],
+        [
+         "synonym / similar / closest in meaning",
+         "কাছাকাছি অর্থ",
+         "একই tone-এর option খোঁজো"
+        ],
+        [
+         "antonym / opposite / contrary",
+         "ঠিক উল্টো অর্থ",
+         "synonym option ফাঁদ হিসেবে থাকবেই ★"
+        ],
+        [
+         "meaning of the underlined word",
+         "বাক্যের প্রসঙ্গে অর্থ",
+         "শব্দের দ্বিতীয় অর্থ হতে পারে"
+        ],
+        [
+         "which is different / odd one out",
+         "বাকিদের থেকে আলাদা অর্থের শব্দ",
+         "তিনটা এক দলের, একটা অন্য দলের"
+        ],
+        [
+         "not the synonym of",
+         "যেটা synonym নয়",
+         "তিনটা মিলবে, একটা মিলবে না — উল্টো করে ভাবো"
+        ],
+        [
+         "best expresses the meaning",
+         "বাক্যের ভাবের সবচেয়ে কাছের শব্দ",
+         "আক্ষরিক অর্থ নয়, ভাব ধরো"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Prefix দিয়ে অর্থ ধরা ★",
+       "paras": [
+        "Prefix শব্দের সামনে বসে অর্থ বদলে দেয়। সবচেয়ে কাজের prefix হলো নেতিবাচকগুলো: [[un-, in-, im-, il-, ir-, dis-, non-, mis-]]। যেমন unhappy, inactive, impossible, illegal, irregular, dishonest — প্রতিটাই মূল শব্দের উল্টো। ★",
+        "কিন্তু সব in- মানেই 'না' নয়। Inflammable মানে ((দাহ্য)), অদাহ্য নয় — এখানে in- মানে 'ভেতরে/জ্বলে ওঠা'। আবার invaluable মানে ((অমূল্য)), মূল্যহীন নয়। এই দুটো পরীক্ষার চিরকালীন ফাঁদ। ★",
+        "Re- মানে আবার (rewrite, reconsider), pre- মানে আগে (preview, precursor), post- মানে পরে (postpone), inter- মানে মধ্যে (international), trans- মানে ওপার/বদল (transport, transform), sub- মানে নিচে (subordinate), super- মানে উপরে/অতিরিক্ত (superior, supervise)।",
+        "Over- মানে অতিরিক্ত (overlook অবশ্য মানে উপেক্ষা করা — ব্যতিক্রম), under- মানে কম/নিচে (underestimate), out- মানে ছাড়িয়ে যাওয়া (outstanding মানে অসাধারণ), fore- মানে আগে (foresee), anti- মানে বিরুদ্ধে (antipathy), pro- মানে পক্ষে (proponent)।",
+        "Mal- মানে খারাপ (malicious, malpractice), bene- মানে ভালো (benevolent, benefit), mis- মানে ভুলভাবে (mislead, misconduct), de- মানে নামানো/বিপরীত (decrease, degrade), ex- মানে বাইরে/প্রাক্তন (exclude, ex-president)।",
+        "Antonym প্রশ্নে prefix দেখে উত্তর বাছতে গেলে সাবধান: সব শব্দের antonym prefix যোগ করে হয় না। যেমন happy-এর antonym unhappy হলেও, 'important'-এর antonym unimportant হলেও, 'famous'-এর antonym infamous নয় — infamous মানে ((কুখ্যাত))। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Prefix-এর ছক ★",
+       "rows": [
+        [
+         "Prefix",
+         "অর্থ",
+         "উদাহরণ"
+        ],
+        [
+         "un- / in- / im- / il- / ir-",
+         "না, বিপরীত",
+         "unruly, inactive, impossible, illegal, irregular"
+        ],
+        [
+         "dis-",
+         "বিপরীত, আলাদা",
+         "disagree, disdain, disappear"
+        ],
+        [
+         "mis-",
+         "ভুলভাবে",
+         "mislead, misconduct, misfortune"
+        ],
+        [
+         "re-",
+         "আবার",
+         "reconsider, restore, revive"
+        ],
+        [
+         "pre- / fore-",
+         "আগে",
+         "precursor, preview, foresee"
+        ],
+        [
+         "post-",
+         "পরে",
+         "postpone, postscript"
+        ],
+        [
+         "sub- / super-",
+         "নিচে / উপরে",
+         "subordinate, superior, supervise"
+        ],
+        [
+         "over- / under-",
+         "অতিরিক্ত / কম",
+         "overestimate, underestimate"
+        ],
+        [
+         "anti- / pro-",
+         "বিরুদ্ধে / পক্ষে",
+         "antipathy, proponent"
+        ],
+        [
+         "mal- / bene-",
+         "খারাপ / ভালো",
+         "malicious, benevolent"
+        ],
+        [
+         "de-",
+         "নামানো, বিপরীত",
+         "decrease, degrade, decline"
+        ],
+        [
+         "ex-",
+         "বাইরে, প্রাক্তন",
+         "exclude, expel, ex-president"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Root আর suffix দিয়ে শব্দ ভাঙা",
+       "paras": [
+        "Root হলো শব্দের মূল অংশ, যেখান থেকে অনেক শব্দ তৈরি হয়। যেমন [[dict]] মানে বলা — dictate, predict (আগে বলা), verdict (রায়), contradict (বিরুদ্ধে বলা)। একটা root শিখলে পাঁচ-ছয়টা শব্দ একসঙ্গে শেখা হয়। ★",
+        "Spect মানে দেখা — inspect, respect, spectator, prospect। Port মানে বহন — transport, import, export, portable। Scrib/script মানে লেখা — describe, prescribe, manuscript। Duc/duct মানে নেতৃত্ব/টানা — conduct, produce, reduce, educate।",
+        "Cred মানে বিশ্বাস — credible, credit, incredible। Mort মানে মৃত্যু — mortal, immortal, mortgage। Viv/vit মানে জীবন — vivid, revive, vital। Chron মানে সময় — chronic, synchronize। Path মানে অনুভূতি/কষ্ট — sympathy, apathy, pathetic।",
+        "Suffix সাধারণত parts of speech ঠিক করে দেয়: -ness, -ity, -tion, -ment হলে noun; -ous, -ive, -ful, -less, -able হলে adjective; -ly হলে সাধারণত adverb; -ize/-ify হলে verb। Option মেলানোর সময় এই চিহ্ন কাজে লাগে।",
+        "-Less আর -ful পরস্পরের উল্টো: hopeless–hopeful, careless–careful। কিন্তু ((priceless মানে অমূল্য)), দামহীন নয়; আবার ((restless মানে অস্থির))। Suffix দেখে যান্ত্রিকভাবে অর্থ ধরলে এখানে ধরা খেতে হয়। ★",
+        "শব্দ ভাঙার অভ্যাস গড়ো: অজানা শব্দ দেখলেই মনে মনে prefix–root–suffix আলাদা করো। যেমন 'incredulous' = in (না) + cred (বিশ্বাস) + ous = অবিশ্বাসী; তার synonym হবে sceptical বা disbelieving।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Root-এর ছক — এক root, অনেক শব্দ ★",
+       "rows": [
+        [
+         "Root",
+         "অর্থ",
+         "শব্দের পরিবার"
+        ],
+        [
+         "dict",
+         "বলা",
+         "dictate, predict, verdict, contradict"
+        ],
+        [
+         "spect",
+         "দেখা",
+         "inspect, respect, spectator, prospect"
+        ],
+        [
+         "port",
+         "বহন করা",
+         "transport, import, export, portable"
+        ],
+        [
+         "scrib / script",
+         "লেখা",
+         "describe, prescribe, manuscript"
+        ],
+        [
+         "duc / duct",
+         "টানা, নেতৃত্ব",
+         "conduct, produce, reduce, educate"
+        ],
+        [
+         "cred",
+         "বিশ্বাস",
+         "credible, credit, incredulous"
+        ],
+        [
+         "mort",
+         "মৃত্যু",
+         "mortal, immortal, mortgage"
+        ],
+        [
+         "viv / vit",
+         "জীবন",
+         "vivid, revive, vital, survive"
+        ],
+        [
+         "chron",
+         "সময়",
+         "chronic, synchronize, chronology"
+        ],
+        [
+         "path",
+         "অনুভূতি, কষ্ট",
+         "sympathy, apathy, pathetic, antipathy"
+        ],
+        [
+         "bene / mal",
+         "ভালো / খারাপ",
+         "benevolent, benefit / malicious, malpractice"
+        ],
+        [
+         "aud",
+         "শোনা",
+         "audible, audience, auditorium"
+        ],
+        [
+         "vid / vis",
+         "দেখা",
+         "visible, vision, evidence, supervise"
+        ],
+        [
+         "ject",
+         "ছোড়া",
+         "reject, inject, project, eject"
+        ],
+        [
+         "mit / miss",
+         "পাঠানো",
+         "transmit, dismiss, admit, mission"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Tone চেনা — ইতিবাচক, নেতিবাচক, নিরপেক্ষ ★",
+       "paras": [
+        "প্রতিটা শব্দের একটা [[ভাব বা tone]] থাকে। Benevolent, generous, diligent, astute — এগুলো ইতিবাচক। Malevolent, stingy, indolent, naive — নেতিবাচক। আর table, book জাতীয় শব্দ নিরপেক্ষ। Synonym-এ tone মিলবে, antonym-এ tone উল্টাবে। ★",
+        "পরীক্ষায় প্রায়ই option-এ দুটো ইতিবাচক, দুটো নেতিবাচক শব্দ দেওয়া থাকে। প্রশ্নের শব্দের tone জানলেই অর্ধেক option বাদ পড়ে যায় — অর্থ পুরোপুরি না জানলেও।",
+        "তবে কিছু শব্দের tone প্রসঙ্গ অনুযায়ী বদলায়। 'Proud' কখনো গর্বিত (ইতিবাচক), কখনো অহংকারী (নেতিবাচক)। 'Cheap' মানে সস্তা, আবার নিম্নমানেরও। বাক্যে থাকলে প্রসঙ্গই ঠিক করে দেবে কোন অর্থটা নিতে হবে।",
+        "আরেকটা কৌশল: option-এর মধ্যে যে শব্দটা প্রশ্নের শব্দের সঙ্গে সবচেয়ে 'মানানসই জুটি' মনে হয়, সেটাই সাধারণত উত্তর — কারণ প্রশ্নকর্তা পরিচিত জোড়া থেকেই প্রশ্ন করেন। যেমন assiduous–diligent, charlatan–impostor, veneration–respect।",
+        "নিজের পড়ার সময় প্রতিটা নতুন শব্দের পাশে +, − বা ০ চিহ্ন দিয়ে রাখো। এই ছোট্ট অভ্যাসটা পরীক্ষার হলে elimination-কে অনেক দ্রুত করে দেয়।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "গুরুত্বপূর্ণ শব্দের ছক ১ — A থেকে D ★",
+       "rows": [
+        [
+         "শব্দ",
+         "অর্থ",
+         "Synonym",
+         "Antonym"
+        ],
+        [
+         "Abundant",
+         "প্রচুর",
+         "plentiful, ample",
+         "scarce, scanty"
+        ],
+        [
+         "Adversity",
+         "দুর্দশা",
+         "misfortune, hardship",
+         "prosperity"
+        ],
+        [
+         "Alacrity",
+         "তৎপরতা",
+         "eagerness, readiness",
+         "reluctance, apathy"
+        ],
+        [
+         "Ambiguous",
+         "দ্ব্যর্থক",
+         "vague, equivocal",
+         "clear, definite"
+        ],
+        [
+         "Ameliorate",
+         "উন্নত করা",
+         "improve",
+         "worsen, aggravate"
+        ],
+        [
+         "Assiduous",
+         "পরিশ্রমী",
+         "diligent, industrious",
+         "indolent, lazy"
+        ],
+        [
+         "Astute",
+         "চতুর, বিচক্ষণ",
+         "shrewd, perceptive",
+         "naive, foolish"
+        ],
+        [
+         "August",
+         "মহিমান্বিত",
+         "dignified, majestic",
+         "petty, humble"
+        ],
+        [
+         "Austere",
+         "কঠোর, সাদাসিধে",
+         "stern, severe",
+         "luxurious, lenient"
+        ],
+        [
+         "Banal",
+         "একঘেয়ে, সাধারণ",
+         "trite, hackneyed",
+         "original, novel"
+        ],
+        [
+         "Benevolent",
+         "দয়ালু",
+         "kind, generous",
+         "malevolent, hostile"
+        ],
+        [
+         "Bombastic",
+         "শব্দাড়ম্বরপূর্ণ",
+         "pompous, inflated",
+         "simple, plain"
+        ],
+        [
+         "Brittle",
+         "ভঙ্গুর",
+         "fragile, breakable",
+         "sturdy, flexible"
+        ],
+        [
+         "Candid",
+         "অকপট",
+         "frank, sincere",
+         "deceptive, evasive"
+        ],
+        [
+         "Celibacy",
+         "ব্রহ্মচর্য",
+         "chastity, abstinence",
+         "marriage, union"
+        ],
+        [
+         "Charlatan",
+         "ভণ্ড, প্রতারক",
+         "impostor, quack",
+         "genuine person"
+        ],
+        [
+         "Coerce",
+         "জোর করা",
+         "compel, force",
+         "persuade gently"
+        ],
+        [
+         "Complacent",
+         "আত্মতুষ্ট",
+         "self-satisfied",
+         "dissatisfied, anxious"
+        ],
+        [
+         "Conceal",
+         "লুকানো",
+         "hide, disguise",
+         "reveal, disclose"
+        ],
+        [
+         "Contempt",
+         "অবজ্ঞা",
+         "disdain, scorn",
+         "respect, admiration"
+        ],
+        [
+         "Credible",
+         "বিশ্বাসযোগ্য",
+         "believable, trustworthy",
+         "incredible, dubious"
+        ],
+        [
+         "Diligent",
+         "পরিশ্রমী",
+         "industrious, assiduous",
+         "lazy, indolent"
+        ],
+        [
+         "Disdain",
+         "অবজ্ঞা করা",
+         "scorn, despise",
+         "admire, respect"
+        ],
+        [
+         "Dismay",
+         "হতাশা, আতঙ্ক",
+         "alarm, dishearten",
+         "encourage, joy"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "গুরুত্বপূর্ণ শব্দের ছক ২ — E থেকে L ★",
+       "rows": [
+        [
+         "শব্দ",
+         "অর্থ",
+         "Synonym",
+         "Antonym"
+        ],
+        [
+         "Eloquent",
+         "বাগ্মী",
+         "articulate, fluent",
+         "inarticulate"
+        ],
+        [
+         "Elaborate",
+         "বিস্তারিত",
+         "detailed, intricate",
+         "simple, brief"
+        ],
+        [
+         "Eminent",
+         "বিখ্যাত",
+         "famous, distinguished",
+         "unknown, obscure"
+        ],
+        [
+         "Encounter",
+         "মুখোমুখি হওয়া",
+         "meet, confront",
+         "avoid, evade"
+        ],
+        [
+         "Epidemic",
+         "মহামারি",
+         "widespread, rampant",
+         "limited, contained"
+        ],
+        [
+         "Eradicate",
+         "নির্মূল করা",
+         "eliminate, destroy",
+         "establish, create"
+        ],
+        [
+         "Erudite",
+         "পণ্ডিত",
+         "learned, scholarly",
+         "illiterate, ignorant"
+        ],
+        [
+         "Exonerate",
+         "দোষমুক্ত করা",
+         "absolve, acquit",
+         "convict, blame"
+        ],
+        [
+         "Expunge",
+         "মুছে ফেলা",
+         "erase, delete",
+         "insert, add"
+        ],
+        [
+         "Futile",
+         "নিষ্ফল",
+         "useless, vain",
+         "useful, fruitful"
+        ],
+        [
+         "Garrulous",
+         "বাচাল",
+         "talkative, loquacious",
+         "taciturn, reserved"
+        ],
+        [
+         "Hardly",
+         "কদাচিৎ, প্রায় না",
+         "scarcely, rarely",
+         "frequently, often"
+        ],
+        [
+         "Hostile",
+         "শত্রুভাবাপন্ন",
+         "antagonistic, unfriendly",
+         "friendly, amicable"
+        ],
+        [
+         "Indigence",
+         "দারিদ্র্য",
+         "poverty, destitution",
+         "wealth, affluence"
+        ],
+        [
+         "Indolent",
+         "অলস",
+         "lazy, idle",
+         "diligent, active"
+        ],
+        [
+         "Innocuous",
+         "ক্ষতিহীন",
+         "harmless, safe",
+         "harmful, toxic"
+        ],
+        [
+         "Instantaneous",
+         "তাৎক্ষণিক",
+         "immediate, quick",
+         "gradual, delayed"
+        ],
+        [
+         "Intricate",
+         "জটিল",
+         "complex, detailed",
+         "simple, plain"
+        ],
+        [
+         "Irritate",
+         "বিরক্ত করা",
+         "vex, annoy",
+         "soothe, please"
+        ],
+        [
+         "Liberty",
+         "স্বাধীনতা",
+         "freedom, independence",
+         "bondage, slavery"
+        ],
+        [
+         "Loquacious",
+         "বাচাল",
+         "talkative, garrulous",
+         "taciturn, silent"
+        ],
+        [
+         "Lucid",
+         "স্পষ্ট",
+         "clear, intelligible",
+         "obscure, vague"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "গুরুত্বপূর্ণ শব্দের ছক ৩ — M থেকে R ★",
+       "rows": [
+        [
+         "শব্দ",
+         "অর্থ",
+         "Synonym",
+         "Antonym"
+        ],
+        [
+         "Malignant",
+         "ক্ষতিকর, মারাত্মক",
+         "harmful, deadly",
+         "benign, harmless"
+        ],
+        [
+         "Menacing",
+         "ভীতিকর",
+         "threatening, alarming",
+         "reassuring, harmless"
+        ],
+        [
+         "Miscellaneous",
+         "বিবিধ",
+         "varied, diverse",
+         "uniform, homogeneous"
+        ],
+        [
+         "Mitigate",
+         "কমানো, লাঘব করা",
+         "alleviate, reduce",
+         "aggravate, intensify"
+        ],
+        [
+         "Nomad",
+         "যাযাবর",
+         "wanderer, roamer",
+         "settled person"
+        ],
+        [
+         "Notion",
+         "ধারণা",
+         "idea, concept",
+         "fact, reality"
+        ],
+        [
+         "Novice",
+         "নবীন, অনভিজ্ঞ",
+         "beginner, tyro",
+         "expert, master"
+        ],
+        [
+         "Obscure",
+         "অস্পষ্ট, অখ্যাত",
+         "vague, unknown",
+         "clear, famous"
+        ],
+        [
+         "Obvious",
+         "সুস্পষ্ট",
+         "clear, evident",
+         "hidden, obscure"
+        ],
+        [
+         "Omnipotent",
+         "সর্বশক্তিমান",
+         "all-powerful, supreme",
+         "impotent, feeble"
+        ],
+        [
+         "Opaque",
+         "অস্বচ্ছ",
+         "cloudy, obscure",
+         "transparent, clear"
+        ],
+        [
+         "Ornate",
+         "অলংকৃত",
+         "decorative, adorned",
+         "plain, simple"
+        ],
+        [
+         "Patriot",
+         "দেশপ্রেমিক",
+         "nationalist",
+         "traitor"
+        ],
+        [
+         "Placid",
+         "শান্ত",
+         "calm, tranquil",
+         "turbulent, agitated"
+        ],
+        [
+         "Precise",
+         "নির্ভুল, সুনির্দিষ্ট",
+         "exact, accurate",
+         "vague, imprecise"
+        ],
+        [
+         "Precursor",
+         "অগ্রদূত",
+         "forerunner, predecessor",
+         "successor"
+        ],
+        [
+         "Prohibit",
+         "নিষেধ করা",
+         "ban, forbid",
+         "allow, permit"
+        ],
+        [
+         "Prolific",
+         "উৎপাদনশীল",
+         "productive, fertile",
+         "barren, unproductive"
+        ],
+        [
+         "Protocol",
+         "নিয়মকানুন, শিষ্টাচার",
+         "procedure, rules",
+         "disorder"
+        ],
+        [
+         "Prudent",
+         "বিচক্ষণ",
+         "wise, cautious",
+         "reckless, imprudent"
+        ],
+        [
+         "Recondite",
+         "দুর্বোধ্য",
+         "obscure, profound",
+         "manifest, obvious"
+        ],
+        [
+         "Relinquish",
+         "ত্যাগ করা",
+         "abandon, give up",
+         "retain, keep"
+        ],
+        [
+         "Repel",
+         "প্রতিহত করা",
+         "repulse, drive away",
+         "attract, draw"
+        ],
+        [
+         "Ruthless",
+         "নির্দয়",
+         "merciless, cruel",
+         "merciful, tender"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "গুরুত্বপূর্ণ শব্দের ছক ৪ — S থেকে Z ★",
+       "rows": [
+        [
+         "শব্দ",
+         "অর্থ",
+         "Synonym",
+         "Antonym"
+        ],
+        [
+         "Scarce",
+         "দুর্লভ, অপ্রতুল",
+         "rare, insufficient",
+         "abundant, plentiful"
+        ],
+        [
+         "Serene",
+         "শান্ত, নির্মল",
+         "calm, peaceful",
+         "agitated, turbulent"
+        ],
+        [
+         "Sever",
+         "কেটে আলাদা করা",
+         "cut, separate",
+         "unite, join"
+        ],
+        [
+         "Somber",
+         "বিষণ্ণ, গম্ভীর",
+         "gloomy, dark",
+         "bright, cheerful"
+        ],
+        [
+         "Sporadic",
+         "বিক্ষিপ্ত, মাঝে মাঝে",
+         "scattered, occasional",
+         "frequent, regular"
+        ],
+        [
+         "Spurious",
+         "ভুয়া, জাল",
+         "fake, false",
+         "genuine, authentic"
+        ],
+        [
+         "Submissive",
+         "বশ্যতা স্বীকারকারী",
+         "obedient, docile",
+         "rebellious, defiant"
+        ],
+        [
+         "Surfeit",
+         "আধিক্য",
+         "excess, surplus",
+         "shortage, scarcity"
+        ],
+        [
+         "Synergy",
+         "সম্মিলিত শক্তি",
+         "cooperation, alliance",
+         "antagonism, conflict"
+        ],
+        [
+         "Synthetic",
+         "কৃত্রিম",
+         "artificial, man-made",
+         "natural, genuine"
+        ],
+        [
+         "Taciturn",
+         "স্বল্পভাষী",
+         "reserved, silent",
+         "talkative, garrulous"
+        ],
+        [
+         "Tranquil",
+         "শান্ত",
+         "peaceful, placid",
+         "disturbed, noisy"
+        ],
+        [
+         "Treacherous",
+         "বিশ্বাসঘাতক",
+         "unfaithful, disloyal",
+         "faithful, loyal"
+        ],
+        [
+         "Unruly",
+         "অবাধ্য, বিশৃঙ্খল",
+         "disorderly, wild",
+         "obedient, disciplined"
+        ],
+        [
+         "Veneration",
+         "শ্রদ্ধা, পূজা",
+         "respect, reverence",
+         "disrespect, contempt"
+        ],
+        [
+         "Veracious",
+         "সত্যবাদী",
+         "truthful, honest",
+         "dishonest, lying"
+        ],
+        [
+         "Verdict",
+         "রায়",
+         "judgment, decision",
+         "—"
+        ],
+        [
+         "Vigorous",
+         "শক্তিশালী, উদ্যমী",
+         "strong, energetic",
+         "weak, feeble"
+        ],
+        [
+         "Vilify",
+         "নিন্দা করা",
+         "defame, malign",
+         "praise, commend"
+        ],
+        [
+         "Yearn",
+         "আকুলভাবে চাওয়া",
+         "desire, long for",
+         "—"
+        ],
+        [
+         "Zealot",
+         "অন্ধ ভক্ত, গোঁড়া",
+         "fanatic, enthusiast",
+         "moderate, skeptic"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Confusing pair — দেখতে এক, অর্থ আলাদা ★",
+       "paras": [
+        "কিছু শব্দ জোড়া দেখতে বা শুনতে প্রায় এক, কিন্তু অর্থ সম্পূর্ণ আলাদা। পরীক্ষায় এগুলো option-এ পাশাপাশি রেখে বিভ্রান্ত করা হয়। যেমন [[affect]] (প্রভাবিত করা, verb) বনাম [[effect]] (ফলাফল, noun)। ★",
+        "Principal মানে প্রধান/অধ্যক্ষ, principle মানে নীতি। Stationary মানে স্থির, stationery মানে লেখার সরঞ্জাম। Complement মানে পরিপূরক, compliment মানে প্রশংসা। Council মানে পরিষদ, counsel মানে পরামর্শ।",
+        "Adapt মানে খাপ খাওয়ানো, adopt মানে গ্রহণ করা/দত্তক নেওয়া, adept মানে দক্ষ। Eminent মানে বিখ্যাত, imminent মানে আসন্ন, immanent মানে অন্তর্নিহিত। Economic মানে অর্থনীতি-সংক্রান্ত, economical মানে সাশ্রয়ী।",
+        "Loose মানে ঢিলা, lose মানে হারানো। Quiet মানে শান্ত, quite মানে বেশ, quit মানে ছেড়ে দেওয়া। Advice noun, advise verb; practice noun, practise verb (British রীতিতে)।",
+        "Ingenious মানে উদ্ভাবনী/চতুর, ingenuous মানে সরল/অকপট — মাত্র একটা অক্ষরের পার্থক্য, অর্থ প্রায় উল্টো। Astute-এর প্রশ্নে ingenuous option দিয়ে ঠিক এই ফাঁদটাই পাতা হয়। ★",
+        "Eligible মানে যোগ্য, illegible মানে অপাঠ্য। Illicit মানে অবৈধ, elicit মানে বের করে আনা। Allusion মানে ইঙ্গিত, illusion মানে মায়া/ভ্রম। এই জোড়াগুলো মুখস্থ ছাড়া উপায় নেই।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Confusing pair-এর ছক ★",
+       "rows": [
+        [
+         "জোড়া",
+         "অর্থের পার্থক্য"
+        ],
+        [
+         "affect / effect",
+         "প্রভাবিত করা (verb) / ফলাফল (noun)"
+        ],
+        [
+         "principal / principle",
+         "প্রধান, অধ্যক্ষ / নীতি"
+        ],
+        [
+         "stationary / stationery",
+         "স্থির / লেখার সরঞ্জাম"
+        ],
+        [
+         "complement / compliment",
+         "পরিপূরক / প্রশংসা"
+        ],
+        [
+         "council / counsel",
+         "পরিষদ / পরামর্শ"
+        ],
+        [
+         "adapt / adopt / adept",
+         "খাপ খাওয়ানো / গ্রহণ করা / দক্ষ"
+        ],
+        [
+         "eminent / imminent",
+         "বিখ্যাত / আসন্ন"
+        ],
+        [
+         "economic / economical",
+         "অর্থনৈতিক / সাশ্রয়ী"
+        ],
+        [
+         "loose / lose",
+         "ঢিলা / হারানো"
+        ],
+        [
+         "quiet / quite / quit",
+         "শান্ত / বেশ / ছেড়ে দেওয়া"
+        ],
+        [
+         "ingenious / ingenuous",
+         "চতুর, উদ্ভাবনী / সরল, অকপট"
+        ],
+        [
+         "eligible / illegible",
+         "যোগ্য / অপাঠ্য"
+        ],
+        [
+         "illicit / elicit",
+         "অবৈধ / বের করে আনা"
+        ],
+        [
+         "allusion / illusion",
+         "ইঙ্গিত / ভ্রম, মায়া"
+        ],
+        [
+         "historic / historical",
+         "ঐতিহাসিক গুরুত্বের / ইতিহাস-সংক্রান্ত"
+        ],
+        [
+         "sensitive / sensible",
+         "সংবেদনশীল / বিচক্ষণ"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Hardly, scarcely জাতীয় শব্দের ফাঁদ ★",
+       "paras": [
+        "Hardly মানে ((কদাচিৎ, প্রায় না)) — 'কঠোরভাবে' নয়। 'He hardly works' মানে সে প্রায় কাজই করে না। Hard আর hardly-র এই পার্থক্য পরীক্ষায় বারবার আসে। ★",
+        "একই পরিবারের শব্দ: scarcely (কদাচিৎ), rarely (কদাচিৎ), seldom (কদাচিৎ), barely (কোনোমতে)। এদের synonym পরস্পর, antonym হলো frequently, often, usually।",
+        "Late মানে দেরি, lately মানে ((সম্প্রতি))। Near মানে কাছে, nearly মানে প্রায়। High মানে উঁচু, highly মানে অত্যন্ত। -ly যোগ হলেই অর্থ যে একই থাকবে, তা নয়।",
+        "Deliberately মানে ইচ্ছাকৃতভাবে, delicately মানে কোমলভাবে — দেখতে কাছাকাছি বলে option-এ ফাঁদ হয়। 'The word deliberately is closest in meaning to intentionally' — এই প্রশ্নটা ঘুরে ঘুরে আসে। ★",
+        "আরেকটা জোড়া: shortly মানে শীঘ্রই, short মানে ছোট/খাটো। Presently মানে শীঘ্রই বা বর্তমানে (দুটোই চলে), currently মানে বর্তমানে। Eventually মানে শেষ পর্যন্ত, ((তাৎক্ষণিকভাবে নয়))।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "বাক্যে underlined শব্দ — প্রসঙ্গই অর্থ ঠিক করে",
+       "paras": [
+        "বাক্যে শব্দের অর্থ সবসময় অভিধানের প্রথম অর্থ নয়। 'The teacher gave us explicit instruction' — explicit মানে সুস্পষ্ট। আবার 'his position became precarious' — precarious মানে অনিশ্চিত/ঝুঁকিপূর্ণ। বাক্যের ভাব ধরলেই অর্থ পরিষ্কার হয়। ★",
+        "কিছু শব্দের দ্বিতীয় অর্থ পরীক্ষায় বেশি আসে: minutes মানে কার্যবিবরণী, capital মানে রাজধানী/মূলধন/বড় হাতের অক্ষর, novel মানে উপন্যাস আবার নতুনও, sound মানে শব্দ আবার সুস্থ/যুক্তিসংগতও, fair মানে মেলা/ন্যায্য/ফর্সা।",
+        "'It is time to review the protocol' — protocol এখানে নিয়মকানুন। 'Let us begin by looking at the minutes of the meeting' — minutes এখানে written record। এই ধরনের প্রশ্নে আক্ষরিক অর্থের option-টাই ফাঁদ। ★",
+        "কৌশল হলো: underlined শব্দটা বাদ দিয়ে বাক্যটা পড়ো, ফাঁকা জায়গায় কোন অর্থ বসলে বাক্য অর্থপূর্ণ হয় তা ভাবো, তারপর option মেলাও। এই পদ্ধতিতে অজানা শব্দের অর্থও প্রসঙ্গ থেকে অনুমান করা যায়।",
+        "আরেকটা ধরন: 'Choose the word that is opposite in meaning to the underlined word' — এখানে দুই ধাপ: আগে বাক্যে শব্দের অর্থ, তারপর তার উল্টো। তাড়াহুড়োয় প্রথম ধাপ বাদ দিলেই ভুল হয়।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Antonym-এর বিশেষ কৌশল",
+       "paras": [
+        "Antonym মানে অর্থের [[ঠিক উল্টো প্রান্ত]], শুধু 'না' নয়। যেমন hot-এর antonym cold, warm নয় — warm মাঝামাঝি। একইভাবে love-এর antonym hate, dislike নয়। মাত্রার এই প্রান্ত মেলানোই antonym প্রশ্নের মূল পরীক্ষা। ★",
+        "Option-এ প্রায়ই synonym-টা ফাঁদ হিসেবে থাকে। যেমন 'antonym of patriot' প্রশ্নে option-এ nationalist (synonym) থাকবেই, সঠিক উত্তর traitor। তাই antonym দেখলেই মনে মনে বলো: 'আমি উল্টোটা খুঁজছি।'",
+        "কিছু শব্দের antonym জোড়া হিসেবে মুখস্থ রাখতে হয়: abundant–scarce, benevolent–malevolent, diligent–indolent, lucid–obscure, opaque–transparent, garrulous–taciturn, placid–turbulent, austere–luxurious, candid–deceptive, prudent–reckless।",
+        "Prefix যোগ করে antonym বানানোর ফাঁদ থেকে সাবধান: famous–infamous হয় না, valuable–invaluable হয় না, flammable–inflammable হয় না। Option-এ এমন শব্দ থাকলে সেটা প্রায় নিশ্চিত ফাঁদ। ★",
+        "Verb-এর antonym-এ দিক উল্টে যায়: ascend–descend, expand–contract, include–exclude, admit–deny, conceal–reveal, expand–shrink, accelerate–decelerate। দিকটা কল্পনা করলেই উত্তর মেলে।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "মাত্রা বা degree মেলানো",
+       "paras": [
+        "Synonym প্রশ্নে শুধু অর্থের দিক নয়, [[মাত্রাও]] মিলতে হয়। Big, huge, enormous, gigantic, colossal — সবই 'বড়', কিন্তু মাত্রা আলাদা। Colossal-এর synonym enormous, শুধু big নয়। ★",
+        "একইভাবে happy, glad, delighted, ecstatic — মাত্রা বাড়তে থাকে। Angry, furious, enraged — furious মানে প্রচণ্ড রাগান্বিত। Option-এ দুটো কাছাকাছি অর্থ থাকলে মাত্রা যেটার কাছাকাছি, সেটাই উত্তর।",
+        "Small-এর পরিবার: tiny, minute, microscopic, negligible। Negligible মানে এতই ছোট যে উপেক্ষা করা যায় — 'নগণ্য'। এই সূক্ষ্ম পার্থক্যগুলোই কঠিন প্রশ্নে নম্বর ঠিক করে দেয়।",
+        "শব্দ শেখার সময় মাত্রার সিঁড়ি বানিয়ে পড়ো: good → excellent → outstanding; bad → terrible → atrocious। সিঁড়ির ধাপ মনে থাকলে option বাছা সহজ হয়।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Parts of speech মিলিয়ে option বাদ দেওয়া",
+       "paras": [
+        "প্রশ্নের শব্দ আর উত্তরের parts of speech সাধারণত একই হয়। 'Synonym of diligence' (noun) হলে উত্তর industry (noun), diligent (adjective) নয়। Option-এ ভিন্ন parts of speech থাকলে সেটা প্রায়ই বাদ। ★",
+        "Suffix দেখে parts of speech চেনো: -tion/-ness/-ity/-ment = noun, -ous/-ive/-ful/-less/-able = adjective, -ly = adverb, -ize/-ify/-ate = verb। যেমন 'veracious' adjective, তাই synonym truthful (adjective), truth (noun) নয়।",
+        "তবে ব্যতিক্রমও আছে: 'hardly' adverb, synonym scarcely (adverb)। আবার কিছু শব্দ noun-verb দুটোই হয় — encounter, verdict নয় কিন্তু 'record', 'present' জাতীয় শব্দে উচ্চারণ অনুযায়ী অর্থ বদলায়। বাক্যে থাকলে প্রসঙ্গ দেখো।",
+        "এই কৌশলটা বিশেষ করে কাজে লাগে যখন option-এর দুটো শব্দের অর্থই কাছাকাছি মনে হয় — parts of speech মিলিয়ে একটা বাদ দেওয়া যায়।"
+       ]
+      },
+      {
+       "type": "list",
+       "title": "যে শব্দগুলো পরীক্ষায় বারবার আসে ★",
+       "items": [
+        "hardly = scarcely/rarely; antonym frequently ★",
+        "abundant = plentiful; antonym scarce/scanty ★",
+        "benevolent = kind; antonym malevolent/hostile ★",
+        "assiduous/diligent = industrious; antonym indolent ★",
+        "astute = shrewd/perceptive; antonym naive ★",
+        "charlatan = impostor; veneration = respect ★",
+        "erudite = learned; innocuous = harmless ★",
+        "prolific = productive; sporadic = scattered ★",
+        "omnipotent = all-powerful; antonym impotent ★",
+        "menacing = threatening; extempore = impromptu ★",
+        "obligate/obliged, cynical, courteous, condemn = denounce ★",
+        "explicit = clear/detailed; precarious = uncertain ★",
+        "insurgent = rebellious; allegiance = loyalty ★",
+        "tranquil = placid; cadaver = corpse ★",
+        "ruthless = merciless; antonym merciful/tender ★",
+        "spurious = fake; antonym genuine/authentic ★"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "((inflammable মানে অদাহ্য))",
+         "না — inflammable মানেই দাহ্য; flammable-এরই synonym। ★"
+        ],
+        [
+         "((invaluable মানে মূল্যহীন))",
+         "না — invaluable মানে অমূল্য, priceless। ★"
+        ],
+        [
+         "((infamous মানে famous-এর antonym))",
+         "না — infamous মানে কুখ্যাত; famous-এর antonym obscure/unknown। ★"
+        ],
+        [
+         "((hardly মানে কঠোরভাবে))",
+         "না — hardly মানে কদাচিৎ, প্রায় না; scarcely/rarely। ★"
+        ],
+        [
+         "((minutes মানে সবসময় মিনিট))",
+         "সভার ক্ষেত্রে minutes মানে কার্যবিবরণী, written record। ★"
+        ],
+        [
+         "((ingenious আর ingenuous এক))",
+         "ingenious = চতুর, ingenuous = সরল — প্রায় উল্টো অর্থ। ★"
+        ],
+        [
+         "((antonym প্রশ্নে synonym option))",
+         "Option-এ synonym ফাঁদ হিসেবে থাকবেই; উল্টোটা খোঁজো। ★"
+        ],
+        [
+         "((priceless মানে দামহীন))",
+         "না — priceless মানে অমূল্য; worthless মানে মূল্যহীন।"
+        ],
+        [
+         "((eventually মানে তাৎক্ষণিকভাবে))",
+         "না — eventually মানে শেষ পর্যন্ত; immediately মানে তাৎক্ষণিকভাবে।"
+        ],
+        [
+         "((lately মানে দেরিতে))",
+         "না — lately মানে সম্প্রতি; late মানে দেরি।"
+        ],
+        [
+         "((deliberately মানে delicately))",
+         "deliberately = ইচ্ছাকৃতভাবে, intentionally। ★"
+        ],
+        [
+         "((cheap-এর synonym সবসময় inexpensive))",
+         "প্রসঙ্গ অনুযায়ী cheap মানে নিম্নমানেরও হতে পারে।"
+        ]
+       ]
+      },
+      {
+       "type": "memory",
+       "title": "মনে রাখার সূত্র",
+       "items": [
+        "Synonym-এ একই tone, antonym-এ উল্টো tone — আগে tone, তারপর অর্থ।",
+        "দুটো option পরস্পরের synonym হলে দুটোই বাদ — উত্তর একটাই হয়।",
+        "Prefix ভাঙো: un/in/dis = না, re = আবার, pre = আগে, mal = খারাপ, bene = ভালো।",
+        "Root শেখো: dict = বলা, spect = দেখা, port = বহন, cred = বিশ্বাস।",
+        "Hardly = scarcely, lately = সম্প্রতি, eventually = শেষ পর্যন্ত।",
+        "Inflammable = দাহ্য, invaluable = অমূল্য, infamous = কুখ্যাত — in- সবসময় 'না' নয়।",
+        "মাত্রা মেলাও: colossal = enormous, শুধু big নয়।",
+        "Parts of speech মেলাও: adjective-এর উত্তর adjective।",
+        "বাক্যে থাকলে প্রসঙ্গই অর্থ; minutes = কার্যবিবরণী।",
+        "জোড়ায় পড়ো: abundant–scarce, benevolent–malevolent, lucid–obscure।"
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "প্রশ্ন synonym নাকি antonym — দুইবার পড়ে নিশ্চিত হও ★",
+        "Elimination কৌশল: পরস্পরের synonym option একসঙ্গে বাদ ★",
+        "Prefix–root–suffix ভেঙে অজানা শব্দের অর্থ ধরা ★",
+        "ছকের শব্দজোড়াগুলো (A–Z) মুখস্থ করা ★",
+        "Confusing pair: affect–effect, principal–principle, ingenious–ingenuous ★",
+        "Hardly/scarcely/rarely আর deliberately = intentionally ★",
+        "বাক্যে underlined শব্দের প্রসঙ্গভিত্তিক অর্থ (minutes, protocol) ★",
+        "Antonym-এ মাত্রার ঠিক উল্টো প্রান্ত বাছা ★"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "Tone: synonym-এ একই, antonym-এ উল্টো; দুটো একই অর্থের option দুটোই বাদ।",
+        "Prefix: un/in/im/il/ir/dis = না; re = আবার; pre = আগে; post = পরে; mal = খারাপ; bene = ভালো।",
+        "Root: dict বলা, spect দেখা, port বহন, scrib লেখা, cred বিশ্বাস, mort মৃত্যু, chron সময়, path অনুভূতি।",
+        "জোড়া: abundant–scarce, benevolent–malevolent, diligent–indolent, lucid–obscure, opaque–transparent।",
+        "জোড়া: garrulous–taciturn, placid–turbulent, austere–luxurious, candid–deceptive, prudent–reckless।",
+        "Hardly = scarcely/rarely, antonym frequently; deliberately = intentionally।",
+        "ফাঁদ: inflammable = দাহ্য, invaluable = অমূল্য, infamous = কুখ্যাত, priceless = অমূল্য।",
+        "Confusing: affect/effect, principal/principle, stationary/stationery, adapt/adopt, eminent/imminent।",
+        "বাক্যে: minutes = কার্যবিবরণী, protocol = নিয়মকানুন, explicit = সুস্পষ্ট, precarious = অনিশ্চিত।",
+        "মাত্রা: colossal = enormous; parts of speech মিলিয়ে option বাদ দাও।"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-09-synonym-antonym.pdf"
+    },
+    {
+     "id": "idioms-and-phrases-new",
+     "title": "10. Idioms & Phrases",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Idioms & Phrases",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "[[Idiom মানে শব্দের আক্ষরিক অর্থ নয়, প্রচলিত রূপক অর্থ]] — প্রতিটি idiom-কে একটা অখণ্ড একক হিসেবে অর্থসহ মুখস্থ করতে হয়, শব্দ ভেঙে অর্থ বের করা যায় না। পরীক্ষায় প্রশ্ন আসে মূলত তিনভাবে: idiom-এর অর্থ, বাক্যে বসানোর মতো শুদ্ধ idiom, আর কাছাকাছি অর্থের option-এর মধ্যে সঠিকটা।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে থিম ধরে পড়ো — শরীরের অঙ্গ, প্রাণী, রং, টাকা, সময় — একই থিমের idiom একসঙ্গে পড়লে মনে থাকে, এলোমেলো বর্ণানুক্রমে পড়লে গুলিয়ে যায়।",
+        "প্রতিটি idiom-এর পাশে নিজের ভাষায় এক লাইনের অর্থ লিখে রাখো; ইংরেজি synonym মুখস্থের চেয়ে বাংলা অর্থ মনে থাকলে option দেখলেই চেনা যায়।",
+        "★ চিহ্নিত idiom-গুলো বিগত পরীক্ষায় বারবার এসেছে — এগুলো আগে শেষ করো, তারপর বাকিগুলো।",
+        "কাছাকাছি জোড়াগুলো আলাদা করে পড়ো: যেমন ((at a loss)) বনাম ((at a stretch)), ((in no time)) বনাম ((in time)) — পরীক্ষা ঠিক এই গুলিয়ে যাওয়ার জায়গাতেই ফাঁদ পাতে।",
+        "শুধু অর্থ নয়, idiom-এর __গঠন__ (preposition-সহ পুরো রূপ) মুখস্থ করো — শুদ্ধ বাক্য বাছাইয়ের প্রশ্নে একটা preposition বদলেই উত্তর ভুল হয়ে যায়।",
+        "পড়ার পর প্রশ্ন সেট দিয়ে যাচাই করো; যেগুলো ভুল হবে সেগুলো আলাদা তালিকায় রেখে শেষ রাতে শুধু সেগুলোই আবার দেখো।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Idiom আর Phrase — পার্থক্যটা কোথায়",
+       "paras": [
+        "__Idiom__ হলো এমন শব্দগুচ্ছ যার অর্থ তার আলাদা আলাদা শব্দের অর্থ যোগ করে পাওয়া যায় না। যেমন [[kick the bucket]] মানে বালতিতে লাথি নয়, মারা যাওয়া; [[spill the beans]] মানে শিম ছড়ানো নয়, গোপন কথা ফাঁস করা।",
+        "__Phrase__ তুলনামূলকভাবে আক্ষরিক — [[in spite of]], [[by means of]], [[in accordance with]] — এগুলোর অর্থ গঠন থেকেই অনেকটা বোঝা যায়, কিন্তু পরীক্ষায় এগুলোও idiom-এর সঙ্গেই আসে, কারণ সঠিক preposition বসানোই এখানে পরীক্ষা।",
+        "দুটো মিলিয়েই এই অধ্যায়। BCS, ব্যাংক, শিক্ষক নিবন্ধন, বিশ্ববিদ্যালয় ভর্তি — সব পরীক্ষাতেই এই টপিক থেকে নিয়মিত প্রশ্ন থাকে, আর একই idiom ঘুরেফিরে আসে। তাই সংখ্যায় কম হলেও [[বারবার আসা idiom-গুলো নিখুঁতভাবে জানা]] সবচেয়ে লাভজনক।",
+        "আরেকটা কথা: কিছু idiom-এর অর্থ প্রসঙ্গ অনুযায়ী বদলায়। যেমন [[at large]] মানে কখনো স্বাধীন/মুক্ত (birds fly at large), কখনো সাধারণভাবে (people at large)। বাক্যের প্রসঙ্গ না পড়ে শুধু মুখস্থ অর্থ বসালে ভুল হবে।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "শরীরের অঙ্গ দিয়ে idiom ★",
+       "rows": [
+        [
+         "Idiom / Phrase",
+         "অর্থ",
+         "মনে রাখার সূত্র / উদাহরণ"
+        ],
+        [
+         "★ at one's wit's end",
+         "হতবুদ্ধি, কী করবে বুঝতে না পারা",
+         "wit = বুদ্ধি; বুদ্ধির শেষ প্রান্তে পৌঁছে গেছে"
+        ],
+        [
+         "★ tooth and nail",
+         "প্রাণপণে, সর্বশক্তি দিয়ে",
+         "দাঁত-নখ দিয়ে লড়াই — He fought tooth and nail"
+        ],
+        [
+         "★ Achilles' heel",
+         "দুর্বল দিক",
+         "গ্রিক বীর Achilles-এর একমাত্র দুর্বল জায়গা ছিল গোড়ালি"
+        ],
+        [
+         "★ gift of the gab",
+         "বাকপটুতা",
+         "gab = কথা; কথা বলার উপহার"
+        ],
+        [
+         "★ cold shoulder",
+         "উপেক্ষা করা, পাত্তা না দেওয়া",
+         "give sb the cold shoulder"
+        ],
+        [
+         "★ keep an eye on",
+         "নজর রাখা",
+         "চোখ রাখা মানেই তদারকি"
+        ],
+        [
+         "at one's fingertips",
+         "নখদর্পণে, পুরোপুরি জানা",
+         "আঙুলের ডগায় থাকা মানে হাতের মুঠোয়"
+        ],
+        [
+         "wear one's heart on one's sleeve",
+         "অনুভূতি খোলাখুলি প্রকাশ করা",
+         "হৃদয় হাতায় পরে থাকা — সবাই দেখতে পায়"
+        ],
+        [
+         "have a screw loose",
+         "অদ্ভুত/পাগলাটে আচরণ করা",
+         "মাথার স্ক্রু ঢিলা"
+        ],
+        [
+         "cut to the quick",
+         "মর্মাহত করা",
+         "quick = জীবন্ত মাংস; গভীরে কাটা"
+        ],
+        [
+         "show the white feather",
+         "ভীরুতা দেখানো",
+         "সাদা পালক = কাপুরুষতার চিহ্ন"
+        ],
+        [
+         "be all ears",
+         "মনোযোগ দিয়ে শোনা",
+         "পুরোটাই কান হয়ে যাওয়া"
+        ],
+        [
+         "pins and needles",
+         "ঝিনঝিন ধরা",
+         "পায়ে ঝিনঝিন — I feel pins and needles in my leg"
+        ],
+        [
+         "heart and soul",
+         "সর্বান্তঃকরণে",
+         "হৃদয় আর আত্মা দুটোই দিয়ে"
+        ],
+        [
+         "by fits and starts",
+         "অনিয়মিতভাবে, থেমে থেমে",
+         "fits = ঝোঁক; মাঝে মাঝে ঝোঁক উঠলে কাজ"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "প্রাণী দিয়ে idiom ★",
+       "rows": [
+        [
+         "Idiom / Phrase",
+         "অর্থ",
+         "মনে রাখার সূত্র / উদাহরণ"
+        ],
+        [
+         "★ white elephant",
+         "ব্যয়বহুল কিন্তু অকেজো সম্পত্তি",
+         "সাদা হাতি পোষা খরচের, কাজের নয়"
+        ],
+        [
+         "★ dark horse",
+         "অজ্ঞাত ব্যক্তি যে চমক দেয়",
+         "অচেনা ঘোড়া হঠাৎ জিতে যায়"
+        ],
+        [
+         "★ let the cat out of the bag",
+         "গোপন কথা ফাঁস করা",
+         "ব্যাগ থেকে বিড়াল বেরিয়ে গেল"
+        ],
+        [
+         "★ smell a rat",
+         "সন্দেহ করা",
+         "ইঁদুরের গন্ধ পাওয়া মানে গোলমাল আছে"
+        ],
+        [
+         "★ a fish out of water",
+         "অস্বস্তিকর/বেমানান অবস্থা",
+         "পানির বাইরে মাছ যেমন ছটফট করে"
+        ],
+        [
+         "★ birds of a feather",
+         "একই স্বভাবের লোক",
+         "একই পালকের পাখি একসঙ্গে থাকে"
+        ],
+        [
+         "★ take the bull by the horns",
+         "সাহসে সমস্যার মোকাবিলা করা",
+         "ষাঁড়ের শিং ধরা — 38th BCS"
+        ],
+        [
+         "bell the cat",
+         "ঝুঁকিপূর্ণ/অসম্ভব কাজ করা",
+         "বিড়ালের গলায় ঘণ্টা বাঁধবে কে?"
+        ],
+        [
+         "wolf in sheep's clothing",
+         "বন্ধুবেশী শত্রু, ভণ্ড",
+         "ভেড়ার ছদ্মবেশে নেকড়ে"
+        ],
+        [
+         "red rag to a bull",
+         "ক্ষেপিয়ে তোলার কারণ",
+         "লাল কাপড় দেখলেই ষাঁড় ক্ষেপে"
+        ],
+        [
+         "yellow dog",
+         "হীন/কাপুরুষ ব্যক্তি",
+         "বিপরীত: great man"
+        ],
+        [
+         "wild goose chase",
+         "অনর্থক/বৃথা অনুসন্ধান",
+         "বুনো হাঁস ধরার পেছনে ছোটা"
+        ],
+        [
+         "black sheep",
+         "কুলাঙ্গার",
+         "পরিবারের কালো ভেড়া"
+        ],
+        [
+         "cash cow",
+         "স্থির আয়ের উৎস",
+         "দুধ দেওয়া গরুর মতো নিয়মিত আয়"
+        ],
+        [
+         "kick the bucket",
+         "মারা যাওয়া (পটল তোলা)",
+         "বাংলা প্রবাদে হুবহু মিল"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "রং, আলো আর দৃশ্য দিয়ে idiom",
+       "rows": [
+        [
+         "Idiom / Phrase",
+         "অর্থ",
+         "মনে রাখার সূত্র / উদাহরণ"
+        ],
+        [
+         "★ once in a blue moon",
+         "কদাচিৎ, খুব কমই",
+         "নীল চাঁদ যেমন বিরল — 38th BCS"
+        ],
+        [
+         "★ in black and white",
+         "লিখিতভাবে",
+         "সাদা-কালোয় লেখা থাকলে প্রমাণ থাকে"
+        ],
+        [
+         "★ red letter day",
+         "স্মরণীয়/শুভ দিন",
+         "ক্যালেন্ডারে লাল কালিতে চিহ্নিত দিন"
+        ],
+        [
+         "★ bring to light",
+         "প্রকাশ করা",
+         "আলোয় আনা"
+        ],
+        [
+         "★ in the dark",
+         "অজ্ঞাত, না জানা অবস্থায়",
+         "অন্ধকারে রাখা মানে জানতে না দেওয়া"
+        ],
+        [
+         "black and blue",
+         "মেরে কালশিটে ফেলা, নির্দয়ভাবে",
+         "beat black and blue"
+        ],
+        [
+         "green eyes / green-eyed",
+         "ঈর্ষা",
+         "Your green eyes will ruin you"
+        ],
+        [
+         "white lie",
+         "নির্দোষ/ক্ষতিহীন মিথ্যা",
+         "কারো মন রক্ষায় বলা ছোট মিথ্যা"
+        ],
+        [
+         "white collar job",
+         "অফিসের/মানসিক শ্রমের কাজ",
+         "সাদা কলার = বাবুদের কাজ"
+        ],
+        [
+         "a bolt from the blue",
+         "আকস্মিক বিপদ/ঘটনা",
+         "বিনা মেঘে বজ্রপাত"
+        ],
+        [
+         "in seventh heaven",
+         "পরম সুখে",
+         "সপ্তম স্বর্গে থাকা"
+        ],
+        [
+         "over the moon",
+         "অত্যন্ত খুশি",
+         "চাঁদের ওপরে উঠে যাওয়া খুশিতে"
+        ],
+        [
+         "vanish into thin air",
+         "হঠাৎ অদৃশ্য হওয়া",
+         "বাতাসে মিলিয়ে যাওয়া"
+        ],
+        [
+         "castle in the air",
+         "আকাশকুসুম কল্পনা",
+         "শূন্যে দুর্গ বানানো"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "কাজ, সাফল্য আর ব্যর্থতা ★",
+       "rows": [
+        [
+         "Idiom / Phrase",
+         "অর্থ",
+         "মনে রাখার সূত্র / উদাহরণ"
+        ],
+        [
+         "★ carry the day",
+         "জয়লাভ করা",
+         "দিনটা নিজের করে নেওয়া"
+        ],
+        [
+         "★ break the ice",
+         "জড়তা/নীরবতা ভেঙে শুরু করা",
+         "বরফ ভাঙা — প্রথম কথা বলা"
+        ],
+        [
+         "★ by hook or by crook",
+         "যেকোনো উপায়ে",
+         "সোজা পথে না হলে বাঁকা পথে"
+        ],
+        [
+         "★ leave no stone unturned",
+         "চেষ্টার কোনো ত্রুটি না রাখা",
+         "কোনো পাথর না উল্টিয়ে না রাখা"
+        ],
+        [
+         "★ hit pay dirt",
+         "দীর্ঘ চেষ্টার পর মূল্যবান কিছু পাওয়া",
+         "খনিতে সোনার স্তর পাওয়া"
+        ],
+        [
+         "★ face the music",
+         "পরিণতির মুখোমুখি হওয়া",
+         "কৃতকর্মের ফল ভোগ করা"
+        ],
+        [
+         "★ nip in the bud",
+         "অঙ্কুরে বিনষ্ট করা",
+         "কুঁড়িতেই ছিঁড়ে ফেলা"
+        ],
+        [
+         "★ turn over a new leaf",
+         "নতুন করে ভালো জীবন শুরু করা",
+         "বইয়ের নতুন পাতা ওল্টানো — 14th BCS"
+        ],
+        [
+         "go to the dogs",
+         "উচ্ছন্নে যাওয়া, ধ্বংস হওয়া",
+         "বিপরীত: turn over a new leaf"
+        ],
+        [
+         "at loggerheads",
+         "বিবাদে লিপ্ত, মতবিরোধে",
+         "দা-কুমড়ো সম্পর্ক"
+        ],
+        [
+         "at daggers drawn",
+         "শত্রুভাবাপন্ন",
+         "ছোরা হাতে মুখোমুখি"
+        ],
+        [
+         "hard nut to crack",
+         "কঠিন সমস্যা/ব্যক্তি",
+         "শক্ত বাদাম ভাঙা কঠিন"
+        ],
+        [
+         "a piece of cake",
+         "খুব সহজ কাজ",
+         "কেকের টুকরো খাওয়ার মতো সহজ"
+        ],
+        [
+         "burning question",
+         "জ্বলন্ত/গুরুত্বপূর্ণ প্রশ্ন",
+         "যে প্রশ্ন এখনই মীমাংসা দরকার"
+        ],
+        [
+         "hot potato",
+         "বিতর্কিত/ঝামেলার বিষয়",
+         "গরম আলু হাতে ধরা যায় না"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "টাকা, হিসাব আর পরিমাণ",
+       "rows": [
+        [
+         "Idiom / Phrase",
+         "অর্থ",
+         "মনে রাখার সূত্র / উদাহরণ"
+        ],
+        [
+         "★ make ends meet",
+         "আয়-ব্যয় মেলানো, সংসার চালানো",
+         "দুই প্রান্ত মেলানো"
+        ],
+        [
+         "★ lion's share",
+         "সিংহভাগ, সবচেয়ে বড় অংশ",
+         "সিংহ সবচেয়ে বড় ভাগ নেয়"
+        ],
+        [
+         "★ pros and cons",
+         "পক্ষে-বিপক্ষে যুক্তি, সুবিধা-অসুবিধা",
+         "pro = পক্ষে, con = বিপক্ষে"
+        ],
+        [
+         "★ take into account",
+         "বিবেচনায় নেওয়া",
+         "হিসাবে ধরা — 33rd BCS"
+        ],
+        [
+         "odds and ends",
+         "টুকিটাকি জিনিস, এটা-সেটা",
+         "ছোটখাটো অবশিষ্ট জিনিস"
+        ],
+        [
+         "cut back",
+         "ব্যয় সংকোচন করা",
+         "খরচ কেটে কমানো"
+        ],
+        [
+         "carrot and stick",
+         "পুরস্কার ও শাস্তির নীতি",
+         "গাজর দেখিয়ে ও লাঠি দিয়ে চালানো"
+        ],
+        [
+         "worth one's salt",
+         "যোগ্য/দক্ষ কর্মী",
+         "লবণের মূল্য পাওয়ার যোগ্য — 18th BCS"
+        ],
+        [
+         "salt of the earth",
+         "সেরা/মহৎ মানুষ",
+         "পৃথিবীর লবণ — যারা সমাজকে বাঁচিয়ে রাখে"
+        ],
+        [
+         "true to one's salt",
+         "নিয়োগকর্তার প্রতি বিশ্বস্ত",
+         "নুন খেয়ে গুণ গাওয়া"
+        ],
+        [
+         "feather one's nest",
+         "নিজের আখের গোছানো, অবৈধভাবে টাকা কামানো",
+         "নিজের বাসায় পালক জমানো"
+        ],
+        [
+         "a dime a dozen",
+         "খুব সাধারণ, সহজলভ্য",
+         "ডজনপ্রতি এক ডাইম — দাম নেই বললেই চলে"
+        ],
+        [
+         "six of one and half a dozen of the other",
+         "নগণ্য পার্থক্য",
+         "৬ আর আধা ডজন একই কথা"
+        ],
+        [
+         "three score",
+         "ষাট (৩×২০)",
+         "score = কুড়ি — 16th BCS"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "সময় আর গতি",
+       "rows": [
+        [
+         "Idiom / Phrase",
+         "অর্থ",
+         "মনে রাখার সূত্র / উদাহরণ"
+        ],
+        [
+         "★ in no time",
+         "শীঘ্রই, অল্প সময়ে",
+         "সময় লাগবেই না এমন দ্রুত"
+        ],
+        [
+         "★ off and on",
+         "মাঝেমধ্যে, অনিয়মিতভাবে",
+         "কখনো আছে কখনো নেই"
+        ],
+        [
+         "★ at large",
+         "মুক্ত/স্বাধীনভাবে; সাধারণভাবে",
+         "birds fly at large — 43rd BCS"
+        ],
+        [
+         "★ time and again",
+         "বারবার",
+         "সময় আর আবার — বারংবার"
+        ],
+        [
+         "★ in vogue",
+         "প্রচলিত, জনপ্রিয়",
+         "চলতি ফ্যাশন"
+        ],
+        [
+         "out of date",
+         "সেকেলে, অপ্রচলিত",
+         "তারিখ পেরিয়ে গেছে"
+        ],
+        [
+         "by and by",
+         "শীঘ্রই, একটু পরে",
+         "He will come back by and by"
+        ],
+        [
+         "by the by / by the way",
+         "প্রসঙ্গক্রমে, ভালো কথা",
+         "মূল প্রসঙ্গ থেকে সরে এসে"
+        ],
+        [
+         "for good",
+         "চিরতরে",
+         "He has gone to the USA for good"
+        ],
+        [
+         "in the long run",
+         "দীর্ঘমেয়াদে, শেষ পর্যন্ত",
+         "লম্বা দৌড়ে ফল বোঝা যায়"
+        ],
+        [
+         "at the outset",
+         "শুরুতে",
+         "outset = যাত্রার শুরু"
+        ],
+        [
+         "day by day",
+         "দিন দিন, ক্রমে",
+         "May Bangladesh prosper day by day"
+        ],
+        [
+         "few and far between",
+         "বিরল, কমই দেখা যায়",
+         "সংখ্যায় কম, দূরত্বে বেশি"
+        ],
+        [
+         "in full swing",
+         "পুরোদমে",
+         "The party was in full swing"
+        ],
+        [
+         "leaps and bounds",
+         "দ্রুতগতিতে, লাফিয়ে লাফিয়ে",
+         "improve by leaps and bounds"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "মানুষের স্বভাব আর অবস্থা ★",
+       "rows": [
+        [
+         "Idiom / Phrase",
+         "অর্থ",
+         "মনে রাখার সূত্র / উদাহরণ"
+        ],
+        [
+         "★ man of letters",
+         "পণ্ডিত/সাহিত্যিক ব্যক্তি",
+         "letters = সাহিত্য"
+        ],
+        [
+         "★ couch potato",
+         "অলস ব্যক্তি",
+         "সোফায় বসে টিভি দেখা আলু"
+        ],
+        [
+         "★ at a loss",
+         "হতবুদ্ধি, কী বলবে বুঝতে না পারা",
+         "ক্ষতিতে নয় — ((at a loss মানে টাকার ক্ষতি নয়))"
+        ],
+        [
+         "★ down and out",
+         "নিঃস্ব, কপর্দকশূন্য",
+         "সব হারিয়ে রাস্তায়"
+        ],
+        [
+         "★ in seventh heaven / over the moon",
+         "পরম খুশি",
+         "দুটোই চরম আনন্দ বোঝায়"
+        ],
+        [
+         "under the weather",
+         "অসুস্থ বোধ করা",
+         "আবহাওয়ার নিচে চাপা পড়া"
+        ],
+        [
+         "cool as a cucumber",
+         "খুব শান্ত, অবিচলিত",
+         "শসার মতো ঠান্ডা"
+        ],
+        [
+         "brain-box",
+         "বুদ্ধিমান ব্যক্তি",
+         "মাথায় বুদ্ধির বাক্স"
+        ],
+        [
+         "Tom, Dick and Harry",
+         "যেকোনো সাধারণ মানুষ",
+         "নামগুলো সাধারণ মানুষের প্রতীক"
+        ],
+        [
+         "kith and kin",
+         "আত্মীয়স্বজন",
+         "kith = বন্ধু, kin = আত্মীয়"
+        ],
+        [
+         "all and sundry",
+         "সবাই, নির্বিশেষে সকলে",
+         "The law applies to all and sundry"
+        ],
+        [
+         "rank and file",
+         "সাধারণ সদস্য/সৈনিক",
+         "নেতৃত্ব নয়, সাধারণ স্তর"
+        ],
+        [
+         "have a screw loose",
+         "অদ্ভুত আচরণ করা",
+         "উপরে শরীরের থিমেও আছে — দুবার আসা মানেই গুরুত্বপূর্ণ"
+        ],
+        [
+         "worth one's while",
+         "লাভজনক, করার মতো মূল্যবান",
+         "সময়ের মূল্য ওঠে এমন"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "কথা বলা আর যোগাযোগ",
+       "rows": [
+        [
+         "Idiom / Phrase",
+         "অর্থ",
+         "মনে রাখার সূত্র / উদাহরণ"
+        ],
+        [
+         "★ gift of the gab",
+         "বাকপটুতা",
+         "রাজনৈতিক নেতার থাকা উচিত"
+        ],
+        [
+         "★ beat around the bush",
+         "আসল কথা এড়িয়ে ঘুরিয়ে বলা",
+         "ঝোপের চারপাশে পেটানো, মাঝখানে নয়"
+        ],
+        [
+         "★ spill the beans",
+         "গোপন কথা ফাঁস করা",
+         "শিম ছড়িয়ে ফেলা"
+        ],
+        [
+         "★ let the cat out of the bag",
+         "গোপন কথা ফাঁস করা",
+         "spill the beans-এর সমার্থক"
+        ],
+        [
+         "★ take to task",
+         "তিরস্কার করা",
+         "কাজের হিসাব চাওয়া থেকে বকা"
+        ],
+        [
+         "★ tell off",
+         "বকা দেওয়া, ধমকানো",
+         "Our teacher told us off for being late"
+        ],
+        [
+         "give a piece of one's mind",
+         "রাগ করে মনের কথা শুনিয়ে দেওয়া",
+         "41st BCS"
+        ],
+        [
+         "toot/blow one's own horn",
+         "নিজের ঢোল নিজে পেটানো",
+         "নিজের প্রশংসা নিজে করা"
+        ],
+        [
+         "tittle-tattle",
+         "গুজব, পরচর্চা",
+         "ছোটখাটো কথা ছড়ানো"
+        ],
+        [
+         "word for word",
+         "হুবহু, শব্দে শব্দে",
+         "He copied my essay word for word"
+        ],
+        [
+         "that is to say",
+         "অর্থাৎ, আরও স্পষ্ট করে বলতে",
+         "i.e.-এর পূর্ণ রূপ"
+        ],
+        [
+         "pardon my French",
+         "অশালীন শব্দের জন্য ক্ষমা চাওয়া",
+         "গালির আগে বলা হয়"
+        ],
+        [
+         "slip of the tongue",
+         "মুখ ফসকে ভুল বলা",
+         "জিভ পিছলে যাওয়া"
+        ],
+        [
+         "drive home",
+         "জোর দিয়ে বোঝানো",
+         "কথাটা গেঁথে দেওয়া"
+        ],
+        [
+         "make a clean breast of",
+         "অকপটে স্বীকার করা",
+         "বুক পরিষ্কার করে সব বলা"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "সিদ্ধান্ত, দ্বিধা আর মনোভাব",
+       "rows": [
+        [
+         "Idiom / Phrase",
+         "অর্থ",
+         "মনে রাখার সূত্র / উদাহরণ"
+        ],
+        [
+         "★ sit on the fence",
+         "নিরপেক্ষ থাকা, পক্ষ না নেওয়া",
+         "বেড়ার ওপর বসে দুদিক দেখা"
+        ],
+        [
+         "★ Hobson's choice",
+         "বিকল্পহীন পছন্দ",
+         "নিলে এটাই, না নিলে কিছুই না"
+        ],
+        [
+         "★ take for granted",
+         "স্বতঃসিদ্ধ ধরে নেওয়া",
+         "প্রশ্ন না করে মেনে নেওয়া"
+        ],
+        [
+         "★ by and large",
+         "মোটের ওপর, প্রধানত",
+         "44th BCS-এ এসেছে"
+        ],
+        [
+         "★ in spite of",
+         "সত্ত্বেও",
+         "—my advice, he did not work hard"
+        ],
+        [
+         "blow hot and cold",
+         "দোদুল্যমান থাকা, মত বদলানো",
+         "কখনো গরম কখনো ঠান্ডা ফুঁ"
+        ],
+        [
+         "let things slide",
+         "উপেক্ষা করা, গা না করা",
+         "জিনিস গড়িয়ে যেতে দেওয়া"
+        ],
+        [
+         "keep a low profile",
+         "নজর এড়িয়ে চলা",
+         "বিপরীত: keep a high profile"
+        ],
+        [
+         "wash one's hands of",
+         "দায়িত্ব ঝেড়ে ফেলা, সম্পর্ক ছিন্ন করা",
+         "হাত ধুয়ে ফেলা মানেই দায় শেষ"
+        ],
+        [
+         "wash dirty linen in public",
+         "ঘরের কুৎসিত কথা বাইরে প্রকাশ করা",
+         "ময়লা কাপড় সবার সামনে ধোয়া"
+        ],
+        [
+         "eat humble pie",
+         "ক্ষমা চাওয়া, নত হওয়া",
+         "অহংকার গিলে ফেলা"
+        ],
+        [
+         "throw cold water on",
+         "মনোবল দমিয়ে দেওয়া, নিরুৎসাহিত করা",
+         "উৎসাহে ঠান্ডা পানি ঢালা"
+        ],
+        [
+         "take heart / lose heart",
+         "সাহস পাওয়া / হতাশ হওয়া",
+         "জোড়া হিসেবে মনে রাখো"
+        ],
+        [
+         "be partial to",
+         "পছন্দ করা, পক্ষপাতী হওয়া",
+         "partial = পক্ষপাতী"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "আইন, নিয়ম আর আনুষ্ঠানিক phrase",
+       "rows": [
+        [
+         "Idiom / Phrase",
+         "অর্থ",
+         "মনে রাখার সূত্র / উদাহরণ"
+        ],
+        [
+         "★ null and void",
+         "বাতিল, অকার্যকর",
+         "আইনি ভাষায় সম্পূর্ণ বাতিল"
+        ],
+        [
+         "★ hard and fast",
+         "বাঁধাধরা, কঠোর নিয়ম",
+         "hard and fast rule"
+        ],
+        [
+         "★ in accordance with",
+         "অনুযায়ী, মোতাবেক",
+         "according to-এর আনুষ্ঠানিক রূপ"
+        ],
+        [
+         "★ in connection with",
+         "সম্পর্কিত বিষয়ে",
+         "arrested in connection with the murder"
+        ],
+        [
+         "★ without fail",
+         "অবশ্যই, ব্যর্থ না হয়ে",
+         "I'll give you my answer tomorrow without fail"
+        ],
+        [
+         "in view of",
+         "বিবেচনায়, দৃষ্টিতে",
+         "in view of the situation"
+        ],
+        [
+         "with a view to",
+         "উদ্দেশ্যে",
+         "with a view to + verb-ing — ((to-এর পর ing হয়))"
+        ],
+        [
+         "in lieu of",
+         "পরিবর্তে",
+         "lieu = জায়গা; জায়গায় বসানো"
+        ],
+        [
+         "at variance with",
+         "অমিল থাকা, বিরোধী",
+         "Your deeds are at variance with your words"
+        ],
+        [
+         "come into question",
+         "প্রশ্নের মুখে পড়া, সন্দেহের বিষয় হওয়া",
+         "সন্দেহ জাগা"
+        ],
+        [
+         "French leave",
+         "বিনা অনুমতিতে ছুটি/অনুপস্থিতি",
+         "না বলে চলে যাওয়া"
+        ],
+        [
+         "play truant",
+         "স্কুল পালানো",
+         "বিনা অনুমতিতে অনুপস্থিত থাকা"
+        ],
+        [
+         "rule of thumb",
+         "অভিজ্ঞতাভিত্তিক সাধারণ নিয়ম",
+         "বুড়ো আঙুলের মাপের মতো আন্দাজি নিয়ম"
+        ],
+        [
+         "pros and cons",
+         "পক্ষে-বিপক্ষে",
+         "সিদ্ধান্তের আগে দুদিক দেখা"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "সংখ্যা, মাপ আর তুলনা",
+       "rows": [
+        [
+         "Idiom / Phrase",
+         "অর্থ",
+         "মনে রাখার সূত্র / উদাহরণ"
+        ],
+        [
+         "★ ten to one",
+         "খুব সম্ভবত",
+         "দশ বনাম এক — সম্ভাবনা বেশি"
+        ],
+        [
+         "★ at a stretch",
+         "একটানা, বিরতিহীনভাবে",
+         "at a loss-এর সঙ্গে গুলিয়ো না"
+        ],
+        [
+         "★ out and out",
+         "সম্পূর্ণরূপে, পুরোপুরি",
+         "out and out a fool"
+        ],
+        [
+         "★ through and through",
+         "সম্পূর্ণরূপে, পুরোপুরি",
+         "a gentleman through and through"
+        ],
+        [
+         "★ every inch",
+         "আপাদমস্তক, পুরোপুরি",
+         "every inch a gentleman"
+        ],
+        [
+         "by a hair's breadth",
+         "অল্পের জন্য, কোনোমতে",
+         "চুলের প্রস্থের ব্যবধানে রক্ষা"
+        ],
+        [
+         "at large",
+         "সাধারণভাবে / মুক্তভাবে",
+         "প্রসঙ্গ দেখে অর্থ ঠিক করো"
+        ],
+        [
+         "in detail",
+         "বিস্তারিতভাবে",
+         "((in details নয় — detail একবচন))"
+        ],
+        [
+         "to the full",
+         "পুরোপুরি, সর্বোচ্চ মাত্রায়",
+         "enjoy to the full"
+        ],
+        [
+         "at length",
+         "অবশেষে, দীর্ঘ সময় পরে",
+         "ten to one-এর option-এ ফাঁদ হিসেবে আসে"
+        ],
+        [
+         "all in all",
+         "সর্বেসর্বা; মোটের ওপর",
+         "He is all in all in the office"
+        ],
+        [
+         "far and wide",
+         "সর্বত্র, দূরদূরান্তে",
+         "খ্যাতি ছড়িয়ে পড়া"
+        ],
+        [
+         "ups and downs",
+         "উত্থান-পতন",
+         "জীবনের ওঠানামা"
+        ],
+        [
+         "weal and woe",
+         "সুখ-দুঃখ",
+         "weal = সুখ, woe = দুঃখ"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "বাক্যে বসানোর প্রশ্নে যেভাবে ফাঁদ থাকে",
+       "paras": [
+        "এক ধরনের প্রশ্নে চারটি বাক্যের মধ্যে শুদ্ধ idiom-ওয়ালা বাক্য বাছতে হয়। এখানে অর্থ জানলেই হবে না, __গঠন__ জানতে হবে। যেমন [[at sixes and sevens]] শুদ্ধ, কিন্তু ((at six and sevens)) বা ((in sixes and sevens)) ভুল — preposition আর বহুবচন দুটোই নির্দিষ্ট।",
+        "আরেক ধরনের ফাঁদ: কাছাকাছি শোনায় এমন বিকৃত রূপ। [[once in a blue moon]] শুদ্ধ, ((one in a blue moon)) ভুল; [[by and by]] শুদ্ধ, ((bye and bye)) ভুল। বানান ও শব্দ দুটোই হুবহু মুখস্থ থাকতে হবে।",
+        "কিছু idiom-এর সঙ্গে নির্দিষ্ট verb বসে: [[play a trick on]], [[give a hand]], [[take to task]], [[catch sight of]], [[burst into tears]]। verb বদলে দিলে idiom-টাই ভেঙে যায় — option-এ ঠিক এই বদলটাই দেওয়া থাকে।",
+        "আবার কিছু phrase-এর পর নির্দিষ্ট form লাগে: [[with a view to]]-এর পর verb-ing, [[look forward to]]-এর পরও তাই। এখানে to দেখে infinitive বসানোই সবচেয়ে সাধারণ ভুল।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "একই idiom, ভিন্ন প্রশ্ন — কেন বারবার আসে",
+       "paras": [
+        "বিগত প্রশ্ন ঘাঁটলে দেখা যাবে হাতে গোনা কিছু idiom প্রায় প্রতি বছরই কোনো না কোনো পরীক্ষায় আসে: [[white elephant]], [[once in a blue moon]], [[tooth and nail]], [[at one's wit's end]], [[gift of the gab]], [[break the ice]], [[in no time]], [[at large]], [[take to task]], [[feel at home]]।",
+        "এগুলোর প্রতিটিরই একাধিক রূপে প্রশ্ন হয় — কখনো সরাসরি অর্থ, কখনো বাক্যের মধ্যে বসিয়ে, কখনো বাংলা অনুবাদ, কখনো বিপরীত অর্থ। তাই একটি idiom পড়ার সময় তার সব রূপ একসঙ্গে দেখে নাও: অর্থ, বাংলা প্রতিশব্দ, বিপরীত, আর একটি উদাহরণ বাক্য।",
+        "যেমন [[go to the dogs]]-এর বিপরীত হিসেবে [[turn over a new leaf]] এসেছে ব্যাংকের পরীক্ষায়। শুধু অর্থ মুখস্থ থাকলে বিপরীতের প্রশ্নে আটকে যাবে, কিন্তু জোড়া ধরে পড়লে দুটোই মনে থাকবে।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "আরো কিছু বারবার আসা idiom",
+       "rows": [
+        [
+         "Idiom / Phrase",
+         "অর্থ",
+         "মনে রাখার সূত্র / উদাহরণ"
+        ],
+        [
+         "★ acid test",
+         "প্রকৃত/কঠিন পরীক্ষা",
+         "যে পরীক্ষায় আসল যোগ্যতা যাচাই হয়"
+        ],
+        [
+         "★ burning question",
+         "জ্বলন্ত প্রশ্ন",
+         "এখনই মীমাংসা দরকার এমন বিষয়"
+        ],
+        [
+         "★ crying need",
+         "জরুরি প্রয়োজন",
+         "কান্নার মতো জরুরি দাবি"
+        ],
+        [
+         "★ part and parcel",
+         "অবিচ্ছেদ্য অংশ",
+         "অংশ আর মোড়ক — আলাদা করা যায় না"
+        ],
+        [
+         "★ sum and substance",
+         "সারমর্ম",
+         "মোট কথা"
+        ],
+        [
+         "★ ins and outs",
+         "খুঁটিনাটি সবকিছু",
+         "ভেতর-বাইর সব জানা"
+        ],
+        [
+         "★ ups and downs",
+         "উত্থান-পতন",
+         "জীবনের ওঠানামা"
+        ],
+        [
+         "★ odds and ends",
+         "টুকিটাকি",
+         "এটা-সেটা ছোট জিনিস"
+        ],
+        [
+         "★ to and fro",
+         "এদিক-ওদিক",
+         "সামনে-পেছনে যাওয়া-আসা"
+        ],
+        [
+         "★ now and then",
+         "মাঝেমধ্যে",
+         "off and on-এর সমার্থক"
+        ],
+        [
+         "★ out of sorts",
+         "অসুস্থ/বিমর্ষ বোধ করা",
+         "মন-শরীর কোনোটাই ঠিক নেই"
+        ],
+        [
+         "★ in the nick of time",
+         "ঠিক সময়মতো, শেষ মুহূর্তে",
+         "আরেকটু দেরি হলেই হতো না"
+        ],
+        [
+         "★ at the eleventh hour",
+         "শেষ মুহূর্তে",
+         "এগারোটা মানে বারোটার ঠিক আগে"
+        ],
+        [
+         "★ a stitch in time",
+         "সময়মতো ব্যবস্থা",
+         "সময়ে এক ফোঁড়, পরে নয় ফোঁড় বাঁচায়"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Preposition-ওয়ালা phrase — গঠনই পরীক্ষা",
+       "rows": [
+        [
+         "Idiom / Phrase",
+         "অর্থ",
+         "মনে রাখার সূত্র / উদাহরণ"
+        ],
+        [
+         "★ in spite of",
+         "সত্ত্বেও",
+         "despite-এর সমার্থক; of ছাড়া হয় না"
+        ],
+        [
+         "★ instead of",
+         "পরিবর্তে",
+         "in place of-ও একই অর্থ"
+        ],
+        [
+         "★ on account of",
+         "কারণে",
+         "because of-এর আনুষ্ঠানিক রূপ"
+        ],
+        [
+         "★ in favour of",
+         "পক্ষে",
+         "বিপরীত: against"
+        ],
+        [
+         "★ by means of",
+         "মাধ্যমে, দ্বারা",
+         "উপায় বোঝায়"
+        ],
+        [
+         "★ in the course of",
+         "চলাকালে, মধ্যে",
+         "in course of time = কালক্রমে"
+        ],
+        [
+         "★ at the cost of",
+         "বিনিময়ে, ক্ষতি স্বীকার করে",
+         "স্বাস্থ্যের বিনিময়ে সাফল্য"
+        ],
+        [
+         "★ in the teeth of",
+         "প্রবল বিরোধিতা সত্ত্বেও",
+         "দাঁতের মুখে দাঁড়িয়ে কাজ করা"
+        ],
+        [
+         "★ for the sake of",
+         "খাতিরে, জন্য",
+         "for God's sake"
+        ],
+        [
+         "★ in respect of",
+         "ব্যাপারে, বিষয়ে",
+         "I know nothing in respect of his character"
+        ],
+        [
+         "★ with regard to",
+         "সম্পর্কে",
+         "in connection with-এর কাছাকাছি"
+        ],
+        [
+         "★ owing to",
+         "কারণে",
+         "due to-এর সমার্থক"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Option বাদ দেওয়ার কৌশল",
+       "paras": [
+        "Idiom-এর প্রশ্নে প্রায় সবসময় একটা option থাকে যা শব্দের [[আক্ষরিক অর্থ]] — যেমন white elephant-এর option-এ 'An elephant of white colour', piece of cake-এর option-এ 'A slice of cake'। এটা সবার আগে বাদ দাও; idiom মানেই আক্ষরিক অর্থ হবে না।",
+        "দ্বিতীয় ফাঁদ হলো [[কাছাকাছি কিন্তু ভুল অর্থ]] — যেমন at a loss-এর option-এ 'destroyed/defeat', যেগুলো নেতিবাচক বলে মনে হয় ঠিক হতে পারে। এখানে মুখস্থ অর্থই একমাত্র ভরসা; অনুমান করে নেতিবাচক option বাছলে ভুল হবে।",
+        "তৃতীয়ত, বাক্যের প্রসঙ্গ পড়ো। 'He was taken to task for his ill manners' — ill manners-এর জন্য কাউকে কাজ দেওয়া হয় না, তিরস্কার করা হয়। প্রসঙ্গের যুক্তি দিয়েও অনেক প্রশ্নের উত্তর মেলে, বিশেষ করে যেখানে idiom-টা অচেনা।",
+        "সবশেষে, দুটো option-ই ঠিক মনে হলে যেটা [[বেশি নির্দিষ্ট]] সেটা বাছো। যেমন gift of the gab-এর option-এ 'fluency of speech' আর 'eloquence' দুটোই কাছাকাছি — বইয়ের উত্তর যেটা সরাসরি synonym, সেটাই নাও।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "বাংলা অনুবাদের প্রশ্নে সতর্কতা",
+       "paras": [
+        "কিছু প্রশ্নে idiom-এর বাংলা অর্থ option-এ থাকে, আবার কিছু প্রশ্নে পুরো বাক্যের বাংলা অনুবাদ বাছতে হয়। এখানে [[শব্দে শব্দে অনুবাদ]] করা option-টাই ফাঁদ — যেমন 'He was taken to task'-এর অনুবাদে 'তাকে কাজ দেওয়া হয়েছিল' ভুল, 'তাকে তিরস্কার করা হয়েছিল' ঠিক।",
+        "আবার উল্টোটাও হয়: বাংলা বাক্য দিয়ে শুদ্ধ ইংরেজি idiom বাছতে হয় — 'আমি বইগুলোকে বিশৃঙ্খল অবস্থায় পেলাম' মানে at sixes and sevens। এখানে গঠনের নির্ভুলতাই পরীক্ষা, অর্থের নয়।",
+        "দুই ক্ষেত্রেই নিয়ম একটাই: idiom-কে অখণ্ড একক ধরো, তার প্রচলিত অর্থটা বসাও, তারপর বাক্যটা পড়ে দেখো অর্থ মিলছে কি না।"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "items": [
+        "((at a loss)) মানে টাকার ক্ষতি নয় — হতবুদ্ধি হওয়া। আর ((at a stretch)) মানে একটানা। দুটোকে গুলিয়ো না।",
+        "((in no time)) মানে শীঘ্রই, কিন্তু ((in time)) মানে সময়মতো/যথাসময়ে — অর্থ আলাদা।",
+        "((once in a blue moon)) শুদ্ধ রূপ; ((one in a blue moon)) বলে কিছু নেই।",
+        "((in detail)) শুদ্ধ, ((in details)) ভুল — detail এখানে একবচনেই থাকে।",
+        "((with a view to))-এর পর verb-ing বসে, infinitive নয়: with a view to seeing, ((to see নয়))।",
+        "((pros and cons)) মানে শুধু 'বিস্তারিত' নয় — পক্ষে-বিপক্ষে যুক্তি। কোনো বইয়ে ভুল উত্তর ছাপা থাকলেও সঠিক অর্থ এটাই।",
+        "((feel at home)) মানে বাড়িতে থাকা নয় — স্বচ্ছন্দ বোধ করা। ((at home)) আলাদা করে 'দক্ষ' অর্থেও আসে।",
+        "((hard and fast)) মানে কঠিন ও দ্রুত নয় — বাঁধাধরা নিয়ম। ((hard and fixed)) বলে কোনো phrase নেই।",
+        "((bear and burnt)) বা ((a dark coloured horse))-এর মতো বিকৃত রূপ পরীক্ষায় এসেছে যার কোনো অর্থই হয় না — এমন option দেখলে বুঝবে প্রশ্নটাই ত্রুটিপূর্ণ, কাছাকাছি শুদ্ধ রূপটা (bear the brunt, dark horse) মাথায় রাখো।",
+        "((six of one and half a dozen of the other)) — পুরো রূপটা লম্বা বলে option-এ ছোট করে দেওয়া থাকে; অর্থ নগণ্য পার্থক্য।"
+       ]
+      },
+      {
+       "type": "memory",
+       "title": "মনে রাখার সূত্র",
+       "items": [
+        "থিম ধরে পড়ো: শরীর, প্রাণী, রং, টাকা, সময় — পাঁচ থিমে ভাগ করলেই অর্ধেক তালিকা গোছানো হয়ে যায়।",
+        "জোড়া ধরে পড়ো: take heart ↔ lose heart, keep a low profile ↔ keep a high profile, go to the dogs ↔ turn over a new leaf।",
+        "বাংলা প্রবাদে মিল খুঁজো: kick the bucket = পটল তোলা, bolt from the blue = বিনা মেঘে বজ্রপাত, at loggerheads = দা-কুমড়ো সম্পর্ক — মিল থাকলে ভুলবে না।",
+        "প্রতিটি idiom দিয়ে নিজের জীবনের একটা বাক্য বানাও — নিজের বানানো বাক্য বইয়ের বাক্যের চেয়ে বেশি মনে থাকে।",
+        "★ তালিকাটা আলাদা কাগজে লিখে পড়ার টেবিলে রাখো; প্রতিদিন চোখ বুলালেই পরীক্ষার আগে মুখস্থ হয়ে যাবে।"
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "★ [[white elephant]] — ব্যয়বহুল অকেজো সম্পত্তি (10th BCSসহ অসংখ্য পরীক্ষায়)",
+        "★ [[once in a blue moon]] — কদাচিৎ (38th BCS)",
+        "★ [[take the bull by the horns]] — সাহসে মোকাবিলা (38th BCS)",
+        "★ [[give a piece of one's mind]] — রাগ করে শুনিয়ে দেওয়া (41st BCS)",
+        "★ [[by and large]] — মোটের ওপর (44th BCS)",
+        "★ [[birds fly at large]] — স্বাধীনভাবে (43rd BCS)",
+        "★ [[take into account]] — বিবেচনা করা (33rd BCS)",
+        "★ [[through thick and thin]] — সব অবস্থায় (27th BCS)",
+        "★ [[turn over a new leaf]] — নতুন অধ্যায় শুরু (14th BCS)",
+        "★ [[three score]] — ষাট (16th BCS), [[worth his salt]] — যোগ্য কর্মী (18th BCS), [[red rag to a bull]] (37th BCS)",
+        "★ [[Achilles' heel]], [[gift of the gab]], [[tooth and nail]], [[at one's wit's end]], [[break the ice]], [[dark horse]], [[cold shoulder]], [[spill the beans]] — ব্যাংক ও নিবন্ধনে বারবার"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "★ তালিকার idiom-গুলোর অর্থ একবার চোখ বুলিয়ে যাও — white elephant, once in a blue moon, tooth and nail, at one's wit's end, gift of the gab।",
+        "জোড়াগুলো যাচাই করো: in no time (শীঘ্রই) বনাম in time (সময়মতো); at a loss (হতবুদ্ধি) বনাম at a stretch (একটানা)।",
+        "গঠন মনে করো: at sixes and sevens, by and by, once in a blue moon, in detail, with a view to + ing।",
+        "বাংলা মিলগুলো দেখো: kick the bucket = পটল তোলা, bolt from the blue = বিনা মেঘে বজ্রপাত।",
+        "যে idiom-গুলো প্রশ্ন সেটে ভুল করেছিলে, শুধু সেগুলো আবার পড়ো — নতুন কিছু নয়।",
+        "পরীক্ষার হলে: idiom দেখলে শব্দের আক্ষরিক অর্থের option আগে বাদ দাও, তারপর প্রসঙ্গ মিলিয়ে সঠিকটা বাছো।"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-10-idioms-and-phrases.pdf"
+    },
+    {
+     "id": "parts-of-speech-new",
+     "title": "11. Parts of Speech",
+     "book": "",
+     "page": null,
+     "tags": [
+      "English Grammar",
+      "Parts of Speech"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "[[শব্দ নয়, বাক্যে শব্দের কাজই তার Parts of Speech]] — একই শব্দ এক বাক্যে noun, অন্য বাক্যে verb বা adjective হতে পারে; তাই অর্থ মুখস্থ না করে বাক্যে তার ভূমিকা দেখো। ★"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে আটটি শ্রেণির কাজ এক লাইনে শেখো: noun নাম, pronoun নামের বদলি, adjective noun-এর গুণ, verb কাজ/অবস্থা, adverb verb-এর ধরন, preposition সম্পর্ক, conjunction যোগ, interjection আবেগ।",
+        "তারপর suffix দিয়ে চেনা শেখো: -tion/-ness/-ity দেখলে noun, -ous/-ful/-able দেখলে adjective, -ify/-ize/-en দেখলে verb, adjective+ly দেখলে adverb — পরীক্ষার অর্ধেক প্রশ্ন এখান থেকে আসে।",
+        "এরপর position দিয়ে চেনা শেখো: determiner-এর পরের একমাত্র শব্দ noun, noun-এর আগের শব্দ adjective, verb-এর পরের ধরন-বোঝানো শব্দ adverb।",
+        "সবশেষে একই শব্দের ভিন্ন রূপের ছকটা (but, above, down, like, fast, wrong, enough, only) মুখস্থ করো — BCS ও বিশ্ববিদ্যালয়ে এখান থেকে বারবার প্রশ্ন আসে।",
+        "প্রতিটা উদাহরণে নিজেকে জিজ্ঞেস করো: শব্দটা কার সম্পর্কে তথ্য দিচ্ছে? noun সম্পর্কে হলে adjective, verb সম্পর্কে হলে adverb — এই এক প্রশ্নেই বেশিরভাগ ফাঁদ ধরা পড়ে।",
+        "noun form/adjective form/verb form বদলানোর প্রশ্নে (interchange) suffix-এর ছক ধরে এগোও, আর অনিয়মিত রূপগুলো (cowardice, grandeur, hatred, deed) আলাদা করে মুখস্থ করো।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Parts of Speech আসলে কী ★",
+       "paras": [
+        "বাক্যে ব্যবহৃত প্রতিটি অর্থবোধক শব্দকে তার কাজ অনুযায়ী যে শ্রেণিতে ফেলা হয়, সেটাই [[Parts of Speech]]। Traditional grammar-এ এগুলো __আট প্রকার__: Noun, Pronoun, Adjective, Verb, Adverb, Preposition, Conjunction ও Interjection। পরীক্ষায় 'কত প্রকার' প্রশ্নের উত্তর সবসময় আট; gerund, participle, article এগুলো আলাদা প্রকার নয়। ★",
+        "সবচেয়ে জরুরি কথা: [[শব্দের নিজের কোনো স্থায়ী শ্রেণি নেই]]। 'Water' পানি বোঝালে noun, 'I water the plants' বাক্যে পানি দেওয়া বোঝালে verb। 'Fast' রোজা বোঝালে noun, রোজা রাখা বোঝালে verb, দ্রুত বোঝালে adverb, আবার 'fast bowler'-এ adjective। তাই অভিধানের প্রথম অর্থ দেখে উত্তর দিলে ভুল হবেই।",
+        "বাংলা ব্যাকরণের সঙ্গে মিলিয়ে মনে রাখো: noun = বিশেষ্য, pronoun = সর্বনাম, adjective = বিশেষণ (নাম বিশেষণ), verb = ক্রিয়া, adverb = __ভাব বিশেষণ__, preposition = পদান্বয়ী অব্যয়, conjunction = সংযোজক অব্যয়, interjection = অনন্বয়ী অব্যয়। 'Adverb-কে বাংলায় কী বলে' প্রশ্নটা বারবার আসে, উত্তর ভাব বিশেষণ।",
+        "আরেকটা ফাঁদ: কোনো শব্দের নাম উল্লেখ করলেই সেটা noun হয়ে যায়। 'The word adjective is a noun' — এখানে adjective শব্দটার নাম বলা হচ্ছে বলে সেটি noun। একইভাবে 'The word verb is a noun'। ((শব্দটাকে ব্যবহার না করে তার নাম বললে noun।))",
+        "Modern grammar-এ determiner, article, numeral আলাদা word class হিসেবে ধরা হয়, কিন্তু আমাদের পরীক্ষার বইগুলো traditional আট প্রকারই মানে। তাই 'which is not a part of speech' প্রশ্নে gerund/participle/article দেখলেই সেটাই উত্তর।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "আটটি Parts of Speech এক নজরে ★",
+       "rows": [
+        [
+         "শ্রেণি",
+         "কাজ",
+         "চেনার প্রশ্ন",
+         "উদাহরণ"
+        ],
+        [
+         "Noun",
+         "ব্যক্তি, বস্তু, স্থান, ধারণার নাম",
+         "কার/কীসের নাম?",
+         "Dhaka, honesty, team, gold"
+        ],
+        [
+         "Pronoun",
+         "noun-এর বদলে বসে",
+         "কার বদলে বসেছে?",
+         "he, mine, myself, who, each other"
+        ],
+        [
+         "Adjective",
+         "noun/pronoun-এর গুণ, সংখ্যা, অবস্থা",
+         "কেমন? কোনটি? কয়টি?",
+         "beautiful, five, this book"
+        ],
+        [
+         "Verb",
+         "কাজ, ঘটনা বা অবস্থা",
+         "কী করে? কী হয়?",
+         "go, beautify, is, seems"
+        ],
+        [
+         "Adverb",
+         "verb/adjective/adverb-এর ধরন, সময়, স্থান, মাত্রা",
+         "কীভাবে? কখন? কোথায়? কতটা?",
+         "slowly, tomorrow, upstairs, very"
+        ],
+        [
+         "Preposition",
+         "noun/pronoun-এর আগে বসে সম্পর্ক দেখায়",
+         "কার সঙ্গে সম্পর্ক?",
+         "at, above, except, following"
+        ],
+        [
+         "Conjunction",
+         "শব্দ, phrase বা clause জোড়ে",
+         "কী জুড়েছে?",
+         "and, but, although, unless"
+        ],
+        [
+         "Interjection",
+         "আকস্মিক আবেগের প্রকাশ",
+         "আবেগ কোথায়?",
+         "Alas! Well, Hurrah!"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Noun চেনার কৌশল ★",
+       "paras": [
+        "Noun মানে [[নাম]] — ব্যক্তি, বস্তু, স্থান, প্রাণী, ধারণা, গুণ, কাজ বা বিষয়ের নাম। Proper noun নির্দিষ্ট নাম (Bangladesh, The Padma), common noun জাতির নাম (river, girl), collective noun সমষ্টির নাম (army, flock, crowd), material noun উপাদানের নাম (gold, water), আর abstract noun গুণ-অবস্থার নাম যা ধরা-ছোঁয়া যায় না (honesty, wisdom, strength, jealousy)। পরীক্ষায় 'which kind of noun' প্রশ্নে এই ভাগটাই চাওয়া হয়। ★",
+        "Suffix দেখে noun চেনা সবচেয়ে সহজ: __-tion/-sion__ (reproduction, admission), __-ness__ (kindness, readiness), __-ity/-ty__ (productivity, gravity, poverty, scarcity), __-ance/-ence__ (acceptance, independence, hindrance), __-ment__ (management), __-age__ (orphanage, wastage, assemblage), __-dom__ (wisdom, freedom), __-hood__ (childhood), __-ship__ (fellowship), __-cy__ (frequency, obstinacy), __-ism__ (heroism), __-ure__ (pleasure), __-th__ (growth, length), __-y__ (jealousy, tyranny, beauty)।",
+        "কিছু noun-এর শেষে -er/-or থাকলেও সেটা কাজ করা ব্যক্তি বোঝায়: teacher, tormentor, undertaker, receiver। আবার -ee দিয়ে যার ওপর কাজ হয়: employee, nominee। এই দুটো গুলিয়ে ফেললে noun form-এর প্রশ্নে ভুল হবে।",
+        "Position দিয়েও noun চেনা যায়। Determiner-এর (the, a, this, my, no, another) পর একটিমাত্র শব্দ থাকলে সেটা noun: 'a decided no', 'another round', 'his all', 'your betters'। __The + শব্দ + of__ গঠনেও মাঝের শব্দ noun: 'the talk of the campus', 'the warning of the authority'। Preposition-এর পরের শব্দও সাধারণত noun: 'with care', 'from above'।",
+        "Adjective-এর আগে the বসলে তা পুরো শ্রেণিকে বোঝায় এবং noun-এর কাজ করে: the rich, the poor, the wise, the unemployed — এদের পরের verb plural হয়। আবার abstract noun-এর আগে a/an বসলে তা common noun হয়ে যায়: 'a beauty of the class', 'a kindness'। ((Article + abstract noun = common noun।))",
+        "Gerund (verb+ing) subject বা object-এর জায়গায় বসলে noun-এর কাজ করে: 'Swimming is a good exercise', 'We enjoyed swimming'। কিন্তু noun-এর আগে বসে গুণ বোঝালে তা participle/adjective: 'a sleeping baby', 'a walking stick'-এ walking উদ্দেশ্য বোঝায় বলে gerund — এই পার্থক্যটা পরীক্ষায় আসে।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Pronoun চেনার কৌশল",
+       "paras": [
+        "Pronoun noun-এর বদলে বসে যাতে একই নাম বারবার বলতে না হয়। ধরনগুলো মনে রাখো: personal (I, he, they), possessive (mine, yours, hers), reflexive (myself, himself), demonstrative (this, that, these), indefinite (somebody, anyone, all), relative (who, which, that), interrogative (who, what, which), distributive (each, either, neither), reciprocal (each other, one another)।",
+        "সবচেয়ে বড় ফাঁদ: একই শব্দ noun-এর আগে বসলে adjective, একা বসলে pronoun। 'This book is mine' — this-এর পর book আছে বলে this adjective (demonstrative adjective), কিন্তু 'This is your book' বাক্যে this একা subject বলে pronoun। একইভাবে my/your/her noun-এর আগে possessive adjective, mine/yours/hers একা বসলে possessive pronoun। __Pronoun + noun বসলে সেটা আর pronoun থাকে না, adjective হয়ে যায়।__ ★",
+        "All, some, many, each জাতীয় শব্দও দুই রকম হয়: 'All of the food has gone'-এ all pronoun, 'all his money'-তে all determiner, 'He lost his all'-এ all noun। Position না দেখলে এগুলো ধরা যায় না।",
+        "Either/neither-এর ক্ষেত্রে: 'Either of the two girls'-এ either pronoun, 'either side of the river'-এ adjective, আর 'either...or' জোড়ায় conjunction। পরের শব্দটা of নাকি noun, সেটাই ঠিক করে দেয়।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Adjective চেনার কৌশল ★",
+       "paras": [
+        "Adjective noun বা pronoun-এর [[দোষ, গুণ, অবস্থা, সংখ্যা, পরিমাণ, রং]] প্রকাশ করে। প্রশ্ন করো: কেমন? কোনটি? কয়টি? — উত্তর পেলেই adjective। 'Five books'-এ five সংখ্যা বোঝায় বলে adjective, 'a university student'-এ university noun হলেও student-কে modify করায় adjective-এর কাজ করছে (noun as adjective)। একইভাবে laptop computer, village girl, text book, English grammar। ★",
+        "Suffix দেখে adjective: __-ous__ (infectious, propitious, contemporaneous, mountainous), __-ful__ (beautiful, hopeful, dutiful, mournful), __-less__ (fearless, helpless), __-able/-ible__ (acceptable, sensible, divisible, usable), __-ive__ (active, compulsive, preventive, selective, informative), __-al__ (legal, neutral, habitual, temporal), __-ic/-ical__ (organic, diplomatic, symbolic, basic), __-ish__ (childish), __-ant/-ent__ (fragrant, apparent, dominant, magnificent), __-ary__ (necessary), __-en__ (golden, wooden), __-y__ (healthy, bloody), __-some__ (wholesome), __-ate__ (proportionate, fortunate)।",
+        "Participle-ও adjective হয়: present participle (exciting, breaking, rolling stone), past participle (boiled eggs, unparalleled, learned, talented)। 'Boiled eggs'-এ boiled noun-এর আগে গুণ বোঝাচ্ছে। আবার linking verb-এর পরেও adjective বসে: 'She is afraid', 'The time for sleep is past', 'The child sat mute' — এখানে verb-এর পর বসলেও শব্দটা subject-এর অবস্থা বোঝায় বলে adjective, adverb নয়। ((Linking verb + adjective।))",
+        "কিছু adjective-এর রূপ অনিয়মিত এবং মুখস্থ ছাড়া উপায় নেই: ox → bovine, sea → marine, cat → feline, dog → canine, bird → avian, butterfly → pieridine, cow/buffalo → bovine/bubaline, law → legal, literature → literary, enemy → inimical, time → temporal, salt → saline, climax → climacteric, magistrate → magisterial, opal → opalescent, heaven → heavenly। এগুলো Latin adjective নামে আলাদা করে আসে।",
+        "Afraid, alive, alone, asleep, awake জাতীয় a- দিয়ে শুরু শব্দগুলো সাধারণত adjective এবং noun-এর আগে বসে না, verb-এর পরে বসে: 'The man is afraid of the dog', 'What parts of speech is alive?' উত্তর adjective।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Verb চেনার কৌশল ★",
+       "paras": [
+        "Verb [[কাজ, ঘটনা বা অবস্থা]] বোঝায়। শুধু কাজ নয় — is, seems, becomes, tastes-এর মতো linking verb অবস্থা বোঝায়। বাক্যে subject-এর পর মূল শব্দটা সাধারণত verb: 'Muslims fast during Ramadan'-এ fast রোজা রাখা, 'He fathered the plan'-এ father উদ্ভাবন করা, 'Smith choked on his food'-এ choked ক্রিয়া। Modal (can, should, will, must) বা to-এর পরের শব্দ সবসময় verb: 'You should dress', 'to better your result', 'it will right itself'। ★",
+        "Suffix/prefix দেখে verb: __-ify__ (beautify, clarify, glorify), __-ize/-ise__ (economize, popularize, humanize, traumatize, globalise), __-ate__ (differentiate, substantiate, originate, nominate), __-en__ (harden, lengthen, worsen, threaten, flatten), __em-/en-__ (empower, embody, enrich, enlighten), __be-__ (befool, befriend), __re-__ (reopen, renew)। ((Bounden কিন্তু verb নয়, পুরনো adjective — 'which is not a verb' প্রশ্নের প্রিয় ফাঁদ।))",
+        "অনেক noun সরাসরি verb হিসেবেও ব্যবহৃত হয়, রূপ বদলায় না: water, book, master, waste, brush, dance, race, telephone, massacre, interest, study, practice-এর বদলে practise, advice-এর বদলে advise, sugar, sand, school, fool, better, green, father, mind, chair, pen, fish, eye, hand, head, tour, winter, summer। 'Which word can be used as both noun and verb' প্রশ্নে এগুলোই ঘুরে ফিরে আসে।",
+        "উল্টোটাও হয়: verb noun হিসেবে বসে। 'This is the go of the world', 'It is your go', 'He lost his all', 'a decided no', 'the ups and downs of life'। Determiner-এর পর বসলেই verb-শব্দ noun হয়ে যায়।",
+        "কিছু জোড়া বানানে আলাদা: practice (noun) / practise (verb), advice (noun) / advise (verb), licence/license, prophecy/prophesy। 'The word practice is a noun' জাতীয় প্রশ্নে c আর s-এর পার্থক্যটাই পরীক্ষা।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Adverb চেনার কৌশল ★",
+       "paras": [
+        "Adverb [[verb, adjective বা আরেকটি adverb]]-কে modify করে — কীভাবে, কখন, কোথায়, কতটা, কতবার। 'He runs fast', 'She looks very beautiful' (very, beautiful-কে modify করে), 'He works very quickly' (very, quickly-কে)। Adjective noun সম্পর্কে তথ্য দেয়, adverb দেয় verb/adjective সম্পর্কে — এই এক লাইনেই দুটো আলাদা করা যায়। ★",
+        "সাধারণ নিয়ম adjective + ly = adverb: slowly, quickly, perfectly, vigilantly, obediently, beautifully, delightfully, efficiently, economically, increasingly, favourably, serviceably। কিন্তু ly থাকলেই adverb নয় — পরের section-এর ফাঁদটা দেখো। আবার ly না থাকলেও অনেক adverb আছে: seldom, perhaps, never, always, already, tomorrow, yesterday, upstairs, overnight, lately, sometime, someday, alone, behind, inside, down, near, enough, very, quite, only, rather।",
+        "Position দিয়েও adverb চেনা যায়: subject ও main verb-এর মাঝে (He always catches the train), বাক্যের শেষে verb-এর পর (He came late, Upoma came here late), adjective-এর আগে (very beautiful, rather worse, wise enough-এ enough পরে)। Enough সবসময় adjective/adverb-এর পরে বসে: 'wise enough', 'well enough' — তখন তা adverb; noun-এর আগে বসলে adjective (enough time), একা বসলে noun/pronoun (I have had enough)।",
+        "Preposition-এর মতো দেখতে শব্দের পর object না থাকলে তা adverb: 'The sun went down', 'The boys went inside', 'The dog was running behind', 'drawing near', 'live upstairs'। ((Object থাকলে preposition, না থাকলে adverb।)) এটা BCS-এর সবচেয়ে প্রিয় ফাঁদগুলোর একটি।",
+        "Hard, late, fast, long, wrong জাতীয় শব্দ রূপ না বদলে adjective ও adverb দুটোই হয়: 'The work is hard' (adjective) বনাম 'He works hard' (adverb); 'You are late' বনাম 'You came late'; 'a fast bowler' বনাম 'He runs fast'; 'May you live long'-এ long adverb। Verb-কে modify করলেই adverb।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "সবচেয়ে বড় ফাঁদ: -ly মানেই adverb নয় ★",
+       "paras": [
+        "[[Noun + ly = adjective, adjective + ly = adverb]] — এই সূত্রটা এই অধ্যায়ের প্রাণ। Friendly, homely, motherly, fatherly, brotherly, manly, kingly, godly, ghostly, worldly, priestly, miserly, cowardly, heavenly, timely, weekly, monthly, yearly, lovely, likely, unlikely, lively, lonely, silly, ugly, holy, costly, deadly, orderly, beggarly, scholarly — এগুলো সব adjective, যদিও শেষে ly আছে। পরীক্ষায় 'which is not used as an adverb' প্রশ্নে friendly-ই উত্তর হয়। ★",
+        "উল্টোদিকে slowly, quickly, wisely, perfectly, traditionally, similarly, obviously — মূল শব্দ adjective (slow, quick, wise) বলে এগুলো adverb। তাই ly দেখে নয়, ly-এর আগের শব্দটা noun নাকি adjective, সেটা দেখে সিদ্ধান্ত নাও।",
+        "কিছু noun+ly শব্দ দুটোই হতে পারে: daily, weekly, monthly, yearly, hourly, nightly, fortnightly, quarterly, deathly, namely, partly, purposely, routinely, minutely। 'The magazine is published monthly'-তে monthly adverb, 'a monthly magazine'-এ adjective। আবার elderly, lowly, sickly adjective হলেও রূপে adverb-এর মতো।",
+        "একইভাবে -ing/-ed দেখলেই verb ভেবো না: exciting, heartening, unparalleled, talented adjective হতে পারে; আবার -ic দেখলেই adjective নয়: diabetic noun-ও হয়, accessory noun-ও হয়। Suffix ইঙ্গিত মাত্র, বাক্যের কাজই শেষ কথা।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Preposition চেনার কৌশল",
+       "paras": [
+        "Preposition noun বা pronoun-এর আগে বসে বাক্যের অন্য অংশের সঙ্গে তার [[সম্পর্ক]] দেখায়: at, above, across, against, among, after, before, beside, between, beyond, by, down, for, from, in, into, like, near, of, off, on, since, to, towards, through, up, upon, with, within, without, except, following। 'He sat beside me', 'every student except you', 'a reception following the wedding'-এ following মানে after, তাই preposition।",
+        "Among আর between-এর পার্থক্য BCS-এ এসেছে: দুজনের মধ্যে between, [[দুয়ের বেশি হলে among]]। Since নির্দিষ্ট সময় থেকে (since Friday last), for সময়ের ব্যাপ্তি বোঝাতে।",
+        "But, except, like, round জাতীয় শব্দ preposition হতে পারে যখন অর্থ হয় ছাড়া/মতো/চারদিকে এবং পরে noun/pronoun থাকে: 'None but he was present' (except অর্থে), 'He climbed the tree like a cat' (মতো অর্থে), 'What is your new job like?'। কিন্তু 'He likes sweets'-এ like verb, 'men of like build'-এ adjective, 'his like'-এ noun।",
+        "Before, after, since কখনো preposition, কখনো conjunction: পরে noun থাকলে preposition ('He stood before me', 'since morning'), পরে clause থাকলে conjunction ('Look before you leap', 'since he came')। ((পরের অংশটা noun নাকি clause, সেটাই ঠিক করে।))",
+        "To সবসময় preposition নয়: to + verb হলে তা infinitive marker ('to take legal action', 'to better your result'), to + noun হলে preposition ('go to school')।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Conjunction ও Interjection",
+       "paras": [
+        "Conjunction শব্দ, phrase বা clause জোড়ে: and, but, or, nor, yet, so, because, although, though, unless, until, since, as, if, while, either...or, neither...nor, both...and, not only...but also। 'He could not win but learnt a lot'-এ but দুটি clause জুড়েছে বলে conjunction, যদিও but অন্য বাক্যে adverb ('You are but a child' = only), preposition ('none but he' = except), এমনকি noun/verb-ও হতে পারে ('But me no buts')। ★",
+        "Only-ও conjunction হতে পারে: 'Please take what I have, only let me go'-তে only দুটি clause জুড়েছে। কিন্তু 'the only son'-এ only adjective, 'I only go home'-এ adverb। Though/although clause-এর শুরুতে বসলে conjunction: 'Though he is rich, he is unhappy'।",
+        "Interjection আকস্মিক আবেগ প্রকাশ করে এবং বাক্যের গঠনের সঙ্গে যুক্ত থাকে না: Alas! (দুঃখ), Hurrah! (আনন্দ), Bravo!, Hush!, Hello!, Oh!, Ah!, Shame!, Well (সমাপ্তিসূচক মন্তব্যে)। 'Alas! I am undone' আর 'Well, it is time to say good bye' — দুটোই পরীক্ষায় এসেছে। Well অন্য বাক্যে adverb ('She sings well'), adjective ('I am well'), noun-ও (কূপ) হতে পারে।",
+        "Interjection চেনার সহজ উপায়: শব্দটা বাদ দিলেও বাক্যের অর্থ ও গঠন ঠিক থাকে, আর সাধারণত বিস্ময়সূচক চিহ্ন বা কমা দিয়ে আলাদা করা থাকে।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "একই শব্দ, ভিন্ন Parts of Speech ★",
+       "rows": [
+        [
+         "শব্দ",
+         "ব্যবহার",
+         "উদাহরণ"
+        ],
+        [
+         "above",
+         "adjective / preposition / adverb / noun",
+         "the above address / above the clouds / from above"
+        ],
+        [
+         "but",
+         "conjunction / preposition / adverb / relative pronoun",
+         "poor but honest / none but he / but a child"
+        ],
+        [
+         "down",
+         "preposition / adverb / noun / verb / adjective",
+         "down the hill / went down / ups and downs / down train"
+        ],
+        [
+         "like",
+         "verb / preposition / adjective / noun",
+         "likes sweets / like a cat / like build / his like"
+        ],
+        [
+         "fast",
+         "noun / verb / adjective / adverb",
+         "kept the fast / Muslims fast / fast bowler / runs fast"
+        ],
+        [
+         "wrong",
+         "adjective / noun / adverb / verb",
+         "wrong path / did no wrong / done wrong / wrong any person"
+        ],
+        [
+         "right",
+         "adjective / noun / adverb / verb",
+         "right man / matter of right / serve him right / right itself"
+        ],
+        [
+         "enough",
+         "noun / adjective / adverb",
+         "had enough / enough time / wise enough"
+        ],
+        [
+         "only",
+         "adjective / adverb / conjunction",
+         "only son / only go / only let me go"
+        ],
+        [
+         "all",
+         "determiner / pronoun / noun / adverb",
+         "all his money / all of it / his all / all alone"
+        ],
+        [
+         "round",
+         "noun / adjective / verb / adverb / preposition",
+         "another round / round table / round the earth"
+        ],
+        [
+         "before",
+         "adverb / preposition / conjunction",
+         "saw him before / before me / before you leap"
+        ],
+        [
+         "either",
+         "pronoun / adjective / conjunction",
+         "either of them / either side / either...or"
+        ],
+        [
+         "well",
+         "adverb / adjective / interjection / noun",
+         "sings well / I am well / Well, that's all"
+        ],
+        [
+         "while",
+         "noun / verb / conjunction",
+         "rest a while / while away / while I was there"
+        ],
+        [
+         "such",
+         "adjective / pronoun",
+         "such a hurry / Such was his target"
+        ],
+        [
+         "no",
+         "determiner / noun / adverb",
+         "no reply / a decided no / no more"
+        ],
+        [
+         "little",
+         "adjective / adverb / noun",
+         "little water / eats very little / a little"
+        ],
+        [
+         "up",
+         "adjective / preposition / adverb",
+         "up train / up the steps / sun is up"
+        ],
+        [
+         "even",
+         "verb / adjective / adverb",
+         "even the ground / chances are even / even suspect"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Interchange: এক শ্রেণি থেকে আরেক শ্রেণিতে বদল ★",
+       "paras": [
+        "পরীক্ষার বড় অংশ জুড়ে থাকে form বদলানোর প্রশ্ন: noun form of 'waste' (wastage), adjective of 'mother' (motherly), verb of 'argument' (argue), adverb of 'efficient' (efficiently)। কৌশল একটাই — কোন শ্রেণি চাওয়া হচ্ছে বুঝে সেই শ্রেণির suffix বসাও। Noun চাইলে -tion/-ness/-ity/-ance, adjective চাইলে -ous/-ful/-able/-ive/-al, verb চাইলে -ify/-ize/-en/-ate, adverb চাইলে adjective+ly। ★",
+        "কিছু বদল অনিয়মিত, মুখস্থ ছাড়া হবে না: coward → cowardice, grand → grandeur, hate → hatred, do → deed, sell → sale, unite → unity, universal → universality, urgent → urgency, available → availability, assemble → assemblage, hindrance, brevity → brief, enemy → inimical, law → legal, literature → literary, salt → saline, climax → climacteric, time → temporal, heaven → heavenly, home → homely, miser → miserly, love → lovely/lovable, ox → bovine, sea → marine।",
+        "Option-এ কাছাকাছি ভুল রূপ দেওয়া থাকে: availment/availity, assembloy/assemblaze, universiality, retardition, repeatence — এগুলো শব্দই নয়। সঠিক suffix চিনলেই ভুলগুলো বাদ পড়ে। আবার কিছু option সঠিক শব্দ হলেও ভুল শ্রেণির: 'noun of satisfy' প্রশ্নে satisfactory adjective, satisfactorily adverb — শুধু satisfaction noun।",
+        "কিছু প্রশ্নে দুটি উত্তরই ঠিক মনে হতে পারে: love-এর adjective lovely ও lovable দুটোই, world-এর worldly ও worldwide দুটোই, restrict-এর restricted ও restrictive দুটোই (সেখানে both option-ই উত্তর)। এমন ক্ষেত্রে বইয়ের প্রচলিত key-টাই নিতে হয়; পরীক্ষায় both option থাকলে সেটা আগে যাচাই করো।",
+        "আরেক ধরনের প্রশ্ন: 'which is a noun/verb/adjective' — চারটি option-এর মধ্যে একটিই সেই শ্রেণির, বাকিগুলো অন্য শ্রেণির। এখানে প্রতিটি option-এর suffix দেখলেই উত্তর বেরিয়ে আসে: beautification (noun), beautify (verb), beautifully (adverb), beautiful (adjective) — একই মূল শব্দের চার রূপ পাশাপাশি দেওয়া থাকে।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Suffix দেখে শ্রেণি চেনার ছক ★",
+       "rows": [
+        [
+         "শ্রেণি",
+         "Suffix",
+         "উদাহরণ"
+        ],
+        [
+         "Noun",
+         "-tion, -sion, -ness, -ity, -ty, -ance, -ence, -ment, -age, -dom, -hood, -ship, -cy, -ism, -ure, -th, -y",
+         "reproduction, kindness, gravity, acceptance, orphanage, wisdom, childhood, fellowship, frequency, jealousy"
+        ],
+        [
+         "Adjective",
+         "-ous, -ful, -less, -able, -ible, -ive, -al, -ic, -ical, -ish, -ant, -ent, -ary, -en, -y, -some, -ate",
+         "infectious, beautiful, fearless, sensible, compulsive, legal, organic, fragrant, necessary, golden, healthy, wholesome"
+        ],
+        [
+         "Verb",
+         "-ify, -ize, -ise, -ate, -en, em-, en-, be-, re-",
+         "beautify, economize, differentiate, harden, empower, enrich, befool, reopen"
+        ],
+        [
+         "Adverb",
+         "adjective + ly, -ward, -wise",
+         "slowly, perfectly, efficiently, homeward, likewise"
+        ],
+        [
+         "Noun (ব্যক্তি)",
+         "-er, -or, -ee, -ist, -ian",
+         "teacher, tormentor, employee, artist, musician"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Position দেখে চেনার সূত্র ★",
+       "paras": [
+        "বাক্যের গঠনই অনেক সময় উত্তর বলে দেয়। [[Determiner + একমাত্র শব্দ = noun]] (a decided no, another round, his all)। [[Determiner + শব্দ + noun = মাঝের শব্দ adjective]] (the above address, the up train, a university student, the only son)। [[Possessive + noun]]-এ possessive adjective, কিন্তু possessive একা বসলে pronoun। ★",
+        "[[Subject-এর পরের মূল শব্দ = verb]] (Muslims fast, I water the garden, He fathered the plan)। [[Modal/to-এর পর = verb]] (should dress, to better)। [[Linking verb-এর পর = adjective]] (is afraid, is past, sat mute, became rich)। [[Verb-এর পর ধরন বোঝালে adverb]] (runs fast, came late, done wrong)।",
+        "[[Preposition-এর পর noun/pronoun]] (beside me, except you, with care, from above)। [[Preposition-জাতীয় শব্দের পর object না থাকলে adverb]] (went down, went inside, running behind)। [[দুটি clause-এর মাঝে যোগসূত্র = conjunction]] (but learnt, only let me go)।",
+        "[[Adjective/adverb-এর আগে very/rather/quite = adverb]] (very beautiful, rather worse)। [[Adjective-এর পরে enough = adverb]] (wise enough)। [[Noun-এর আগে সংখ্যা = adjective]] (five books)। এই position-সূত্রগুলো মুখস্থ থাকলে অচেনা শব্দের প্রশ্নও পারা যায়।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Gerund, Participle আর Verbal Noun-এর গোলমাল",
+       "paras": [
+        "Verb+ing তিন রকম কাজ করতে পারে। Subject/object-এর জায়গায় noun-এর কাজ করলে [[gerund]]: 'Swimming is a good exercise', 'Copying is prohibited', 'We enjoyed swimming', 'I like travelling'। Noun-এর আগে বসে গুণ বোঝালে [[participle/adjective]]: 'a sleeping baby', 'a rolling stone', 'an exciting match'। আর the + V-ing + of গঠনে তা [[verbal noun]]: 'the warning of the authority', 'the reading of the book'।",
+        "Walking stick-এর মতো উদ্দেশ্য বোঝালে gerund (stick for walking), কিন্তু sleeping baby-তে baby নিজে ঘুমাচ্ছে বলে participle। প্রশ্ন করো: noun-টা নিজে কাজটা করছে, নাকি কাজের জন্য ব্যবহৃত হচ্ছে?",
+        "Past participle-ও adjective হয়: boiled eggs, unparalleled, learned man, talented, decided no-তে decided adjective। আবার be verb-এর পর past participle passive verb-ও হতে পারে — বাক্যের অর্থ দেখে ঠিক করতে হয়।",
+        "মনে রাখো, gerund/participle নিজে কোনো parts of speech-এর প্রকার নয়; এরা noun বা adjective-এর কাজ করে। 'কোনটি parts of speech নয়' প্রশ্নে gerund-ই উত্তর।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Determiner, Article ও সংখ্যাবাচক শব্দ",
+       "paras": [
+        "A, an, the-কে article বলে; this, that, my, your, some, any, no, each, every, another-কে determiner। Traditional grammar-এ এগুলোকে adjective-এর মধ্যে ধরা হয়, কারণ এরা noun-এর আগে বসে কোনটি/কার/কতটা বোঝায়। 'This book'-এ this, 'no reply'-তে no, 'another round'-এ another — সবই noun-কে নির্দিষ্ট করছে। ★",
+        "সংখ্যাবাচক শব্দও adjective: 'five books'-এ five, 'the first day'-তে first। কিন্তু সংখ্যা একা বসলে noun/pronoun হতে পারে: 'Five were present'। একইভাবে 'the rich'-এ rich noun-এর কাজ করে, কারণ the + adjective পুরো শ্রেণিকে বোঝায়।",
+        "No আর not-এর পার্থক্য পরীক্ষায় আসে: noun-এর আগে no ('no reply', 'no children'), adjective/adverb/verb-এর আগে not ('not beautiful', 'do not go')। None একা বসে pronoun হয়, noun-এর আগে বসে না। 'We received — reply' আর 'They have — children' দুটোতেই উত্তর no।",
+        "Enough, all, such জাতীয় শব্দের শ্রেণি position অনুযায়ী বদলায় বলে এগুলোকে determiner হিসেবে চিনতে শেখো: noun-এর আগে determiner/adjective, একা বসলে pronoun/noun, adjective-এর পরে adverb।"
+       ]
+      },
+      {
+       "type": "list",
+       "title": "যে জায়গাগুলোতে Parts of Speech-এর প্রশ্ন সবচেয়ে বেশি আসে",
+       "items": [
+        "Noun+ly adjective বনাম adjective+ly adverb — friendly, homely, motherly, scholarly জাতীয় শব্দ।",
+        "একই শব্দের ভিন্ন ব্যবহার — but, above, down, like, fast, wrong, enough, only, all, round।",
+        "Suffix দিয়ে শ্রেণি চেনা — -tion/-ity noun, -ous/-ful adjective, -ify/-ize verb।",
+        "Form বদলানো (interchange) — noun/adjective/verb/adverb form চাওয়া প্রশ্ন।",
+        "Position দিয়ে চেনা — determiner-এর পর noun, noun-এর আগে adjective, object ছাড়া preposition-শব্দ adverb।",
+        "Latin adjective — bovine, marine, feline, canine, avian, pieridine।",
+        "Gerund বনাম participle — subject/object-এ gerund, noun-এর আগে participle।",
+        "Parts of speech আট প্রকার, gerund প্রকার নয়; adverb মানে ভাব বিশেষণ।"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "((ly থাকলেই adverb))",
+         "Noun+ly হলে adjective: friendly, homely, motherly, scholarly, beggarly। Adjective+ly হলেই কেবল adverb।"
+        ],
+        [
+         "((শব্দের অভিধানিক অর্থ দেখে উত্তর))",
+         "বাক্যে কাজ দেখো: water, fast, book, master, wrong — অর্থ নয়, ভূমিকাই শ্রেণি ঠিক করে।"
+        ],
+        [
+         "((Preposition-শব্দ মানেই preposition))",
+         "Object না থাকলে adverb: went down, went inside, running behind, drawing near।"
+        ],
+        [
+         "((Verb-এর পর বসলেই adverb))",
+         "Linking verb-এর পর adjective: is afraid, is past, sat mute। Subject-এর অবস্থা বোঝালে adjective।"
+        ],
+        [
+         "((This/my মানেই pronoun))",
+         "Noun-এর আগে বসলে adjective: this book, my book। একা বসলে pronoun: This is mine।"
+        ],
+        [
+         "((Gerund আলাদা প্রকার))",
+         "Parts of speech আটটি; gerund noun-এর কাজ করে, আলাদা প্রকার নয়।"
+        ],
+        [
+         "((Practice/advice verb))",
+         "Practice ও advice noun; practise ও advise verb — c আর s-এর পার্থক্য।"
+        ],
+        [
+         "((-en থাকলেই verb))",
+         "Bounden adjective, golden/wooden adjective। Threaten/worsen/flatten verb।"
+        ],
+        [
+         "((But মানেই conjunction))",
+         "But preposition (none but he), adverb (but a child), relative pronoun-ও হয়।"
+        ],
+        [
+         "((To মানেই preposition))",
+         "To + verb হলে infinitive marker, to + noun হলে preposition।"
+        ]
+       ]
+      },
+      {
+       "type": "memory",
+       "title": "মনে রাখার সূত্র",
+       "items": [
+        "শব্দ নয়, কাজ: বাক্যে শব্দটা কী করছে সেটাই তার শ্রেণি।",
+        "Noun+ly = adjective, adjective+ly = adverb।",
+        "Determiner-এর পর একা = noun, determiner ও noun-এর মাঝে = adjective।",
+        "Object থাকলে preposition, না থাকলে adverb।",
+        "Linking verb-এর পর adjective, action verb-এর পর ধরন বোঝালে adverb।",
+        "-tion/-ness/-ity noun, -ous/-ful/-able adjective, -ify/-ize/-en verb।",
+        "Among দুয়ের বেশি, between দুজনের মধ্যে।",
+        "আট প্রকার: Noun, Pronoun, Adjective, Verb, Adverb, Preposition, Conjunction, Interjection।"
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "Friendly/homely/motherly/scholarly adjective — ly-এর ফাঁদটা প্রতি বছর আসে।",
+        "But, above, down, like, fast, wrong, enough, only, all — একই শব্দের ভিন্ন ব্যবহারের ছক।",
+        "Suffix-এর ছক: noun, adjective, verb চেনার প্রত্যয়গুলো।",
+        "Interchange-এর অনিয়মিত রূপ: cowardice, grandeur, hatred, deed, sale, unity, urgency, availability।",
+        "Latin adjective: bovine (ox/cow), marine (sea), feline (cat), canine (dog), avian (bird), pieridine (butterfly)।",
+        "Gerund বনাম participle বনাম verbal noun-এর পার্থক্য।",
+        "Position-সূত্র: determiner+noun, adjective+noun, modal+verb, linking verb+adjective।",
+        "Parts of speech আট প্রকার; adverb = ভাব বিশেষণ; gerund প্রকার নয়।"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "আট প্রকারের নাম ও কাজ একবার বলো: noun নাম, pronoun বদলি, adjective গুণ, verb কাজ, adverb ধরন, preposition সম্পর্ক, conjunction যোগ, interjection আবেগ।",
+        "Noun+ly adjective (friendly, homely, motherly) বনাম adjective+ly adverb (slowly, wisely) — উদাহরণসহ বলো।",
+        "But-এর চার ব্যবহার, above/down/like/fast/wrong-এর ব্যবহারগুলো ছক দেখে ঝালিয়ে নাও।",
+        "Suffix ছক: -tion/-ity/-ness noun, -ous/-ful/-able/-ive adjective, -ify/-ize/-en verb।",
+        "অনিয়মিত form: cowardice, grandeur, hatred, deed, sale, brevity→brief, enemy→inimical, law→legal।",
+        "Latin adjective: bovine, marine, feline, canine, avian, pieridine, bubaline।",
+        "Position: determiner-এর পর noun, noun-এর আগে adjective, object ছাড়া down/inside/behind adverb, linking verb-এর পর adjective।",
+        "Gerund subject/object-এ, participle noun-এর আগে; gerund parts of speech-এর প্রকার নয়।",
+        "Among দুয়ের বেশি, between দুজনের; since নির্দিষ্ট সময় থেকে।",
+        "Practice/advice noun, practise/advise verb; bounden adjective, verb নয়।"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-11-parts-of-speech.pdf"
+    },
+    {
+     "id": "article",
+     "title": "12. Article",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Article",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "[[Article মানে noun-এর আগে বসে নির্দিষ্ট না অনির্দিষ্ট, তা জানিয়ে দেওয়া]] — অনির্দিষ্ট একজন/একটি হলে __a/an__, নির্দিষ্ট হলে __the__, আর সাধারণ অর্থ, নাম, ভাষা, খেলা, খাবার ও প্রতিষ্ঠানের মূল কাজে ((কোনো article নয়))। ★"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে noun-টা চেনো: singular countable, plural, uncountable, নাকি proper noun — article-এর অর্ধেক সিদ্ধান্ত এখানেই হয়ে যায়। Singular countable noun একা বসতে পারে না; হয় a/an/the, নয়তো অন্য determiner লাগবেই। ★",
+        "তারপর জিজ্ঞেস করো: নির্দিষ্ট নাকি অনির্দিষ্ট? প্রথমবার উল্লেখ বা যেকোনো একজন হলে a/an; আগে উল্লেখিত, clause/phrase দিয়ে নির্দিষ্ট করা, বা একমাত্র জিনিস হলে the।",
+        "a নাকি an — বানান নয়, [[উচ্চারণ]] দেখো। পরের শব্দের প্রথম ধ্বনি vowel-মতো হলে an, consonant-মতো হলে a। university, European, one, useful-এ a; honest, hour, heir, MBA-তে an — এই উল্টো জোড়াগুলোই পরীক্ষার প্রাণ। ★",
+        "the বসবে কিনা ভাবার সময় তালিকা ধরে এগোও: একমাত্র বস্তু, superlative, ordinal, নদী-সাগর-পর্বতমালা-দ্বীপপুঞ্জ, ধর্মগ্রন্থ-সংবাদপত্র-জাহাজ-ট্রেন, জাতি, বাদ্যযন্ত্র, শরীরের অংশ।",
+        "সবশেষে omission যাচাই করো: ভাষা, খেলা, খাবার, রোগ, মাস-দিন, school/hospital/church-এর মূল উদ্দেশ্য, home, nature, man (মানবজাতি) — এখানে article বসালেই ভুল। ((Article না বসানোও একটা উত্তর)) — পরীক্ষায় no article অপশনটা প্রায়ই সঠিক হয়। ★",
+        "few/little পরিবার আলাদা করে মুখস্থ করো: a few/a little = কিছুটা আছে (positive), few/little = প্রায় নেই (negative), the few/the little = যে কয়টা আছে সবকটা।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Article আসলে কী, কয় প্রকার",
+       "paras": [
+        "__A, an, the__ — এই তিনটিই article। ঐতিহ্যবাহী ব্যাকরণে এদের demonstrative adjective বলা হয়, কারণ এরা noun-কে নির্দেশ করে; আধুনিক ব্যাকরণে এরা [[determiner]] পরিবারের সদস্য। পরীক্ষায় 'A, An and The are —' এলে উত্তর demonstrative adjective; আবার 'determiner কোনটি' এলে that, much, no-ও determiner হতে পারে। ★",
+        "Article দুই প্রকার। __Indefinite article__ a ও an — অনির্দিষ্ট একজন বা একটি বোঝায়, শুধু [[singular countable noun]]-এর আগে বসে। __Definite article__ the — নির্দিষ্ট ব্যক্তি, বস্তু বা শ্রেণি বোঝায়, singular-plural, countable-uncountable সব noun-এর আগেই বসতে পারে।",
+        "উৎপত্তি মনে রাখলে অর্থ পরিষ্কার হয়: a/an এসেছে __one__ থেকে (তাই অর্থ 'একজন/একটি'), the এসেছে this/that জাতীয় demonstrative থেকে (তাই অর্থ 'ঐ নির্দিষ্টটি')। বাংলায় the-এর ভাব অনেকটা '-টি, -টা, -খানা' প্রত্যয়ের মতো।",
+        "গঠন তিন রকম হতে পারে: article + noun (a pen), article + adjective + noun (a colourful pen), article + adverb + adjective + noun (a very colourful pen)। ((Possessive-এর আগে বা পরে article বসে না)) — my book হয়, the my book বা a my book হয় না; দুটোই একই জায়গার determiner। ★",
+        "একটা বড় সত্য: [[singular countable noun কখনো একা বসে না]]। হয় article, নয় possessive (my, his), নয় demonstrative (this, that), নয় quantifier (each, every, no) — কিছু একটা লাগবেই। অপশনে noun একা থাকলে সেটা প্রায় সবসময় ভুল, ব্যতিক্রম শুধু man, mother, father জাতীয় বিশেষ শব্দ আর প্রতিষ্ঠান/খাবার/খেলার omission ক্ষেত্র।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "A নাকি An — উচ্চারণই শেষ কথা ★",
+       "paras": [
+        "নিয়ম একটাই: পরের শব্দের [[প্রথম ধ্বনি]] vowel-মতো হলে __an__, consonant-মতো হলে __a__। বানানের প্রথম অক্ষর দেখে সিদ্ধান্ত নিলেই ফাঁদে পড়বে, কারণ পরীক্ষা ঠিক উল্টো উদাহরণগুলোই দেয়। ★",
+        "Vowel অক্ষর থাকলেও 'ইউ' বা 'ওয়া' ধ্বনি হলে a বসে: __a university, a European, a useful thing, a unique opportunity, a union, a unit, a uniform, a ewe, a one-eyed man, a one-taka note__। one-এর উচ্চারণ 'ওয়ান' — শুরুতে w-ধ্বনি, তাই an one কখনো নয়।",
+        "Consonant অক্ষর থাকলেও h অনুচ্চারিত হলে an বসে: __an honest man, an hour, an heir, an honour, an honorary post, an honors graduate__। কিন্তু h উচ্চারিত হলে a: a heroic action, a holy city, a horrible incident, a historic day, a humorist। ((honest বনাম heroic)) — এই জোড়াটা আলাদা করে মনে রাখো। ★",
+        "Abbreviation-এর ক্ষেত্রে প্রথম অক্ষরের [[নামের উচ্চারণ]] দেখো। এম, এফ, এল, এস, এইচ, আর, এক্স — এই ধ্বনিগুলো vowel দিয়ে শুরু, তাই __an MBA, an MBBS, an FRCS, an MLA, an LLB, an SMS, an FBI analyst, an M.Ed.__। অন্যদিকে বি, ডি, পি, টি consonant-ধ্বনি: __a BBA, a B.Ed, a PhD, a BSc__।",
+        "সাধারণ vowel-ধ্বনিতে an: an apple, an engineer, an orange, an oasis, an actor, an accident, an old lady, an egg, an expert। সাধারণ consonant-ধ্বনিতে a: a boy, a singer, a visa, a question, a policeman, a wound, a knock।",
+        "ব্যতিক্রম মনে রাখো: __the universe__ — university-তে a হলেও universe-এর আগে the, কারণ মহাবিশ্ব একটাই। আবার __a UNESCO site__ — UNESCO-র 'ইউ' ধ্বনিতে a। আর the-এর উচ্চারণও বদলায়: vowel-ধ্বনির আগে 'দি' (the apple), consonant-ধ্বনির আগে 'দ্যা' (the ball) — উচ্চারণের প্রশ্নে কাজে লাগে।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "A/An-এর ফাঁদ-ছক ★",
+       "rows": [
+        [
+         "ধরন",
+         "উদাহরণ",
+         "কারণ"
+        ],
+        [
+         "vowel অক্ষর, 'ইউ' ধ্বনি",
+         "a university, a European, a useful, a unique",
+         "শুরুতে y-মতো consonant ধ্বনি"
+        ],
+        [
+         "o দিয়ে 'ওয়া' ধ্বনি",
+         "a one-eyed man, a one-taka note",
+         "শুরুতে w ধ্বনি"
+        ],
+        [
+         "h অনুচ্চারিত",
+         "an honest, an hour, an heir, an honour",
+         "ধ্বনি vowel দিয়ে শুরু"
+        ],
+        [
+         "h উচ্চারিত",
+         "a heroic, a holy, a historic, a horrible",
+         "ধ্বনি consonant দিয়ে শুরু"
+        ],
+        [
+         "abbreviation vowel-ধ্বনি",
+         "an MBA, an FRCS, an MLA, an SMS",
+         "এম/এফ/এল/এস ধ্বনি"
+        ],
+        [
+         "abbreviation consonant-ধ্বনি",
+         "a BBA, a B.Ed, a PhD",
+         "বি/পি ধ্বনি"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "A/An কোথায় বসে — অনির্দিষ্টের সব রূপ",
+       "paras": [
+        "__প্রথমবার উল্লেখে__: I saw a lad under a big tree. দ্বিতীয়বার একই জিনিস এলে the হয় — I went to the party. এই 'প্রথমে a, পরে the' ধারাটাই article-এর সবচেয়ে মৌলিক ব্যবহার। ★",
+        "__পেশা ও পরিচয়ে__: He is a businessman, an engineer, a photographer, a humorist। পদের একজন হলে a minister; কিন্তু একক নির্দিষ্ট পদে the — the Prime Minister, the man of the match।",
+        "__শ্রেণি বোঝাতে__: A cow is a useful animal মানে সব গরুই উপকারী; An orange is round মানে সব কমলাই গোল। এখানে a/an + singular = [[সমগ্র শ্রেণি]], একই অর্থ article-হীন plural দিয়েও হয়: Oranges contain vitamin C।",
+        "__সংখ্যাবাচক শব্দের আগে__: a dozen, a hundred, a thousand, a million, a couple। He earns a hundred taka a day — দুই জায়গাতেই a, দ্বিতীয়টা 'প্রতি' অর্থে: six days a week, 150 miles an hour, Tk. 600 per kilo-র বদলে a kilo-ও চলে।",
+        "__Many a__ গঠন: Many a man was present, Many a flower is spreading fragrance — many-র পরে a, তারপর [[singular noun ও singular verb]]। কিন্তু many + plural noun হলে মাঝে article নয়: Many flowers are...। A great many students-ও প্রচলিত রূপ। ★",
+        "__অপরিচিত ব্যক্তি বোঝাতে__ নামের আগে a: A Mr. Karim has been arrested, A Rana will meet you — অর্থাৎ ঐ নামের একজন, পরিচিত ব্যক্তি নন। Article ছাড়া Mr. Karim মানে পরিচিত করিম সাহেব।",
+        "__গুণবাচক proper noun__: He thinks he is a Rabindranath, You are a Messi, An Iqbal is not born in every age, An Omar Khayyam is rarely born — বিখ্যাত ব্যক্তির নামে তাঁর মতো গুণের একজন বোঝালে a/an বসে, proper noun তখন common noun হয়ে যায়। কিন্তু নির্দিষ্ট তুলনায় the: Nazrul is the Byron of Bangladesh, Kazi Nazrul is the Shelley of Bangladesh। ★",
+        "__A most = very__: most তুলনা না বুঝিয়ে 'খুব' বোঝালে a most wonderful sight, a most unhappy life, a most vital issue। of/in দিয়ে তুলনার পরিধি থাকলেই the most — the most famous teacher of this college। ((a most বনাম the most)) পরীক্ষার নিয়মিত ফাঁদ। ★",
+        "__বিস্ময়ে__: What a good idea it is! What an idiot you are! What a chilly day it was! — What + a/an + adjective + noun। কিন্তু How দিয়ে হলে article নয়: How funny it was!",
+        "__জোর দিতে not a__: Not a lady was present, Not a single problem — 'একটাও না' অর্থে not a বসে। একইভাবে wasn't a cloud মানে একটুকরো মেঘও ছিল না।",
+        "__Too/so গঠনে__: too troublesome a matter, so dangerous a man — too/so + adjective + a/an + noun ক্রমটা উল্টে যায়। Rather a difficult question, such a beautiful thing, quite a few — এই ক্রমগুলোও মুখস্থ রাখো।",
+        "__Partitive phrase__: uncountable-কে গোনার মতো করতে a piece of advice/information/furniture, a bar of soap, a loaf/slice of bread, a shower of rain, an act of vengeance, an abuse of power, a cup of tea। Advice, information, furniture-এর আগে সরাসরি a বসে না। ★",
+        "__Phrase-এর ভেতরে__: in a hurry, in a temper, in a nutshell, in a fix, take an interest, a black sheep, a red letter day, at a loss, at a stretch, give a hand, a man of letters, make a fire, It is a must, a pleasure to do business — এসব মুখস্থ phrase, নিয়ম দিয়ে বের করা যায় না।",
+        "__Disguised preposition__: go a-hunting — এখানে a আসলে on-এর সংক্ষিপ্ত রূপ। একইভাবে a quarter of an hour, a quarter to six সময়ের প্রচলিত রূপ।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "The কোথায় বসে — নির্দিষ্টের সব রূপ ★",
+       "paras": [
+        "মূল কথা একটাই: [[নির্দিষ্ট হলে the]]। নির্দিষ্ট হওয়ার পথ অনেক: আগে উল্লেখিত (a garden → the garden), clause দিয়ে চিহ্নিত (the book that you bought, the artist who painted this portrait, the umbrella which you had given me, the job he applied for), of-phrase দিয়ে চিহ্নিত (the honesty of Rahim, the water of this pond, the life of Bangabandhu, the kindness with which he treated me)। ★",
+        "__একমাত্র বস্তুতে__: the sun, the moon, the earth, the sky, the universe, the world, the environment। A sky is blue ভুল বাক্য — আকাশ একটাই। দিকের নামেও the: the East, the West, the North, the South; to the south of Bangladesh।",
+        "__Superlative ও ordinal-এ__: the largest city, the finest player, the best policy, the longest river, one of the lowest rates, the third most spoken language। Ordinal-এ the first, the second; রাজার নামে George the Sixth, Louis the Fourteenth — তবে রোমান সংখ্যায় লিখলে Elizabeth II, পড়ার সময় 'the second'।",
+        "__দুটির মধ্যে তুলনায়__ comparative-এর আগে the: the better of the two, the taller of the two sisters, Of the two girls she is the better। যত-তত অর্থে দুই comparative-এর আগেই the: The more, the merrier; The earlier, the better — একে [[instrumental the]] বলে। ★",
+        "__শ্রেণিবাচক the__: The cow is a useful animal, The lion is a ferocious animal, The ant is an industrious insect, The flower is a gift of nature, The Airport is a busy place — singular noun দিয়ে সমগ্র শ্রেণি। A cow দিয়েও একই অর্থ হয়, কিন্তু দুটো মেশানো যাবে না: The cow is useful animal (a ছাড়া) ভুল।",
+        "__The + adjective = শ্রেণির মানুষ__: the rich, the poor, the virtuous, the brave, the fair, the elderly, the educated, the illiterate — verb হয় [[plural]]: The virtuous are always happy, The rich are not always happy। Discrimination between the rich and the poor — দুই জায়গাতেই the। ★",
+        "__জাতি বোঝাতে__: the English (ইংরেজ লোকেরা), the French, the Germans, the Bangladeshis, the Bangalees। কিন্তু ভাষার নামে article নয়: He speaks English like the English — প্রথম English ভাষা, দ্বিতীয়টা জাতি। The English means the English people, ভাষা নয়। ★",
+        "__শরীরের অংশে__ possessive-এর বদলে the: He struck me on the head, I pulled the cat by the tail, He caught him by the hand, pull the boy by the ear, strike him on the cheek। একে [[possessive the]] বলে। কিন্তু নিজের অঙ্গ ভাঙলে possessive: Kamal broke his leg।",
+        "__বাদ্যযন্ত্রে__: play the piano, play the guitar, play the violin, play the flute। কিন্তু যন্ত্রটি কিনতে বা থাকতে a: I want to buy a piano, He has a piano, I would like to have a piano। ((buy a piano, play the piano)) — জোড়াটা মনে রাখো। ★",
+        "__পেশা-ক্ষেত্র ও বাহিনীতে__: join the army, join the Bar, join the Church — জীবিকার ক্ষেত্র বোঝালে the। আবার একক পদে the man of the match, the Chief Minister।",
+        "__অংশ বোঝাতে adjective-এর আগে__: the yellow of an egg, the thick of the forest — ডিমের হলুদ অংশ, বনের ঘন অংশ।",
+        "__মৃত ব্যক্তির নামে__ the late: the late Steve Calan। __উপাধিতে__ নামের পরে the: Akbar the Great। __সুপরিচিত ব্যক্তির পরিচয়ে__: Cathy Parker, the novelist; The physicist, Gabriel Fahrenheit, invented...।",
+        "__সময়ের phrase-এ__: in the morning, in the evening, in the afternoon — কিন্তু at night, at noon-এ the নয়। Only-এর আগে the only day, the only sport।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "The বসে যেসব নামের আগে ★",
+       "rows": [
+        [
+         "ধরন",
+         "উদাহরণ"
+        ],
+        [
+         "নদী",
+         "the Padma, the Meghna, the Buriganga, the Nile, the Amazon"
+        ],
+        [
+         "সাগর-মহাসাগর-উপসাগর",
+         "the Bay of Bengal, the Indian Ocean, the Red Sea, the Caspian Sea"
+        ],
+        [
+         "পর্বতমালা",
+         "the Himalayas, the Alps (কিন্তু Mount Everest-এ নয়)"
+        ],
+        [
+         "দ্বীপপুঞ্জ",
+         "the Andamans, the Philippines, the Bahamas, the Maldives (কিন্তু Sandwip-এ নয়)"
+        ],
+        [
+         "মরুভূমি-মালভূমি",
+         "the Sahara, the Antarctic Plateau"
+        ],
+        [
+         "সমষ্টিবাচক/বহুবচনধর্মী দেশ",
+         "the USA, the UK, the UAE, the Netherlands, the United States"
+        ],
+        [
+         "বর্ণনামূলক ভৌগোলিক নাম",
+         "the Punjab, the Deccan, the Hague"
+        ],
+        [
+         "ধর্মগ্রন্থ-মহাকাব্য",
+         "the Quran, the Bible, the Mahabharata, the Ramayana"
+        ],
+        [
+         "সংবাদপত্র",
+         "the Prothom Alo, the Daily Star, the Ittefaq"
+        ],
+        [
+         "জাহাজ-ট্রেন-বিমান",
+         "the Titanic, the Nelson, the Rajdhani Express, the Bangladesh Biman"
+        ],
+        [
+         "বিখ্যাত স্থাপনা-জাদুঘর",
+         "the Tajmahal, the British Museum, the Eiffel Tower"
+        ],
+        [
+         "ব্যান্ড দল",
+         "the Miles, the Beatles"
+        ],
+        [
+         "ঐতিহাসিক স্থান-যুদ্ধ",
+         "the Panipath, the Battle of Palashi"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Omission — যেখানে article বসে না ★",
+       "paras": [
+        "__ভাষার নামে__: learn English, speak English, French is the language of the people of France। ভাষার আগে the বসালেই তা জাতি হয়ে যায় — the French মানে ফরাসি লোকেরা।",
+        "__খেলার নামে__: play cricket, play hockey, play football। কিন্তু নির্দিষ্ট বল বা ম্যাচ বোঝালে the football which was popular... হতে পারে।",
+        "__খাবারের নামে__: have breakfast, for breakfast, have lunch/dinner। বিশেষ আয়োজন বোঝালে the weekend lunch, the protein-rich breakfast হতে পারে — সাধারণ নিয়মে নয়। ★",
+        "__প্রতিষ্ঠানের মূল উদ্দেশ্যে__: go to school/college/university (ছাত্র হিসেবে), go to hospital (রোগী হিসেবে), go to church/mosque (প্রার্থনায়), in prison (কয়েদি হিসেবে), in bed, go home, go abroad। কিন্তু অন্য উদ্দেশ্যে গেলে the: Mina's mother has gone to the school to see her, He went to the university to meet his son, Vegetables are delivered to the prison, I met Lisa who is a doctor in a hospital (কর্মস্থল)। ((উদ্দেশ্যই ঠিক করে article)) — এটা এই অধ্যায়ের সবচেয়ে বড় ফাঁদ। ★",
+        "__রোগের নামে__ সাধারণত নয়: AIDS, fever, cancer। ব্যতিক্রম চারটি রোগে the: the measles, the mumps, the gout, the plague। ছোট অসুস্থতায় a: a cold, a headache, a heart attack, a terrible headache।",
+        "__Abstract ও material noun-এ__ সাধারণ অর্থে নয়: Honesty is the best policy, Gold is a precious metal, Sugar is nice in a cup of tea, salt tastes salty and pepper tastes hot, Agriculture is an important activity, love is such a beautiful thing। কিন্তু of-phrase বা clause দিয়ে নির্দিষ্ট করলেই the: the honesty of Rahim, the gold of South Africa, the water of this lake। ★",
+        "__Man ও Nature__: Man is mortal (মানবজাতি), Man is the architect of his own fate — Man-এর আগে article নয়, কিন্তু architect-এর আগে the। Nature looks beautiful in the spring — প্রকৃতি অর্থে the নয়; কিন্তু the nature of you মানে তোমার স্বভাব, সেখানে the হয়। Father, mother, brother, sister সম্বোধন বা পরিবারের সদস্য অর্থেও article ছাড়া বসে।",
+        "__মাস, দিন, ঋতুর সাধারণ নামে__ নয়: January, Sunday। __একক পর্বতশৃঙ্গ ও দ্বীপে__ নয়: Mount Everest, Sandwip, Java, Ceylon — মনে রাখার সূত্র JSCExam (Java, Sandwip, Ceylon, Everest)। কিন্তু পর্বতমালা ও দ্বীপপুঞ্জে the: the Himalayas, the Andamans। ★",
+        "__হ্রদের নামে__ নয়: Lake Chilka is in Orissa, Lake Baikal, Boga Lake। কিন্তু সাগরের নামে the Caspian Sea। __শহর-দেশের সাধারণ নামে__ নয়: Dhaka, Bangladesh, Canada, Spain, England — ব্যতিক্রম the Hague, the USA, the Philippines জাতীয় নাম।",
+        "__লেখকের নামে রচনা বোঝালে__ নয়: I have read Rabindranath, read Shakespeare, She reads Nazrul's Agnibina। কিন্তু ছবি বোঝাতে a Picasso, a Shanchita নয় the Shanchita পত্রিকা বলে।",
+        "__Kind of, sort of, type of__-এর পরে article নয়: What kind of man is he? What kind of mango is it? — kind of a man ভুল। তবে assertive বাক্যে a kind of হয়: It was a kind of great demand।",
+        "__Home, bed, court, market__ জাতীয় জায়গায় মূল কাজে article নয়: He is not at home, We went home, Do you ever have your breakfast in bed? — go home, in bed মুখস্থ রাখো।",
+        "__একক পদে একই ব্যক্তি হলে__: Mr. Sen became Principal of the college, He was elected chairman — object complement বা একক পদে article বাদ যায়। We called him a fool বইয়ের key-তে a আছে, তবে call him fool-ও প্রচলিত — পরীক্ষায় অপশন দেখে সিদ্ধান্ত নাও।",
+        "__Pronoun-এর আগে__ কখনো article নয়, possessive-এর আগেও নয়। আর plural noun সাধারণ অর্থে article ছাড়া: Oranges contain vitamin C, peacocks are more beautiful than peahens, Children like chocolates।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Few, little, much, many — determiner পরিবার ★",
+       "paras": [
+        "Article-এর অধ্যায়ে quantifier-রাও আসে, কারণ এরা একই জায়গায় বসে। প্রথম ভাগ: [[countable]] noun-এর আগে many, few, a few, the few, several, fewer, fewest; [[uncountable]]-এর আগে much, little, a little, the little, less, least। দুটোতেই চলে some, any, no, a lot of, lots of, plenty of। ★",
+        "__A few বনাম few__: a few = কিছু সংখ্যক আছে (positive): He made a few mistakes, I have a few friends। Few = প্রায় নেই (negative): Few people get foreign visa। __The few__ = যে কয়টা আছে সবকটা: He lost the few books he had। একই ছক little-এ: a little sugar (কিছুটা), little money (প্রায় নেই), the little money I had (যেটুকু ছিল সবটা)। They have little money মানে প্রায় টাকাই নেই। ★",
+        "__Fewer বনাম less__: countable-এ fewer (fewer guests than I expected, fewer accidents, fewer students), uncountable-এ less। Than থাকলে comparative রূপটাই লাগবে — few নয় fewer। Too few jobs, only a few nations, a few hundred thousand — এই রূপগুলোও আসে।",
+        "__Much বনাম many__: much uncountable-এ (much luggage, much traffic, much money নয় a little money), many countable-এ। হ্যাঁ-বোধক বাক্যে a lot of বেশি স্বাভাবিক: There are a lot of dangerous drivers। I still have a little money — money uncountable বলে a few/many ভুল।",
+        "__Some বনাম any__: হ্যাঁ-বোধকে some (I need some money, some milk, some apples), না-বোধক ও প্রশ্নে any (Have you got any money? We have not been given any update)। Some-এর পরে plural বা uncountable noun: some apples, some milk; some new shoe ভুল।",
+        "__Each, every, either, neither__: each/every-এর পরে singular noun ও singular verb; each of the three boys got a prize। Either side of the road, neither of them is English, not all types of investments। All, another, any, both, each, either — এরা general determiner।",
+        "__Half-এর গঠন__: half a kilo, half an hour — half-এর পরে a/an; কিন্তু one and a half hours (plural), an hour and a half। A quarter of an hour-এর সঙ্গে মিলিয়ে পড়ো।",
+        "__Determiner চেনা__: Bring me that book — that determiner; I have no news — no determiner; Will it take much time? — much determiner। Noun-এর আগে বসে তার নির্দিষ্টতা বা পরিমাণ জানালেই determiner। That amazing song — song singular বলে that, these/those নয়। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Repetition of Articles — একবার না দুইবার ★",
+       "paras": [
+        "__The একবার হলে একজন, দুইবার হলে দুজন__: The secretary and treasurer is present — একই ব্যক্তি দুই পদে, verb singular। The secretary and the treasurer are present — দুই আলাদা ব্যক্তি, verb plural। একই নিয়ম: The poet and novelist is dead, The principal and chairman was present, The captain and team manager has met — কিন্তু The chairman and the secretary were present। ★",
+        "__A একবার হলে একটি, দুইবার হলে দুটি__: I have a red and white horse — একটি ঘোড়া দুই রঙের; a red and a white horse হলে দুটি ঘোড়া। A black and white dog বনাম a black and a white dog একই ছক।",
+        "__Ordinal-এ repetition__: the third and the fourth chapter দুটি অধ্যায় আলাদা করে বোঝায়; the third and fourth chapter-ও চলে যখন একসঙ্গে বলা হয়। পরীক্ষায় the + ordinal জোড়া দেখলে ব্যক্তি/বস্তু এক না দুই, তা ভাবো।",
+        "Comparative-এও repetition: The more they have, the more they want — দুই জায়গাতেই the, এটা instrumental the-এর গঠন, বাদ দেওয়া যায় না।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Idiom ও fixed phrase — মুখস্থের তালিকা",
+       "paras": [
+        "Article-এর অনেক প্রশ্নই phrase মুখস্থের পরীক্ষা। __The-ওয়ালা idiom__: on the wane (হ্রাস পাওয়া), in the wrong, get the upper hand, take the bull by the horns, in the know, speak the truth, by the kilo/dozen/metre (একক হিসেবে), in the morning, the only, all the better। ★",
+        "__A-ওয়ালা idiom__: in a temper, in a hurry, in a nutshell, tell a lie, a black sheep, a red letter day, at a loss, a man of letters, make a fire, go a-hunting, birds of a feather flock together, a burnt child dreads the fire, a little learning is a dangerous thing, Where there is a will, there is a way।",
+        "__Article-ছাড়া idiom__: all thumbs, do business, have breakfast, go home, in bed, play cricket, learn English, by heart জাতীয় রূপ। কোন phrase-এ কোনটা, তা নিয়মে নয়, ব্যবহারে মুখস্থ হয় — প্রশ্ন সেটের ভুলগুলো থেকে নিজের তালিকা বানাও।",
+        "প্রবাদে article বদলালে অর্থ বদলায়: Honesty is the best policy, A flower is the symbol of beauty, Industry is the mother of good luck, Man is the architect of his own fate — এসব হুবহু মনে রাখো।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Article-এর অবস্থান ও ক্রম",
+       "paras": [
+        "সাধারণ ক্রম article + adjective + noun: a beautiful garden, the big book on the table। কিন্তু কিছু শব্দ article-কে পেছনে ঠেলে দেয়: __such a__ beautiful thing, __rather a__ difficult question, __quite a__ few, __what a__ chilly day, __too/so + adjective + a__ + noun। এই উল্টো ক্রমগুলোই প্রশ্নে আসে। ★",
+        "All, both, half জাতীয় predeterminer article-এর আগে বসে: all the students, both the brothers, half an hour। কিন্তু half a kilo-তে half-এর পরে a — half একা থাকলে এই ক্রম, পূর্ণ সংখ্যার সঙ্গে থাকলে one and a half।",
+        "Adjective-এর সারি থাকলেও article একবারই বসে সবার আগে: a well-balanced diet, a famous Italian artist, a very popular newspaper। প্রতিটি adjective-এর আগে article বসানো ভুল।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "কোন 'the' কোন নামে ডাকা হয়",
+       "paras": [
+        "পরীক্ষায় মাঝে মাঝে the-এর নাম জিজ্ঞেস করে। __Instrumental the__: যত-তত গঠনে The more, the merrier। __Familiar the__: একমাত্র পরিচিত বস্তুতে the earth, the sun। __Defining the__: নির্দিষ্ট করে বোঝালে the book is mine। __Generalizing the__: শ্রেণি বোঝালে The cow is a useful animal। __Possessive the__: শরীরের অংশে He struck me on the head। ★",
+        "He struck me on the head — এখানে the possessive, কারণ my head-এর বদলে বসেছে। The more, the merrier — instrumental। এই দুটোই সরাসরি প্রশ্নে এসেছে, বাকিগুলো চিনে রাখলেই চলবে।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Proper noun যখন common noun হয়ে যায়",
+       "paras": [
+        "Proper noun-এর আগে article বসলেই তা common noun-এর মতো আচরণ করে: a Rabindranath (তাঁর মতো কবি), the Byron of Bangladesh (নির্দিষ্ট তুলনা), A Mr. Karim (ঐ নামের একজন), an Iqbal, a Messi, a Shakespeare। অর্থাৎ নামটা তখন ব্যক্তি নয়, [[গুণ বা ধরন]] বোঝায়। ★",
+        "একইভাবে material ও abstract noun-এর আগে the বসলে নির্দিষ্ট রূপ বোঝায়: the gold of South Africa, the honesty of Rahim, the mother in her (মাতৃত্ব), the father in him (পিতৃত্ব), the beast in you (পশুত্ব)। Common noun abstract অর্থে ব্যবহৃত হলেই তার আগে the আসে।",
+        "বিপরীতটাও হয়: common noun একক ব্যক্তি/পদ বোঝালে article বাদ যায় — became Principal, elected chairman। আর লেখকের নামে রচনা বোঝালে article নয়, কিন্তু শিল্পকর্ম বোঝালে a Picasso।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "দেশ, শহর ও ভৌগোলিক নামের সিদ্ধান্ত",
+       "paras": [
+        "সাধারণ দেশ-শহরে article নয়: Bangladesh, India, Canada, Spain, England, Dhaka। The বসে তিন ক্ষেত্রে: সমষ্টিবাচক নামে (the USA, the UK, the UAE, the United States of America, the People's Republic of Bangladesh), বহুবচনধর্মী নামে (the Philippines, the Netherlands, the Maldives, the Bahamas), আর বর্ণনামূলক নামে (the Punjab, the Deccan, the Hague)। ★",
+        "Last summer we visited Canada and the United States — এক বাক্যে দুই নিয়মের পরীক্ষা। He went on an expensive holiday to the Bahamas, Among the Islands we visited Bermuda and the Bahamas — দ্বীপপুঞ্জে the, একক দ্বীপে নয়।",
+        "রাস্তার নামে street/avenue-র আগে the নয়, কিন্তু Road থাকলে the: the Green Road, the Bijoy Soroni Road। হ্রদে নয় (Lake Chilka), সাগরে the (the Caspian Sea)। এই জোড়াগুলো আলাদা করে মনে রাখো।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "সময়, ঋতু ও দিনের article",
+       "paras": [
+        "দিনের ভাগে in the morning, in the afternoon, in the evening — কিন্তু at night, at noon, at midnight। ঋতুর নামে সাধারণত the rainy season, the winter বলা হলেও in winter-ও চলে; পরীক্ষায় in the morning-ই বেশি আসে।",
+        "ঘড়ির সময়ে a quarter to six, a quarter past six, half an hour, an hour and a half। তারিখে March 7 is a historic day — দিনটি একটি ঐতিহাসিক দিন বলে a historic, h উচ্চারিত বলে an নয়।",
+        "মাস ও বারের নামে article নয়: January, Sunday। কিন্তু নির্দিষ্ট করে বললে the Sunday we met জাতীয় গঠন হতে পারে — সাধারণ নিয়মে নয়।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "রোগ, খাবার ও খেলা — omission-এর তিন ক্ষেত্র",
+       "paras": [
+        "রোগে সাধারণত article নয়, ব্যতিক্রম the measles, the mumps, the gout, the plague। ছোট উপসর্গে a: a cold, a headache, a heart attack, a wound। He went to hospital because he had a heart attack — এক বাক্যে omission আর a দুটোই। ★",
+        "খাবারে have breakfast/lunch/dinner, for breakfast — article নয়। বিশেষ আয়োজনে the weekend lunch হতে পারে। Sugar is nice in a cup of tea — sugar material বলে নয়, cup গোনা যায় বলে a।",
+        "খেলায় play cricket/hockey/football — article নয়। The only sport we enjoy is hockey — only-র আগে the, খেলার আগে নয়। এই বৈপরীত্যই প্রশ্নের কৌশল।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "প্রতিষ্ঠান: উদ্দেশ্য বুঝলেই article পরিষ্কার ★",
+       "paras": [
+        "School, college, university, hospital, church, mosque, prison, court, market, bed, home — এই শব্দগুলোতে [[মূল উদ্দেশ্যে]] গেলে article নয়: ছাত্র school-এ, রোগী hospital-এ, প্রার্থনাকারী church-এ, কয়েদি prison-এ। Every day college begins at 9 o'clock — প্রতিষ্ঠান হিসেবে college। ★",
+        "অন্য উদ্দেশ্যে গেলে the বা a: মা মেয়েকে দেখতে the school-এ, ছেলের সঙ্গে দেখা করতে the university-তে, সবজি সরবরাহে the prison-এ, ডাক্তার কর্মস্থল হিসেবে a hospital-এ। Wait for me by the school gate — নির্দিষ্ট গেট বলে the।",
+        "He went to hospital (রোগী) বনাম I met Lisa in a hospital (কর্মস্থল) বনাম delivered to the prison (গন্তব্য) — তিন রূপই পরীক্ষায় এসেছে। বাক্য পড়ে 'কে, কেন যাচ্ছে' বুঝলেই উত্তর মিলবে।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Uncountable noun-এর সঙ্গে article",
+       "paras": [
+        "Advice, information, furniture, luggage, traffic, milk, money, hope, music, bread — uncountable noun-এর আগে a/an বসে না, সাধারণ অর্থে the-ও নয়। পরিমাণ বোঝাতে much, a little, little, some: much luggage, a little money, little hope, some milk। ★",
+        "গুনতে চাইলে partitive: a piece of advice, a piece of furniture, a cup of tea, a loaf of bread। I need advice on how to deal with this situation, so I will talk to an expert — advice-এ নয়, expert-এ an।",
+        "নির্দিষ্ট করলেই the: the water of this pond, the advice he gave me, the information in this book। There is a little milk in the bottle বনাম the milk in the bottle is sour — অনির্দিষ্ট পরিমাণ বনাম নির্দিষ্ট দুধ।"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "((a university / an honest))",
+         "বানান দেখে an university, a honest লেখা",
+         "ধ্বনি দেখো: 'ইউ' হলে a, h অনুচ্চারিত হলে an"
+        ],
+        [
+         "((a one-eyed / an MBA))",
+         "one দেখে an, MBA দেখে a",
+         "one = ওয়ান (a), MBA = এমবিএ (an)"
+        ],
+        [
+         "((the school বনাম school))",
+         "সব জায়গায় the বসানো",
+         "ছাত্র/রোগী/প্রার্থনাকারী হলে article নয়, দর্শনার্থী হলে the"
+        ],
+        [
+         "((a most বনাম the most))",
+         "most দেখলেই the",
+         "very অর্থে a most, তুলনায় the most"
+        ],
+        [
+         "((the English বনাম English))",
+         "ভাষার আগেও the",
+         "the English = জাতি, English = ভাষা"
+        ],
+        [
+         "((a few বনাম few))",
+         "দুটোকে এক অর্থ ধরা",
+         "a few = কিছু আছে, few = প্রায় নেই"
+        ],
+        [
+         "((the rich are))",
+         "the + adjective-এ singular verb",
+         "শ্রেণি বোঝায়, verb plural"
+        ],
+        [
+         "((Mount Everest বনাম the Himalayas))",
+         "শৃঙ্গেও the",
+         "একক শৃঙ্গ/দ্বীপে নয়, মালা/পুঞ্জে the"
+        ],
+        [
+         "((buy a piano, play the piano))",
+         "দুই জায়গাতেই এক article",
+         "কিনতে a, বাজাতে the"
+        ],
+        [
+         "((many a man was))",
+         "many দেখে plural verb",
+         "many a + singular noun + singular verb"
+        ],
+        [
+         "((kind of man))",
+         "kind of a man লেখা",
+         "kind of-এর পরে a নয়"
+        ],
+        [
+         "((the secretary and treasurer is))",
+         "and দেখে plural verb",
+         "the একবার = একজন, singular verb"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "উচ্চারণ-ভিত্তিক a/an: a university, a European, a unique, a one-eyed man বনাম an honest, an hour, an heir, an MBA, an FRCS — প্রতি পরীক্ষায় আসে। ★",
+        "Superlative ও ordinal-এ the, দুটির তুলনায় the + comparative, যত-তত গঠনে the...the। ★",
+        "শ্রেণিবাচক the/a: The cow is a useful animal, An orange is round = সব কমলা।",
+        "The + adjective শ্রেণি ও plural verb: the rich, the poor, the virtuous are।",
+        "জাতি বনাম ভাষা: the English/French/Germans বনাম English/French ভাষা।",
+        "নামে the: নদী, সাগর, পর্বতমালা, দ্বীপপুঞ্জ, ধর্মগ্রন্থ, সংবাদপত্র, জাহাজ, the USA/Philippines/Netherlands; বিপরীতে Mount Everest, Sandwip, Lake Chilka, Canada, Spain-এ নয়। ★",
+        "Omission: school/hospital/church-এর মূল উদ্দেশ্য, breakfast, cricket, English, Man, Nature, home, bed। ★",
+        "Few/little পরিবার ও fewer/less, much/many, some/any — determiner প্রশ্নের বড় অংশ।",
+        "Repetition: the একবার একজন, দুইবার দুজন — verb-এর number-ও বদলায়।",
+        "Phrase: in a temper, a quarter of an hour, by the kilo, speak the truth tell a lie, on the wane, in the wrong।"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "ধ্বনি দেখো, বানান নয়: a university/European/unique/one-eyed/useful; an honest/hour/heir/honour/MBA/FRCS/MLA। ★",
+        "অনির্দিষ্ট একজন = a/an, নির্দিষ্ট = the, প্রথমে a পরে the।",
+        "একমাত্র বস্তু, superlative, ordinal, দুটির তুলনা, যত-তত — সবখানে the।",
+        "শ্রেণি: A/The cow is a useful animal; the rich/poor/virtuous + plural verb।",
+        "জাতিতে the (the English), ভাষায় নয় (speak English)।",
+        "নদী-সাগর-পর্বতমালা-দ্বীপপুঞ্জ-ধর্মগ্রন্থ-পত্রিকা-জাহাজে the; Mount Everest, Sandwip, Lake Chilka, Canada-তে নয়।",
+        "শরীরের অংশে the (by the ear), বাদ্যযন্ত্রে the (play the piano), কিনতে a piano।",
+        "Omission: to school/hospital/church মূল কাজে, breakfast, cricket, Man is mortal, go home, in bed।",
+        "a few/a little = কিছু আছে, few/little = প্রায় নেই, the few/the little = সবকটা; fewer countable, less uncountable।",
+        "many a + singular verb; kind of + noun (a নয়); the একবার একজন, দুইবার দুজন।",
+        "Phrase: in a temper, a quarter to six, by the kilo, the truth/a lie, on the wane, in the wrong, get the upper hand।"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-12-article.pdf"
+    },
+    {
      "id": "english-grammar-overview",
      "title": "English Grammar Overview",
      "book": "",
