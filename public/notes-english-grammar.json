@@ -14198,6 +14198,2400 @@
      "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-20-group-verb.pdf"
     },
     {
+     "id": "tag-question",
+     "title": "21. Tag Question",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Tag Question",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "[[Tag question]] মানে statement-এর শেষে কমা দিয়ে ছোট্ট উল্টো-মেরুর প্রশ্ন জুড়ে দেওয়া — __affirmative statement হলে negative tag, negative statement হলে affirmative tag__; tag-এ থাকে শুধু [[auxiliary verb + subject-এর pronoun]] ★।"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে শুধু তিনটা জিনিস ধরার অভ্যাস করো: (১) statement-টা affirmative না negative, (২) কোন auxiliary verb আছে (না থাকলে tense অনুযায়ী do/does/did), (৩) subject-এর pronoun কী হবে। এই তিনটা ঠিক হলে বেশির ভাগ প্রশ্ন শেষ ★।",
+        "তারপর বিশেষ subject-গুলো আলাদা করে মুখস্থ করো: everybody/nobody/none = they, everything/nothing = it, there = there, I am = aren't I ★। পরীক্ষার ফাঁদ প্রায় সব এখানেই।",
+        "এরপর imperative-এর তিন রূপ: সাধারণ verb = will you, let's/let us = shall we, let me/him/her/them = will you ★।",
+        "শেষে negative-অর্থের শব্দের তালিকা (hardly, never, seldom, few, little, nobody...) আর a few/a little-এর উল্টো নিয়মটা ঝালিয়ে নাও ★।",
+        "প্রশ্ন সেটটা করার সময় প্রতিটা ভুল অপশনে নিজে বলো কেন ভুল — polarity, auxiliary, না pronoun। এই তিন কারণের বাইরে ভুল প্রায় নেই।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Tag question কী, গঠন কেমন ★",
+       "paras": [
+        "কথা বলার সময় আমরা অনেক সময় নিজের বক্তব্যের সমর্থন বা স্বীকৃতি চাই — বাংলায় 'তাই না?', 'তাই তো?', 'সেকি নয়?'। ইংরেজিতে statement-এর শেষে এই ছোট প্রশ্নাংশ জুড়ে দেওয়াকেই [[tag question]] বলে। এর আরেক নাম __Tail question / Mini question__; American ধাঁচে Tag question, British ধাঁচে [[Question tag]] বলা হয়।",
+        "গঠনটা সবসময় এক: [[মূল statement অপরিবর্তিত + কমা (,) + auxiliary verb + subject pronoun + ?]]। যেমন: You like mangoes, __don't you?__ / He is your best friend, __isn't he?__ ★। শেষের এই ছোট অংশটাই tag, প্রথম অংশটা statement।",
+        "মূল নিয়ম একটাই — __মেরু উল্টে যাবে__: statement affirmative (হ্যাঁ-বোধক) হলে tag negative, statement negative (না-বোধক) হলে tag affirmative ★। He will sing a song, __won't he?__ কিন্তু She has not completed the task, __has she?__",
+        "Tag-এর subject কখনো noun হয় না, সবসময় [[pronoun]] হয় — Rita হলে she, Nerob হলে he, the task হলে it, banks হলে they ★। আর tag-এর auxiliary verb মূল বাক্যের auxiliary-ই হয়; একাধিক auxiliary থাকলে [[প্রথমটা]] নিতে হয় — She could have been more discreet, __couldn't she?__ (have/been নয়) ★, Sifat has been studying since 2015, __hasn't he?__ ★।",
+        "Negative tag সবসময় [[contracted (সংক্ষিপ্ত) form]]-এ হয়: isn't, aren't, don't, doesn't, didn't, won't, can't, haven't, hasn't, hadn't, wasn't, weren't, shouldn't, wouldn't, couldn't, mustn't, shan't ★। ((will not she, is not he, cannot they — এই full form tag-এ চলে না)) ★।",
+        "আরেকটা বড় কথা: ((শুরুতে auxiliary দিয়ে গঠিত interrogative sentence-এর tag হয় না)) — Are you the new secretary, aren't you? এই গঠনটাই ভুল বলে পরীক্ষায় এসেছে ★। Tag হয় মূলত assertive statement-এর, কিছু ক্ষেত্রে imperative আর informal exclamatory-এর।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Auxiliary না থাকলে do/does/did ★",
+       "paras": [
+        "Statement-এ auxiliary verb না থাকলে, শুধু principal verb থাকলে (be verb ছাড়া), tense দেখে [[do/does/did]] আনতে হয় ★। Present indefinite-এ subject 3rd person singular হলে __doesn't__, বাকি সবার ক্ষেত্রে __don't__; past indefinite-এ সবার জন্য __didn't__।",
+        "উদাহরণগুলো পরীক্ষা থেকে: She knows you, __doesn't she?__ ★ / She often visits her home town, __doesn't she?__ ★ / Banks close at 4 p.m., __don't they?__ ★ / Universities close at 5 p.m., __don't they?__ ★ / You forgot my birthday, __didn't you?__ ★ / The girl broke the cup, __didn't she?__ ★ / It rained here yesterday, __didn't it?__ ★।",
+        "লক্ষ করো, verb-এর শেষে -s/-es থাকলেই doesn't-এর ইঙ্গিত: knows, visits, lags, dislikes, seems, looks, starts ★। He always lags behind, __doesn't he?__; He seems to be happy, __doesn't he?__ — এখানে ((to be দেখে isn't he বসানো ফাঁদ)), আসল main verb seems। একইভাবে She looks very beautiful today, __doesn't she?__; The party starts at 8 o'clock, __doesn't it?__ ★।",
+        "Negative দিকে: I don't like talking in the class, __do I?__ ★ — don't থাকলে tag-এ শুধু do। We didn't play very well today, __did we?__ ★।",
+        "Subject যৌগিক হলে pronoun-ও যৌগিক অর্থে হয়: You and I talked with professor yesterday, __didn't we?__ ★ — you and I = we।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Be verb, have verb আর 's/'ve/'d-এর আসল রূপ ★",
+       "paras": [
+        "Be verb (am/is/are/was/were) নিজেই auxiliary-এর কাজ করে: He is trying to give up smoking, __isn't he?__ ★ / For the boys the task was easy, __wasn't it?__ ★ — এখানে subject boys নয়, [[the task = it]]; ((weren't they ফাঁদ))। Kuakata was the place..., __wasn't it?__ ★ / The weather is better today, __isn't it?__ ★। Negative হলে: It isn't very hot today, __is it?__ ★ / The fan is not working, __is it?__ ★।",
+        "[[I am]]-এর negative tag বিশেষ: __aren't I__ (British, পরীক্ষায় মূল) অথবা __ain't I__ (American/informal) ★। I am late, __aren't I?__; I am going to fall in love, __aren't I / ain't I?__ — দুটো একসঙ্গে অপশনে থাকলে 'Both' উত্তর হয় ★। ((amn't I বলে কোনো শব্দ নেই)) — এটা বারবার ফাঁদ হিসেবে আসে ★। তবে I am not হলে tag স্বাভাবিক: I am not doing the same work, __am I?__",
+        "Have + past participle থাকলে have-ই auxiliary: They have tried but failed, __haven't they?__ ★ — ((failed দেখে didn't they ফাঁদ)), প্রথম অংশ have tried-ই ধরতে হবে। I have done my duty, __haven't I?__ ★ / They haven't visited the garden, __have they?__ ★ / This balm has lessened your pain, __hasn't it?__ ★।",
+        "সংক্ষিপ্ত রূপ চেনা জরুরি: [[__'s + past participle = has__, __'s + verb-ing/adjective = is__]] ★। It has been a long time since you've seen him, __hasn't it?__ ★ — It's been = It has been। He's doing it, __isn't he?__। একইভাবে [[__'ve = have__]]: They've had two children, __haven't they?__ ★ — ((had দেখে hadn't they ফাঁদ))। We have got a lot on our hands, __haven't we?__ ★ — have got-এ have auxiliary।",
+        "[[__'d__]] দুই রকম হতে পারে: 'd + past participle = had, 'd + base verb = would। You'd rather keep quiet about it, __wouldn't you?__ ★ — 'd rather = would rather। I'd help you if you came here, __wouldn't I?__",
+        "Have যখন [[main verb]] (অধিকার/থাকা অর্থে: have a pen, have two children, has an exam), তখন British ধাঁচে have দিয়েই tag হয় (haven't you?), American ধাঁচে do/does দিয়ে (don't you?)। পরীক্ষায় দুটোই দেখা যায়: We have another carton of milk, __haven't we?__ ★ কিন্তু Sonia has an exam tomorrow, __doesn't she?__ ★। অপশন দেখে ঠিক করতে হবে — যেটা অপশনে আছে সেটাই উত্তর।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Contracted negative form-এর ছক ★",
+       "rows": [
+        [
+         "মূল রূপ",
+         "Tag-এর রূপ",
+         "মূল রূপ",
+         "Tag-এর রূপ"
+        ],
+        [
+         "is not",
+         "isn't",
+         "will not",
+         "won't ★"
+        ],
+        [
+         "am not (I)",
+         "aren't I / ain't I ★",
+         "would not",
+         "wouldn't"
+        ],
+        [
+         "are not",
+         "aren't",
+         "could not",
+         "couldn't"
+        ],
+        [
+         "was not",
+         "wasn't",
+         "should not",
+         "shouldn't"
+        ],
+        [
+         "were not",
+         "weren't",
+         "shall not",
+         "shan't ★"
+        ],
+        [
+         "has not",
+         "hasn't",
+         "must not",
+         "mustn't"
+        ],
+        [
+         "have not",
+         "haven't",
+         "cannot",
+         "can't"
+        ],
+        [
+         "had not",
+         "hadn't",
+         "do not",
+         "don't"
+        ],
+        [
+         "does not",
+         "doesn't",
+         "did not",
+         "didn't"
+        ],
+        [
+         "ought to",
+         "oughtn't (shouldn't-ও চলে) ★",
+         "used to",
+         "didn't (usedn't কম) ★"
+        ],
+        [
+         "may",
+         "mayn't (কম ব্যবহৃত)",
+         "need (modal)",
+         "needn't ★"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Modal verb: can, could, will, shall, should, must, ought to, used to, need, dare ★",
+       "paras": [
+        "Modal verb থাকলে tag-এ সেই modal-ই ফিরে আসে: He can go to the university by bus, __can't he?__ ★ / People can't fly, __can they?__ ★ / Man cannot swim, __can he?__ ★ / We should obey our parents, __shouldn't we?__ ★ / We will go home soon, __won't we?__ ★ / She won't dance in the party, __will she?__ ★ / We won't be late, __will we?__ ★।",
+        "[[Will-এর negative won't, shall-এর negative shan't]] — এই দুটো আলাদা করে মনে রাখো ★। We shall go home, __shan't we?__ ★ / You will come to the meeting, __won't you?__ — ((willn't বলে কিছু নেই)) ★। She will be studying science, __won't she?__ ★ — প্রথম auxiliary will। You'll remember to call me, __won't you?__ ★।",
+        "[[Ought to]]-এর সরাসরি tag __oughtn't__: I ought to complain, __oughtn't I?__ ★। তবে shouldn't I-ও অর্থে গ্রহণযোগ্য এবং এক পরীক্ষায় সেটাই key ছিল ★ — অপশনে দুটোই থাকলে প্রশ্নকর্তার ধাঁচ বুঝতে হবে; সাধারণত ought থাকলে oughtn't-ই প্রত্যাশিত।",
+        "[[Used to]]-এর tag __didn't__ (usedn't খুব কম): He used to visit you regularly, __didn't he?__ ★ / He used to play football, __didn't he?__ ★।",
+        "[[Need]] দুই রকম ★: need-এর পরে noun বা to + verb থাকলে need [[main verb]], tag do/does দিয়ে — I need some books, __don't I?__ ★ / He needs to say something, __doesn't he?__। কিন্তু need-এর পরে সরাসরি base verb থাকলে (need + verb) need [[modal]], tag needn't — You need help me now, __needn't you?__ / He need fill up the blank, __needn't he?__। আবার needn't থাকলে tag-এ need: You needn't go, __need you?__",
+        "[[Has to / have to]] বাধ্যবাধকতা বোঝালে main verb-এর মতো আচরণ করে, tag do/does দিয়ে: He has to work hard to get higher salary, __doesn't he?__ ★ — ((এক বইয়ে hasn't he key দেওয়া ছিল, সেটা ভুল; অন্য বইয়ে doesn't he-ই উত্তর))। একইভাবে dare: He dare not do it, __dare he?__ (modal) কিন্তু He dares to do it, __doesn't he?__ (main verb)।",
+        "Modal-এর তালিকা মনে রাখো: can, could, shall, should, will, would, may, might, must, ought to, used to, need, dare ★। None of us can solve this problem, __can we?__ ★ — none of us = we, negative অর্থ বলে affirmative tag।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Negative অর্থের শব্দ: hardly, never, seldom, few, little... ★",
+       "paras": [
+        "কিছু শব্দ বাক্যে not না থাকলেও অর্থে negative করে দেয়। এগুলো থাকলে statement-কে [[negative ধরে affirmative tag]] করতে হয় ★: __hardly, scarcely, barely, rarely, seldom, never, nothing, neither, none, nobody, no one, few, little__।",
+        "পরীক্ষার উদাহরণ: Lily hardly helps her mother, __does she?__ ★ / He never goes out with his dog, __does he?__ ★ / It's hardly rained at all this summer, __has it?__ ★ — hardly + has rained, তাই has it। Nothing is impossible, __is it?__ / Nothing is certain, __is it?__ ★ — ((is that ফাঁদ))। A barking dog seldom bites, __does it?__",
+        "[[Few / little]] বনাম [[a few / a little]] — এটা সবচেয়ে সূক্ষ্ম ফাঁদ ★। Few = প্রায় নেই (negative), a few = কিছু আছে (affirmative)। Little = প্রায় নেই, a little = অল্প আছে। তাই: He has little hope, __has he?__ কিন্তু He has a little hope, __hasn't he?__। My friend has little money left, __has he?__ ★। Few persons are suitable, __are they?__ কিন্তু A few persons are suitable, __aren't they?__",
+        "সাবধান: ((a little time থাকলে tag negative হওয়ার কথা, কিন্তু এক বইয়ের প্রশ্নে সঠিক অপশনই ছিল না)) — এমন ত্রুটিপূর্ণ প্রশ্ন পরীক্ষায় এলে অপশনের মধ্যে সবচেয়ে কাছেরটা বাছতে হয়, তবে নিজের সেটে আমরা এমন প্রশ্ন রাখিনি।",
+        "Neither-ও negative: Neither of the stakeholders was happy, __were they?__ ★ — neither = they, was থাকলেও were।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "বিশেষ subject: everybody, nobody, everything, there, this/that, the + adjective ★",
+       "paras": [
+        "ব্যক্তিবাচক অনির্দিষ্ট pronoun — [[everybody, everyone, somebody, someone, anybody, anyone, nobody, no one, none]] — সবার tag pronoun [[__they__]] ★। আর they অনুযায়ী auxiliary-ও বদলে যায়: Everybody likes a flower, __don't they?__ ★ ((doesn't he নয়)) / Everybody was present there, __weren't they?__ ★ ((wasn't he নয়)) / Everyone should respect the teachers, __shouldn't they?__ ★।",
+        "এর মধ্যে nobody, no one, none, neither অর্থে negative, তাই tag affirmative: Nobody here likes that kind of music, __do they?__ ★ / Nobody phoned you, __did they?__ ★ / None is happy in this world, __are they?__ ★ — is থাকলেও are they। Nobody has eaten yet, __have they?__ ★ — has থাকলেও have they। কিন্তু of + noun/pronoun থাকলে of-এর পরেরটা অনুযায়ী: None of us can solve this, __can we?__ ★ / None of the problems can be solved, __can it?__ / Most of the people knew it, __didn't they?__",
+        "বস্তুবাচক অনির্দিষ্ট — [[everything, something, anything, nothing]] — pronoun [[__it__]] ★: Everything looked beautiful, __didn't it?__ ★ / Something is better than nothing, __isn't it?__ / Nothing can be possible without effort, __can it?__",
+        "[[There]] দিয়ে বাক্য শুরু হলে tag-এর subject-ও [[__there__]] ★: There has not been a great response to the sale, __has there?__ ★ / There are a few departments, __aren't there?__ ★ / There is something wrong with her, __isn't there?__। একইভাবে here, one, it, God/Allah subject হলে সেই শব্দটাই থাকে: One should follow one's condition, __shouldn't one?__ / Here is a phone number, __isn't here?__",
+        "[[This/that = it, these/those = they]] ★: This is not a party, __is it?__ ★ / This is my house, __isn't it?__ / These pictures are colorful, __aren't they?__ / That will be finished on time, __won't it?__",
+        "[[The + adjective]] = plural common noun, pronoun [[__they__]]: The brave are always respectable, __aren't they?__ / The rich are not always happy, __are they?__ / The unfed ought to be fed, __oughtn't they?__। কিন্তু the brave man হলে he।",
+        "Gerund, infinitive phrase বা clause subject হলে pronoun [[__it__]] ★: Telling lies is a great sin, __isn't it?__ ★ / Swimming in the river is good exercise, __isn't it?__ / What you said was fake, __wasn't it?__ / To speak with foreigners helps you, __doesn't it?__। Abstract noun-ও it: The mother in her arose, __didn't it?__ (মাতৃত্ব)। দেশের নাম সাধারণত it: Germany has won the match, __hasn't it?__ ★; তবে কাব্যিক/ঐতিহ্যগত ব্যবহারে দেশ, জাহাজ, প্রকৃতি she আর sun, death, time he হতে পারে — Bangladesh is my birthland, isn't she? / Death knows no time, does he? পরীক্ষায় সাধারণত it-ই নিরাপদ, অপশন দেখে ঠিক করো।",
+        "Possessive subject হলে head noun অনুযায়ী pronoun: The location of chairman's house is in front of my house, __isn't it?__ (location = it) / Ratul's academic career had been destroyed, __hadn't it?__ (career = it)। ((apostrophe-এর আগের ব্যক্তি দেখে he/she বসানো ফাঁদ))। Man সমগ্র মানবজাতি বোঝালে they: Man is mortal, __aren't they?__; Men hardly believe a liar, __do they?__ ★ ((do we ফাঁদ))।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Subject → tag pronoun ছক ★",
+       "rows": [
+        [
+         "Statement-এর subject",
+         "Tag pronoun",
+         "উদাহরণ"
+        ],
+        [
+         "everybody/everyone/somebody/anybody",
+         "they ★",
+         "Everybody likes a flower, don't they?"
+        ],
+        [
+         "nobody/no one/none/neither",
+         "they (+ affirmative tag) ★",
+         "Nobody phoned, did they?"
+        ],
+        [
+         "everything/something/anything/nothing",
+         "it ★",
+         "Everything looked beautiful, didn't it?"
+        ],
+        [
+         "there / here / one",
+         "there / here / one ★",
+         "There has not been..., has there?"
+        ],
+        [
+         "this/that",
+         "it",
+         "This is not a party, is it?"
+        ],
+        [
+         "these/those",
+         "they",
+         "These are colorful, aren't they?"
+        ],
+        [
+         "the + adjective",
+         "they",
+         "The brave are respectable, aren't they?"
+        ],
+        [
+         "gerund/infinitive/clause subject",
+         "it ★",
+         "Telling lies is a sin, isn't it?"
+        ],
+        [
+         "you and I",
+         "we ★",
+         "You and I talked, didn't we?"
+        ],
+        [
+         "none/most/some of + ব্যক্তি",
+         "they",
+         "Most of the people knew, didn't they?"
+        ],
+        [
+         "none/most/some of + বস্তু",
+         "it",
+         "None of the problems..., can it?"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Imperative sentence-এর tag ★",
+       "paras": [
+        "সাধারণ imperative (verb দিয়ে শুরু, আদেশ/অনুরোধ) হলে tag [[__will you__]] ★: Pass the salt, __will you?__ ★ / Love the poor, __will you?__ ★ / Shut the windows, __will you?__ ★ / Come and see me tomorrow, __will you?__ ★ / Give him a ring, __will you?__ ★ / Get me a glass of water, __will you?__ ★। আমন্ত্রণ/নরম অনুরোধে __won't you__ বেশি মানায়: Have a cup of tea, __won't you?__ ★ / Take a seat, __won't you?__। Please/kindly থাকলে will you/can you দুটোই চলে: Please stop talking, __will you?__ ★।",
+        "Negative imperative-এও [[__will you__]] ★: Don't forget, __will you?__ ★ / Don't make a noise, __will you?__ ★ / Do not hate the poor, __will you?__ / Never tell a lie, __will you?__। ((don't you / do you বসানো ফাঁদ))। Don't let him boss you about-এর tag-ও will you — অপশনে না থাকলে উত্তর none ★।",
+        "[[Let's / let us]] = প্রস্তাব (আমরা সবাই মিলে), tag [[__shall we__]] ★: Let's go home, __shall we?__ ★ / Let us have some tea, __shall we?__ ★ / Let us attend the party, __shall we?__ ★ / Let's sit under these trees, __shall we?__ ★। ((shan't we / will we ফাঁদ))।",
+        "কিন্তু [[let me / let him / let her / let them / let + নাম]] হলে প্রস্তাব নয়, অনুমতি চাওয়া — tag [[__will you__]] ★: Let him take the exam, __will you?__ ★ / Let me do the work, __will you?__ ★। Let me see, the bus goes at ten past, __doesn't it?__ ★ — এখানে আসল statement the bus goes, তাই সেই অনুযায়ী tag; ((let me দেখে will you ফাঁদ))।",
+        "[[Verb + you]] (thank you, wish you) আসলে assertive — ভেতরে I/we লুকানো: Thank you, __don't I?__ (I thank you) ★। কিন্তু verb-এর পরে অন্য object থাকলে imperative-ই: Give me water, __will you?__",
+        "Exclamatory-তে subject-verb না থাকলে __isn't it__: How odd, __isn't it?__ / What a pity, __isn't it?__। Subject-verb থাকলে সেই অনুযায়ী: What a fantastic idea it was, __wasn't it?__ / How beautiful the moon is, __isn't it?__"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Complex ও compound sentence: কোন clause অনুযায়ী tag? ★",
+       "paras": [
+        "সাধারণ নিয়ম: tag হয় [[main/principal clause]] অনুযায়ী, subordinate clause অনুযায়ী নয় ★। Kamal talks as if he knows everything, __doesn't he?__ ★ — talks অনুযায়ী, knows অনুযায়ী নয়। All's well that ends well, __isn't it?__ ★ — All is অনুযায়ী। If I take a public bus, I'll get late, __won't I?__ ★ — main clause I'll get late। When we arrived, they had gone home, __hadn't they?__ ★। It has been a long time since you've seen him, __hasn't it?__ ★। Unless he comes, I won't go, __will I?__",
+        "তবে [[I think / I believe / I know / I suppose]] + that-clause হলে tag সাধারণত [[subordinate clause]] অনুযায়ী হয়, কারণ জোরটা সেখানেই ★: I don't believe the election results will reflect..., __won't they?__ ★ / I think you love me, __don't you?__। কিন্তু subject I না হলে বা think-এ জোর থাকলে main clause-ও হতে পারে: You really think that those are kids..., __don't you?__ ★। অপশন দেখে বুঝতে হবে কোনটা চাওয়া হয়েছে।",
+        "I am afraid (= আমি দুঃখিত) দিয়ে শুরু হলে পরের অংশ অনুযায়ী: I am afraid, I will not be able to meet you, __will I?__ ★। একইভাবে I suppose, I hope-এর পরের অংশ।",
+        "লম্বা statement-এ tag কাছের/শেষ অংশ অনুযায়ী হতে পারে: You may think you know the answer but you don't, __do you?__ ★ — you don't অনুযায়ী। Upon entering the hall, he found everyone waiting, __didn't he?__ ★ — found অনুযায়ী। It was definitely right that you meant, __wasn't it?__ ★।",
+        "Compound sentence-এ (and/but দিয়ে দুই স্বাধীন clause) tag সাধারণত [[দ্বিতীয় clause]] অনুযায়ী: They have tried but failed, __haven't they?__ — এখানে প্রথম auxiliary have-ই মূল। Some went to the field and some came here, __didn't they?__",
+        "দুই শূন্যস্থানের প্রশ্নও আসে: We all long __for__ happiness, __don't__ we? ★ — long for = প্রত্যাশা করা, আর tag-এ don't। Upon __entering__ the hall, he found..., __didn't__ he? ★ — upon + verb-ing।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "পরীক্ষায় বারবার আসা বাক্য-ধাঁচ ★",
+       "paras": [
+        "I am late / I am going to fall in love / I'm right — __aren't I__ ★ (তিন বইয়েই বারবার)।",
+        "Let's go home / on a picnic / have tea / have a party — __shall we__ ★ (সবচেয়ে বেশি বার আসা ধাঁচ)।",
+        "Everybody likes/loves/hates... — __don't they__; Everybody was present — __weren't they__ ★।",
+        "Nobody here likes that kind of music — __do they__; Nobody phoned you — __did they__ ★।",
+        "There has not been a great response/demand — __has there__ ★।",
+        "You forgot my birthday — __didn't you__; You broke the machine — __didn't you__ ★।",
+        "She often visits her home town — __doesn't she__; He always lags behind — __doesn't he__ ★।",
+        "It rained here yesterday — __didn't it__; Everything looked beautiful — __didn't it__ ★।",
+        "All's well that ends well — __isn't it__; Kamal talks as if he knows everything — __doesn't he__ ★।",
+        "I ought to complain — __oughtn't I__ (shouldn't I-ও key হয়েছে); I need some books — __don't I__ ★।",
+        "He has to work hard — __doesn't he__ (hasn't he key ভুল ছিল); He used to visit — __didn't he__ ★।",
+        "Don't forget / Don't make a noise — __will you__; Let him/me do the work — __will you__ ★।",
+        "It's hardly rained — __has it__; He never goes out — __does he__; Lily hardly helps — __does she__ ★।",
+        "We won't be late — __will we__; She won't dance — __will she__; We shall go home — __shan't we__ ★।"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "I am late, amn't I?",
+         "amn't বলে শব্দ নেই",
+         "aren't I / ain't I ★"
+        ],
+        [
+         "Let's go home, shan't we? / will we?",
+         "let's = প্রস্তাব",
+         "shall we ★"
+        ],
+        [
+         "Let him do the work, shall we?",
+         "let him প্রস্তাব নয়",
+         "will you ★"
+        ],
+        [
+         "Everybody was present, wasn't he?",
+         "everybody = they",
+         "weren't they ★"
+        ],
+        [
+         "Nobody phoned, didn't they?",
+         "nobody negative অর্থ",
+         "did they ★"
+        ],
+        [
+         "None is happy, isn't it?",
+         "none = they + negative",
+         "are they ★"
+        ],
+        [
+         "Everything looked beautiful, didn't they?",
+         "everything = it",
+         "didn't it ★"
+        ],
+        [
+         "There has not been..., hasn't it?",
+         "there subject থাকেই",
+         "has there ★"
+        ],
+        [
+         "He never goes out, doesn't he?",
+         "never = negative",
+         "does he ★"
+        ],
+        [
+         "He has a little hope, has he?",
+         "a little = affirmative",
+         "hasn't he ★"
+        ],
+        [
+         "He has little hope, hasn't he?",
+         "little = প্রায় নেই",
+         "has he ★"
+        ],
+        [
+         "I need some books, needn't I?",
+         "need এখানে main verb",
+         "don't I ★"
+        ],
+        [
+         "He has to work hard, hasn't he?",
+         "has to main verb-এর মতো",
+         "doesn't he ★"
+        ],
+        [
+         "They've had two children, hadn't they?",
+         "'ve = have",
+         "haven't they ★"
+        ],
+        [
+         "It's been a long time, isn't it?",
+         "'s + been = has",
+         "hasn't it ★"
+        ],
+        [
+         "She could have been discreet, hadn't she?",
+         "প্রথম auxiliary could",
+         "couldn't she ★"
+        ],
+        [
+         "For the boys the task was easy, weren't they?",
+         "subject the task = it",
+         "wasn't it ★"
+        ],
+        [
+         "Kamal talks as if he knows, doesn't Kamal?",
+         "tag-এ pronoun, noun নয়",
+         "doesn't he ★"
+        ],
+        [
+         "She won't dance, will not she?",
+         "tag-এ full form নয়",
+         "will she ★"
+        ],
+        [
+         "People can't fly, cannot they?",
+         "cannot tag-এ নয়",
+         "can they ★"
+        ],
+        [
+         "Don't forget, do you?",
+         "negative imperative-এ will you",
+         "will you ★"
+        ],
+        [
+         "Thank you, will you?",
+         "verb + you = assertive",
+         "don't I ★"
+        ],
+        [
+         "Are you the secretary, aren't you?",
+         "interrogative-এর tag হয় না",
+         "tag হবে না ★"
+        ],
+        [
+         "Men hardly believe a liar, do we?",
+         "men = they, hardly negative",
+         "do they ★"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "[[Affirmative → negative tag, negative → affirmative tag]] — এই এক নিয়মেই অর্ধেক প্রশ্ন ★।",
+        "[[I am → aren't I/ain't I]], ((amn't I কখনো নয়)) ★।",
+        "[[Let's/let us → shall we]], [[let me/him/her/them → will you]], সাধারণ imperative → will you ★।",
+        "[[Everybody/nobody/none → they]] (auxiliary-ও they অনুযায়ী: don't/were/are/have they) ★।",
+        "[[Everything/nothing/gerund subject → it]]; [[there → there]] ★।",
+        "[[Hardly/never/seldom/few/little/nobody → affirmative tag]]; a few/a little হলে উল্টো ★।",
+        "Auxiliary না থাকলে present-এ do/does, past-এ did; একাধিক auxiliary থাকলে প্রথমটা ★।",
+        "[[Will → won't, shall → shan't]]; need main verb হলে don't/doesn't, modal হলে needn't; used to → didn't; ought to → oughtn't ★।",
+        "Complex sentence-এ main clause অনুযায়ী tag, কিন্তু I think/believe/know-এর পরে subordinate clause অনুযায়ী ★।",
+        "Tag-এ সবসময় contracted form + pronoun; full form (will not she) আর noun (doesn't Kamal) ভুল ★।"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "Statement affirmative? → negative tag। Negative বা hardly/never/few/little/nobody? → affirmative tag ★।",
+        "Auxiliary আছে? সেটাই নাও (প্রথমটা)। নেই? Present = do/does, past = did ★।",
+        "Pronoun: everybody/nobody/none = they, everything/nothing = it, there = there, this = it, these = they ★।",
+        "I am = aren't I; let's = shall we; let him/me = will you; imperative = will you ★।",
+        "Will = won't, shall = shan't, ought to = oughtn't, used to = didn't, need (noun/to) = don't/doesn't ★।",
+        "A few/a little = affirmative (negative tag); few/little = negative (affirmative tag) ★।",
+        "Main clause দেখো; I think/believe হলে পরের clause দেখো ★।",
+        "শেষ যাচাই: contracted form আছে তো? pronoun ঠিক তো? polarity উল্টেছে তো? ★"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-21-tag-question.pdf"
+    },
+    {
+     "id": "transformation-of-sentence",
+     "title": "22. Transformation of Sentence",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Transformation of Sentence",
+      "Sentence",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "[[Transformation of Sentence মানে বাক্যের অর্থ একদম না বদলে শুধু গঠন (structure) বদলে দেওয়া]] — assertive থেকে interrogative, affirmative থেকে negative, simple থেকে complex/compound, এক degree থেকে আরেক degree। পরীক্ষায় যাচাই হয় একটাই জিনিস: [[অর্থ ঠিক রেখে গঠন বদলাতে পারো কিনা]]। ★"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে দুই ভাগ আলাদা করো: (১) অর্থ অনুযায়ী বদল — assertive ↔ interrogative/exclamatory/imperative/optative আর affirmative ↔ negative; (২) গঠন অনুযায়ী বদল — simple ↔ complex ↔ compound। প্রশ্ন দেখলেই আগে বুঝো কোন ভাগের। ★",
+        "প্রতিটি বদলের [[চেনা শব্দজোড়া]] মুখস্থ করো: only → none but/nothing but, must → cannot but, always → never + বিপরীত শব্দ, everybody → who does not, nobody → who, as soon as → no sooner had...than, too...to → so...that cannot, though → but → in spite of, without + verb-ing → or → unless। এই জোড়াগুলোই পরীক্ষার ৮০% প্রশ্ন। ★",
+        "Simple/complex/compound চেনার একমাত্র মাপকাঠি [[finite verb-এর সংখ্যা]]: একটা finite verb = simple, principal + subordinate clause = complex, দুই বা ততোধিক principal clause co-ordinating conjunction দিয়ে যুক্ত = compound। বাক্য লম্বা হলেই complex নয়। ★",
+        "অপশন বাছার সময় আগে অর্থ মেলাও, তারপর গঠন। ((অর্থ বদলে যাওয়া অপশন যত সুন্দরই হোক, ভুল।)) তারপর দেখো চাওয়া গঠনটা (negative/interrogative/simple ইত্যাদি) সত্যিই হয়েছে কিনা।",
+        "Degree বদল (positive ↔ comparative ↔ superlative) আলাদা করে ঝালাই করো — transformation-এর ভেতরেও degree প্রশ্ন আসে: no other...as, very few...as, than any other, than most other। ★",
+        "শেষে উল্টো দিকটাও অনুশীলন করো: negative → affirmative, interrogative → assertive, exclamatory → assertive, complex → simple। পরীক্ষায় দুই দিক থেকেই আসে।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Transformation কী, কোথায় কোথায় বদল হয় ★",
+       "paras": [
+        "**মূল শর্ত: অর্থ অপরিবর্তিত**\n\nTransformation-এ বাক্যের শব্দ, গঠন, এমনকি parts of speech পর্যন্ত বদলাতে পারে, কিন্তু [[অন্তর্নিহিত অর্থ বদলানো যাবে না]]। Only Rina can do this sum আর None but Rina can do this sum — গঠনে একটা affirmative, আরেকটা negative, কিন্তু অর্থ হুবহু এক। এটাই এই অধ্যায়ের প্রাণ। ★",
+        "**অর্থ অনুযায়ী পাঁচ ধরন**\n\nবাক্য অর্থ অনুযায়ী পাঁচ প্রকার: __assertive/declarative__ (বিবৃতি: He is honest), __interrogative__ (প্রশ্ন: Is he honest?), __imperative__ (আদেশ/অনুরোধ: Be honest), __optative__ (ইচ্ছা/প্রার্থনা: May you be honest) আর __exclamatory__ (বিস্ময়: How honest he is!)। Assertive আবার দুই রূপের: __affirmative__ (হ্যাঁ-বোধক) ও __negative__ (না-বোধক)। ★",
+        "**গঠন অনুযায়ী তিন ধরন**\n\n__Simple__ = একটি subject + একটি finite verb (একটিমাত্র clause)। __Complex__ = একটি principal clause + এক বা একাধিক subordinate clause। __Compound__ = দুই বা ততোধিক principal clause, co-ordinating conjunction (and, but, or, nor, yet, so, therefore, else, otherwise) দিয়ে যুক্ত।",
+        "**আরও যেসব বদল transformation-এর আওতায়**\n\nDegree বদল (positive/comparative/superlative), voice বদল (active/passive), narration বদল (direct/indirect) আর parts of speech বদল (interchange) — এগুলোও অর্থ না বদলে গঠন বদল। Voice ও narration আলাদা টপিকে বিস্তারিত আছে; এখানে degree বদলটা রাখা হলো, কারণ transformation প্রশ্নে সরাসরি আসে। ★",
+        "**পরীক্ষায় প্রশ্নের ধরন**\n\nমূলত তিন রকম: (১) দেওয়া বাক্যের বদলানো রূপ বাছাই (make it negative/simple/complex...), (২) বাক্যের ধরন শনাক্তকরণ (which is a complex sentence?), (৩) শূন্যস্থানে সঠিক গঠনের অংশ বসানো (____ crowded place this is!)।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Assertive ↔ Interrogative ★",
+       "rows": [
+        [
+         "Assertive-এর অবস্থা",
+         "Interrogative করার নিয়ম",
+         "উদাহরণ"
+        ],
+        [
+         "Affirmative (সাধারণ)",
+         "Negative interrogative: auxiliary + n't + subject + verb + ?",
+         "She cooks rice. → Doesn't she cook rice? ★"
+        ],
+        [
+         "Negative",
+         "Affirmative interrogative: auxiliary + subject + verb + ? (not উঠে যায়)",
+         "He is not a singer. → Is he a singer?"
+        ],
+        [
+         "Be/have/modal verb আছে",
+         "ঐ verb-টাই subject-এর আগে, সঙ্গে not (affirmative হলে)",
+         "He has a dream. → Hasn't he a dream?"
+        ],
+        [
+         "Auxiliary নেই (present indefinite)",
+         "Don't/Doesn't + subject + V1 + ?",
+         "I do the work. → Don't I do the work? ★"
+        ],
+        [
+         "Auxiliary নেই (past indefinite)",
+         "Didn't + subject + V1 + ?",
+         "He came home yesterday. → Didn't he come home yesterday? ★"
+        ],
+        [
+         "Everybody/everyone/all + verb",
+         "Who + doesn't/don't/didn't + V1 + ?",
+         "Everybody hates a liar. → Who does not hate a liar? ★"
+        ],
+        [
+         "Nobody/none/no one + verb",
+         "Who + verb + ? অথবা Auxiliary + anybody/anyone + V1 + ?",
+         "Nobody believes a liar. → Who believes a liar? ★"
+        ],
+        [
+         "Never আছে",
+         "Never → ever, auxiliary subject-এর আগে",
+         "I never drink tea. → Do I ever drink tea?"
+        ],
+        [
+         "Nothing আছে",
+         "Nothing → anything",
+         "She has nothing to say. → Has she anything to say?"
+        ],
+        [
+         "Complex sentence",
+         "শুধু main clause-কে interrogative করো",
+         "If you say, I will do it. → Won't I do it if you say?"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Interrogative-এর খুঁটিনাটি ★",
+       "paras": [
+        "**কেন negative interrogative?**\n\nAssertive affirmative হলে interrogative-টা negative আকারের হয়, কারণ প্রশ্নটা আসলে বিবৃতিটাকেই জোর দিয়ে বলছে: Everybody knows this → [[Who does not know this?]] অর্থ: সবাই জানে। উল্টোদিকে assertive negative হলে interrogative affirmative হয়: Nobody believes a liar → Who believes a liar? অর্থ: কেউ বিশ্বাস করে না। ★",
+        "**Do/does/did এলে main verb V1**\n\nDoesn't she __cook__ rice? (cooks নয়), Didn't he __come__? (came নয়)। ((Auxiliary-ই tense বহন করে, main verb সবসময় base form।)) ★",
+        "**সবার/কারো নয় — who-এর খেলা**\n\nEverybody/all থাকলে who-এর পরে negative (Who does not...?), nobody/none থাকলে who-এর পরে affirmative (Who believes...?)। এই উল্টোটা গুলিয়ে ফেলাই সবচেয়ে সাধারণ ভুল। ★",
+        "**Interrogative থেকে assertive (উল্টো পথ)**\n\nCan their glory ever fade? → Their glory can [[never]] fade। Who does not love flowers? → All love flowers। প্রশ্নের ever → assertive-এ never, anybody → nobody/everybody প্রসঙ্গ অনুযায়ী। ★",
+        "**There is little...**\n\nLittle নিজেই negative অর্থের, তাই interrogative-এ not আসে: There is little milk in the glass → [[Isn't there little milk in the glass?]] ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Affirmative ↔ Negative: চেনা শব্দজোড়া ★",
+       "rows": [
+        [
+         "Affirmative-এ যা থাকে",
+         "Negative-এ যা হয়",
+         "উদাহরণ"
+        ],
+        [
+         "only/alone + ব্যক্তি",
+         "none but + ব্যক্তি",
+         "Only Rina can do this sum. → None but Rina can do this sum. ★"
+        ],
+        [
+         "only + বস্তু",
+         "nothing but + বস্তু",
+         "I need only a car. → I need nothing but a car."
+        ],
+        [
+         "only + সংখ্যা/বয়স",
+         "not more than + সংখ্যা",
+         "She is only ten. → She is not more than ten."
+        ],
+        [
+         "must / have to",
+         "cannot but + V1 / cannot help + verb-ing",
+         "I must do this. → I cannot but do this. ★"
+        ],
+        [
+         "had to",
+         "could not but + V1 / could not help + verb-ing",
+         "He had to serve. → He could not but serve."
+        ],
+        [
+         "always + verb",
+         "never + বিপরীত verb/শব্দ",
+         "She always tells the truth. → She never tells a lie. ★"
+        ],
+        [
+         "sometimes",
+         "not always + বিপরীত শব্দ",
+         "She is sometimes unhappy. → She is not always happy."
+        ],
+        [
+         "every + noun + verb",
+         "There is no + noun + but/who does not + verb",
+         "Every mother loves her child. → There is no mother but loves her child. ★"
+        ],
+        [
+         "every + noun + has/have",
+         "There is no + noun + without + noun",
+         "Every rose has a thorn. → There is no rose without a thorn. ★"
+        ],
+        [
+         "as soon as + past, past",
+         "No sooner had + subject + V3 + than + past",
+         "As soon as he saw me, he ran away. → No sooner had he seen me than he ran away. ★"
+        ],
+        [
+         "both...and",
+         "not only...but also",
+         "I like both tea and coffee. → I like not only tea but also coffee."
+        ],
+        [
+         "too...to",
+         "so...that + cannot/could not",
+         "He is too weak to walk. → He is so weak that he cannot walk. ★"
+        ],
+        [
+         "much (জ্ঞান/টাকা)",
+         "not a little / not little",
+         "He has much money. → He has not a little money. ★"
+        ],
+        [
+         "সাধারণ adjective/verb",
+         "not + বিপরীত শব্দ (antonym)",
+         "He is honest. → He is not dishonest. / Man is mortal. → Man is not immortal. ★"
+        ],
+        [
+         "comparative (A is greater than B)",
+         "B is not as/so + positive + as A",
+         "He is greater than I. → I am not as great as he. ★"
+        ],
+        [
+         "the + superlative",
+         "No other + noun + verb + as/so + positive + as + subject",
+         "He is the best boy. → No other boy is as good as he. ★"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Affirmative ↔ Negative: আরও নিয়ম ★",
+       "paras": [
+        "**বিপরীত শব্দের ভাণ্ডার**\n\nসাধারণ নিয়মে not-এর সঙ্গে antonym বসে, তাই জোড়াগুলো জানা জরুরি: honest–dishonest, mortal–immortal, wise–unwise/foolish, present–absent, remember–forget, love–hate, admit–deny, obey–disobey, punctual–late, truth–lie, always–never, everybody–nobody, all–none, often–rarely/seldom। Everybody should admit the truth → [[Nobody should deny the truth]] — everybody → nobody আর admit → deny, দুটোই বদলেছে। ★",
+        "**Universal truth-এর negative**\n\nচিরন্তন/বৈজ্ঞানিক সত্যে সরাসরি not বসালে অর্থ মিথ্যা হয়ে যায়, তাই শুরুতে [[It is not that]] + negative অংশ, অথবা [[We cannot deny that]] + মূল বাক্য: The earth is round → It is not that the earth is not round।",
+        "**Unless ↔ affirmative**\n\nUnless you move, you will die → [[Move or die]] / To escape death, you should move। Unless = if not; affirmative করতে or দিয়ে compound বা to-infinitive দিয়ে simple করা হয়। ★",
+        "**Negative থেকে affirmative (উল্টো পথ)**\n\nNone should deny the truth → Everybody should [[admit]] the truth। Nobody is absolutely happy → Everybody is [[more or less]] unhappy। He does not often visit → He [[rarely]] visits। There is nobody who will not die → Everybody will die। মূল কৌশল একই: negative শব্দ তুলে বিপরীত affirmative শব্দ। ★",
+        "**Both...and ↔ not only...but also**\n\nদুটো subject যুক্ত হলে verb বসে দ্বিতীয় subject অনুযায়ী: Not only you but also your friend __has__ known it। আর not only বাক্যের শুরুতে এলে inversion হয়: Not only __are__ whales the largest animals... ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Assertive ↔ Exclamatory ★",
+       "rows": [
+        [
+         "Assertive-এর গঠন",
+         "Exclamatory রূপ",
+         "উদাহরণ"
+        ],
+        [
+         "very + adjective (article নেই)",
+         "How + adjective + subject + verb + !",
+         "The garden is very beautiful. → How beautiful the garden is! ★"
+        ],
+        [
+         "a/an + adjective + noun",
+         "What + a/an + adjective + noun + subject + verb + !",
+         "This is a very peaceful place. → What a peaceful place this is! ★"
+        ],
+        [
+         "a most + adjective + noun",
+         "What + an/a + adjective + noun...! (most উঠে যায়)",
+         "He leads a most unhappy life. → What an unhappy life he leads! ★"
+        ],
+        [
+         "very + adverb",
+         "How + adverb + subject + verb + !",
+         "My hair grows very fast. → How fast my hair grows!"
+        ],
+        [
+         "It is a matter of joy that...",
+         "Hurrah! + বাকি অংশ",
+         "It is a matter of joy that we have won. → Hurrah! We have won."
+        ],
+        [
+         "It is a matter of sorrow that...",
+         "Alas! + বাকি অংশ",
+         "It is a matter of sorrow that he is dead. → Alas! He is dead."
+        ],
+        [
+         "It is shameful that...",
+         "Fie! + বাকি অংশ",
+         "It is shameful that you cheat. → Fie! You cheat."
+        ],
+        [
+         "I wish + past/perfect",
+         "If / Would that / Had + subject...!",
+         "I wish I had died. → If I had died! / I wish I had the wings of a bird. → Had I the wings of a bird! ★"
+        ],
+        [
+         "so/such দিয়ে জোর",
+         "Subject + verb + so + adjective! / such + noun phrase!",
+         "His gift was amazing. → His gift was so amazing!"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Exclamatory, Imperative, Optative ★",
+       "paras": [
+        "**How নাকি What — article-ই ঠিক করে**\n\nAdjective-এর আগে a/an থাকলে __What a/an__, না থাকলে __How__: What a charming scenery it is! কিন্তু How charming the scenery is! ((What beautiful eyes she has! — এখানে noun থাকায় what, how নয়।)) আর শূন্যস্থানে ____ crowded place this is! হলে উত্তর What a। ★",
+        "**Exclamatory থেকে assertive**\n\nHow/What তুলে very বসাও, subject-verb স্বাভাবিক ক্রমে আনো, শেষে full stop: How beautiful night it is! → It is a very beautiful night। What an excellent idea! → It is a very excellent idea। Had I the wings of a bird! → [[I wish I had]] the wings of a bird। Would that I could fly! → I wish I could fly। ★",
+        "**Assertive → Imperative**\n\nYou দিয়ে শুরু affirmative হলে Please/Kindly + V1 বা সরাসরি V1: You finish the work → Please finish the work। Negative হলে Don't/Never + V1: You should not laugh at the poor → Don't laugh at the poor; You should never hate the innocent → Never hate the innocent।",
+        "**Let দিয়ে imperative**\n\nপ্রথম/তৃতীয় person হলে Let + object form + V1: He sings a song → Let him sing a song। We দিয়ে প্রস্তাব: Let us go out (We shall go out-এর imperative)। ((Let-এর পরে সবসময় object form: let me/him/her/us, কখনো let I/he নয়।)) ★",
+        "**Assertive → Optative**\n\nশুরুতে May বসালেই optative: You will prosper in life → May you prosper in life। May Allah help you, May you live long — এগুলো optative। উল্টোদিকে May our team win the World Cup-এর assertive: I wish our team could win the World Cup। ★",
+        "**চেনার ফাঁদ: Thank you, Let me go**\n\nThank you / Wish you best of luck — verb-এর পরে you object থাকায় এগুলো assertive। কিন্তু Let me go imperative, কারণ let দিয়ে অনুমতি চাওয়া হচ্ছে। Don't make a noise, Come with me, Stand up, Open at page 50 — সব imperative। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Simple ↔ Complex ↔ Compound: সাহায্যকারী ছক ★",
+       "rows": [
+        [
+         "Simple-এ যা থাকে",
+         "Complex-এ যা হয়",
+         "Compound-এ যা হয়"
+        ],
+        [
+         "Present/perfect participle (verb-ing / having + V3)",
+         "When/After/As/Since + clause",
+         "And দিয়ে দুই principal clause"
+        ],
+        [
+         "Because of / owing to + noun",
+         "Since/As/Because + clause",
+         "And/so দিয়ে যুক্ত (কারণ + ফল)"
+        ],
+        [
+         "In spite of / despite + noun/verb-ing",
+         "Though/Although + clause",
+         "But দিয়ে যুক্ত ★"
+        ],
+        [
+         "By + verb-ing / in case of + verb-ing",
+         "If + affirmative clause",
+         "Imperative + and + বাকি অংশ"
+        ],
+        [
+         "Without + verb-ing",
+         "Unless + affirmative / If + negative clause",
+         "Imperative + or + বাকি অংশ ★"
+        ],
+        [
+         "Too + adjective + to + verb",
+         "So + adjective + that + subject + cannot/could not + verb",
+         "Very + adjective + and + subject + cannot + verb"
+        ],
+        [
+         "Adjective + enough + to + verb",
+         "So + adjective + that + subject + can + verb",
+         "Very + adjective + and + subject + can + verb"
+        ],
+        [
+         "To-infinitive / in order to (উদ্দেশ্য)",
+         "So that / in order that + subject + can/may + verb",
+         "And + subject + want to + verb"
+        ],
+        [
+         "Noun phrase (his name, the reason of...)",
+         "That/wh-word দিয়ে noun clause (what his name is, why he is silent)",
+         "And দিয়ে আলাদা clause"
+        ],
+        [
+         "Adjective/participle + noun (a rolling stone)",
+         "Who/which/that দিয়ে adjective clause (a stone that rolls)",
+         "And + pronoun (a stone and it rolls)"
+        ],
+        [
+         "Besides + verb-ing/noun",
+         "While + clause",
+         "Not only...but also ★"
+        ],
+        [
+         "Present participle + instantly",
+         "No sooner had...than / As soon as",
+         "And + instantly"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Simple, Complex, Compound চেনা ★",
+       "paras": [
+        "**Finite verb গুনলেই উত্তর**\n\nযে verb subject-এর person/number/tense অনুযায়ী বদলায় তাই finite। বাক্যে finite verb একটা হলে simple — বাক্য যত লম্বাই হোক: Besides being a brilliant student she __is__ a social worker (finite একটাই is, being non-finite) = simple। Killing the bird, the old man __brought__ bad luck = simple। The South Pole is too cold for human beings to live in = simple (too...to)। ★",
+        "**Complex-এর চিহ্ন**\n\nSubordinating conjunction বা relative pronoun থাকলেই complex: though, although, if, unless, since, as, because, when, while, where, that, who, which, what, so that, in order that, lest, till, until, as if। I know __who__ he is, If you read, you will learn, Though he was very rich, he was still very unhappy — সব complex। ★",
+        "**Compound-এর চিহ্ন: FANBOYS**\n\nFor, and, nor, but, or, yet, so — এছাড়া therefore, else, otherwise, not only...but also, either...or, neither...nor, both...and। We must not be late, __else__ we will miss the train = compound। Do or die = compound (দুই imperative clause or দিয়ে যুক্ত)। He had many acquaintances __but__ few really close friends = compound। ★",
+        "**ফাঁদ: but সবসময় compound নয়**\n\nThere is no mother __but__ loves her child — এখানে but মানে who does not (relative pronoun-এর কাজ), তাই বাক্যটা [[complex]]। আবার and থাকলেই compound নয়: He ate rice and came to school — এক subject, দুই verb, এক clause = অনেক বইয়ে compound ধরা হয়; কিন্তু I saw him going to market simple। Subject এক না দুই, clause এক না দুই — সেটাই দেখো। ★",
+        "**ফাঁদ: participle দিয়ে শুরু**\n\nJumping up he ran away, The water being hot I could not drink, Having reached London he will attend — participle phrase + এক finite verb = [[simple]]। Since the water was hot, I could not drink it = complex। এই জোড়াটা পরীক্ষায় বারবার আসে। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Simple ↔ Complex: phrase থেকে clause, clause থেকে phrase ★",
+       "paras": [
+        "**Participle ↔ when/as/since clause**\n\nদুই কাজ প্রায় একসঙ্গে হলে simple-এ present participle, ব্যবধান বেশি হলে perfect participle (having + V3): Seeing the police, the thief ran away = When the thief saw the police, he ran away। The sun having set, we reached home = When the sun had set, we reached home। কারণ বোঝালে since/as: The water being very hot, I could not drink it = Since the water was very hot, I could not drink it। ★",
+        "**Noun phrase ↔ noun clause**\n\nI know her name = I know [[what her name is]]। I do not know the cause of his silence = I do not know [[why he is silent]]। He confessed his guilt = He confessed [[that he was guilty]]। উল্টোদিকে clause সংকুচিত করে phrase: I know that Jim is an honest boy = I know Jim [[to be]] an honest boy; He said that he was innocent = He declared his innocence; He died in the village where he was born = He died in his [[native]] village। ★",
+        "**Adjective phrase ↔ adjective clause**\n\nA rolling stone gathers no moss = A stone [[that rolls]] gathers no moss। Mecca is the birthplace of the Holy Prophet = Mecca is the place [[where]] the Holy Prophet was born। Our house is close to the school = The house [[in which we live]] is close to the school। উল্টো: He gave a dress which was expensive = He gave me an expensive dress। ★",
+        "**Too...to ↔ so...that, enough to ↔ so...that can**\n\nHe is too weak to walk = He is so weak that he [[cannot]] walk। The grass was so wet that we could not sit on it = The grass was [[too wet for us to sit on]]। I am strong enough to face you = I am so strong that I [[can]] face you। ((Too...to মানেই negative অর্থ, enough to মানেই positive সামর্থ্য।)) ★",
+        "**উদ্দেশ্য: to-infinitive ↔ so that**\n\nHe works hard to prosper in life = He works hard [[so that]] he can prosper in life। We should read books to gain knowledge = We should read books so that we can gain knowledge। Lest দিয়ে: I went by taxi to avoid missing the train = I went by taxi [[lest]] I should miss the train। ★",
+        "**ঋতু/সময়: in + noun ↔ when it is**\n\nIn spring, the cuckoo sings = [[When it is spring]], the cuckoo sings। When we woke up, it was raining = At the time of waking, it was raining (simple)। Five years have passed since his father died = His father died [[five years ago]] (simple)। ★",
+        "**Want/wish + object + infinitive ↔ that + should**\n\nDoes he wish me to go? = Does he wish [[that I should go]]? He wants that I should go = He wants [[me to go]] (simple)। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Compound ↔ Simple/Complex: and, but, or-এর খেলা ★",
+       "paras": [
+        "**And যুক্ত দুই কাজ → participle দিয়ে simple**\n\nHe shut the door and went out = [[Shutting the door]], he went out। I had done the work and went home = [[Having done]] the work, I went home। I saw him going to market-এর compound: I saw him [[and he was]] going to market। ★",
+        "**But ↔ though ↔ in spite of**\n\nHe is poor but honest (compound) = [[Though]] he is poor, he is honest (complex) = [[In spite of his poverty]], he is honest (simple)। একইভাবে: Though he tried hard, he failed → He tried hard but failed। ((Though/although-এর সঙ্গে but/so আবার বসে না: Though he is strong, he is lazy — but/yet নয়।)) ★",
+        "**Or ↔ without/unless ↔ if not**\n\nDo or die (compound) = [[Without doing]] you will die (simple) = [[Unless you do]], you will die / If you do not do, you will die (complex)। Move and die = [[By moving]] you will die। Study well or you will fail = In case of your not studying well you will fail। Work hard or you will not succeed = Unless you work hard, you will not succeed। ★",
+        "**শর্তে imperative + or/and**\n\nIf you speak the truth, I will let you go = [[Speak the truth, and]] I will let you go। I will kill you if you don't speak the truth = Speak the truth [[or]] I will kill you। Subject তৃতীয় person হলে let: If he does not move, he will die = [[Let him move or]] he will die। ★",
+        "**Besides ↔ not only...but also**\n\nBesides going to the book fair, I bought a number of books (simple) = [[I not only went]] to the book fair [[but also bought]] a number of books (compound)। Besides robbing the poor child, he also murdered her — এক finite verb বলে simple। ★",
+        "**So/therefore যুক্ত ফল → কারণের phrase**\n\nThe boy was diligent, so the teacher praised him = The teacher praised the boy [[for his diligence]] (simple)। The student was disobedient and so the teacher punished him = The teacher punished the student [[for disobedience]]। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Degree বদল: Positive ↔ Comparative ↔ Superlative ★",
+       "rows": [
+        [
+         "কোন রূপ থেকে",
+         "গঠন",
+         "উদাহরণ"
+        ],
+        [
+         "Positive: as + adjective + as",
+         "Comparative: not + comparative + than (দ্বিতীয় subject আগে)",
+         "He is as clever as a fox. → A fox is not cleverer than he. ★"
+        ],
+        [
+         "Positive: very few + plural + verb + as...as",
+         "Comparative: comparative + than most other + plural",
+         "Very few boys are as industrious as Zaman. → Zaman is more industrious than most other boys. ★"
+        ],
+        [
+         "Positive: no other + singular + verb + as...as",
+         "Comparative: comparative + than any other + singular",
+         "No other boy is as good as he. → He is better than any other boy."
+        ],
+        [
+         "Comparative: comparative + than any other",
+         "Superlative: the + superlative + in/of",
+         "He is better than any other boy in the class. → He is the best boy in the class."
+        ],
+        [
+         "Superlative: one of the + superlative + plural",
+         "Positive: very few + plural + verb + as...as",
+         "Metro rail is one of the greatest achievements. → Very few achievements are as great as Metro rail."
+        ],
+        [
+         "Superlative: the + superlative (একক)",
+         "Positive: no other + noun + as...as / Comparative: than any other",
+         "He is the best boy. → No other boy is as good as he. ★"
+        ],
+        [
+         "Comparative: A is taller than B",
+         "Negative positive: B is not so/as + positive + as A",
+         "Neela is taller than Bushra. → Bushra is not so tall as Neela. ★"
+        ],
+        [
+         "Less + positive + than",
+         "Not as/so + positive + as",
+         "He is less wise than you. → He is not so wise as you."
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "আরও কিছু চেনা বদল ★",
+       "paras": [
+        "**Interchange of parts of speech**\n\nঅর্থ না বদলে শব্দের শ্রেণি বদল: He is a meritorious boy = He is a boy who has merit (adjective → noun clause)। Certainly, I shall stand by you = It is certain that I shall stand by you (adverb → adjective clause)। It is beyond doubt that he is brave = Undoubtedly he is a brave man।",
+        "**Affirmative/negative agreement (so, neither)**\n\nহ্যাঁ-বোধক বাক্যের সঙ্গে একমত হলে so/too/also: She took pictures, and [[so did I]]। না-বোধকের সঙ্গে neither/nor/either: I can't ride a bike, [[neither can I]]; My friend does not like fish and [[neither do I]]। ((Neither-এর পরে auxiliary + subject, either বসে বাক্যের শেষে not-এর সঙ্গে।)) ★",
+        "**Inversion-ঘেঁষা বদল**\n\nNo sooner had..., Hardly had..., Not only...but also বাক্যের শুরুতে এলে auxiliary subject-এর আগে বসে। Seldom did I see such an awesome scenery — seldom দিয়ে শুরু হলে inversion বাধ্যতামূলক। এগুলো transformation প্রশ্নের অপশনে ফাঁদ হিসেবে থাকে। ★",
+        "**Voice ও narration-ও transformation**\n\nActive ↔ passive আর direct ↔ indirect-ও অর্থ না বদলে গঠন বদল — তবে সেগুলোর নিয়ম আলাদা টপিকে (Voice, Narration) বিস্তারিত দেওয়া আছে। Transformation প্রশ্নে মাঝে মাঝে মিশে আসে: 'I heard that she was singing'-এর simple: I heard her singing।"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "items": [
+        "((অর্থ বদলে যাওয়া অপশন)) — গঠন ঠিক হলেও অর্থ বদলালে ভুল। যেমন Only Rina can do this sum-এর negative Only Rina cannot do this sum নয়। ★",
+        "((Everybody → who does not, nobody → who)) — উল্টো করে ফেলা সবচেয়ে সাধারণ ভুল।",
+        "((Do/does/did-এর পরে verb-এর past/স-যুক্ত রূপ)) — Didn't he came নয়, Didn't he come।",
+        "((How a / What beautiful)) — article থাকলে What a/an, না থাকলে How। What beautiful eyes she has! (noun আছে বলে what)। ★",
+        "((Though-এর সঙ্গে but/yet/so)) — Though he is poor, he is honest; but বসালে ভুল। But থাকলে though উঠে যাবে। ★",
+        "((লম্বা বাক্য মানেই complex নয়)) — participle/phrase যতই থাকুক, finite verb একটা হলে simple।",
+        "((But দেখলেই compound নয়)) — There is no mother but loves her child = complex (but = who does not)।",
+        "((Too...to-কে positive ভাবা)) — too weak to walk মানেই হাঁটতে পারে না; so...that cannot দিয়ে বদল হয়।",
+        "((In spite of-এর পরে clause)) — In spite of he is poor নয়; In spite of his poverty / being poor। Despite-এর সঙ্গে of বসে না। ★",
+        "((None but-এর জায়গায় nothing but ব্যক্তির ক্ষেত্রে)) — ব্যক্তি হলে none but, বস্তু হলে nothing but, সংখ্যা হলে not more than।",
+        "((No sooner...when)) — no sooner-এর সঙ্গে than, hardly/scarcely-এর সঙ্গে when। গুলিয়ে ফেললেই ভুল। ★",
+        "((Let-এর পরে subject form)) — Let he go নয়, Let him go।"
+       ]
+      },
+      {
+       "type": "important",
+       "title": "গুরুত্বপূর্ণ",
+       "items": [
+        "চেনা জোড়া: only → none but/nothing but/not more than; must → cannot but/cannot help + verb-ing; always → never + antonym; as soon as → no sooner had...than। ★",
+        "Every + noun → There is no + noun + but/who does not; every + has → There is no + noun + without। ★",
+        "Assertive affirmative → negative interrogative; everybody → Who does not...?; nobody → Who...? ★",
+        "How + adjective (article নেই) বনাম What a/an + adjective + noun। ★",
+        "Finite verb একটা = simple; subordinate conjunction/relative pronoun = complex; FANBOYS দিয়ে দুই principal clause = compound। ★",
+        "Though (complex) ↔ but (compound) ↔ in spite of/despite (simple) — এই ত্রিভুজটা সবচেয়ে বেশি আসে। ★",
+        "Or (compound) ↔ without + verb-ing (simple) ↔ unless/if not (complex); and (compound) ↔ by + verb-ing (simple) ↔ if (complex)। ★",
+        "Too...to (simple) ↔ so...that cannot (complex); enough to ↔ so...that can। ★",
+        "Noun phrase ↔ noun clause: her name ↔ what her name is; the reason of his silence ↔ why he is silent। ★",
+        "Degree: no other...as (positive) ↔ than any other (comparative) ↔ the + superlative; very few...as ↔ than most other ↔ one of the + superlative। ★"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "অর্থ এক, গঠন বদল — এটাই transformation। অপশনে আগে অর্থ মেলাও।",
+        "Only → none but (ব্যক্তি) / nothing but (বস্তু) / not more than (সংখ্যা)।",
+        "Must → cannot but + V1 / cannot help + verb-ing; had to → could not but।",
+        "Always → never + বিপরীত শব্দ; sometimes → not always; often-এর negative rarely।",
+        "Every mother loves → There is no mother but loves; Every rose has → There is no rose without।",
+        "As soon as → No sooner had + V3 + than; hardly/scarcely → when।",
+        "Everybody knows → Who does not know? Nobody believes → Who believes?",
+        "How beautiful the garden is! (article নেই) — What a peaceful place this is! (a/an আছে)।",
+        "Had I the wings...! = I wish I had...; Would that...! = I wish...; May you... = optative।",
+        "Simple = এক finite verb; complex = principal + subordinate; compound = principal + FANBOYS + principal।",
+        "Though he is poor, he is honest = He is poor but honest = In spite of his poverty, he is honest।",
+        "Do or die = Without doing you will die = Unless you do, you will die। Move and die = By moving you will die।",
+        "Too weak to walk = so weak that he cannot walk; strong enough = so strong that he can।",
+        "I know her name = I know what her name is; a rolling stone = a stone that rolls।",
+        "No other boy is as good as he = He is better than any other boy = He is the best boy।",
+        "Very few boys are as industrious as Zaman = Zaman is more industrious than most other boys।"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-22-transformation.pdf"
+    },
+    {
+     "id": "phrase-and-clause",
+     "title": "23. Phrase ও Clause",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Phrase",
+      "Clause",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "[[Phrase-এ finite verb থাকে না, clause-এ subject + finite verb থাকে]] — আর দুটোরই নাম ঠিক হয় [[বাক্যে তারা কোন parts of speech-এর কাজ করছে]] তা দেখে: noun-এর কাজ করলে noun phrase/clause, noun-কে modify করলে adjective phrase/clause, verb-কে modify করলে adverbial phrase/clause। ★"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে underlined অংশে finite verb আছে কিনা দেখো: __finite verb নেই = phrase__, __subject + finite verb আছে = clause__। এই এক পরীক্ষায় অর্ধেক অপশন বাদ পড়ে যায়। ★",
+        "তারপর কাজ (function) ধরো: অংশটা বাক্যের subject/object/complement হলে __noun__; আগের noun/pronoun সম্পর্কে বাড়তি তথ্য দিলে __adjective__; verb-কে how/when/where/why দিয়ে modify করলে __adverbial__। ★",
+        "গঠন (structure) আর কাজ (function) আলাদা রাখো: __in front of me__ গঠনে prepositional phrase, কিন্তু verb-কে modify করলে কাজে adverbial, noun-কে modify করলে কাজে adjective। অপশনে দুটোই থাকলে প্রশ্নে 'functionally' আছে কিনা দেখো। ★",
+        "Clause marker দেখে সিদ্ধান্ত নিও না: __where/why/when__ noun clause-ও হতে পারে, adjective clause-ও, adverb clause-ও — আগের শব্দ আর বাক্যে অবস্থানই ঠিক করে কোনটা। ★",
+        "Relative pronoun (who/which/that) উহ্য থাকতে পারে: The book __I lost__ = adjective clause, যদিও who/which/that নেই। ★",
+        "শেষে বারবার আসা বাক্যগুলো ঝালাই করো: To win a prize (noun phrase), with great speed (adverb phrase), in the room (adjective/adverbial — অবস্থান অনুযায়ী), Strike while the iron is hot (adverbial clause), I know where he lives (noun clause)।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Phrase বনাম Clause — মূল পার্থক্য ★",
+       "paras": [
+        "**Phrase (শব্দগুচ্ছ)**\n\nদুই বা ততোধিক শব্দ মিলে যখন একটি মাত্র parts of speech-এর মতো কাজ করে, অথচ তার ভিতরে [[subject ও finite verb একসঙ্গে থাকে না]], তখন তাকে phrase বলে। যেমন __a man of letters__ (noun-এর কাজ), __with great speed__ (adverb-এর কাজ), __in front of me__ (preposition-এর কাজ)। Phrase সম্পূর্ণ অর্থ দেয় না — 'A group of words that does not make a complete sense and does not contain a finite verb is a phrase' — এই সংজ্ঞাটাই পরীক্ষায় হুবহু আসে। ★",
+        "**Clause (বাক্যাংশ)**\n\nযে শব্দগুচ্ছের ভিতরে [[একটি subject ও একটি finite verb]] থাকে, তাকে clause বলে: I know __that he has come__ (he = subject, has come = finite verb)। Clause একা সম্পূর্ণ বাক্য হতেও পারে (principal), নাও হতে পারে (subordinate)। ★",
+        "**Finite verb চেনা**\n\nFinite verb হলো সেই verb যা subject-এর number/person ও tense অনুযায়ী বদলায়: I __go__, he __goes__, I __went__। Non-finite verb (gerund __walking__, participle __broken__, infinitive __to go__) থাকলেও সেটা phrase-ই থাকে, clause নয়। ((Verb থাকলেই clause নয় — finite verb লাগবে।)) ★",
+        "**এক বাক্যে অনেক phrase, অনেক clause**\n\nThe quick brown fox jumps __over a very lazy dog__: over a very lazy dog = prepositional/adverbial phrase, a very lazy dog = noun phrase, very lazy = adjective phrase। বড় অংশের ভিতরে ছোট phrase লুকিয়ে থাকে — underlined ঠিক কতটুকু, সেটাই আগে দেখো। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Phrase-এর প্রকার — এক নজরে ★",
+       "rows": [
+        [
+         "প্রকার",
+         "কাজ / চেনার উপায়",
+         "উদাহরণ"
+        ],
+        [
+         "Noun phrase",
+         "noun-এর কাজ: subject/object/complement",
+         "__To win a prize__ is my ambition ★"
+        ],
+        [
+         "Adjective phrase",
+         "noun/pronoun-কে modify করে",
+         "the girl __in green__, a man __of letters__-এর 'of letters' ★"
+        ],
+        [
+         "Adverbial phrase",
+         "verb-কে modify করে (how/when/where/why)",
+         "ran __with great speed__, begins __in January__ ★"
+        ],
+        [
+         "Verb/Verbal phrase",
+         "verb-এর কাজ: auxiliary+main verb বা phrasal verb",
+         "is __singing__, __looked for__ his car ★"
+        ],
+        [
+         "Prepositional phrase",
+         "preposition দিয়ে শুরু, preposition-এর কাজ",
+         "__in front of__ me, __on account of__ illness ★"
+        ],
+        [
+         "Gerund phrase",
+         "verb+ing দিয়ে শুরু, noun-এর কাজ",
+         "__Writing a diary__ is a good practice ★"
+        ],
+        [
+         "Participle phrase",
+         "participle দিয়ে শুরু, adjective-এর কাজ",
+         "__Loudly knocking at the door__, he demanded admission ★"
+        ],
+        [
+         "Infinitive phrase",
+         "to+verb দিয়ে শুরু",
+         "__To read newspaper__ is a good habit ★"
+        ],
+        [
+         "Absolute phrase",
+         "noun/pronoun + participle, মূল বাক্য থেকে আলাদা",
+         "__The weather being hot__, I could not drink it ★"
+        ],
+        [
+         "Conjunctional phrase",
+         "conjunction-এর কাজ করে",
+         "__as well as__, __as much as__, __not only—but also__ ★"
+        ],
+        [
+         "Interjectional phrase",
+         "আবেগ প্রকাশ করে, শেষে ! থাকে",
+         "__What a pity!__ __Oh dear me!__ ★"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Noun Phrase ★",
+       "paras": [
+        "**সংজ্ঞা ও অবস্থান**\n\nযে phrase বাক্যে noun-এর অবস্থানে বসে noun-এর শূন্যতা পূরণ করে, তাই noun phrase। এর কেন্দ্রীয় শব্দ (headword) সাধারণত একটি noun: The central part of a noun phrase is mainly a __noun__। অবস্থান: verb-এর subject (__Reading newspapers__ is a good habit), verb-এর object (I know __the names of these girls__), preposition-এর object (He came to __our house__), subject/object-এর complement (We elected Rana as __our class captain__), noun-এর apposition (Taher, __my best friend__, is no more)। ★",
+        "**গঠন**\n\n__determiner + noun__ (the man), __adjective + noun__ (hot water), __determiner + adjective + noun__ (a charming girl — পরীক্ষায় noun phrase ★), __noun + preposition + noun__ (a man of letters, kith and kin জাতীয়), __possessive + noun__ (his drawing), __noun + noun__ (the school bus), __the + adjective__ (the brave)।",
+        "**Gerund ও infinitive যখন noun phrase**\n\nGerund/infinitive phrase subject/object/complement হলে কাজে noun phrase: __His going home__ is uncertain; We enjoy __playing cricket__; __To win a prize__ is my ambition (41st BCS ★); The boy wants __to go home__ (wants-এর object, তাই noun phrase ★); __Qualifying in the admission test__ is not easy। ((গঠনে infinitive/gerund phrase, কাজে noun phrase — অপশনে দুটোই থাকলে অবস্থান দেখো।)) ★",
+        "**Idiom-জাতীয় noun phrase**\n\n__a man of letters__ = scholar, __kith and kin__ = আত্মীয়স্বজন, __an eyesore__ = চক্ষুশূল, __the man of the match__, __a huge beautiful home__, __Sheikh Hasina, the Prime Minister of Bangladesh__ (apposition)। অর্থ একক শব্দের মতো হলেও এরা noun phrase। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Adjective Phrase ★",
+       "paras": [
+        "**সংজ্ঞা**\n\nযে phrase noun-এর আগে বা পরে বসে সেই noun-কে বিশেষিত (modify) করে, তাই adjective phrase। পরীক্ষার সবচেয়ে বেশি আসা ধরন: noun + prepositional phrase — the girl __in green__, the people __in the room__, a woman __with a veil over her body__, the book __on the table__, the girl __with long hair__, a man __in great difficulties__, the beggar __in front of the gate__ (functionally adjective ★), the greater part of our learning __in the schools__। ★",
+        "**আরও গঠন**\n\n__adjective + preposition + noun__: good at tennis, full of natural resources, free from blame, without fear। __Participle + extension__: the book __borrowed from the library__, a boat __made of wood__ (past participle phrase, কাজে adjective), the scientist __doing the research in the laboratory__। __Infinitive post-modifier__: a man __to depend on__ (46th BCS ★), I am glad __to know your success__ (glad adjective-এর post-modifier)। __hard and fast__ rule, __open and above board__ (everything-কে modify করে)। ★",
+        "**Noun phrase-এর ভিতরে adjective phrase**\n\nI saw __a man of good manners__ পুরোটা noun phrase, কিন্তু শুধু __of good manners__ underlined হলে adjective phrase। ((Underline কতটুকু — এটাই ফাঁদ।)) একইভাবে __a man of letters__ পুরোটা noun phrase, কিন্তু Hasan is a man __of letters__-এ শুধু of letters হলে adjective-এর কাজ। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Adverbial Phrase ও Prepositional Phrase — গঠন বনাম কাজ ★",
+       "paras": [
+        "**Adverbial phrase**\n\nযে phrase verb-কে modify করে — verb-কে how (কীভাবে), where (কোথায়), when (কখন), why (কেন) প্রশ্ন করলে উত্তর মেলে — তাই adverbial phrase: He ran __with great speed__ (40th BCS, manner ★), He worked __with all sincerity__ (37th BCS ★), Our class begins __in January__ (time), He lives __in the suburb of Dhaka__ (place), They reached home __safe and sound__, The train is moving __fast enough__, We must buy the tickets __next week__ (adverbial), __Last week__ he received the amount, They rested __at sunset__ (adverb phrase, clause নয় ★)।",
+        "**Prepositional phrase**\n\nদুই বা ততোধিক শব্দ একত্রে একটি preposition-এর মতো কাজ করলে prepositional phrase: __in front of__, __on account of__ (= for), __by the side of__, __for the sake of__, __in spite of__, __out of the box__। Raihan stood __in front of me__; He was absent __on account of illness__; The college stands __by the side of the river__। ★",
+        "**একই phrase, দুই নাম — সবচেয়ে বড় ফাঁদ**\n\nPreposition দিয়ে শুরু হলেই গঠনে prepositional phrase, কিন্তু কাজ অনুযায়ী নাম বদলায়: The man __in the room__ is my father (noun-কে modify = adjective); He is __in the room__ (verb-কে modify = adverbial)। We were waiting __for the bus__: অপশনে prepositional থাকলে সেটাই (28th BCS), অপশনে prepositional না থেকে adverbial থাকলে adverbial (BSMRSTU) — ((দুটো পরীক্ষায় দুই উত্তর, অপশন দেখে ঠিক করতে হয়))। ★",
+        "**Adjunct**\n\nAdverb/adverbial phrase-কে adjunct-ও বলে: He is __in the room__ — এখানে in the room adverbial adjunct। অপশনে 'adverbial adjunct' থাকলে সেটাই উত্তর হতে পারে।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Verb, Gerund, Participle, Infinitive ও Absolute Phrase ★",
+       "paras": [
+        "**Verb / Verbal phrase**\n\nকোনো phrase verb-এর মতো কাজ করলে verbal phrase: auxiliary + main verb (Rita __is singing__, I __can help__, she __has completed__) এবং phrasal/group verb (Raju __looked for__ his car ★, __Do/Put on__ your shirt, the rich __look down upon__ the poor)। 'look for' কোন ধরনের phrase — verbal phrase, prepositional নয়। ★",
+        "**Gerund phrase**\n\nVerb+ing + extension, কাজে noun: __Writing a diary__ is a very good practice (46th BCS — noun phrase উত্তর, gerund phrase অপশনে ছিল না ★), I like __singing in the bath__, __Swimming in the river__ is scary। Gerund phrase subject/object হলেই noun phrase হিসেবে গণ্য হয়। ★",
+        "**Participle phrase**\n\nParticiple (present __verb+ing__, past __verb-এর v3__, perfect __having+v3__) তার object/adverbialসহ participle phrase, কাজে সাধারণত adjective: __Loudly knocking at the door__, he demanded admission ★; __While hiking through the woods yesterday__, we saw a tiger ★; __Having completed the work__, she joined our party; the book __borrowed from the library__। ((Participle phrase-এর subject মূল বাক্যের subject-এর সঙ্গে মিলতে হয়, নইলে dangling modifier।)) ★",
+        "**Infinitive phrase**\n\n__to + verb + extension__: কাজ অনুযায়ী noun (subject/object: To read newspaper is a good habit), adjective (post-modifier: a man to depend on), adverbial (উদ্দেশ্য: Dipta went to Australia __to receive higher education__ ★, I am going there __to visit my friend__)। একই to+verb তিন কাজেই আসতে পারে — অবস্থানই निर्णায়ক। ★",
+        "**Absolute phrase**\n\nNoun/pronoun + participle মিলে মূল clause থেকে ব্যাকরণগতভাবে আলাদা (absolute) অংশ: __The weather being hot__, I could not drink it; __The meeting being over__, we left the room; __Sitting happily__, the chicken laid eggs — এখানে subject উহ্য, 44th BCS-এ উত্তর দেওয়া হয়েছে subordinate clause, যদিও গঠনে এটি participle/absolute ধরনের অংশ — ((BCS-এর এই উত্তরটি মুখস্থ রাখো))। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Conjunctional ও Interjectional Phrase ★",
+       "paras": [
+        "**Conjunctional phrase**\n\nযে শব্দগুচ্ছ একটি conjunction-এর মতো কাজ করে: __as well as__, __as soon as__, __as far as__, __along with__, __as much as__, __in spite of__ (কখনো), __not only—but also__, __either—or__, __neither—nor__, __no sooner—than__। Fahim __as well as__ his friends has decided to visit London ★; I drank water __as much as I could__ ★ — দুটোই conjunctional phrase।",
+        "**Interjectional phrase**\n\nকয়েকটি শব্দ মিলে interjection-এর কাজ করলে interjectional phrase, সাধারণত শেষে বিস্ময়চিহ্ন থাকে: __What a pity!__ The man is dead ★; __Oh dear me!__ What shall I do? ★; Oh my God!, What a miracle!, My goodness!, For God's sake!, Thank God!।",
+        "**Phrase বনাম idiom**\n\nIdiom-এর অর্থ রূপক (metaphorical), phrase-এর অর্থ আক্ষরিক: a black sheep (কুলাঙ্গার) idiom, কিন্তু __one fine morning__ শুধু phrase (finite verb নেই) ★। 'One fine morning is—' প্রশ্নে উত্তর phrase, idiom নয়।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Phrase চেনার shortcut ছক ★",
+       "rows": [
+        [
+         "অবস্থান / গঠন",
+         "নাম",
+         "উদাহরণ"
+        ],
+        [
+         "Clause + verb (subject অবস্থানে)",
+         "Noun phrase/clause",
+         "__To win a prize__ is my ambition"
+        ],
+        [
+         "Transitive verb + অংশ (object)",
+         "Noun phrase/clause",
+         "wants __to go home__, know __where he lives__"
+        ],
+        [
+         "Noun + preposition/participle/infinitive",
+         "Adjective phrase",
+         "girl __in green__, book __borrowed from the library__"
+        ],
+        [
+         "Intransitive verb + prepositional অংশ",
+         "Adverbial phrase",
+         "lives __in the suburb of Dhaka__"
+        ],
+        [
+         "Preposition + noun (গঠন)",
+         "Prepositional phrase",
+         "__in front of me__, __on account of illness__"
+        ],
+        [
+         "Verb+ing + extension (noun-এর কাজ)",
+         "Gerund/Noun phrase",
+         "__Writing a diary__ is a good practice"
+        ],
+        [
+         "Participle + extension (noun-কে modify)",
+         "Participle/Adjective phrase",
+         "__Knocking at the door__, he demanded admission"
+        ],
+        [
+         "To+verb (উদ্দেশ্য বোঝালে)",
+         "Adverbial (infinitive) phrase",
+         "went to Australia __to receive higher education__"
+        ],
+        [
+         "Noun + participle, আলাদা অংশ",
+         "Absolute phrase",
+         "__The weather being hot__, I could not drink it"
+        ],
+        [
+         "As well as / as much as",
+         "Conjunctional phrase",
+         "Fahim __as well as__ his friends"
+        ],
+        [
+         "আবেগ + !",
+         "Interjectional phrase",
+         "__What a pity!__"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Clause-এর প্রকার: Principal ও Co-ordinate ★",
+       "paras": [
+        "**Principal / Independent / Main clause**\n\nযে clause নিজের অর্থের পূর্ণতার জন্য অন্য কোনো clause-এর উপর নির্ভর করে না, একা সম্পূর্ণ বাক্য হতে পারে: I know the man __who helped you__ — এখানে I know the man principal clause। Simple sentence মানেই একটি principal clause: __The children are safe__ is both main and independent clause ★; __The table has four legs__ is an independent clause ★। Imperative-এ subject উহ্য থাকলেও principal: Look before you leap — এখানে __look__ principal clause, 'not a clause' নয় ★।",
+        "**Co-ordinate clause**\n\nদুটি principal clause যখন co-ordinating conjunction (and, but, or, nor, for, yet, so, therefore) দিয়ে যুক্ত হয়, তখন প্রতিটিকে co-ordinate clause বলে, আর পুরো বাক্য compound sentence: I took no notice of him, __so he flew into a rage__ ★; He is weak, __yet he is working hard__; __Do or die__ is a compound sentence। Co-ordinate conjunction-এর পর subject উহ্য থাকতে পারে: He is poor but __honest__ (= but he is honest)।",
+        "**Subordinate / Dependent clause**\n\nযে clause নিজে পূর্ণ অর্থ প্রকাশ করতে পারে না, principal clause-এর উপর নির্ভর করে, সাধারণত subordinating conjunction বা clause marker (when, where, why, who, whom, which, that, since, though, although, if, unless, because, as, till, until, than) দিয়ে শুরু হয়: Rahim said __that he was good__ — that he was good subordinate clause ★। কাজ অনুযায়ী subordinate clause তিন প্রকার: __noun, adjective, adverb__। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Noun Clause — অবস্থান অনুযায়ী ★",
+       "rows": [
+        [
+         "অবস্থান",
+         "Shortcut",
+         "উদাহরণ"
+        ],
+        [
+         "Subject",
+         "Clause + verb",
+         "__That he is honest__ is known to all; __What he said__ is important ★"
+        ],
+        [
+         "Object",
+         "Transitive verb + clause",
+         "I know __where he lives__; I don't know __what he wants__ ★"
+        ],
+        [
+         "Indirect object-এর পর object",
+         "asked/told + person + clause",
+         "He asked me __why I was late__; __whether I would help him__ ★"
+        ],
+        [
+         "Preposition-এর object",
+         "Preposition + clause",
+         "It depends on __how he behaves__; sure of __who you are__"
+        ],
+        [
+         "Complement",
+         "Be/linking verb + clause",
+         "This is __what we expected__; Life is __what we make it__ ★"
+        ],
+        [
+         "Apposition",
+         "Noun + that-clause (অর্থ ব্যাখ্যা)",
+         "The news __that he has died__ is false; the fact __that he is honest__ ★"
+        ],
+        [
+         "Subject-এর বদলে it",
+         "It + be + adjective + that-clause",
+         "It is true __that he is corrupt__"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Adjective Clause (Relative Clause) ★",
+       "paras": [
+        "**সংজ্ঞা**\n\nযে clause কোনো noun/pronoun-এর পরে বসে তাকে বিশেষিত (modify) করে, তাই adjective clause বা relative clause। সাধারণত relative pronoun (who, whom, whose, which, that) বা relative adverb (where, when, why) দিয়ে শুরু হয় এবং ঠিক আগের noun-টাই তার antecedent: I know the boy __who will win__ ★; the shirt __which my father bought for me__ ★; the house __I live in__ (relative pronoun উহ্য) ★; This is the book __I lost__ (37th BCS ★)।",
+        "**Relative pronoun-এর ভূমিকা**\n\nSubject: The man __who came here__ is my brother। Object: The man __whom you call uncle__ has died ★; the migratory bird __that he shot down__ (relative pronoun object)। Object of preposition: The man __to whom you spoke__। Possessive: The man __whose car broke down__; That's the man __to whom__ I spoke about the job (preposition-এর পর whom বাধ্যতামূলক)।",
+        "**Defining বনাম non-defining**\n\nযে relative clause noun-কে define/identify করে, না থাকলে কোন noun বোঝা যায় না — defining/restrictive: The book __which you gave me__ has been lost ★; People __who take physical exercise__ live long। যে clause শুধু বাড়তি তথ্য দেয়, কমা দিয়ে আলাদা থাকে — non-defining/non-restrictive: This is Mr. Rahim, __who is joining our firm next week__।",
+        "**Where/when/why দিয়ে adjective clause**\n\nআগে place/time/reason-বাচক noun থাকলে where/when/why-clause adjective: the place __where I was born__ ★, the time __when the game starts__, the reason __why he came late__ ★, the day __when mobile phone did not exist__। ((আগে noun আছে কিনা — এটাই noun clause থেকে আলাদা করার চাবি।)) ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Adverbial Clause-এর প্রকার ★",
+       "rows": [
+        [
+         "প্রকার",
+         "Marker",
+         "উদাহরণ"
+        ],
+        [
+         "Time (সময়)",
+         "when, while, before, after, as, since, till, until, as soon as",
+         "Strike __while the iron is hot__ (38th BCS) ★"
+        ],
+        [
+         "Place (স্থান)",
+         "where, wherever",
+         "You may go __wherever you like__ ★"
+        ],
+        [
+         "Purpose (উদ্দেশ্য)",
+         "that, so that, in order that, lest",
+         "We read __that we may learn__; work hard __so that you may pass__ ★"
+        ],
+        [
+         "Reason (কারণ)",
+         "because, since, as",
+         "__Because he is intelligent__, she thinks for him"
+        ],
+        [
+         "Condition (শর্ত)",
+         "if, unless, provided, whether",
+         "__If it rains__, I will stay at home; I will not go __unless you go with me__ ★"
+        ],
+        [
+         "Concession/Contrast",
+         "though, although, even if, no matter",
+         "__Though he is poor__, he is honest ★"
+        ],
+        [
+         "Manner (ধরন)",
+         "as, as if, as though, how, like",
+         "Behave __as a gentleman behaves__ ★; Do __as I say__"
+        ],
+        [
+         "Comparison/Degree",
+         "than, as...as",
+         "higher __than I had anticipated__ ★; as wise as the girl is"
+        ],
+        [
+         "Result (ফল)",
+         "so...that, such...that",
+         "He was so hungry __that he began to eat greedily__ ★"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "সবচেয়ে বড় দ্বন্দ্ব: where / why / that / what ★",
+       "paras": [
+        "**Where-এর তিন রূপ**\n\n__I remember where I was born__ = transitive verb-এর object, তাই noun clause। __I remember the place where I was born__ = place noun-কে modify করে, adjective clause। __I want to go where I was born__ = intransitive verb go-কে modify করে, adverb clause। একই where-clause, তিন নাম — ((আগের শব্দটাই ঠিক করে))। ★",
+        "**That-clause: noun নাকি adjective**\n\nNoun-এর পর that + subject + verb থাকলে দুটোই হতে পারে। Clause-টি যদি আগের noun-এর অর্থ ব্যাখ্যা করে (news/fact/idea/belief/rumour/dream/rule জাতীয় noun) এবং verb-এর object না হয়, তবে noun clause in apposition: The news __that he has died__ is false ★; His dream __that he will be a B.C.S cadre__ came true (এখানে adjective clause উত্তর দেওয়া হয়েছে — dream-কে modify করছে ধরে)। কিন্তু clause-টি transitive verb-এর object হলে বা relative pronoun হিসেবে কাজ করলে adjective: The news __that you heard yesterday__ is known to all (heard-এর object that) ★; the pen __that I lost__। পরীক্ষা: that বাদ দিলে বা which বসালে অর্থ থাকে কিনা — থাকলে adjective। ★",
+        "**What/whoever দিয়ে noun clause**\n\n__What he said__ is important (subject) ★; __Whoever wants to know__ should ask me (subject) ★; You cannot guess __what type of person he is__ (object) ★; It is exactly __what I want__ (complement)। What মানে 'যা/যেটা' — noun-এর কাজ করলেই noun clause।",
+        "**Marker ছাড়া clause**\n\nRelative pronoun উহ্য: the book __I lost__, the house __I live in__, the job __you are currently holding__, the news __he gave me__ — সব adjective clause ★। আবার so that-এর so উহ্য: We read __that we may learn__ = adverbial clause of purpose ★।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Clause marker দেখে আন্দাজ — তবে অবস্থানই শেষ কথা ★",
+       "rows": [
+        [
+         "Marker",
+         "সাধারণত",
+         "সতর্কতা"
+        ],
+        [
+         "that (verb-এর পর)",
+         "Noun clause",
+         "I know __that he has passed__"
+        ],
+        [
+         "that (noun-এর পর, object হলে)",
+         "Adjective clause",
+         "the pen __that I lost__"
+        ],
+        [
+         "that (news/fact-এর পর, ব্যাখ্যা)",
+         "Noun clause (apposition)",
+         "the news __that he has died__"
+        ],
+        [
+         "who/whom/whose/which (noun-এর পর)",
+         "Adjective clause",
+         "the boy __who came here__"
+        ],
+        [
+         "what/whoever (subject/object)",
+         "Noun clause",
+         "__What he said__ is important"
+        ],
+        [
+         "where/when/why (noun-এর পর)",
+         "Adjective clause",
+         "the place __where I was born__"
+        ],
+        [
+         "where/when/why (verb-এর object)",
+         "Noun clause",
+         "I know __where he lives__"
+        ],
+        [
+         "wherever/whenever (verb-কে modify)",
+         "Adverbial clause",
+         "go __wherever you like__"
+        ],
+        [
+         "if/unless/though/because/as/since/till/than",
+         "Adverbial clause",
+         "__If it rains__, I will stay home"
+        ],
+        [
+         "and/but/or/so/yet/for (দুই principal)",
+         "Co-ordinate clause",
+         "so __he flew into a rage__"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "বারবার আসা phrase — বাক্যসহ ★",
+       "rows": [
+        [
+         "Phrase",
+         "নাম",
+         "কেন"
+        ],
+        [
+         "a man of letters / kith and kin / an eyesore",
+         "Noun phrase",
+         "noun-এর কাজ, একক অর্থ"
+        ],
+        [
+         "a charming girl / a huge beautiful home",
+         "Noun phrase",
+         "determiner+adjective+noun, headword noun"
+        ],
+        [
+         "To win a prize / To ride well / To read newspaper",
+         "Noun phrase",
+         "subject অবস্থানে infinitive"
+        ],
+        [
+         "something to eat / to go home (wants-এর পর)",
+         "Noun phrase",
+         "object অবস্থানে"
+        ],
+        [
+         "Writing a diary / singing in the bath",
+         "Noun (gerund) phrase",
+         "subject/object অবস্থানে gerund"
+        ],
+        [
+         "girl in green / people in the room / woman with a veil",
+         "Adjective phrase",
+         "আগের noun-কে modify করে"
+        ],
+        [
+         "book on the table / girl with long hair",
+         "Adjective phrase (functionally)",
+         "noun-কে modify করে"
+        ],
+        [
+         "book borrowed from the library / boat made of wood",
+         "Adjective (participle) phrase",
+         "past participle, noun-কে modify"
+        ],
+        [
+         "man to depend on / glad to know your success",
+         "Adjective phrase",
+         "infinitive post-modifier"
+        ],
+        [
+         "with great speed / with all sincerity",
+         "Adverbial phrase",
+         "verb-কে modify, manner"
+        ],
+        [
+         "in January / at sunset / next week / last week",
+         "Adverbial phrase",
+         "time বোঝায়"
+        ],
+        [
+         "in the suburb of Dhaka / in the room (He is...)",
+         "Adverbial phrase",
+         "place বোঝায়, verb-কে modify"
+        ],
+        [
+         "safe and sound / fast enough / out and out",
+         "Adverbial phrase",
+         "verb/adjective-কে modify"
+        ],
+        [
+         "in front of me / on account of illness / by the side of the river",
+         "Prepositional phrase",
+         "preposition-এর কাজ"
+        ],
+        [
+         "looked for / look down upon / put on",
+         "Verbal phrase",
+         "phrasal/group verb"
+        ],
+        [
+         "Loudly knocking at the door / hiking through the woods",
+         "Participle phrase",
+         "participle+extension"
+        ],
+        [
+         "to receive higher education / to visit my friend",
+         "Adverbial (infinitive) phrase",
+         "উদ্দেশ্য বোঝায়"
+        ],
+        [
+         "as well as / as much as I could",
+         "Conjunctional phrase",
+         "conjunction-এর কাজ"
+        ],
+        [
+         "What a pity! / Oh dear me!",
+         "Interjectional phrase",
+         "আবেগ + বিস্ময়চিহ্ন"
+        ],
+        [
+         "one fine morning",
+         "Phrase (idiom নয়)",
+         "finite verb নেই, আক্ষরিক অর্থ"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "বারবার আসা clause — বাক্যসহ ★",
+       "rows": [
+        [
+         "Clause",
+         "নাম",
+         "কেন"
+        ],
+        [
+         "that he will come (I know...)",
+         "Noun clause",
+         "know-এর object"
+        ],
+        [
+         "where he lives / what he wants (I know/don't know...)",
+         "Noun clause",
+         "transitive verb-এর object"
+        ],
+        [
+         "why I was late / whether I would help him (asked me...)",
+         "Noun clause",
+         "indirect object-এর পর object"
+        ],
+        [
+         "What he said / Where he was born (...is important/not known)",
+         "Noun clause",
+         "subject অবস্থানে"
+        ],
+        [
+         "what we make it (Life is...)",
+         "Noun clause",
+         "complement"
+        ],
+        [
+         "that he has died (the news...)",
+         "Noun clause",
+         "apposition, news-এর অর্থ ব্যাখ্যা"
+        ],
+        [
+         "who came here / who will win (the boy/man...)",
+         "Adjective clause",
+         "noun-কে modify করে"
+        ],
+        [
+         "that I lost / I lost (the book...)",
+         "Adjective clause",
+         "relative pronoun object/উহ্য"
+        ],
+        [
+         "where I was born (the place...)",
+         "Adjective clause",
+         "place noun-কে modify"
+        ],
+        [
+         "why he came late (the reason...)",
+         "Adjective clause",
+         "reason noun-কে modify"
+        ],
+        [
+         "while the iron is hot",
+         "Adverbial clause",
+         "time"
+        ],
+        [
+         "wherever you like",
+         "Adverbial clause",
+         "place"
+        ],
+        [
+         "that we may learn / so that you may pass",
+         "Adverbial clause",
+         "purpose"
+        ],
+        [
+         "if it rains / unless you go with me",
+         "Adverbial clause",
+         "condition"
+        ],
+        [
+         "though he is poor",
+         "Adverbial clause",
+         "concession"
+        ],
+        [
+         "as a gentleman behaves / as I say",
+         "Adverbial clause",
+         "manner"
+        ],
+        [
+         "than I had anticipated",
+         "Adverbial clause",
+         "comparison"
+        ],
+        [
+         "so he flew into a rage",
+         "Co-ordinate clause",
+         "so দিয়ে যুক্ত principal"
+        ],
+        [
+         "The children are safe / The table has four legs",
+         "Principal/Independent clause",
+         "একা সম্পূর্ণ বাক্য"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Clause দিয়ে বাক্যের গঠন: Simple, Complex, Compound ★",
+       "paras": [
+        "**Simple sentence**\n\nএকটি মাত্র principal clause (একটি finite verb): __The table has four legs__। Phrase যতই থাকুক, finite verb একটাই: __Sitting happily__, the chicken laid eggs; __In spite of his best efforts__, he failed। ★",
+        "**Complex sentence**\n\nএকটি principal clause + এক বা একাধিক subordinate clause: I know __where he lives__ (noun clause); This is the boy __who came here__ (adjective clause); __If it rains__, I will stay at home (adverbial clause)। Subordinate clause-এর ধরন অনুযায়ী complex sentence চেনা যায়। ★",
+        "**Compound sentence**\n\nদুই বা ততোধিক co-ordinate (principal) clause co-ordinating conjunction দিয়ে যুক্ত: I took no notice of him, __so he flew into a rage__; __Do or die__। ((And/but/or/so দেখলেই compound নয় — দুই পাশে principal clause থাকতে হবে; He is poor but honest-এ দ্বিতীয় subject-verb উহ্য।)) ★",
+        "**Matrix clause**\n\nPrincipal + subordinate মিলে পুরো complex sentence-টাকে matrix clause-ও বলা হয়: __I bought a laptop as my old one had been stolen__ পুরোটা matrix clause। পরীক্ষায় কম আসে, নামটা জেনে রাখো।"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "ফাঁদ",
+         "আসল কথা"
+        ],
+        [
+         "Verb আছে মানেই clause",
+         "Non-finite verb (walking, broken, to go) থাকলে phrase-ই থাকে; finite verb + subject লাগবে clause হতে ★"
+        ],
+        [
+         "Preposition দিয়ে শুরু মানেই prepositional phrase উত্তর",
+         "কাজে adjective/adverbial হতে পারে; অপশনে functionally থাকলে কাজের নামটাই উত্তর ★"
+        ],
+        [
+         "for the bus — এক পরীক্ষায় prepositional, আরেকটায় adverbial",
+         "অপশনে যেটা আছে সেটাই; দুটোই থাকলে প্রশ্নের শব্দ (functionally/structure) দেখো ★"
+        ],
+        [
+         "Where মানেই adverb clause",
+         "আগে noun থাকলে adjective, verb-এর object হলে noun, verb-কে modify করলে adverb ★"
+        ],
+        [
+         "Relative pronoun নেই মানেই clause নয়",
+         "the book I lost — pronoun উহ্য adjective clause ★"
+        ],
+        [
+         "Sitting happily — phrase মনে হয়",
+         "44th BCS-এ উত্তর subordinate clause; হুবহু মুখস্থ রাখো ★"
+        ],
+        [
+         "A man of letters পুরোটা বনাম of letters অংশ",
+         "পুরোটা noun phrase, শুধু of letters adjective phrase — underline দেখো ★"
+        ],
+        [
+         "To+verb মানেই infinitive phrase উত্তর",
+         "Subject/object হলে noun phrase উত্তর হয় (To win a prize) ★"
+        ],
+        [
+         "Safe and sound — adjective নাকি adverbial",
+         "Verb-কে modify করে বলে adverbial phrase; অপশনে adverbial না থাকলে adjective দেওয়া হয়েছে কোনো বইয়ে ★"
+        ],
+        [
+         "That-clause সবসময় noun clause",
+         "Relative pronoun হিসেবে কাজ করলে adjective clause (the pen that I lost) ★"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "BCS-এর চারটি: __To win a prize__ = noun phrase (41st), __with great speed__ = adverb phrase (40th), __Strike while the iron is hot__ = adverbial clause (38th), __I lost__ (the book I lost) = adjective clause (37th), __with all sincerity__ = adverbial phrase (37th), __Writing a diary__ = noun phrase ও __to depend on__ = adjective phrase (46th)। ★",
+        "Noun clause-এর অবস্থান: subject, object, indirect object-এর পর, preposition-এর পর, complement, apposition — ছয়টাই আসে। ★",
+        "Adjective clause চেনা: noun + who/whom/which/that/where/when/why + clause; pronoun উহ্যও থাকে। ★",
+        "Adverbial clause-এর marker তালিকা: when/while/till (time), where/wherever (place), so that/lest (purpose), because/since (reason), if/unless (condition), though/although (concession), as/as if (manner), than (comparison), so...that (result)। ★",
+        "Phrase-এর কাজ বনাম গঠন: in the room / in front of the gate / for the bus — অবস্থান অনুযায়ী adjective বা adverbial। ★",
+        "Conjunctional phrase: as well as, as much as; interjectional: What a pity!, Oh dear me!; participle: Loudly knocking at the door। ★"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "Finite verb + subject = clause; নেই = phrase। ★",
+        "কাজ ধরো: subject/object/complement = noun; noun-কে modify = adjective; verb-কে modify (how/when/where/why) = adverbial। ★",
+        "Noun phrase: a charming girl, a man of letters, kith and kin, To win a prize, Writing a diary। ★",
+        "Adjective phrase: girl in green, woman with a veil, book borrowed from the library, man to depend on। ★",
+        "Adverbial phrase: with great speed, with all sincerity, in January, safe and sound, fast enough, next week। ★",
+        "Prepositional phrase: in front of, on account of, by the side of, out of the box। ★",
+        "Verbal phrase: looked for, look down upon; participle: knocking at the door, hiking through the woods; absolute: the weather being hot। ★",
+        "Principal = একা সম্পূর্ণ; co-ordinate = and/but/or/so দিয়ে যুক্ত principal; subordinate = noun/adjective/adverb। ★",
+        "Noun clause: What he said is important; I know where he lives; asked me why I was late; the news that he has died। ★",
+        "Adjective clause: boy who came here, pen that I lost, place where I was born, reason why he came late। ★",
+        "Adverbial clause: while the iron is hot, wherever you like, that we may learn, if it rains, though he is poor, as a gentleman behaves, than I had anticipated। ★",
+        "Where-এর তিন রূপ আর that-এর দুই রূপ — আগের শব্দ দেখে ঠিক করো। ★"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-23-phrase-clause.pdf"
+    },
+    {
+     "id": "parallelism-redundancy-dangling-modifier",
+     "title": "24. Parallelism, Redundancy ও Dangling Modifier",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Parallelism",
+      "Redundancy",
+      "Dangling Modifier",
+      "Embedded Question",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "এই টপিকের চারটি অংশ একই মূল নীতির ওপর দাঁড়িয়ে — বাক্যের প্রতিটি অংশকে [[তার জায়গা ও জোড়ার সঙ্গে মিলতে হবে]]: Parallelism-এ conjunction-এর দুই পাশে সমজাতীয় form, Redundancy-তে একই অর্থ দুইবার নয়, Dangling Modifier-এ modifier-এর কাজ যে করে comma-র পর subject-ও সেই, আর Embedded Question-এ বাক্যের ভেতরের প্রশ্নে [[subject + verb]] (assertive) গঠন। ★"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে Parallelism-এর ছয়টি ধাপ (and/as well as, or/but, than, be verb/similar to, more than, correlative) উদাহরণসহ বোঝো — প্রশ্নে শুধু আগের অংশের form দেখে পরেরটা মেলাতে হয়।",
+        "Redundancy মুখস্থের বিষয়: বারবার আসা জোড়াগুলোর ছকটা (true fact, repeat again, discuss about জাতীয়) বারবার চোখ বুলাও; পরীক্ষায় হুবহু এই জোড়াগুলোই ঘুরে আসে।",
+        "Dangling Modifier-এ কৌশল একটাই — comma-র আগের অংশের কাজটা কে করছে জিজ্ঞেস করো, comma-র পরের subject সেই ব্যক্তি/বস্তু কিনা মেলাও।",
+        "Embedded Question-এ আগে ঠিক করো বাক্যটা সরাসরি প্রশ্ন, নাকি বাক্যের ভেতরে লুকানো প্রশ্ন; ভেতরের হলে auxiliary subject-এর আগে আসবে না।",
+        "সবশেষে সেটের প্রশ্নগুলো ব্যাখ্যাসহ পড়ো — এই টপিকে একই প্রশ্ন BCS, ব্যাংক ও বিশ্ববিদ্যালয় ভর্তিতে বারবার এসেছে। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Parallelism কী — সমান্তরাল গঠনের মূল নিয়ম ★",
+       "paras": [
+        "**Parallelism / Parallel Construction**",
+        "একটি বাক্যে নির্দিষ্ট কিছু conjunction (and, but, or, as well as, than, is, so … as, as … as, either … or, neither … nor, not only … but also) দিয়ে দুই বা ততোধিক অংশ যুক্ত হলে, conjunction-এর আগে ও পরে [[সমজাতীয়]] noun / pronoun / adjective / verb / adverb / infinitive / gerund বসে — এটাই parallelism।",
+        "মূল কথা একটাই: তালিকার প্রতিটি উপাদানের grammatical form একই রকম হবে। noun হলে সব noun, adjective হলে সব adjective, gerund হলে সব gerund, infinitive হলে সব infinitive, past tense হলে সব past, comparative হলে সব comparative।",
+        "**Series-এ parallelism**",
+        "Zerin is a scholar, an athlete and __an artist__। এখানে scholar ও athlete দুটোই article + পেশাবাচক noun, তাই শেষটাও article + noun হবে; ((artistic)) adjective বা শুধু ((artist)) বসালে ভুল।",
+        "Mr. Jaman is young, enthusiastic, and __talented__। young ও enthusiastic adjective বলে শেষটাও adjective; ((talent)) noun, আর ((talentful)) বলে কোনো শব্দই নেই। ★",
+        "Sabuj entered the room, sat, and __opened__ his book। entered ও sat past tense, তাই opened-ও past। একইভাবে Halim will wash the clothes, iron the shirts, prepare the meal, and __dust__ the furniture — will-এর পর সব verb-ই base form।",
+        "Robin enjoys hunting rabbits, socializing with friends, and __reading__ comics। enjoy-এর পর gerund বসে, তাই তিনটিই gerund phrase; মাঝখানে ((to read)) ঢুকলেই parallelism ভাঙে। ★",
+        "Eli's hobbies include jogging, swimming, and __climbing__ mountains। একই কারণে এখানেও gerund।",
+        "I use my TV remote control to change channels, __to adjust the volume, and to turn the set on and off__। শুরু infinitive (to change) দিয়ে, তাই বাকিগুলোও infinitive।",
+        "Many people share the same three intense fears: __being in high places, working with numbers, and making speeches__। তিনটিই gerund phrase হতে হবে; একটা শুধু noun (speeches) হলে ভাঙবে।",
+        "**Word, phrase ও clause — তিন স্তরেই parallel**",
+        "শব্দের স্তরে: The boys used to like making and flying model aeroplanes। Phrase-এর স্তরে: She likes to look but not to listen; You will find the glass in the closet or under the table। Clause-এর স্তরে: We wondered who he was and what he was doing here।",
+        "তালিকা noun-এর হলে noun (money, power, and security), adjective-এর হলে adjective, verb-এর হলে verb, prepositional phrase-এর হলে phrase (in the closet, under the table, but not in the garage), subordinate clause-এর হলে clause — স্তর যেটাই হোক, form একই থাকবে।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Parallelism-এর ধাপগুলো — কোন conjunction-এ কী মেলাতে হয় ★",
+       "paras": [
+        "**ধাপ ১: and / as well as**",
+        "and-এর আগের form দেখে পরেরটা ঠিক করো। I love reading books and __playing__ football (reading gerund বলে playing)। He likes to read books, watch movies and __play cricket__ (to read-এর পর watch base form, তাই play)।",
+        "as well as and-এর মতোই parallel করে, তবে অর্থে প্রথমটাই মূল। Mr. Robert is a noted chemist __as well as an effective teacher__ — chemist noun বলে teacher-ও noun; ((but he teaches very good)) জাতীয় clause বসবে না। They like walking as well as skiing — দুটোই gerund।",
+        "**ধাপ ২: or / but**",
+        "On Sundays I usually go fishing or __do__ something else interesting। এখানে ফাঁদ হলো fishing দেখে ((doing)) বেছে নেওয়া; আসলে গঠন go + fishing, অর্থাৎ verb + gerund-object, তাই or-এর পরেও verb + object: do something। ★",
+        "একই প্রশ্ন অন্যভাবে এসেছে: At the weekend I usually go __shopping__ or __do__ something। উত্তর একই যুক্তিতে shopping; do।",
+        "**ধাপ ৩: than দিয়ে তুলনা**",
+        "than-এর দুই পাশে একই form। In an admission test, to answer accurately is more important than __to finish quickly__ — আগে infinitive (to answer) বলে পরেও infinitive। Lying on this bench is much more pleasant than sitting in the office — দুটোই gerund।",
+        "I like swimming better than diving; I like to swim better than to dive — যেকোনো একটা ধরন নিলে দুই পাশেই সেটা রাখতে হবে, মেশানো যাবে না।",
+        "than conjunction হলে দুই পাশে সমজাতীয় tense: He is better than I am; She was better than I was। than preposition হলে পরে object form: He is better than me।",
+        "**ধাপ ৪: be verb ও similar to**",
+        "Seeing is __believing__। be verb (is)-এর আগের শব্দ gerund হলে পরেরটাও gerund; infinitive হলে infinitive: To see is to believe। সূত্র: [[Gerund + be verb + Gerund]]; [[Infinitive + be verb + Infinitive]]। ★",
+        "In many ways, riding a bicycle is similar to __driving a car__। similar to-এর আগে riding a bicycle (gerund + noun) থাকায় পরেও driving a car। একই প্রশ্ন dancing to music is similar to __working out__ আকারেও এসেছে — 33rd BCS-সহ বহুবার। ★",
+        "What you see is what you get; To know her is to love her; Being Jim's friend means being constantly alert — linking verb-এর দুই পাশেও একই গঠন।",
+        "**ধাপ ৫: more than-এর পর pronoun**",
+        "Shela likes me more than __him__। more than-এর আগে objective form (me) থাকায় পরেও objective (him); ((he)) বসালে অর্থই বদলে যায়।",
+        "**ধাপ ৬: correlative conjunction**",
+        "either … or, neither … nor, both … and, not only … but also, whether … or, prefer … to — এদের বলে pair/correlative conjunction; দুই অংশের পরেই সমজাতীয় form বসে। ★",
+        "She was interested __in both plants and animals__। both-এর পর plants (noun) বলে and-এর পরেও animals; ((both in plants and animals)) ভুল, কারণ both-এর জোড়া and-এর পরের অংশের সঙ্গে মিলতে হবে। ★",
+        "He speaks __neither English nor French__। neither verb-এর পরে বসে, দুই পাশেই noun (English, French)। ((He neither speaks…)) ভুল, কারণ neither-এর পর speaks (verb) আর nor-এর পর French (noun) — সমজাতীয় নয়। ★",
+        "The accident not only __broke__ his leg but also __dislocated__ his joints। not only ও but also-এর পরে দুটোই past tense verb। He is famous not only __in Bangladesh__ but also __in USA__ — দুই পাশেই preposition + noun।",
+        "Either you or __he__ did the task। either … or subject যুক্ত করলে দুই পাশেই subjective form; ((him)) হবে না। The players are either tired or nervous — দুটোই adjective। Gopa was neither going to classes nor doing her assignments — দুটোই verb-ing।",
+        "**ভিন্ন preposition হলে দুটোই লিখতে হয়**",
+        "দুটি শব্দ and দিয়ে যুক্ত হলে এবং প্রতিটির নিজস্ব preposition আলাদা হলে, দুটো preposition-ই উল্লেখ করতে হয়: She had faith __in__ and hopes __for__ the future (23rd BCS)। একইভাবে: He was appointed __to__ and dismissed __from__ the post; He has come __from__ and will return __to__ Japan। ★",
+        "**এক auxiliary দুটি main verb-কে serve করতে পারে — form মিললে**",
+        "গঠন মিললে একটিমাত্র auxiliary দিয়ে দুটি main verb চালানো যায়: I have lost him but got (= have got) you; Some were acquitted, and some punished (= were punished)।",
+        "কিন্তু form না মিললে আলাদা auxiliary + main verb লাগবে। ভুল: ((I never have, nor ever will go there)) — সঠিক: I have never gone there, nor will ever go। ভুল: ((They have and always will help me)) — সঠিক: They have always helped me, and will always help me। ★",
+        "একই কারণে She never has __done__ and she will never do any work — has-এর পর done না দিলে has একা ঝুলে থাকে। The faculty Dean never __has taken__ and ever will take such strong measures — এখানে ভুল অংশ has and ever will take। She is not __running__ and does not intend to run for political office — is-এর পর running না থাকলে বাক্য অসম্পূর্ণ। ★",
+        "**comparative-এর ফাঁদ: more better নয়**",
+        "better নিজেই comparative, তার আগে more বসালে double comparative হয়ে redundancy হয়। It is __better__ to be safe than sorry; It is __better__ to stay healthy than to have health। than-এর দুই পাশে positive degree (safe/sorry) মিলবে। ★",
+        "For better or __worse__ — better comparative বলে জোড়া শব্দটাও comparative (worse), ((good/well)) নয়। The greater the demand, __the higher__ the price; The more you read, __the less__ you understand — the + comparative … the + comparative গঠন দুই পাশেই রাখতে হয়।",
+        "Taking the time to eat a good breakfast is a simple way to make the morning __better__ and the day __easier__ — দুটোই comparative adjective।",
+        "**as … as ও so … as**",
+        "Writing a beautiful sonnet is as much an achievement as __finishing__ a 400-page novel — as much as-এর আগে writing gerund বলে পরেও finishing। Poetry in every language celebrates beauty and truth. __So does art__ — so + auxiliary + subject গঠনে আগের বাক্যের সঙ্গে মিল।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Parallelism এক নজরে — ছক ★",
+       "rows": [
+        [
+         "গঠন",
+         "আগে যা থাকবে",
+         "পরে যা বসবে",
+         "উদাহরণ"
+        ],
+        [
+         "and / or / but",
+         "gerund",
+         "gerund",
+         "reading and playing"
+        ],
+        [
+         "and / or / but",
+         "infinitive (to + V1)",
+         "base form / infinitive",
+         "to swim, play tennis, and ride"
+        ],
+        [
+         "and",
+         "past tense verb",
+         "past tense verb",
+         "entered, sat, and opened"
+        ],
+        [
+         "than",
+         "infinitive",
+         "infinitive",
+         "to answer … than to finish"
+        ],
+        [
+         "than",
+         "gerund",
+         "gerund",
+         "lying … than sitting"
+        ],
+        [
+         "be verb (is)",
+         "gerund",
+         "gerund",
+         "Seeing is believing"
+        ],
+        [
+         "similar to",
+         "gerund + noun",
+         "gerund + noun",
+         "riding a bicycle … driving a car"
+        ],
+        [
+         "both … and",
+         "noun",
+         "noun",
+         "both plants and animals"
+        ],
+        [
+         "neither … nor",
+         "noun / adjective / verb-ing",
+         "একই form",
+         "neither English nor French"
+        ],
+        [
+         "not only … but also",
+         "past verb / prep + noun",
+         "একই form",
+         "not only broke … but also dislocated"
+        ],
+        [
+         "either … or (subject)",
+         "subjective pronoun",
+         "subjective pronoun",
+         "Either you or he"
+        ],
+        [
+         "the + comparative",
+         "the + comparative clause",
+         "the + comparative clause",
+         "The greater the demand, the higher the price"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Redundancy কী — বাহুল্য দোষের ধরন ★",
+       "paras": [
+        "**Redundancy**",
+        "বাক্যে একই অর্থ প্রকাশ করে এমন একাধিক word/phrase-এর পুনরাবৃত্তি, অথবা প্রয়োজন নেই এমন শব্দের ব্যবহারই redundancy — বাংলায় বাহুল্য দোষ বা দ্বিরুক্তি। যেমন আমরা বলি ((return back দিবি)), ((repeat again, sir)), ((গাড়িটা back side করুন)) — প্রতিটিতেই একই অর্থ দুইবার বলা হচ্ছে।",
+        "Redundancy মূলত চার ধরনের: (১) Redundant Expression — সমার্থক দুই শব্দ একসাথে; (২) Excessive Use of Preposition — transitive verb-এর পর অপ্রয়োজনীয় preposition; (৩) Unnecessary Phrase — না বললেও অর্থ পূর্ণ হয় এমন phrase; (৪) Repetition of Noun by Pronoun — একই জায়গায় noun ও pronoun দুটোই।",
+        "**ধরন ১: Redundant Expression**",
+        "একটি শব্দের অর্থের মধ্যেই আরেকটি শব্দের অর্থ লুকিয়ে থাকলে দুটো একসাথে বসে না। return মানেই go back, তাই ((return back)) নয়; repeat মানেই আবার বলা, তাই ((repeat again)) নয়; fact মানেই সত্য ঘটনা, তাই ((true fact)) নয়। ★",
+        "**ধরন ২: Excessive Use of Preposition**",
+        "answer, discuss, approach, emphasize, enter, recommend, order, meet, investigate, paint, reach, resemble, resign, violate, join, await — এরা transitive verb, এদের পরে সরাসরি object বসে, preposition বসালে বাহুল্য দোষ হয়। তবে এদের noun form-এর পরে preposition বসে: I want to discuss the matter; I have a discussion __about__ the matter। He resembles his father; The two brothers show resemblance __to__ each other। ★",
+        "**ধরন ৩: Unnecessary Phrase**",
+        "যা না বললেও পূর্ণ অর্থ হয়, তা বাদ দিতে হয়: He had a tendency to talk too much ((more)) নয়; At first ((time)) everyone was scared নয়, শুধু At first। নির্দিষ্ট তালিকা নেই — অর্থ বুঝে ধরতে হয়।",
+        "**ধরন ৪: Repetition of Noun by Pronoun**",
+        "Subject বা object-এর জায়গায় একই সঙ্গে noun ও pronoun বসানো ভুল: ((Mahir he is able to do it)) নয়, Mahir is able to do it properly।",
+        "**আরও দুটি বারবার আসা রূপ**",
+        "adverbial phrase-এর আগে preposition বসে না: He tried __heart and soul__ to win the prize; He leaves the place __bag and baggage__। ((with heart and soul / with bag and baggage)) ভুল। ★",
+        "go-এর পর home, abroad/overseas, here, there বসলে মাঝে preposition লাগে না: I want to go __abroad__ after my studies। নির্দিষ্ট জায়গার নাম হলে go to + place হয়।",
+        "It was not until she arrived in the class __that__ she realized she had forgotten her book — সঠিক expression It was not until … that; এখানে ((when)) অপ্রয়োজনীয়। aware-এর পর of + noun clause: no one was aware __of where__ she had gone; ((the place where)) একসাথে বাহুল্য। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Redundancy-র বারবার আসা জোড়া — মুখস্থ ছক ★",
+       "rows": [
+        [
+         "ভুল জোড়া",
+         "সঠিক",
+         "কেন ভুল"
+        ],
+        [
+         "true / real fact",
+         "fact",
+         "fact মানেই সত্য ঘটনা"
+        ],
+        [
+         "final conclusion",
+         "conclusion / final decision",
+         "conclusion মানেই শেষ কথা"
+        ],
+        [
+         "repeat again / once again",
+         "repeat",
+         "repeat মানেই আবার বলা"
+        ],
+        [
+         "return back, revert back",
+         "return, revert",
+         "return/revert মানেই ফিরে যাওয়া"
+        ],
+        [
+         "restore back",
+         "restore",
+         "restore মানেই পূর্বাবস্থায় ফেরানো"
+        ],
+        [
+         "advance / proceed / progress forward",
+         "advance / proceed / progress",
+         "advance মানেই সামনে এগোনো"
+        ],
+        [
+         "join together, unite together, combine together, compete together",
+         "join, unite, combine, compete",
+         "join মানেই একসাথে যুক্ত করা"
+        ],
+        [
+         "dictionary book",
+         "dictionary",
+         "dictionary নিজেই বই"
+        ],
+        [
+         "new innovation / invention / discovery",
+         "innovation / invention / discovery",
+         "innovation মানেই নতুন ধারণা"
+        ],
+        [
+         "matinee performance",
+         "matinee",
+         "matinee মানেই বৈকালিক প্রদর্শনী"
+        ],
+        [
+         "lodging house",
+         "lodging",
+         "lodging মানেই থাকার জায়গা"
+        ],
+        [
+         "two twins",
+         "twins / a twin",
+         "twin মানেই জোড়ার একজন"
+        ],
+        [
+         "comparatively better",
+         "better",
+         "better মানেই তুলনামূলকভাবে ভালো"
+        ],
+        [
+         "period of time / time period",
+         "period / time",
+         "period মানেই সময়ের দৈর্ঘ্য"
+        ],
+        [
+         "cousin brother / sister",
+         "cousin",
+         "cousin মানেই চাচাতো ভাই/বোন"
+        ],
+        [
+         "sufficient enough",
+         "sufficient / enough",
+         "দুটোর অর্থই যথেষ্ট"
+        ],
+        [
+         "back side",
+         "back / side",
+         "দুটি শব্দের অর্থ একই"
+        ],
+        [
+         "refer back",
+         "refer",
+         "refer-এর সঙ্গে back বাহুল্য"
+        ],
+        [
+         "renew again",
+         "renew",
+         "renew মানেই আবার নবায়ন"
+        ],
+        [
+         "entire whole / whole entire",
+         "entire / whole",
+         "দুটোর অর্থই সমগ্র"
+        ],
+        [
+         "nearly almost",
+         "nearly / almost",
+         "দুটোর অর্থই প্রায়"
+        ],
+        [
+         "same identical",
+         "same / identical",
+         "দুটোর অর্থই একই"
+        ],
+        [
+         "reason … because",
+         "reason / because",
+         "reason-এর সঙ্গে because বসে না"
+        ],
+        [
+         "entire / total / wide monopoly",
+         "monopoly",
+         "monopoly মানেই একচেটিয়া অধিকার"
+        ],
+        [
+         "prefer most / more / best",
+         "prefer",
+         "prefer মানেই অধিকতর পছন্দ"
+        ],
+        [
+         "go fetch / fetch and bring",
+         "fetch",
+         "fetch মানেই গিয়ে নিয়ে আসা"
+        ],
+        [
+         "add an additional, added bonus",
+         "add, bonus",
+         "additional/bonus-এর অর্থই বাড়তি"
+        ],
+        [
+         "basic fundamentals",
+         "basic / fundamentals",
+         "দুটোর অর্থই মৌলিক"
+        ],
+        [
+         "close proximity",
+         "proximity",
+         "proximity মানেই নৈকট্য"
+        ],
+        [
+         "difficult dilemma",
+         "dilemma",
+         "dilemma মানেই কঠিন দ্বন্দ্ব"
+        ],
+        [
+         "end result",
+         "result",
+         "result মানেই শেষ ফল"
+        ],
+        [
+         "foreign imports",
+         "imports",
+         "import মানেই বিদেশ থেকে আনা"
+        ],
+        [
+         "free gift",
+         "gift",
+         "gift মানেই বিনামূল্যে পাওয়া"
+        ],
+        [
+         "past history / record",
+         "history / record",
+         "history মানেই অতীতের বিবরণ"
+        ],
+        [
+         "rise up, still remain, seldom ever",
+         "rise, remain, seldom",
+         "অতিরিক্ত শব্দটি অর্থে আগেই আছে"
+        ],
+        [
+         "sudden explosion / suddenly exploded",
+         "explosion / exploded",
+         "explosion মানেই আকস্মিক বিস্ফোরণ"
+        ],
+        [
+         "unexpected surprise",
+         "surprise",
+         "surprise মানেই অপ্রত্যাশিত"
+        ],
+        [
+         "at the present time",
+         "at present",
+         "present time বলা বাহুল্য"
+        ],
+        [
+         "as for example",
+         "as / for example",
+         "দুটো একসাথে নয়"
+        ],
+        [
+         "the place where, the time when",
+         "the place / where, the time / when",
+         "একটি দিয়েই অর্থ পূর্ণ"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Preposition বসবে না — transitive verb-এর ছক ★",
+       "rows": [
+        [
+         "ভুল",
+         "সঠিক",
+         "মনে রাখো"
+        ],
+        [
+         "await for",
+         "await / wait for",
+         "await = wait for"
+        ],
+        [
+         "discuss about / on / regarding",
+         "discuss",
+         "discuss = talk about; noun হলে discussion about"
+        ],
+        [
+         "resemble to / like / as",
+         "resemble",
+         "resemble = be similar to; noun হলে resemblance to"
+        ],
+        [
+         "resign from / of",
+         "resign",
+         "resign + সরাসরি object (post)"
+        ],
+        [
+         "join to / in / into / with",
+         "join",
+         "যোগদান করা অর্থে join + object"
+        ],
+        [
+         "order for",
+         "order",
+         "order + সরাসরি object; for অপ্রয়োজনীয় শব্দ"
+        ],
+        [
+         "painted in green",
+         "painted green",
+         "paint transitive; তবে painted by + ব্যক্তি হয়"
+        ],
+        [
+         "go to abroad",
+         "go abroad",
+         "go + abroad/home/here/there-এ preposition নয়"
+        ],
+        [
+         "reached at home",
+         "reached home",
+         "reach + সরাসরি object"
+        ],
+        [
+         "answered to my question",
+         "answered my question",
+         "answer verb হলে to নয়; noun হলে answer to"
+        ],
+        [
+         "enter into the room",
+         "enter the room",
+         "তবে enter into an agreement (চুক্তি) হয়"
+        ],
+        [
+         "meet with you",
+         "meet you",
+         "তবে meet with prejudice (মুখোমুখি হওয়া) হয়"
+        ],
+        [
+         "investigate against",
+         "investigate",
+         "investigate + সরাসরি object"
+        ],
+        [
+         "approach / emphasize / recommend / violate + preposition",
+         "সরাসরি object",
+         "এরা সবাই transitive"
+        ],
+        [
+         "with heart and soul, with bag and baggage",
+         "heart and soul, bag and baggage",
+         "adverbial phrase-এর আগে preposition নয়"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Dangling Modifier ও Misplaced Modifier ★",
+       "paras": [
+        "**Dangling Modifier**",
+        "কোনো modifier (শব্দ, শব্দগুচ্ছ বা বাক্যাংশ) তার কাঙ্ক্ষিত noun/pronoun-কে modify না করে অন্য কিছুকে modify করলে তাকে dangling modifier বলে; অন্য নাম illogical modifier, misplaced modifier, hanging/floating modifier। dangle মানে ঝুলে থাকা — modifier-টা যেন শূন্যে ঝুলছে, যাকে বোঝানোর কথা সে বাক্যে ঠিক জায়গায় নেই।",
+        "সাধারণত বাক্যের দুটি অংশ থাকে, comma দিয়ে আলাদা। প্রথম অংশ gerund / infinitive / participle / adjective phrase / reduced clause / having (been) + V3 / preposition + verb-ing / like-unlike দিয়ে শুরু হয়, সেখানে subject থাকে না; সেই লুকানো subject-টিকেই দ্বিতীয় অংশের subject হিসেবে বসাতে হয়। ★",
+        "**মূল কৌশল**",
+        "comma-র আগের অংশের কাজটা কে করছে জিজ্ঞেস করো। While going to class — যাওয়ার কাজটা একজন ব্যক্তি করছে, তাই comma-র পর subject হবে সেই ব্যক্তি: While going to class, __I was bitten by a dog__। ((a dog bit me)) বসালে মনে হবে কুকুরটা ক্লাসে যাচ্ছিল। ★",
+        "প্রয়োজনে দ্বিতীয় অংশ passive করে কাঙ্ক্ষিত subject-কে সামনে আনতে হয়। প্রথম অংশের লুকানো subject ব্যক্তিবাচক হলে পরের অংশ ব্যক্তিবাচক subject দিয়ে, বস্তুবাচক হলে বস্তুবাচক subject দিয়ে শুরু হবে: Flying out the window, __the papers were grabbed by him__ — উড়ে যাচ্ছিল কাগজগুলো, সে নয়।",
+        "**ভুলের ধরনগুলো**",
+        "Present participle: Walking in the park, __he was bitten by a snake__ — হাঁটছিল সে, সাপ নয়। Hearing the good news, __I was happy__ — শুনেছিলাম আমি, happiness নয়।",
+        "Past participle: Worn out by a long walk, she fainted — এখানে worn out হলো dangling participle (পরীক্ষায় সরাসরি জানতে চেয়েছে)। Tired and exhausted, the passer-by took a nap — adjective phrase-ও একই নিয়মে।",
+        "Perfect participle (having + V3): Having finished the assignment, __I turned on the TV__ — কাজ শেষ করেছিলাম আমি, TV নয়। Having arrived late for practice, __the team captain needed a written excuse__।",
+        "Perfect participle passive (having been + V3): Having been served lunch, __the committee members discussed the problem__ — খাবার পরিবেশন করা হয়েছিল সদস্যদের, সমস্যাটিকে নয় (20th BCS-এর মতোই বারবার আসা প্রশ্ন)। ★",
+        "Preposition + verb-ing: After jumping out of a boat, __the man was bitten by a shark__ — লাফ দিয়েছিল লোকটা, হাঙর নয়। After seeing the movie, __many people wanted to read the book__।",
+        "Reduced adverbial clause: While biking home before the storm, __Jahan had an accident__ — সাইকেল চালাচ্ছিল জাহান, তাই subject জাহানই। While still a girl, __I went to the fair with my father__ — মেয়ে ছিলাম আমি, বাবা নন।",
+        "like / unlike: Unlike most birds, __vultures do not have feathers on their heads and necks__ — unlike-এর পর পাখির কথা, তাই মূল subject-ও পাখি (vultures) হতে হবে, feathers নয়। Similar to the floppy disk, __the hard disk stores data in sectors__ — অনুরূপ বস্তুই subject।",
+        "Adjective phrase: Young and inexperienced, __I thought the task easy__ — তরুণ ও অনভিজ্ঞ ছিলাম আমি, task নয়। Smaller and flatter than an orange, __a tangerine is easy to peel__ — ছোট ও চ্যাপ্টা ট্যানজারিনটাই। Meticulous and punctual, David has an admirable work ethic — গুণগুলো David-এর, work ethic-এর নয়।",
+        "**যখন simple sentence-এ অর্থ আসে না — complex করো**",
+        "কখনো কাঙ্ক্ষিত subject বসিয়েও অর্থ মেলে না, তখন প্রথম অংশকে পূর্ণ clause বানাতে হয়: ((Crossing the street, a car almost struck us)) ভুল; সঠিক __As we crossed the street, a car almost struck us__। একইভাবে: __While I was driving down the road__, a deer leapt out in front of me — ((Driving down the road, a deer leapt…)) বললে হরিণটাই গাড়ি চালাচ্ছে মনে হয়। ★",
+        "While peeling onions, his eyes began to water → While he was peeling onions, his eyes began to water। While walking home, my phone rang → While I was walking home, my phone rang।",
+        "**আরও বারবার আসা উদাহরণ**",
+        "According to the conditions of my scholarship, after finishing my degree, __I will be employed by the university__ (20th BCS) — degree শেষ করব আমি, তাই subject I; ((my education will be employed)) অর্থহীন। ★",
+        "Hanging on the wall, __a photograph of my mother I saw__ — ঝুলছিল ছবিটা, তাই subject ছবিটাই; ((I saw a photograph)) বসালে আমি দেয়ালে ঝুলছি মনে হয়। Plunging into water, __he rescued the drowning child__ — ডুব দিয়েছিল সে।",
+        "Knowing little algebra, __I found it difficult to solve the problem__ — জানতাম আমি। Being in haste, __she left the door open__ — তাড়াহুড়া করছিল সে, দরজা নয়। Not looking where he was going, __he was hit by a car__।",
+        "**Misplaced Modifier**",
+        "modifier যথাস্থানে না বসে অন্য জায়গায় বসলে misplaced modifier হয়। The man who stole my bag was tall — who stole my bag clause-টি man-কে modify করে, তাই man-এর পরেই বসবে; ((The man was tall who stole my bag)) ভুল।",
+        "adverb ভুল জায়গায় বসলেও অর্থ বদলায়: I earned __nearly__ fifty dollars today (প্রায় পঞ্চাশ ডলার) বনাম ((I nearly earned fifty dollars)) (প্রায় আয় করেই ফেলেছিলাম)। The clerk sold the scarf __with the red print__ to the woman — with the red print scarf-কে বোঝায়, তাই scarf-এর পরেই। eating banana pancakes modifier-টি the couple-এর পরেই বসবে, rain বা sky-এর পরে নয়। ★",
+        "বাক্যের শেষে ঝুলন্ত participle-ও ফাঁদ: I saw a dead cow walking in the field বললে মনে হয় মরা গরুটা হাঁটছে; সঠিক While walking in the field, I saw a dead cow।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Embedded Question ও Wh-Question ★",
+       "paras": [
+        "**Embedded Question**",
+        "একটি complex sentence-এর ভেতরে লুকিয়ে থাকা প্রশ্নই embedded question (সম্প্রসারিত প্রশ্ন)। Who is he? সরাসরি Wh-question; কিন্তু I know __who he is__ — এখানে who he is অংশটি বাক্যের ভেতরে, তাই গঠন assertive: [[Wh-word + subject + verb]]। subordinate clause কখনো interrogative হয় না। ★",
+        "মূল নিয়ম: embedded অংশে Wh-word-এর পর subject, তারপর verb; auxiliary verb subject-এর আগে আসবে না। Do you know __where he lives__? ((where does he live)) নয়। Can you tell me __what his name is__? ((what is his name)) নয়।",
+        "**তিনটি গঠন**",
+        "গঠন ১ — Interrogative + assertive + ?: মূল বাক্য প্রশ্নবোধক হলে শেষে প্রশ্নবোধক চিহ্ন বসে, কিন্তু ভেতরের অংশ assertive থাকে। Do you know where he lives? Could you tell me what time it is? Can anybody tell me how tall she looks? ★",
+        "গঠন ২ — Imperative + subordinate clause + .: Tell me __how you are__। Explain __why you went there__। বাক্য শুনতে প্রশ্নের মতো হলেও শেষে full stop, কারণ মূল বাক্য imperative। ((Tell me how are you?)) দুই দিক থেকেই ভুল। ★",
+        "গঠন ৩ — Assertive + subordinate clause + .: I don't know __who he is__। Nobody knows __why the meeting was postponed__। I asked him __what his name was__। এখানেও শেষে full stop।",
+        "**tense-এর মিল (narration-এর নিয়ম)**",
+        "principal clause past tense-এ থাকলে embedded অংশও corresponding past হয়: He asked me __why I had done it__; The teacher asked the boy __what his name was and what he wanted__; We asked him why he __had not__ telephoned earlier। principal clause present হলে অর্থ অনুযায়ী tense: I don't know where __he could have gone__ so early in the morning।",
+        "**সরাসরি Wh-question**",
+        "বাক্য নিজেই প্রশ্ন হলে গঠন উল্টো: [[Wh-word + auxiliary + subject + main verb + ?]]। Why __have you__ done this? (16th ও 27th BCS) Where __do you__ come from? What time __does the film begin__? When __did you get__ here? ★",
+        "জন্মের প্রশ্নে সবসময় past indefinite passive: Where __were you born__? When __were you born__? কেউ নিজে জন্ম নেয় না, মা তাকে জন্ম দেন — তাই was/were + born। ((Where did you born / have you born)) ভুল। ★",
+        "belong to দিয়ে মালিকানা: Who __does the book belong to__? Who __does the house belong to__? কিন্তু embedded হলে: Do you know __who the house belongs to__? — এখানে আবার subject + verb।",
+        "What happened there? — happen-এর subject নিজেই what, তাই auxiliary লাগে না; ((What did happen / was happened)) ভুল। Who __did you say__ was coming to me this morning? — Wh-word দ্বিতীয় clause-এর subject হলে that বসে না, did you say মাঝখানে বসে।",
+        "How long __does it take__ to cross the Atlantic by ship? — সময় লাগা অর্থে take। How much __does she owe__ you now? — owe stative verb, continuous হয় না। Where __did you have your hair cut__? — causative have + বস্তু + V3।",
+        "**বারবার আসা ফাঁদ**",
+        "Can you tell me where __Mr. Ali lives__? (14th BCS) — অপশনে does Mr. Ali live দেখলেই বাদ। I wish you would tell me __who lives next door__। Would you please tell us __when the next bus comes__? Do you know when __the class starts__? সবখানেই একই নিয়ম: ভেতরে subject আগে, verb পরে। ★",
+        "Tell me what your name is. (full stop) বনাম Can you tell me what your name is? (প্রশ্নবোধক) — মূল বাক্য imperative না interrogative, সেটাই চিহ্ন ঠিক করে দেয়।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Embedded বনাম সরাসরি প্রশ্ন — ছক ★",
+       "rows": [
+        [
+         "ধরন",
+         "গঠন",
+         "শেষ চিহ্ন",
+         "উদাহরণ"
+        ],
+        [
+         "সরাসরি Wh-question",
+         "Wh + auxiliary + subject + verb",
+         "?",
+         "Why have you done this?"
+        ],
+        [
+         "Embedded (মূল বাক্য প্রশ্ন)",
+         "Auxiliary + subject + verb + Wh + subject + verb",
+         "?",
+         "Do you know where he lives?"
+        ],
+        [
+         "Embedded (imperative)",
+         "Verb + object + Wh + subject + verb",
+         ".",
+         "Tell me how you are."
+        ],
+        [
+         "Embedded (assertive)",
+         "Subject + verb + Wh + subject + verb",
+         ".",
+         "I don't know who he is."
+        ],
+        [
+         "জন্মের প্রশ্ন",
+         "Wh + was/were + subject + born",
+         "?",
+         "Where were you born?"
+        ],
+        [
+         "মালিকানা (সরাসরি)",
+         "Who + does + subject + belong to",
+         "?",
+         "Who does the house belong to?"
+        ],
+        [
+         "মালিকানা (embedded)",
+         "… Wh + subject + belongs to",
+         "? / .",
+         "Do you know who the house belongs to?"
+        ]
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "ভুল",
+         "কেন ভুল",
+         "সঠিক"
+        ],
+        [
+         "go fishing or doing something",
+         "go + gerund-object গঠনে or-এর পর verb + object লাগে",
+         "go fishing or do something"
+        ],
+        [
+         "He neither speaks English nor French",
+         "neither-এর পর verb, nor-এর পর noun — সমজাতীয় নয়",
+         "He speaks neither English nor French"
+        ],
+        [
+         "interested both in plants and animals",
+         "both-এর জোড়া and-এর পরের অংশের সঙ্গে মিলতে হবে",
+         "interested in both plants and animals"
+        ],
+        [
+         "more better",
+         "better নিজেই comparative, double comparative",
+         "better"
+        ],
+        [
+         "I never have, nor ever will go",
+         "has/have-এর পর V3 ছাড়া auxiliary ঝুলে থাকে",
+         "I have never gone, nor will ever go"
+        ],
+        [
+         "discuss about, await for, resign from",
+         "transitive verb-এর পর preposition বাহুল্য",
+         "discuss, await, resign + object"
+        ],
+        [
+         "true fact, repeat again, final conclusion",
+         "একই অর্থ দুইবার",
+         "fact, repeat, conclusion"
+        ],
+        [
+         "with heart and soul / with bag and baggage",
+         "adverbial phrase-এর আগে preposition নয়",
+         "heart and soul, bag and baggage"
+        ],
+        [
+         "While going to class, a dog bit me",
+         "comma-র পর subject হতে হবে যে যাচ্ছিল",
+         "While going to class, I was bitten by a dog"
+        ],
+        [
+         "Crossing the street, a car almost struck us",
+         "subject মেলানো যায় না, clause লাগে",
+         "As we crossed the street, a car almost struck us"
+        ],
+        [
+         "Do you know where does he live?",
+         "embedded অংশে auxiliary আগে আসে না",
+         "Do you know where he lives?"
+        ],
+        [
+         "Tell me how are you?",
+         "imperative-এর পর assertive গঠন ও full stop",
+         "Tell me how you are."
+        ],
+        [
+         "Where did you born?",
+         "জন্মে past passive: was/were + born",
+         "Where were you born?"
+        ],
+        [
+         "What did happen there?",
+         "happen-এর subject what নিজেই",
+         "What happened there?"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "★ similar to / be verb-এর দুই পাশে gerund: riding a bicycle is similar to driving a car (33rd BCS); Seeing is believing।",
+        "★ correlative-এর অবস্থান: speaks neither English nor French; interested in both plants and animals; not only broke … but also dislocated।",
+        "★ ভিন্ন preposition দুটোই লিখতে হয়: faith in and hopes for the future (23rd BCS)।",
+        "★ auxiliary ঝুলন্ত রাখা যাবে না: She never has done and she will never do; She is not running and does not intend।",
+        "★ redundancy জোড়া: true fact, repeat again, final conclusion, entire/total monopoly, prefer most, fetch — আর transitive verb-এর পর preposition নয় (discuss, await, resign, join, resemble, order, reach, answer)।",
+        "★ dangling-এর BCS প্রশ্ন: after finishing my degree, I will be employed by the university (20th BCS); Having been served lunch, the committee members discussed the problem।",
+        "★ embedded-এর BCS প্রশ্ন: Can you tell me where Mr. Ali lives? (14th BCS); Why have you done this? (16th, 27th BCS); painted green-এ no preposition (14th BCS)।",
+        "★ জন্মের প্রশ্নে were you born; মালিকানায় who does the house belong to বনাম embedded-এ who the house belongs to।"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "Parallelism: conjunction-এর দুই পাশে একই form — gerund-gerund, infinitive-infinitive, past-past, noun-noun, adjective-adjective।",
+        "or-এর ফাঁদ: go fishing or do something (doing নয়)। than-এর দুই পাশে একই form; more better কখনো নয়।",
+        "correlative: both … and, neither … nor, either … or, not only … but also — দুই পাশ সমজাতীয়; neither verb-এর পরে বসে।",
+        "ভিন্ন preposition হলে দুটোই: faith in and hopes for; appointed to and dismissed from।",
+        "Redundancy: true fact, final conclusion, repeat again, return back, cousin brother, dictionary book, new innovation, sufficient enough, nearly almost, same identical — একটা বাদ।",
+        "discuss/await/resign/join/resemble/order/reach/answer/paint + সরাসরি object, preposition নয়; noun form হলে discussion about, resemblance to, answer to।",
+        "heart and soul, bag and baggage-এর আগে with নয়; go abroad/home-এ to নয়।",
+        "Dangling: comma-র আগের কাজ কে করে → comma-র পর subject সেই; না মিললে passive বা As/While + পূর্ণ clause।",
+        "Embedded: ভেতরে Wh + subject + verb (assertive); মূল বাক্য প্রশ্ন হলে ?, imperative/assertive হলে . ।",
+        "সরাসরি প্রশ্নে Wh + auxiliary + subject; জন্মে were you born; happen-এ auxiliary নয়।"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-24-parallelism-redundancy.pdf"
+    },
+    {
      "id": "english-grammar-overview",
      "title": "English Grammar Overview",
      "book": "",
