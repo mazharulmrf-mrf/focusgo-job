@@ -8104,6 +8104,1658 @@
      "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-12-article.pdf"
     },
     {
+     "id": "determiner",
+     "title": "13. Determiner",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Determiner",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "[[Determiner হলো noun-এর আগে বসে noun-টা নির্দিষ্ট না অনির্দিষ্ট, কয়টা বা কতটা — তা জানিয়ে দেওয়া শব্দ]] — a, the, this, my, each, every, few, little, much, many, some, any, no, all, both সবাই এই পরিবারের। পরীক্ষার আসল খেলা একটাই: __noun-টা countable না uncountable, singular না plural, আর অর্থ positive না negative__ — এই তিনটা মিললেই উত্তর মিলে যায়। ★"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে noun চেনো: countable singular (book), countable plural (books), নাকি uncountable (money, furniture, information)। Determiner বাছাইয়ের অর্ধেক এখানেই শেষ। ★",
+        "তারপর জোড়া মেলাও: few–little, many–much, fewer–less, a few–a little। বাঁয়েরটা countable, ডানেরটা uncountable — এই জোড়াগুলোই পরীক্ষার প্রাণ। ★",
+        "এরপর অর্থের দিক দেখো: few/little মানে প্রায় নেই (negative), a few/a little মানে কিছুটা আছে (positive), the few/the little মানে অল্প যেটুকু আছে তার সবটুকু।",
+        "শেষে বাক্যের ভাব দেখো: হ্যাঁ-বোধকে some, না-বোধক ও প্রশ্নে any, noun-এর আগে no, noun ছাড়া none।",
+        "প্রতিটি নিয়ম উদাহরণসহ পড়ো, তারপর প্রশ্ন সেটে গিয়ে একই নিয়মের প্রশ্নগুলো চেনার অভ্যাস করো — determiner মুখস্থের বিষয় নয়, চেনার বিষয়।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Determiner আসলে কী, কয় প্রকার",
+       "paras": [
+        "Noun phrase-এর শুরুতে বসে noun-কে শনাক্ত করে, সীমিত করে — এমন শব্দই __determiner__ (অপর নাম determinative)। এর কাজ দুটি: [[referring]] (কোনটা বোঝাচ্ছি — the, this, my) আর [[quantifying]] (কয়টা/কতটা — some, many, few)। ★",
+        "ঐতিহ্যবাহী ব্যাকরণে এদের limiting adjective বলা হতো; আধুনিক ব্যাকরণে determiner আলাদা word class, adjective নয়। পরীক্ষায় option-এ determiner ও adjective দুটোই থাকলে [[determiner]]-ই উত্তর। ★",
+        "প্রকারভেদ: __Article__ a, an, the; __Demonstrative__ this, that, these, those; __Possessive__ my, your, his, her, its, our, their, one's; __Interrogative__ what, which, whose; __Cardinal number__ one, two, three; __Ordinal__ first, second, last, next, other; __Quantifier__ all, any, some, no, each, every, either, neither, both, several, enough, few, little, much, many, more, most।",
+        "আরেক ভাগ: __specific determiner__ the, this, that, my, his — নির্দিষ্ট করে; __general determiner__ a, an, any, each, every, either, neither, both, no, all, some, several, few, little, many, much — সাধারণভাবে বোঝায়। 'all, another, any, both, each, either are —' প্রশ্নের উত্তর general determiners। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "কোন determiner কোন noun-এর আগে ★",
+       "rows": [
+        [
+         "দল",
+         "Determiner",
+         "Noun"
+        ],
+        [
+         "শুধু singular countable",
+         "a, an, one, another, each, every, either, neither",
+         "a book, each student, every day"
+        ],
+        [
+         "শুধু plural countable",
+         "both, many, (a) few, several, these, those, two/three",
+         "many books, both hands, several items"
+        ],
+        [
+         "শুধু uncountable",
+         "much, (a) little, less, least, a great/good deal of, a bit of",
+         "much money, a little salt, less time"
+        ],
+        [
+         "দুটোতেই চলে",
+         "the, some, any, no, all, more, most, enough, a lot of, lots of, plenty of",
+         "some books / some milk; all children / all meat"
+        ],
+        [
+         "singular + uncountable",
+         "this, that",
+         "this book, that film, this furniture"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Order of determiners — একসঙ্গে অনেকগুলো বসলে",
+       "paras": [
+        "Noun-এর আগে একাধিক determiner বসলে নির্দিষ্ট ক্রম মানে: __১ quantifier → ২ article → ৩ demonstrative → ৪ possessive → ৫ number__ + noun। যেমন All the boys, both my parents, his three pens, many of these problems। ★",
+        "অন্য determiner-এর আগে বসা শব্দকে __predeterminer__ বলে: all, both, half, many, such, what, quite, rather, double। All his money, half a loaf, many a man, such an idiot, what a nuisance, double the number। তাই 'His all money' ভুল, 'All his money' ঠিক। ★",
+        "মাঝেরটা central determiner (the, my, this), শেষের সংখ্যা postdeterminer (four, first)। All the four pens-এ all predeterminer, the central, four postdeterminer — পুরো 'all the four' determiners। ★",
+        "Quantifier + of + নির্দিষ্ট determiner: Most of the boys, some of his friends, many of the people, one of my best friends। ((Most of boys)) হয় না, of-এর পর the/my/this জাতীয় determiner লাগবেই। ★",
+        "একই দলের দুটি central determiner একসঙ্গে বসে না: the house, my house, this house — কিন্তু ((the my house)) নয়।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Few, a few, the few — countable-এর অল্প ★",
+       "paras": [
+        "__Few__ = প্রায় নেই বললেই চলে, negative ভাব: I have few friends in my new school. Few people can travel abroad. He has few friends মানে almost no friend। ★",
+        "__A few__ = কিছুসংখ্যক আছে, positive, অর্থে some: I have a few friends, so I am not lonely. Only a few of these are any good। 'A few'-এর অর্থ জানতে চাইলে উত্তর [[some]]। ★",
+        "__The few__ = অল্প যে কজন/কটি আছে, তার সবাই/সবটুকু: The few friends who were present came from USA.",
+        "__Very few__ = একেবারেই কম: The town is quiet, very few people go out. __Quite a few__ = বেশ অনেকগুলো।",
+        "Degree: few → __fewer__ → __fewest__। তুলনা থাকলে fewer: There are fewer students today than yesterday. Fewer people get American visas nowadays। ★",
+        "((Less people)) পরীক্ষায় ভুল ধরা হয় — people countable বলে fewer। আবার no fewer than fifty students = কমপক্ষে পঞ্চাশজন।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Little, a little, the little — uncountable-এর অল্প ★",
+       "paras": [
+        "__Little__ = প্রায় নেই, negative: He has little money. There is little hope of his recovery. Made little difference। 'They have little money' মানে almost no money। ★",
+        "__A little__ = কিছুটা আছে, positive, অর্থে some: I still have a little money. Give me a little milk. I would like a little salt in my vegetables। ★",
+        "__The little__ = অল্প যেটুকু আছে তার সবটুকু: The little milk he gave me has been spilt.",
+        "__Very little__ = একেবারেই কম: There is very little milk in the bottle. __Only a little__-ও চলে, কিন্তু ((only little)) হয় না।",
+        "Degree: little → __less__ → __least__। Less শুধু uncountable পরিমাণে: less money, less time; কিন্তু সংখ্যা গোনা গেলে fewer। ★",
+        "Few/little জোড়া একসঙ্গে: Tamara speaks very little Russian, but she knows a few words — ভাষা uncountable, words countable। I have a few enemies, but they can do me little harm। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Few বনাম Little — এক নজরে ★",
+       "rows": [
+        [
+         "অর্থ",
+         "Countable (few দল)",
+         "Uncountable (little দল)"
+        ],
+        [
+         "প্রায় নেই (negative)",
+         "few friends",
+         "little money"
+        ],
+        [
+         "কিছুটা আছে (positive)",
+         "a few friends",
+         "a little money"
+        ],
+        [
+         "অল্প সবটুকু",
+         "the few friends",
+         "the little milk"
+        ],
+        [
+         "একেবারে কম",
+         "very few people",
+         "very little time"
+        ],
+        [
+         "তুলনামূলক কম",
+         "fewer students",
+         "less money"
+        ],
+        [
+         "সবচেয়ে কম",
+         "the fewest teenagers",
+         "the least work"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Many, much, a lot of — বেশি বোঝাতে ★",
+       "paras": [
+        "__Many__ + countable plural: many books, many people, many tourists। __Much__ + uncountable: much money, much time, much information। Will it take much time? — এখানে much-ই determiner। ★",
+        "Much/many সাধারণত না-বোধক ও প্রশ্নে বেশি চলে: I don't have much spare time. How much coffee do you want? How many sheep were there? হ্যাঁ-বোধকে স্বাভাবিক পছন্দ __a lot of / lots of / plenty of__ — দুই ধরনের noun-এর আগেই বসে: a lot of books, a lot of money, a lot of dangerous drivers। ★",
+        "শুধু uncountable-এর আগে: __a great/good deal of__, __a large amount of__: a great deal of dust, a large amount of information। শুধু countable-এর আগে: __a large number of__, __a number of__: a large number of students। ((A large amount of students)) ভুল। ★",
+        "__A number of__ + plural noun + plural verb (অনেক): A number of offers are pending. __The number of__ + plural noun + singular verb (সংখ্যাটি): The number of people who enjoy cricket is bigger। ★",
+        "__Many a__ + singular noun + singular verb: Many a student was present. __As many as__ সংখ্যায় (as many as one lakh people), __as much as__ পরিমাণে (prices rose by as much as 300 per cent)। We need as many people as possible। ★",
+        "Too many + countable (too many people), too much + uncountable (too much traffic, too much time)। A lot more, far more — কিন্তু ((many more)) comparative-এর মাত্রা বাড়াতে হয় না: The place is far more away than we expected।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Some, any, no, none ★",
+       "paras": [
+        "__Some__ সাধারণত হ্যাঁ-বোধকে, countable plural ও uncountable দুটোতেই: some books, some milk, some information, some furniture। The determiner 'some' is used before both count and non-count nouns। ★",
+        "__Any__ না-বোধক ও প্রশ্নে: He never does any work. We have not been given any update. She didn't see any spot. Have you got any money? ★",
+        "তবে প্রস্তাব ও অনুরোধে ইতিবাচক উত্তরের প্রত্যাশা থাকলে প্রশ্নেও some: Would you like some chicken? Can I have some milk in my coffee, please? Would you like to buy some apples? ★",
+        "'যেকোনো' অর্থে হ্যাঁ-বোধকেও any + singular: Any man can do it. A person of any age may suffer from defects of vision।",
+        "__No__ + noun (singular/plural/uncountable সব): no news, no interest, no children, no reply, no single newspaper। I have no interest in the matter — BCS-এর বিখ্যাত প্রশ্ন। ★",
+        "__None__ noun ছাড়া pronoun হিসেবে: I have none. None will be allowed. None of the shops was opened — none of-এর পর the/possessive + noun। None of + plural noun-এর verb formal-এ singular, informal-এ plural দুটোই চলে।",
+        "Some time = কিছু সময় (I spent some time with the patient); sometimes = মাঝে মাঝে; sometime = কোনো এক সময়ে। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Each, every, either, neither, both, all ★",
+       "paras": [
+        "__Each__ ও __every__ + singular noun + singular verb: Each parent plays a different role. Every child needs affection. Every person wants his basic rights। Each আলাদা আলাদা করে, every সবাইকে একসঙ্গে বোঝায়।",
+        "__Each of__ + plural noun, কিন্তু verb singular: Each of the three boys got a prize. Every-এর পর ((of)) বসে না। ★",
+        "__Either__ = দুটির যেকোনো একটি, আবার 'উভয় পাশে' অর্থেও: either jacket, shops on either side of the street, coconut trees on either side of the road। Either + singular noun। ★",
+        "__Neither__ = দুটির কোনোটিই নয়: Neither answer is correct. Neither of them is English (দুটি ভাষার কোনোটিই ইংরেজি নয়)। দুইয়ের বেশি হলে none।",
+        "__Both__ + plural noun + plural verb: both hands, both the boys were present। Both-এর পর অন্য determiner থাকলে both predeterminer: both these pictures।",
+        "__All__ + plural/uncountable: all children, all meat, all the guests, all my money is lost। All একা subject/object হলে pronoun: All are correct. They called all of us। All alone / all about-এ all adverb। Not all types of investments go up — 'সব নয়' বোঝাতে not all। ★",
+        "Each/every/either/neither-এর পর noun singular হলেও possessive-এ his/her/their আসতে পারে: Every student should do his/her duty।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "This, that, these, those; possessive; interrogative",
+       "paras": [
+        "__This/that__ + singular বা uncountable: this book, that amazing song, this furniture। __These/those__ + plural: these shirts, those days। Gone are those days when we used to go fishing। Bring me that book — that demonstrative determiner। ★",
+        "কাছেরটা this/these, দূরের বা অতীতেরটা that/those। ((These water)), ((those car)) সংখ্যার অমিলে ভুল।",
+        "__Possessive determiner__ my, your, his, her, its, our, their, one's — noun-এর আগে বসে: my reading room, your work। Noun ছাড়া একা বসলে possessive pronoun: mine, yours, theirs। Insist on your leaving — gerund-এর আগে possessive determiner। ★",
+        "One subject হলে one's: One should do one's duty. One's own — own ছাড়া one's একা বসে না।",
+        "__Interrogative determiner__ what, which, whose + noun: What time is it? Which book do you want? Whose pen is this? Noun না থাকলে এরা pronoun।",
+        "__Another__ + singular countable: another cup of tea, another piece of cake, another pair। __Other__ + plural/uncountable: other people, many other sea creatures। __The other__ নির্দিষ্ট বাকিটা।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "More, most, enough, several, half, such, what",
+       "paras": [
+        "__More/most__ many ও much দুটোরই comparative/superlative — countable ও uncountable দুটোতেই: more books, more luggage, most tourists, most information।",
+        "__Most__ + noun সরাসরি (Most people), __most of the__ + noun (Most of the dictionaries have information)। ((The most tourists)) ভুল; most of-এর আগে the বসে না। ★",
+        "A most beautiful scene — এখানে most মানে very, adverb, তাই the নয় a: He leads a most unhappy life। ★",
+        "__Enough__ noun-এর আগে, adjective-এর পরে: enough clothes, enough furniture; কিন্তু old enough, good enough।",
+        "__Several__ শুধু plural countable: several items were missing। Several of the film হয় না — film-এর অংশে some/much/the whole। ★",
+        "__Half__: half a kilo, half an hour; কিন্তু one and a half kilos/hours (plural noun), an hour and a half। Half the number, half my money।",
+        "__Such a__ + adjective + singular noun: such a large airplane, such a beautiful thing; __what a__ + noun: What a nuisance! Such/what predeterminer হিসেবে a-এর আগে বসে।",
+        "__A bit of__ + uncountable = some: a bit of sugar; adjective-এর আগে a bit adverb: a bit tired, a bit pleasant।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Uncountable noun চেনা — determiner-এর ভিত্তি ★",
+       "paras": [
+        "যে noun গোনা যায় না, plural হয় না, a/an বসে না: __furniture, advice, information, luggage, equipment, machinery, scenery, poetry, bread, soap, traffic, knowledge, work (কাজ), hair (সমষ্টি), money, milk, sugar, salt, tea, coffee, hope, interest, harm, dust, petrol__। এদের আগে much, a little, little, some, a lot of, a piece of। ★",
+        "একটি বোঝাতে partitive: a piece of furniture/advice/information/equipment, a bar of soap, two pieces/loaves of bread, a bundle of clothes, a sack of cement, two spoonfuls of salt, an item of information। Each piece of furniture is on sale। ★",
+        "অর্থ বদলালে countable হয়: works = রচনা (most of the works of Shakespeare), hairs = আলাদা চুল, glasses = চশমা, peoples = জাতিগোষ্ঠী।",
+        "সাধারণ অর্থে zero determiner: Crime is a problem in big cities. Oranges are grown in India. Nasrin designs furniture. Scenery is not the only thing tourists want to see। ★",
+        "কিছু noun দেখতে plural হলেও uncountable-এর মতো: news (no news, much news), mathematics, physics, economics।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Determiner নাকি pronoun নাকি adverb — একই শব্দের তিন রূপ",
+       "paras": [
+        "Noun-এর আগে বসলে determiner, noun ছাড়া একা বসলে pronoun: I have few friends (determiner) বনাম few are solved (pronoun)। Some are absent today (pronoun), I will give you some (pronoun)। ★",
+        "Many of the architects — many এখানে pronoun-ধর্মী; many architects-এ determiner। All, some, none, most-এর ক্ষেত্রেও একই কথা।",
+        "Adjective/verb-কে modify করলে adverb: much easier, changed much, very little surprised, less important, a bit tired, eat more। Much/little/less/more noun-এর আগে determiner, adjective-এর আগে adverb। ★",
+        "পরীক্ষায় 'word-টি কোন parts of speech' এলে আগে দেখো পরের শব্দটা noun কিনা — noun হলে determiner (ঐতিহ্যবাহী মতে adjective)।"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "((few বনাম a few))",
+         "কিছু আছে বোঝাতে few লেখা",
+         "few = প্রায় নেই; কিছু থাকলে a few"
+        ],
+        [
+         "((little বনাম a little))",
+         "একই ভুল uncountable-এ",
+         "little = প্রায় নেই; a little = কিছুটা আছে"
+        ],
+        [
+         "((less people))",
+         "countable-এ less",
+         "সংখ্যায় fewer, পরিমাণে less"
+        ],
+        [
+         "((many furniture / much books))",
+         "countable-uncountable অদলবদল",
+         "many + plural countable; much + uncountable"
+        ],
+        [
+         "((a few furniture, furnitures))",
+         "uncountable-কে countable ভাবা",
+         "some furniture; একটি হলে a piece of furniture"
+        ],
+        [
+         "((most of boys))",
+         "of-এর পর determiner বাদ",
+         "most of the boys — of-এর পর the/my লাগে"
+        ],
+        [
+         "((his all money))",
+         "ক্রম উল্টানো",
+         "all predeterminer, আগে বসে: all his money"
+        ],
+        [
+         "((every of the boys))",
+         "every-এর পর of",
+         "each of the boys; every + singular noun"
+        ],
+        [
+         "((some প্রশ্নে নয়))",
+         "সব প্রশ্নে any বসানো",
+         "প্রস্তাব/অনুরোধে some: Would you like some tea?"
+        ],
+        [
+         "((no বনাম none))",
+         "noun-এর আগে none",
+         "no + noun; none একা বা none of"
+        ],
+        [
+         "((the most tourists))",
+         "most-এর আগে the",
+         "most tourists / most of the tourists"
+        ],
+        [
+         "((only few / only little))",
+         "only-এর পর a বাদ",
+         "only a few, only a little"
+        ],
+        [
+         "((these water, those car))",
+         "সংখ্যার অমিল",
+         "this water, those cars — noun-এর সংখ্যা মেলাও"
+        ],
+        [
+         "((a great deal of students))",
+         "amount/number গুলিয়ে ফেলা",
+         "countable-এ a number of, uncountable-এ a deal/amount of"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "Few/a few/the few আর little/a little/the little — অর্থের দিকসহ, প্রতি বছরই আসে। Tamara speaks very little Russian, but she knows a few words জাতীয় জোড়া প্রশ্ন মুখস্থ রাখো। ★",
+        "Much/many, fewer/less, a lot of, a number of বনাম the number of — verb-এর সংখ্যাসহ। ★",
+        "Some/any/no/none: I have no interest in the matter (24th BCS), Would you like some...?, never/not-এর পর any। ★",
+        "Determiner শনাক্তকরণ: Bring me that book (42nd BCS), I have no news for you (40th BCS), Will it take much time? (35th BCS) — noun-এর আগের শব্দটাই উত্তর। ★",
+        "Each/every/either/neither/both/all: each of + plural noun + singular verb, either side, neither of them, not all। ★",
+        "Uncountable তালিকা: furniture, advice, information, luggage, equipment, scenery, traffic — a piece of দিয়ে countable করা। ★",
+        "Order ও predeterminer: all his money, most of the boys, all the four pens, many a student।"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "আগে noun: countable singular/plural নাকি uncountable — তারপর determiner। ★",
+        "Few = প্রায় নেই, a few = কিছু আছে, the few = অল্প সবাই; little/a little/the little একইভাবে uncountable-এ। ★",
+        "Many/fewer countable-এ, much/less uncountable-এ, a lot of/some/all দুটোতেই। ★",
+        "হ্যাঁ-বোধকে some, না/প্রশ্নে any, প্রস্তাবে some, noun-এর আগে no, একা none। ★",
+        "Each/every/either/neither + singular noun; each of + plural noun কিন্তু singular verb; both/all + plural।",
+        "Most + noun, most of the + noun; a number of + plural verb, the number of + singular verb।",
+        "All/both/half/such/what অন্য determiner-এর আগে: all his money, such a day, half an hour।",
+        "Furniture, advice, information, luggage-এর plural নেই — a piece of দিয়ে গোনো। ★"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-13-determiner.pdf"
+    },
+    {
+     "id": "number-gender",
+     "title": "14. Number ও Gender",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Number",
+      "Gender",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "[[Number বলে noun/pronoun একজন না একাধিক, Gender বলে পুরুষ না স্ত্রী না উভয় না জড়]] — plural-এর বেশিরভাগই শেষে __s/es__; পরীক্ষা আটকায় ব্যতিক্রমে: বিদেশি plural (datum–data), রূপ-না-বদলানো (deer, sheep), সবসময় singular (news, scenery), সবসময় plural (scissors, cattle), আর gender-এর আলাদা শব্দ (ram–ewe, drone–bee)। ★"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে শব্দের শেষ অক্ষর দেখো: s/ss/sh/ch/x/z হলে es, consonant+y হলে ies, f/fe হলে বেশিরভাগ ves, consonant+o হলে বেশিরভাগ oes। এই চার নিয়মে সাধারণ plural শেষ। ★",
+        "তারপর ব্যতিক্রমের তালিকা আলাদা মুখস্থ করো — বিদেশি (Latin/Greek/French) plural, vowel-বদল (man–men, foot–feet), en-যোগ (ox–oxen, child–children), আর রূপ একই থাকে যাদের (deer, species, aircraft)।",
+        "শেষে s দেখেই plural ভেবো না: ((news, mathematics, physics, measles, gallows singular)); আবার s ছাড়াই plural হতে পারে: ((cattle, police, people, gentry, vermin))। Verb কোনটা বসবে, সেটাই আসল পরীক্ষা। ★",
+        "Gender-এ চার ভাগ মনে রাখো: masculine, feminine, common (উভয়), neuter (জড়)। প্রশ্ন আসে মূলত তিন জায়গা থেকে — বিপরীত লিঙ্গের আলাদা শব্দ, -ess যোগ, আর common/neuter চেনা।",
+        "প্রাণীর জোড়াগুলো ছক ধরে মুখস্থ করো (ram–ewe, boar–sow, drake–duck, gander–goose, stag/hart/buck–hind/roe/doe, drone–bee, fox–vixen, horse/stallion–mare)। এগুলোই বারবার ঘুরে আসে। ★",
+        "আধুনিক ব্যবহার খেয়াল রাখো: actor, doctor, teacher, poet এখন common gender-এর মতো চলে; chairperson, lady doctor জাতীয় রূপ পরীক্ষার বইয়ে এখনো আছে — প্রশ্নের অপশন দেখে সিদ্ধান্ত নাও।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Number আসলে কী",
+       "paras": [
+        "__Number__ হলো noun ও pronoun-এর সেই বৈশিষ্ট্য যা সংখ্যা জানায় — একজন/একটি হলে __singular number__, একাধিক হলে __plural number__। শুধু noun নয়, pronoun-এরও number আছে: I–we, me–us, my–our, mine–ours, this–these, that–those, it–they। ★",
+        "Number-এর প্রভাব সরাসরি verb ও determiner-এ পড়ে: singular noun-এর সঙ্গে singular verb (is, has), plural-এর সঙ্গে plural verb (are, have); a/an শুধু singular countable-এর আগে, many/few plural-এর আগে, much/little uncountable-এর আগে। তাই Number ভুল মানে subject-verb agreement-ও ভুল।",
+        "সব noun plural হয় না। [[Uncountable/mass noun]] (advice, information, furniture, scenery, poetry, machinery, luggage, bread, hair, money, knowledge) সাধারণত singular হিসেবেই থাকে; গুনতে হলে partitive phrase লাগে — a piece of advice, two pieces of furniture, a loaf of bread।",
+        "আবার কিছু noun-এর singular রূপই নেই, আবার কিছুর দুই রূপ হুবহু এক। এই তিন দল — সবসময় singular, সবসময় plural, রূপ-অপরিবর্তিত — আলাদা করে চিনলেই Number-এর অর্ধেক ফাঁদ শেষ। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "সাধারণ plural — শেষ অক্ষর দেখেই সিদ্ধান্ত ★",
+       "paras": [
+        "__শুধু s:__ বেশিরভাগ noun-এর শেষে s যোগ হয় — book–books, boy–boys, pen–pens, doll–dolls, bag–bags। Vowel+y হলেও শুধু s: day–days, toy–toys, monkey–monkeys, attorney–attorneys, play–plays।",
+        "__es:__ শেষে s, ss, sh, ch (চ-ধ্বনি), x, z থাকলে es — bus–buses, ass–asses, dish–dishes, branch–branches, fox–foxes, fez–fezes/fezzes। ((ch-এর উচ্চারণ 'ক' হলে শুধু s)): monarch–monarchs, stomach–stomachs, matriarch–matriarchs। ★",
+        "__ies:__ consonant+y হলে y বদলে i, তারপর es — army–armies, baby–babies, lady–ladies, city–cities, fly–flies, country–countries। ((monkies, armys জাতীয় বানান সবসময় ভুল))।",
+        "__ves:__ শেষে f/fe থাকলে সাধারণত f/fe বদলে ves — calf–calves, half–halves, knife–knives, leaf–leaves, life–lives, loaf–loaves, self–selves, shelf–shelves, thief–thieves, wife–wives, wolf–wolves।",
+        "__শুধু s (f-এর ব্যতিক্রম):__ chief–chiefs, belief–beliefs, brief–briefs, cliff–cliffs, gulf–gulfs, proof–proofs, roof–roofs, dwarf–dwarfs, hoof–hoofs, scarf–scarfs। পরীক্ষায় 'কোনটি -ves নেয় না' এলে roof/chief/dwarf খুঁজো। ★",
+        "__oes:__ consonant+o হলে সাধারণত es — hero–heroes, mango–mangoes, echo–echoes, zero–zeroes, potato–potatoes, mosquito–mosquitoes, buffalo–buffaloes (buffalos/buffalo-ও চলে)।",
+        "__শুধু s (o-এর ব্যতিক্রম):__ photo–photos, piano–pianos, radio–radios, canto–cantos, dynamo–dynamos, quarto–quartos, studio–studios, bamboo–bamboos, cuckoo–cuckoos। সংক্ষেপণ/বাদ্যযন্ত্রজাতীয় শব্দে os নয়, s। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "সাধারণ plural এক নজরে ★",
+       "rows": [
+        [
+         "শেষে যা আছে",
+         "নিয়ম",
+         "উদাহরণ",
+         "ব্যতিক্রম"
+        ],
+        [
+         "সাধারণ noun",
+         "শুধু s",
+         "book–books, boy–boys",
+         "—"
+        ],
+        [
+         "s / ss / sh / ch / x / z",
+         "es",
+         "bus–buses, fox–foxes, branch–branches",
+         "ch='ক' হলে s: stomach–stomachs"
+        ],
+        [
+         "consonant + y",
+         "y→i + es",
+         "army–armies, lady–ladies",
+         "vowel+y: day–days"
+        ],
+        [
+         "f / fe",
+         "f/fe→ves",
+         "knife–knives, leaf–leaves, wolf–wolves",
+         "chief–chiefs, roof–roofs, dwarf–dwarfs"
+        ],
+        [
+         "consonant + o",
+         "oes",
+         "hero–heroes, mango–mangoes",
+         "photo–photos, piano–pianos"
+        ],
+        [
+         "vowel + o",
+         "শুধু s",
+         "studio–studios, bamboo–bamboos",
+         "—"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "অনিয়মিত plural — vowel বদল ও en ★",
+       "paras": [
+        "কিছু পুরনো ইংরেজি শব্দে ভেতরের vowel বদলে plural হয়: __man–men, woman–women, foot–feet, tooth–teeth, goose–geese__। এদের সঙ্গে কখনো s বসে না — foots, tooths, gooses, mans সব ভুল। ★",
+        "আরেক দলে vowel ও consonant দুটোই বদলায়: __mouse–mice, louse–lice, dormouse–dormice__।",
+        "__en/ren/ne যোগ:__ ox–oxen, child–children, brother–brethren (প্রতিষ্ঠান/সম্প্রদায়ের ভাই অর্থে; সাধারণ ভাই brothers), cow–kine (পুরনো; এখন cows)।",
+        "Compound noun-এর plural মূল শব্দে বসে: passer-by–passers-by, brother-in-law–brothers-in-law, sister-in-law–sisters-in-law, man-of-war–men-of-war, commander-in-chief–commanders-in-chief, looker-on–lookers-on, step-brother–step-brothers।",
+        "কিন্তু দুই অংশই noun হলে দুটোই বদলায়: __man-servant–men-servants, woman-servant–women-servants, lord-justice–lords-justices, woman-novelist–women-novelists__। Maid-servant-এর plural maid-servants (শুধু শেষে s)। ★",
+        "__-ful দিয়ে শেষ হলে__ পুরো শব্দের শেষে s: spoonful–spoonfuls, handful–handfuls, mouthful–mouthfuls, bucketful–bucketfuls, cupful–cupfuls (আধুনিক রীতি; পুরনো বইয়ে spoonsful জাতীয় রূপও দেখা যায়)।",
+        "অক্ষর, সংখ্যা, সংক্ষেপণ ও চিহ্নের plural-এ ঐতিহ্যগতভাবে __'s__ বসে: t–t's, five–five's, 2–2's, B.A.–B.A.'s, ten–ten's, i–i's। আধুনিক লেখায় apostrophe ছাড়াও চলে, কিন্তু পরীক্ষায় 's-ওয়ালা রূপটাই উত্তর। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "বিদেশি plural — Latin, Greek, French ★",
+       "paras": [
+        "ইংরেজি অনেক শব্দ ধার করেছে, plural-ও ধার করেছে। শেষ অংশ দেখে দল চেনো: __-um → -a, -on → -a, -is → -es, -us → -i, -a → -ae, -ix/-ex → -ices, -eau → -eaux__। এই সাত সূত্রে প্রায় সব বিদেশি plural ধরা পড়ে। ★",
+        "__-um → -a:__ datum–data, agendum–agenda, memorandum–memoranda, erratum–errata, corrigendum–corrigenda, referendum–referenda, ultimatum–ultimata, bacterium–bacteria, medium–media, curriculum–curricula, ovum–ova, stratum–strata, symposium–symposia, spectrum–spectra, dictum–dicta, addendum–addenda, aquarium–aquaria/aquariums, gymnasium–gymnasia/gymnasiums, forum–fora/forums।",
+        "__-on → -a (Greek):__ criterion–criteria, phenomenon–phenomena। মাত্র এই দুটোই মূলত পরীক্ষায় আসে — criterions/phenomenons ভুল। ★",
+        "__-is → -es:__ analysis–analyses, axis–axes, basis–bases, crisis–crises, diagnosis–diagnoses, hypothesis–hypotheses, oasis–oases, parenthesis–parentheses, synopsis–synopses, thesis–theses। উচ্চারণেও বদল আসে: crisis (ক্রাইসিস)–crises (ক্রাইসীজ)।",
+        "__-us → -i:__ alumnus–alumni, focus–foci/focuses, fungus–fungi, genius–genii/geniuses, locus–loci, nucleus–nuclei, radius–radii, stimulus–stimuli, syllabus–syllabi/syllabuses, terminus–termini/terminuses। ব্যতিক্রম: genus–genera, corpus–corpora/corpuses, magus–magi।",
+        "__-a → -ae:__ alumna–alumnae, formula–formulae/formulas, vertebra–vertebrae। আবার -a দিয়ে শেষ কিছু শব্দে -ta/-s: dogma–dogmata/dogmas, stigma–stigmata/stigmas, enanthema–enanthemata। Agenda নিজেই plural (agendum-এর), তাই agendas বলা যায় না এই অর্থে। ★",
+        "__-ix/-ex → -ices:__ appendix–appendices/appendixes, index–indices/indexes, matrix–matrices/matrixes, vertex–vertices/vertexes, apex–apices/apexes, radix–radices। দুই রূপ থাকলে পরীক্ষায় -ices-ওয়ালাটাই পছন্দের উত্তর; index-এর ক্ষেত্রে indices গণিতের চিহ্নে, indexes বইয়ের সূচিতে।",
+        "__-eau → -eaux/-eaus (French):__ bureau–bureaux/bureaus, adieu–adieux/adieus, flambeau–flambeaux, plateau–plateaux/plateaus, tableau–tableaux।",
+        "অন্যান্য বিদেশি: Mr–Messrs, Mrs/Madam–Mesdames, Monsieur–Messieurs, bandit–banditti/bandits, cherub–cherubim/cherubs, seraph–seraphim/seraphs। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "বিদেশি plural-এর সাত সূত্র ★",
+       "rows": [
+        [
+         "সূত্র",
+         "Singular → Plural",
+         "মনে রাখার জোড়া"
+        ],
+        [
+         "-um → -a",
+         "datum–data",
+         "agendum–agenda, erratum–errata, medium–media"
+        ],
+        [
+         "-on → -a",
+         "criterion–criteria",
+         "phenomenon–phenomena"
+        ],
+        [
+         "-is → -es",
+         "analysis–analyses",
+         "crisis–crises, oasis–oases, thesis–theses"
+        ],
+        [
+         "-us → -i",
+         "radius–radii",
+         "alumnus–alumni, syllabus–syllabi, focus–foci"
+        ],
+        [
+         "-a → -ae",
+         "formula–formulae",
+         "alumna–alumnae, vertebra–vertebrae"
+        ],
+        [
+         "-ix/-ex → -ices",
+         "appendix–appendices",
+         "index–indices, vertex–vertices"
+        ],
+        [
+         "-eau → -eaux",
+         "bureau–bureaux",
+         "plateau–plateaux, adieu–adieux"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "রূপ একই থাকে — zero plural ★",
+       "paras": [
+        "কিছু noun-এর singular ও plural হুবহু এক; সংখ্যা বোঝা যায় verb/determiner থেকে: __deer, sheep, swine, fish (একই জাতের), species, series, corps, offspring, aircraft, hovercraft, spacecraft, craft (নৌযান অর্থে), chassis, pice, public, dice (আধুনিক ব্যবহারে singular-plural দুটোই dice; ঐতিহ্যগত singular die)। ★",
+        "মাছের নামে এই নিয়ম বেশি: carp, cod, salmon, pike, trout — একই রূপ। Fish-এর fishes হয় ভিন্ন ভিন্ন জাত বোঝাতে; fruit-এর fruits-ও তেমনি ভিন্ন জাতের ফল। একই জাতের অনেক হলে fish/fruit-ই থাকে।",
+        "পরিমাপের শব্দ সংখ্যার পরে বদলায় না: dozen, gross, score, hundred, thousand, million — five dozen, two hundred, three thousand। কিন্তু অনির্দিষ্ট অনেক বোঝালে s + of: hundreds of times, thousands of people, dozens of eggs। ★",
+        "Pair-এর ব্যাপারটা আধুনিক: সংখ্যার পরে pairs-ই এখন প্রচলিত — two pairs of shoes, two pairs of jeans, 23 pairs of chromosomes। পুরনো বইয়ে pair-ও সঠিক ধরা হতো; অপশনে দুটো থাকলে pairs নাও।",
+        "এদের verb অর্থ অনুযায়ী: One deer is… / Many deer are…; The species is rare / These species are rare। রূপ দেখে নয়, অর্থ দেখে verb বসাও।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "দেখতে plural, আসলে singular ★",
+       "paras": [
+        "__-ics দিয়ে শেষ বিষয়ের নাম__ singular: mathematics, physics, economics, politics, ethics, civics, statistics (বিষয় হিসেবে), electronics। His mathematics is weak; Physics is interesting। তবে অর্থ বদলালে plural হতে পারে: The economics of the project are encouraging; His politics are extreme। ★",
+        "__news__ সবসময় singular: The news is good; What time is the news on television? Newses বলে কিছু নেই।",
+        "__রোগের নাম__ singular: measles, mumps, rickets, rabies, shingles। Measles is infectious; Mumps is a common disease।",
+        "__gallows, innings__ দেখতে plural, ব্যবহারে singular-ও হয়: The gallows was prepared; an innings। Billiards, darts, draughts, bowls, dominoes খেলার নাম হিসেবে singular।",
+        "__-ss দিয়ে শেষ মেয়েলি রূপ__ singular: princess, actress, mistress, lioness, seamstress, mattress (তোশক)। Princes হলো prince-এর plural — princess-এর সঙ্গে গুলিয়ো না। ★",
+        "Uncountable দলও এই ফাঁদে পড়ে: advice, information, scenery, furniture, poetry, machinery, equipment, baggage, knowledge, traffic, research, bread, hair, money, alphabet (singular-plural একই অর্থে চলে)। এদের s যোগ করা (advices, informations, sceneries, furnitures) পরীক্ষার সবচেয়ে পুরনো ফাঁদ। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "দেখতে singular, আসলে plural ★",
+       "paras": [
+        "কিছু collective-ধর্মী noun-এর s নেই, কিন্তু verb plural: __cattle, police, people, poultry, gentry, vermin, folk/folks, clergy, mankind (অর্থে বহু), aristocracy/nobility (সদস্য বোঝালে)__। Cattle are grazing; The police were informed; People are…। ★",
+        "Cattle-এর আগে সরাসরি সংখ্যা বসে না: ((ten cattles / ten cattle ভুল)) — বলতে হয় __ten head of cattle__। একইভাবে police-এর আগে সংখ্যা নয়, a police officer / ten police officers।",
+        "কিছু noun সবসময় plural রূপে থাকে, singular হয় না: alms, amends, annals, ashes, assets, belongings, bowels/entrails, dregs, eaves, environs, fetters, nuptials, obsequies, odds, proceeds, savings, surroundings, thanks, tidings, vitals, wages (সাধারণত), aborigines। The proceeds of the concert will go to charity — proceeds plural। ★",
+        "দুই অংশের জিনিসও plural: trousers, pants, jeans, spectacles/glasses, scissors/shears, bellows, shorts, tongs। গুনতে হলে pair: a pair of scissors, two pairs of trousers। Scissors is… না বলে The scissors are…; একটা বোঝাতে a pair of scissors is…।",
+        "Measles-এর মতো রোগ বাদে উপরের দলগুলোর verb plural — এই পার্থক্যটাই প্রশ্নে যাচাই হয়: measles is, কিন্তু scissors are; news is, কিন্তু cattle are। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "অর্থ বদলে যায় plural-এ",
+       "paras": [
+        "কিছু noun-এর plural-এ অর্থই আলাদা হয়ে যায়: arm (বাহু)–arms (অস্ত্র), colour (রং)–colours (পতাকা), custom (রীতি)–customs (শুল্ক), effect (ফল)–effects (সম্পত্তি), number (সংখ্যা)–numbers (কবিতার ছন্দ), spectacle (দৃশ্য)–spectacles (চশমা), circumstance–circumstances (অবস্থা), manner (ভঙ্গি)–manners (আচরণ), quarter–quarters (বাসস্থান), minute–minutes (সভার কার্যবিবরণী), part–parts (অংশ; আবার দক্ষতা/গুণও)। ★",
+        "কারো কারো plural দুটো, অর্থ দুই রকম: brother–brothers (ভাইয়েরা) / brethren (সম্প্রদায়ের সদস্য), fish–fish (এক জাত) / fishes (ভিন্ন জাত), fruit–fruit / fruits, cloth–cloths (কাপড়ের খণ্ড) / clothes (পোশাক), index–indexes (সূচি) / indices (গাণিতিক চিহ্ন), die–dies (ছাঁচ) / dice (পাশা), genius–geniuses (প্রতিভাবান ব্যক্তি) / genii (দৈত্য/জিন)।",
+        "এই দল থেকে প্রশ্ন আসে অর্থ ধরে: 'part-এর singular-এ এক অর্থ, plural-এ দুই অর্থ' জাতীয়। জোড়াগুলো অর্থসহ মুখস্থ রাখো।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Gender আসলে কী, কয় প্রকার",
+       "paras": [
+        "__Gender__ হলো noun/pronoun-এর লিঙ্গ-পরিচয়। ঐতিহ্যগত ব্যাকরণে চার প্রকার: __masculine__ (পুরুষ: boy, man, king, cock), __feminine__ (স্ত্রী: girl, woman, queen, hen), __common__ (উভয় হতে পারে: child, baby, parent, spouse, friend, student, teacher, doctor, cousin, orphan, sibling, neighbour, servant, monarch/sovereign), __neuter__ (জড়/প্রাণহীন: book, table, pen, water, stone)। ★",
+        "Common gender-এর অন্য নাম dual/neutral gender — তবে neuter-এর সঙ্গে গুলিয়ো না: common মানে পুরুষও হতে পারে স্ত্রীও; neuter মানে কোনোটাই নয়, জড় বস্তু। 'Which is neuter?' এলে table/book; 'Which is common?' এলে child/spouse/orphan।",
+        "ছোট শিশু ও নিম্ন প্রাণীকে ঐতিহ্যগতভাবে neuter ধরে pronoun it/its বসে: The child cried for its mother; The dog ate its meal। Collective noun-ও একক হিসেবে neuter: The committee has met and it has reached a decision। ★",
+        "আধুনিক ইংরেজিতে পেশার শব্দ gender-neutral হয়ে গেছে: actor, doctor, teacher, author, poet, lawyer, judge, professor, cook, nurse (পেশা হিসেবে) — পুরুষ-স্ত্রী দুজনকেই বোঝায়। তবু পরীক্ষার বইয়ে actress, poetess, lady doctor, chairperson জাতীয় রূপ এখনো উত্তরে আসে; অপশনই শেষ কথা।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Masculine থেকে Feminine — চার উপায় ★",
+       "paras": [
+        "__১. সম্পূর্ণ আলাদা শব্দ:__ bachelor–maid/spinster, boy–girl, lad–lass, man–woman, gentleman–lady, lord–lady, sir–madam, Mr–Mrs, uncle–aunt, nephew–niece, husband–wife, bridegroom–bride, monk/friar–nun, wizard–witch, tailor–seamstress, master (বালক)–miss, master (শিক্ষক)–mistress, widower–widow, son–daughter, brother–sister, father–mother, king–queen, prince-এর জোড়া princess (-ess দলে), earl/count–countess, don–donna, beau–belle, swain–nymph, sloven–slut। ★",
+        "__প্রাণীর জোড়া:__ boar–sow, bull/ox–cow, buck/hart/stag–doe/roe/hind, cock/rooster–hen, colt–filly, dog–bitch, drake–duck, drone–bee, fox–vixen, gander/cob–goose/pen, horse/stallion–mare, ram–ewe, tiger-এর জোড়া tigress, lion–lioness, he-goat/billy-goat–she-goat/nanny-goat, jack-ass–jenny-ass/she-ass, peacock–peahen, milter (মাছ)–spawner, cob (রাজহাঁস)–pen।",
+        "__২. -ess যোগ:__ actor–actress, author–authoress, count–countess, giant–giantess, heir–heiress, host–hostess, Jew–Jewess, lion–lioness, patron–patroness, peer–peeress, poet–poetess, priest–priestess, prince–princess, shepherd–shepherdess, steward–stewardess, waiter–waitress, manager–manageress।",
+        "__-ess যোগে বানান বদলায় যাদের:__ abbot–abbess, duke–duchess, emperor–empress, governor–governess, master–mistress, murderer–murderess, prince–princess, god–goddess, sorcerer–sorceress, hunter–huntress, instructor–instructress, benefactor–benefactress, enchanter–enchantress, negro–negress, songster–songstress, tiger–tigress, traitor–traitress। শেষের -or/-er/-re অনেক সময় ঝরে যায়। ★",
+        "__৩. Compound-এর অংশ বদলে:__ man-servant–maid-servant, milk-man–milk-maid, landlord–landlady, bridegroom–bride, father-in-law–mother-in-law, son-in-law–daughter-in-law, step-son–step-daughter, boy-friend–girl-friend, cock-sparrow–hen-sparrow, bull-calf–cow-calf, school-master–school-mistress, beggar-man–beggar-woman, fisherman–fisherwoman, he-goat–she-goat।",
+        "__৪. বিদেশি প্রত্যয় -a/-ina/-ine/-trix:__ administrator–administratrix, executor–executrix, prosecutor–prosecutrix, testator–testatrix, proprietor–proprietrix, hero–heroine, Joseph–Josephine, Alexander–Alexandrina, Charles–Charlotte/Caroline, John–Jane, Henry–Henrietta/Harriet, William–Wilhelmina, signor–signora, czar–czarina, viceroy–vicereine, sultan–sultana, don–donna, comedian–comedienne। -tor দিয়ে শেষ হলে feminine-এ প্রায়ই -trix। ★",
+        "কিছু পেশায় feminine বোঝাতে আগে __lady/female__ বসে (বইয়ের রীতি): lady doctor, female student। Doctor-এর opposite gender প্রশ্নে doctress নয়, lady doctor উত্তর। একইভাবে chairman-এর বদলে chairperson এখন প্রচলিত।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Gender জোড়া — সবচেয়ে বেশি আসে ★",
+       "rows": [
+        [
+         "Masculine",
+         "Feminine",
+         "Masculine",
+         "Feminine"
+        ],
+        [
+         "bachelor",
+         "maid / spinster",
+         "ram",
+         "ewe"
+        ],
+        [
+         "boy / lad",
+         "girl / lass",
+         "boar",
+         "sow"
+        ],
+        [
+         "man",
+         "woman",
+         "drake",
+         "duck"
+        ],
+        [
+         "gentleman / lord",
+         "lady",
+         "gander",
+         "goose"
+        ],
+        [
+         "sir",
+         "madam",
+         "drone",
+         "bee"
+        ],
+        [
+         "nephew",
+         "niece",
+         "fox",
+         "vixen"
+        ],
+        [
+         "uncle",
+         "aunt",
+         "horse / stallion",
+         "mare"
+        ],
+        [
+         "monk / friar",
+         "nun",
+         "stag / hart / buck",
+         "hind / roe / doe"
+        ],
+        [
+         "wizard",
+         "witch",
+         "cock",
+         "hen"
+        ],
+        [
+         "tailor",
+         "seamstress",
+         "dog",
+         "bitch"
+        ],
+        [
+         "earl / count",
+         "countess",
+         "bull / ox",
+         "cow"
+        ],
+        [
+         "widower",
+         "widow",
+         "colt",
+         "filly"
+        ],
+        [
+         "bridegroom",
+         "bride",
+         "swain",
+         "nymph"
+        ],
+        [
+         "don",
+         "donna",
+         "beau",
+         "belle"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "একদিকেই আছে — যাদের বিপরীত নেই",
+       "paras": [
+        "কিছু masculine-এর feminine হয় না (পদ/উপাধি): captain, judge, knight, squire, parson, coward, chairman (তাই chairperson)। Judge প্রশ্নে masculine উত্তর হিসেবে আসে।",
+        "কিছু feminine-এর masculine হয় না: amazon, shrew, nurse (সেবিকা অর্থে), virgin, brunette, blonde, laundress, termagant, siren, coquette, flirt, prude। 'Always feminine' এলে shrew/virgin খুঁজো। ★",
+        "God/Allah/Almighty-এর কোনো feminine নেই। God বলতে দেবতা বোঝালে goddess, কিন্তু সর্বশক্তিমান বোঝালে কোনো বিপরীত হয় না।",
+        "কিছু শব্দ দেখতে এক লিঙ্গের, ব্যবহারে common: actor, author, doctor, poet, painter, horse, dog, fox, colt, bee, cow, duck, goose — প্রসঙ্গ না থাকলে সাধারণ অর্থে চলে। Teacher-এর opposite gender নেই (sir/madam সম্বোধন মাত্র) — অপশনে None থাকলে সেটাই। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Personification — জড় বস্তুর লিঙ্গ",
+       "paras": [
+        "সাহিত্যে জড় বস্তুকে মানুষের গুণ দিলে (personification) লিঙ্গ আরোপ হয়। শক্তি, সাহস, মহত্ত্ব, ভয়ংকর ভাবের শব্দ __masculine__: sun, death, time, summer, winter, anger, thunder, war, fear, day, wind, love (কোনো কোনো বইয়ে), grave। Pronoun he/his। ★",
+        "সৌন্দর্য, কোমলতা, নম্রতা, উর্বরতার শব্দ __feminine__: moon, earth, nature, spring, autumn, night, hope, peace, liberty, justice, mercy, modesty, truth, religion, virtue, charity, church, poetry। Pronoun she/her: The moon has hidden her face; Poetry has her charms।",
+        "দেশ, জাহাজ ও যানবাহনের নামও ঐতিহ্যগতভাবে feminine: The Titanic sank with all her passengers; Bangladesh… her people। আধুনিক লেখায় it-ও চলে, কিন্তু পরীক্ষায় her-ই প্রত্যাশিত।",
+        "মনে রাখার সূত্র: ((সূর্য পুরুষ, চাঁদ স্ত্রী; death/time/war পুরুষ, moon/nature/peace স্ত্রী))। 'Identify the masculine: sun/moon/earth/spring' — উত্তর sun। ★"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "((news, mathematics, physics))",
+         "s থাকলেও singular — verb is/has"
+        ],
+        [
+         "((measles, mumps, gallows))",
+         "রোগ/ফাঁসির কাঠ singular; কিন্তু scissors, trousers plural"
+        ],
+        [
+         "((cattle, police, people))",
+         "s ছাড়াই plural — verb are/were; ten head of cattle"
+        ],
+        [
+         "((deer, sheep, species, aircraft))",
+         "singular-plural একই রূপ; verb অর্থ দেখে"
+        ],
+        [
+         "((advice, information, scenery, furniture))",
+         "uncountable — s যোগ হয় না; a piece of…"
+        ],
+        [
+         "((data, agenda, media, phenomena, criteria))",
+         "নিজেরাই plural; singular datum, agendum, medium, phenomenon, criterion"
+        ],
+        [
+         "((princes বনাম princess))",
+         "princes = রাজপুত্ররা (plural); princess = রাজকন্যা (singular)"
+        ],
+        [
+         "((photo, piano, chief, roof, dwarf))",
+         "oes/ves নয় — photos, pianos, chiefs, roofs, dwarfs"
+        ],
+        [
+         "((monkies, armys, foots, gooses))",
+         "বানানই ভুল — monkeys, armies, feet, geese"
+        ],
+        [
+         "((child, spouse, orphan, sibling))",
+         "common gender; table, book neuter — দুটো গুলিয়ো না"
+        ],
+        [
+         "((sun masculine, moon feminine))",
+         "personification-এ সূর্য he, চাঁদ she"
+        ],
+        [
+         "((doctor, teacher-এর opposite))",
+         "নেই — lady doctor / None; doctress ভুল"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "বিদেশি plural-এর সাত সূত্র ★ — datum–data, phenomenon–phenomena, criterion–criteria, analysis–analyses, crisis–crises, oasis–oases, radius–radii, syllabus–syllabi, appendix–appendices, bureau–bureaux, formula–formulae বারবার আসে।",
+        "সবসময় singular দল: news, mathematics, physics, ethics, measles, scenery, advice, information, furniture, poetry, machinery — verb singular। ★",
+        "সবসময়/অর্থে plural দল: cattle, police, people, scissors, spectacles, trousers, proceeds, alms, thanks — verb plural।",
+        "রূপ-অপরিবর্তিত: deer, sheep, species, series, aircraft, offspring, corps, fish, swine।",
+        "অনিয়মিত: man–men, woman–women, foot–feet, tooth–teeth, goose–geese, mouse–mice, louse–lice, ox–oxen, child–children।",
+        "Gender জোড়া: ram–ewe, boar–sow, drake–duck, gander–goose, drone–bee, fox–vixen, stag–hind, bachelor–spinster, monk–nun, wizard–witch, tailor–seamstress, earl–countess, nephew–niece, don–donna, hero–heroine, administrator–administratrix। ★",
+        "Common gender: child, baby, parent, spouse, orphan, sibling, cousin, teacher, doctor, monarch/sovereign; neuter: book, table, pen।",
+        "Personification: sun/death/time/war masculine; moon/earth/nature/spring/peace feminine।"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "সাধারণ: s; s/ss/sh/ch/x/z→es; consonant+y→ies; f/fe→ves (chief/roof ব্যতিক্রম); consonant+o→oes (photo/piano ব্যতিক্রম)।",
+        "বিদেশি: -um→-a, -on→-a, -is→-es, -us→-i, -a→-ae, -ix/-ex→-ices, -eau→-eaux।",
+        "একই রূপ: deer, sheep, species, series, aircraft, fish, offspring, corps।",
+        "Singular-ই থাকে: news, mathematics, physics, measles, gallows, advice, information, scenery, furniture।",
+        "Plural-ই থাকে: cattle, police, people, scissors, trousers, spectacles, proceeds, alms।",
+        "Compound: passers-by, brothers-in-law; কিন্তু men-servants, women-novelists; spoonfuls।",
+        "Gender চার প্রকার: masculine, feminine, common (child/spouse), neuter (table/book)।",
+        "জোড়া: ram–ewe, boar–sow, drake–duck, gander–goose, drone–bee, fox–vixen, mare-এর masculine stallion, spinster-এর bachelor।",
+        "-ess: actress, poetess, lioness; বানান-বদল: duchess, empress, abbess, mistress, tigress।",
+        "Sun he, moon she; death/time masculine, nature/peace feminine। ★"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-14-number-gender.pdf"
+    },
+    {
+     "id": "degree",
+     "title": "15. Degree",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Degree",
+      "Comparison",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "[[Degree হলো adjective/adverb-এর তুলনার মাত্রা: positive সমান, comparative দুটির মধ্যে বেশি/কম, superlative সবার মধ্যে সবচেয়ে বেশি/কম।]] বাক্যে __as...as, than, the, of the two, one of the__—এই সংকেতগুলো চিনলেই কোন form বসবে তা প্রায় ঠিক হয়ে যায়। ★"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে তিন form চেনো: tall–taller–tallest, good–better–best, beautiful–more beautiful–most beautiful। কোনটা positive/comparative/superlative—এই চেনাটাই অর্ধেক প্রশ্ন। ★",
+        "তারপর সংকেত ধরো: as/so...as হলে positive, than হলে comparative, the + of/in/all হলে superlative, of the two হলে the + comparative। ★",
+        "এরপর ব্যতিক্রমের ছোট তালিকা মুখস্থ করো: Latin comparative-এ to, elder-এর পরে than নয়, absolute adjective-এ most নয়, একই ব্যক্তির দুই গুণে more + positive। ★",
+        "সবশেষে transformation-এর ছকটা আয়ত্ত করো: no other, very few, any other, most other—এই চার শব্দই positive↔comparative↔superlative রূপান্তরের চাবি। ★",
+        "প্রতিটি নিয়ম একটি করে উদাহরণে বসিয়ে বলো, তারপর প্রশ্ন সেটে একই নিয়মের প্রশ্ন খুঁজে মেলাও—Degree মুখস্থের নয়, কাঠামো চেনার বিষয়।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "তিন degree — কখন কোনটা",
+       "paras": [
+        "__Positive degree__ মূল রূপ: tall, good, beautiful, quickly। দুটি জিনিস সমান বোঝাতে as tall as, সমান নয় বোঝাতে not so/as tall as বসে। একা গুণ বোঝাতেও positive: He is tall।",
+        "__Comparative degree__ দুটি ব্যক্তি/বস্তু/গুণের মধ্যে তুলনা: taller than, better than, more beautiful than। সাধারণত পরে __than__ থাকে, যদিও of the two বা the...the কাঠামোয় than নাও থাকতে পারে। ★",
+        "__Superlative degree__ তিন বা তার বেশি জনের দলে সবার ওপরে/নিচে: the tallest, the best, the most beautiful। আগে সাধারণত __the__, পরে of + plural বা in + স্থান/দল বসে। ★",
+        "Adverb-এরও degree হয়: fast–faster–fastest, well–better–best, carefully–more carefully–most carefully। He drives __more carefully than__ I do; She sings __as well as__ her sister। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Form বানানোর নিয়ম ★",
+       "rows": [
+        [
+         "ধরন",
+         "Comparative",
+         "Superlative",
+         "উদাহরণ"
+        ],
+        [
+         "এক syllable",
+         "-er",
+         "-est",
+         "tall–taller–tallest; cheap–cheaper–cheapest"
+        ],
+        [
+         "শেষে e",
+         "-r",
+         "-st",
+         "large–larger–largest; able–abler–ablest"
+        ],
+        [
+         "consonant + y",
+         "y→i + -er",
+         "y→i + -est",
+         "happy–happier–happiest; costly–costlier–costliest"
+        ],
+        [
+         "vowel + consonant (ছোট শব্দ)",
+         "শেষ অক্ষর দ্বিত্ব + -er",
+         "দ্বিত্ব + -est",
+         "big–bigger–biggest; hot–hotter–hottest"
+        ],
+        [
+         "দুই syllable-এর কিছু (-y/-le/-er/-ow)",
+         "-er বা more",
+         "-est বা most",
+         "pretty–prettier; clever–cleverer/more clever; narrow–narrower"
+        ],
+        [
+         "লম্বা adjective/adverb",
+         "more/less + positive",
+         "most/least + positive",
+         "more beautiful–most beautiful; more carefully–most carefully"
+        ],
+        [
+         "-ly adverb",
+         "more + adverb",
+         "most + adverb",
+         "more quickly–most quickly ((quicklier নয়))"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Irregular form — মুখস্থ ছক ★",
+       "rows": [
+        [
+         "Positive",
+         "Comparative",
+         "Superlative",
+         "মন্তব্য"
+        ],
+        [
+         "good / well",
+         "better",
+         "best",
+         "সবচেয়ে বেশি আসে ★"
+        ],
+        [
+         "bad / ill / evil",
+         "worse",
+         "worst",
+         "more bad/most bad নয় ★"
+        ],
+        [
+         "much / many",
+         "more",
+         "most",
+         "much positive, more comparative"
+        ],
+        [
+         "little",
+         "less / lesser",
+         "least",
+         "lesser = কম গুরুত্বের (the lesser of two evils)"
+        ],
+        [
+         "few",
+         "fewer",
+         "fewest",
+         "countable-এর সঙ্গে fewer"
+        ],
+        [
+         "far",
+         "farther / further",
+         "farthest / furthest",
+         "farther দূরত্ব, further অতিরিক্তও"
+        ],
+        [
+         "old",
+         "older / elder",
+         "oldest / eldest",
+         "elder/eldest পরিবারে, than নয়"
+        ],
+        [
+         "late",
+         "later / latter",
+         "latest / last",
+         "later/latest সময়, latter/last ক্রম"
+        ],
+        [
+         "near",
+         "nearer",
+         "nearest / next",
+         "nearest দূরত্বে কাছে, next ক্রমে পরের"
+        ],
+        [
+         "fore",
+         "former",
+         "foremost / first",
+         "foremost অগ্রগণ্য"
+        ],
+        [
+         "hind",
+         "hinder",
+         "hindermost",
+         "পেছনের"
+        ],
+        [
+         "in / out / up",
+         "inner / outer, utter / upper",
+         "inmost / outmost, utmost / uppermost",
+         "-most যুক্ত superlative"
+        ],
+        [
+         "top / down / head",
+         "—",
+         "topmost / downmost / headmost",
+         "comparative হয় না ★"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "জোড়া শব্দের পার্থক্য ★",
+       "paras": [
+        "__Elder/eldest__ শুধু একই পরিবারের সদস্যের ক্ষেত্রে এবং পরে ((than বসে না)): my elder brother, the eldest of the brothers। __Older/oldest__ ব্যক্তি-বস্তু সবার ক্ষেত্রে, than চলবে: older than Rahim, the oldest temple। ★",
+        "__Later/latest__ সময়ের: later than I expected, the latest news। __Latter/last__ ক্রম/অবস্থানের: the latter chapters, the last one। Quite late in his life—এখানে positive late। ★",
+        "__Farther__ মূলত দূরত্বে, __further__ দূরত্ব ছাড়াও অতিরিক্ত অর্থে: without further delay। পরীক্ষায় দুটোই দূরত্বে চলতে পারে, additional অর্থে শুধু further।",
+        "__Nearest__ দূরত্বে সবচেয়ে কাছে: the nearest post office। __Next__ ক্রমে ঠিক পরের: next to the post office, the next chapter।",
+        "__Less__ uncountable/পরিমাণে, __fewer__ countable/সংখ্যায়: less money, fewer friends/guests। ((less friends পরীক্ষায় ভুল ধরা হয়)) ★",
+        "__Lesser__ মানে তুলনামূলক কম গুরুত্বের, বিশেষ করে the lesser of the two evils; সাধারণ পরিমাণে less।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Absolute adjective — যাদের degree হয় না ★",
+       "paras": [
+        "যে গুণ হয় পুরোপুরি আছে নয়তো নেই, তার বেশি-কম হয় না: __absolute, almighty, chief, complete, entire, excellent, extreme, full, ideal, perfect, round, square, eternal, infinite, supreme, universal, unique, dead, empty, annual, daily, golden, earthen__। এদের আগে ((most/more/very)) বসানো পরীক্ষায় ভুল: a unique opportunity, a perfect judge, supreme power। ★",
+        "তবে most কখনো superlative না হয়ে very অর্থে আসতে পারে: a most eloquent speech = a very eloquent speech। এটা তুলনা নয়, জোর।",
+        "দিকের adjective eastern, northern, southern, western-এর comparative হয় না; superlative -most দিয়ে: easternmost, northernmost। Top/down/head-এরও comparative নেই। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Equal comparison — as...as, so...as ★",
+       "paras": [
+        "হ্যাঁ-বোধকে [[as + positive + as]]: as tall as his brother, as fast as a race car, as good as I। না-বোধকে প্রথম as-এর জায়গায় so চলবে: not so beautiful as her mother, no animal is so big as the blue whale। ★",
+        "মাঝখানে adjective না adverb তা verb দেখে ঠিক হয়: is as good as (adjective), runs as fast as / type as quickly as (adverb)। ((as quickly than, as quick as—দুটোই ফাঁদ))",
+        "পরে pronoun এলে formal রূপ subjective: as good as I, as tall as I (am উহ্য)। Informal-এ as good as me শোনা যায়, কিন্তু দুটো option থাকলে পরীক্ষায় __I__ নেবে। ★",
+        "পরিমাণে as much as, সংখ্যায় as many as: earns as much as I, as many records as। দাম/মাত্রায় as high as Tk. 2,000। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Similarity ও difference",
+       "paras": [
+        "সাদৃশ্য: __the same as__, __similar to__, __like + noun__: speed is not always the same as velocity; Bangladesh is like Vietnam। দুটো জিনিস একসঙ্গে subject হলে শেষে alike/similar/the same: These two cars are alike। ★",
+        "বৈসাদৃশ্য: __different from__, __differ from__: Your report is different from Rahim's / differs from Rahim's। ((different than/to পরীক্ষায় এড়াবে))",
+        "নির্দিষ্ট গুণে the same + quality noun + as অথবা as + quality adjective + as: the same height as his = as high as his। ছক: heavy/light–weight, wide/narrow–width, deep/shallow–depth, long/short–length, big/small–size, old–age।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Comparative + than — মূল কাঠামো ★",
+       "paras": [
+        "সাধারণ নিয়ম: [[comparative + than + noun/pronoun]]: hotter than Europe, more comfortable than the other, funnier than an action movie। Than-এর পরে formal subjective pronoun: taller than I, older than I। তবে I have more mistakes than him-জাতীয় প্রচলিত রূপও কোনো কোনো পরীক্ষায় key হয়েছে—option দেখে বিচার করবে। ★",
+        "একই ব্যক্তি/বস্তুর দুই গুণের তুলনায় -er নয়, [[more + positive + than + positive]]: more good than bad, more brave than prudent, more tired than hungry। ((better than bad ফাঁদ)) ★",
+        "একই noun-এর একাধিক গুণে প্রতিটিই comparative হবে: more intelligent and taller than Rana; superior to and costlier than yours—প্রতিটি adjective তার নিজের preposition নেবে।",
+        "As...as ও comparative একসঙ্গে এলে আগে as...as, পরে comparative: as good as or better than, as precious as, and perhaps more precious than। Facilities plural হলে are as good as or better than those of... ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Latin comparative — than নয়, to ★",
+       "paras": [
+        "শেষে -or যুক্ত এই শব্দগুলোর পরে __to__ বসে, than নয়: __senior, junior, inferior, superior, prior, ulterior, posterior, anterior__। He is senior to me, inferior to your pen, superior to me in all respects। ★",
+        "একইভাবে prefer/preferable-এর পরে to: prefer death to dishonour, preferable to। Prefer নিজেই তুলনামূলক, আগে more বসবে না: What do you prefer? ★",
+        "Else-এর পরে আবার than বসে: nobody else than Rana, better than anybody else—else দেখলেই than নিষেধ ভাববে না।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "জোর দেওয়া — very, much, far ★",
+       "paras": [
+        "[[very + positive]]: very sweet, very easy, very hard। [[much/far/very much + comparative]]: much better, much gloomier, far better, very much easier। ((very better, more better দুটোই ভুল)) ★",
+        "সামান্য পার্থক্যে a little/slightly + comparative: a little taller, slightly better। Even/still-ও comparative-এর আগে জোর দেয়: even better, still higher।",
+        "Comparatively/relatively-এর পরে positive: comparatively well, relatively little। ((comparatively better পরীক্ষায় ভুল)) ★",
+        "Double comparative/superlative নিষেধ: ((more taller, most busiest, most worst, more brighter))—একবারই তুলনার চিহ্ন বসবে। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "দুটির মধ্যে বাছাই — the + comparative + of the two ★",
+       "paras": [
+        "মাত্র দুটি ব্যক্তি/বস্তুর মধ্যে একটিকে বাছলে superlative নয়: [[the + comparative + of the two]]: the cheaper of the two, the smaller of the two pieces, the lesser of the two evils, Rasel is the smaller of the two boys। ★",
+        "Of the two সামনে এলেও একই: Of the two boys, Latif is more intelligent (এখানে the ছাড়া more-ও এসেছে); Which is the cheaper of the two?",
+        "তিন বা তার বেশি হলে superlative: of the four books, the cheapest; of the four dresses, I like the red one best (adverb best-এর আগে the নয়)। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Superlative-এর কাঠামো ★",
+       "paras": [
+        "[[the + superlative + noun + of + plural/all]]: the happiest child of all, the finest of all flowers, the worst cook in the world। [[the + superlative + noun + in + স্থান/দল]]: the longest river in Africa, the best boy in the class, the most populous city of the country। ★",
+        "[[one of the + superlative + plural noun]]: one of the busiest cities, one of the largest areas, one of the most superstitious people, one of our oldest workers। Noun plural না হলেই ফাঁদ। ★",
+        "Superlative-এর পরে ever + present perfect খুব আসে: the worst results I have ever had, the best story teller that I've ever met। By far the worst—by far জোর দেয়। ★",
+        "ক্রমবাচকের সঙ্গে: the third most spoken language (the একবারই)। The rose is the loveliest/most lovely of all flowers—দুটো রূপই চলে, option অনুযায়ী key বদলেছে।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "The comparative, the comparative — যত...তত ★",
+       "paras": [
+        "সমান্তরাল বাড়া-কমায় দুই পাশেই [[the + comparative]]: The greater the demand, the higher the price; The more you read, the more you learn; The sooner, the better। ★",
+        "অর্থের দিক মেলাতে হবে: The more we looked at the art, the less we liked it; The more she worked, the less she achieved; The older you get, the more difficult it becomes। শুধু গঠন নয়, অর্থও পরীক্ষা হয়। ★",
+        "ক্রমবর্ধমান পরিবর্তনে comparative and comparative: older and older, better and better।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Multiple — twice/half as much/many as ★",
+       "paras": [
+        "গুণিতক বোঝাতে [[twice/thrice/half + as much as]] (পরিমাণ/টাকা) ও [[as many as]] (সংখ্যা): earns twice as much as I, costs twice as much as the other, half as many records, thrice as much as she। ★",
+        "((twice more than, twice as many as টাকার ক্ষেত্রে)) ফাঁদ। Half as much as the other one—দাম অর্ধেক।",
+        "Pronoun-এর formal রূপ এখানেও: twice as much as I (me নয়, দুটো থাকলে)।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Logical comparison — that of / those of ★",
+       "paras": [
+        "তুলনা হবে সমজাতীয় জিনিসের মধ্যে: salary-র সঙ্গে salary-র, roads-এর সঙ্গে roads-এর। পুনরাবৃত্ত noun-এর বদলে singular/uncountable হলে __that of__, plural হলে __those of__: The salary of a professor is higher than that of a secretary; The roads of Dhaka are wider than those of Rajbari; facilities...better than those of the old hospital। ★",
+        "Possessive দিয়েও হয়: My pen is costlier than yours; John's car runs better than Mary's। প্রথমে possessive থাকলে দ্বিতীয়তেও possessive।",
+        "নিজেকে দলের বাইরে রাখতে any other/anybody else: better than any other boy, better than anybody in his family, more tactful than any other student। ((than any boy—নিজেকেও ধরে ফেলে)) ★",
+        "Than-এর পরে clause এলে auxiliary মিলবে: larger brain than other vertebrates do; larger than they really are।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Transformation ছক — positive ↔ comparative ↔ superlative ★",
+       "rows": [
+        [
+         "Superlative",
+         "Comparative",
+         "Positive"
+        ],
+        [
+         "He is the best boy in the class.",
+         "better than any other boy / all other boys",
+         "No other boy in the class is as good as he."
+        ],
+        [
+         "He is one of the best boys.",
+         "better than most other boys",
+         "Very few boys are as good as he."
+        ],
+        [
+         "Iron is the most useful metal.",
+         "more useful than any other metal",
+         "No metal is as useful as iron."
+        ],
+        [
+         "Dhaka is one of the largest cities.",
+         "larger than most other cities",
+         "Very few cities are as big as Dhaka."
+        ],
+        [
+         "—",
+         "A is taller than B.",
+         "B is not so/as tall as A."
+        ],
+        [
+         "—",
+         "We were no more surprised than Rahman.",
+         "We were as surprised as Rahman."
+        ],
+        [
+         "—",
+         "Very few boys are as industrious as Zaman (positive)",
+         "Zaman is more industrious than most other boys (comparative)"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Transformation-এর নিয়ম ধাপে ধাপে ★",
+       "paras": [
+        "শুধু __the + superlative__ থাকলে comparative-এ __than any other + singular__ বা than all other + plural; positive-এ __No other + singular + as/so...as__। ★",
+        "__One of the + superlative + plural__ থাকলে comparative-এ __than most other + plural__; positive-এ __Very few + plural + are/were + as/so...as__। Verb plural হবে: Very few men were so bad as he। ★",
+        "Comparative থেকে positive করতে subject উল্টে negative: A is brighter than B → B is not so bright as A। উল্টোটাও একই: not so bright as → brighter than (subject বদল)।",
+        "No more...than মানেই as...as; not as much as মানেই more than-এর উল্টো রূপ: It is more than honesty → Honesty is not as much as it।",
+        "Any other/no other-এর পরে singular noun, most other/many other-এর পরে plural noun—এই সংখ্যার মিলই অনেক option বাদ দেয়। ★"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "ফাঁদ",
+         "সাধারণ ভুল",
+         "সঠিক নিয়ম"
+        ],
+        [
+         "double comparative",
+         "more taller, more brighter",
+         "taller, brighter — একবারই চিহ্ন ★"
+        ],
+        [
+         "double superlative",
+         "most busiest, most worst",
+         "busiest, worst ★"
+        ],
+        [
+         "very + comparative",
+         "very better",
+         "much/far better; very + positive ★"
+        ],
+        [
+         "Latin comparative",
+         "senior than, inferior than",
+         "senior to, inferior to ★"
+        ],
+        [
+         "elder + than",
+         "elder than Rahim",
+         "older than Rahim; elder brother ★"
+        ],
+        [
+         "একই ব্যক্তির দুই গুণ",
+         "better than bad",
+         "more good than bad ★"
+        ],
+        [
+         "absolute adjective",
+         "most unique, most perfect",
+         "unique, perfect ★"
+        ],
+        [
+         "দুটির মধ্যে superlative",
+         "the cheapest of the two",
+         "the cheaper of the two ★"
+        ],
+        [
+         "one of the + singular",
+         "one of the oldest worker",
+         "one of the oldest workers ★"
+        ],
+        [
+         "any other ছাড়া",
+         "better than any boy (নিজেসহ)",
+         "better than any other boy ★"
+        ],
+        [
+         "that/those of বাদ",
+         "roads wider than Rajbari",
+         "wider than those of Rajbari ★"
+        ],
+        [
+         "comparatively + comparative",
+         "comparatively better",
+         "comparatively well / better ★"
+        ],
+        [
+         "less + countable",
+         "less friends",
+         "fewer friends ★"
+        ],
+        [
+         "than/then গুলানো",
+         "hotter then Europe",
+         "hotter than Europe"
+        ],
+        [
+         "prefer + than/more",
+         "prefer more, prefer than",
+         "prefer to; What do you prefer? ★"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "সংকেত-চেনা: as...as → positive, than → comparative, the/of/in/all → superlative, of the two → the + comparative। ★",
+        "Irregular ছক: good–better–best, bad–worse–worst, little–less–least, much–more–most, far, old, late, near। ★",
+        "Latin comparative + to; elder-এ than নয়; absolute adjective-এ most নয়। ★",
+        "Very + positive, much/far + comparative; double form কখনো নয়। ★",
+        "One of the + superlative + plural; no other/very few/any other/most other transformation। ★",
+        "The comparative, the comparative; twice as much/many as; that of/those of। ★",
+        "Than/as-এর পরে formal subjective pronoun (than I, as good as I)—দুটো option থাকলে এটাই। ★"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "as + positive + as (হ্যাঁ), not so/as + positive + as (না)। ★",
+        "comparative + than; senior/junior/inferior/superior/prior/ulterior/posterior + to। ★",
+        "the + superlative + of + plural / in + স্থান; one of the + superlative + plural। ★",
+        "the + comparative + of the two; তিনের বেশি হলে superlative। ★",
+        "more good than bad (একই ব্যক্তির দুই গুণ); very good, much better। ★",
+        "elder/eldest পরিবারে than ছাড়া; older/oldest সবার ক্ষেত্রে thanসহ।",
+        "later/latest সময়, latter/last ক্রম; nearest দূরত্ব, next ক্রম; farther দূরত্ব, further অতিরিক্ত।",
+        "the greater, the higher; twice as much as (টাকা), twice as many as (সংখ্যা)। ★",
+        "that of (singular), those of (plural); any other + singular, most other + plural। ★",
+        "No other...as...as = the + superlative; Very few...as...as = one of the + superlative। ★"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-15-degree.pdf"
+    },
+    {
+     "id": "conjunction",
+     "title": "16. Conjunction",
+     "book": "",
+     "page": null,
+     "tags": [
+      "Conjunction",
+      "English Grammar"
+     ],
+     "addedAt": "2026-12-24T00:00:00Z",
+     "sections": [
+      {
+       "type": "overview",
+       "title": "এক লাইনে মূল কথা",
+       "text": "[[Conjunction মানে দুটি word, phrase বা clause-কে যুক্ত করে তাদের সম্পর্কটা জানিয়ে দেওয়া]] — সমান মর্যাদার দুই অংশে __co-ordinating__, একটা আরেকটার ওপর নির্ভরশীল হলে __subordinating__, আর জোড়ায় জোড়ায় এলে __correlative__। ★"
+      },
+      {
+       "type": "howto",
+       "title": "কীভাবে পড়া উচিত",
+       "items": [
+        "প্রথমে শূন্যস্থানের দুই পাশ দেখো: দুই পাশেই কি পূর্ণ clause (subject + finite verb), নাকি এক পাশে শুধু noun phrase? এই এক সিদ্ধান্তেই ((because / because of, although / despite, in case / in case of)) আলাদা হয়ে যায়। ★",
+        "তারপর সম্পর্কটা ধরো: যোগ (and), বিপরীত (but/yet/although), বিকল্প (or), কারণ (because/since/as/for), ফল (so/therefore), শর্ত (if/unless/provided), সময় (when/while/until), উদ্দেশ্য (so that), ছাড় (though/despite)। অর্থ মিললেই উত্তর প্রায় ঠিক।",
+        "জোড়া শব্দ দেখলেই দ্বিতীয়টা খোঁজো: either–or, neither–nor, not only–but also, no sooner–than, scarcely/hardly–when, as–as, so–as, whether–or not। একটা দেখে আরেকটা না মিললে অপশন বাদ। ★",
+        "শেষে tense যাচাই: until/as soon as/when/in case-এর পর ভবিষ্যৎ বোঝালেও present indefinite; since-এর দুই পাশের tense-জোড়া; as if-এর পর were/past; lest-এর পর should/might + base verb।",
+        "Linker আর conjunction এক নয়: however, moreover, therefore, nevertheless, consequently মূলত conjunctive adverb — এরা দুই স্বাধীন বাক্যকে যুক্ত করে, সাধারণত semicolon-এর পরে ও comma-সহ বসে। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Conjunction কী, কী যুক্ত করে",
+       "paras": [
+        "**Conjunction**\n\nযে শব্দ দুটি word, phrase বা clause-কে যুক্ত করে, সেটাই conjunction। যেমন fish __and__ meat (দুটি word), according to your wish __or__ my expectation (দুটি phrase), I know why you eat __and__ why you go (দুটি clause)। পরীক্ষায় সরাসরি আসে: 'A conjunction is a part of speech that — thoughts' — উত্তর [[joins]]। ★",
+        "কাজের দিক থেকে conjunction বাক্যের ধরনও ঠিক করে দেয়: co-ordinating conjunction দিয়ে [[compound sentence]], subordinating conjunction দিয়ে [[complex sentence]]। তাই 'provided / after / but / for' কোন part of speech — এমন প্রশ্নে শব্দটা নয়, [[বাক্যে তার কাজ]] দেখতে হয়: দুই clause যুক্ত করলেই conjunction।",
+        "**চেনার সহজ পরীক্ষা**\n\nশব্দটার পরে পূর্ণ clause থাকলে সেটা সাধারণত conjunction; পরে শুধু noun/noun phrase/gerund থাকলে সেটা preposition। It is years __since I met you__ (conjunction) বনাম raining __since morning__ (preposition)। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "প্রকারভেদ — তিন ভাগে পুরো অধ্যায় ★",
+       "paras": [
+        "**১. Co-ordinating conjunction**\n\nসমান মর্যাদার দুই word/phrase/clause যুক্ত করে। একক সাতটি মনে রাখার সূত্র __FAN BOYS__: for, and, nor, but, or, yet, so। অর্থ অনুযায়ী এরা চার রকম: যোগবোধক বা copulative (and, as well as, both–and, not only–but also), বিপরীতবোধক বা adversative (but, yet, still), বিকল্পবোধক বা alternative (or, either–or, neither–nor), ফলবোধক বা illative (so, for)।",
+        "**২. Subordinating conjunction**\n\nএকটি subordinate clause-কে principal clause-এর সঙ্গে যুক্ত করে: because, since, as, although, though, if, unless, until, while, when, lest, so that, as if, provided, in case ইত্যাদি। Subordinate clause আগে এলে মাঝে comma বসে; পরে এলে সাধারণত comma বসে না।",
+        "**৩. Correlative conjunction**\n\nজোড়ায় ব্যবহৃত হয়: either–or, neither–nor, both–and, not only–but also, whether–or (not), as–as, so–as, such–that, the same–as/that, no sooner–than, scarcely–when, hardly–when/before, though–yet। জোড়ার দুই অংশের পর [[একই ধরনের গঠন]] (parallelism) থাকতে হয়। ★",
+        "**Compound conjunction**\n\nদুই বা ততোধিক শব্দ মিলে এক conjunction-এর কাজ করলে compound conjunction: in order that, as soon as, as well as, even if, even though, provided that, in case, as if, as though, so that, as long as, in that, such that। আর because of, in spite of, due to, instead of, in addition to — এগুলো ((conjunction নয়, compound preposition)), কারণ এদের পরে clause নয়, noun phrase বসে। ★"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Subordinating conjunction অর্থ অনুযায়ী ছক ★",
+       "rows": [
+        [
+         "সম্পর্ক",
+         "Conjunction",
+         "উদাহরণের ভাব"
+        ],
+        [
+         "সময় (time)",
+         "when, while, as, after, before, until/till, since, as soon as, as long as, whenever, now that, once, by the time",
+         "কখন ঘটল"
+        ],
+        [
+         "কারণ (reason)",
+         "because, since, as, for, in that",
+         "কেন ঘটল"
+        ],
+        [
+         "উদ্দেশ্য/ফল (purpose/result)",
+         "so that, in order that, that; so...that, such...that",
+         "যাতে / এত...যে"
+        ],
+        [
+         "শর্ত (condition)",
+         "if, unless, provided (that), in case, even if, only if, assuming that, lest",
+         "যদি / যদি না"
+        ],
+        [
+         "ছাড় (concession)",
+         "although, though, even though, much as, whereas, while",
+         "যদিও / সত্ত্বেও"
+        ],
+        [
+         "তুলনা (comparison)",
+         "than, as...as, so...as, rather than, whereas",
+         "চেয়ে / মতো"
+        ],
+        [
+         "ভঙ্গি (manner)",
+         "as, as if, as though, how, like (clause-এর আগে)",
+         "যেভাবে / যেন"
+        ],
+        [
+         "স্থান (place)",
+         "where, wherever",
+         "যেখানে"
+        ],
+        [
+         "বিপরীত তুলনা",
+         "whereas, while",
+         "অন্যদিকে"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "And, but, or, nor, yet, so, for — FAN BOYS ★",
+       "paras": [
+        "**And**\n\nসমজাতীয়/সমধর্মী বিষয় যোগ করে: fresh __and__ tasty; surgeon, soldier __and__ fighter। দুটি ভালো বা দুটি খারাপ গুণে and, একটা ভালো একটা খারাপে but। তালিকার শেষ দুটির মাঝে and বসে; দুটি মাত্র শব্দে সাধারণত and-এর আগে comma নয়।",
+        "**But / yet**\n\nবিপরীত ধারণা যুক্ত করে: He failed many times __but__ did not stop; small car, __yet__ surprisingly spacious। Yet-এ 'তৎসত্ত্বেও' ভাবটা বেশি জোরালো। ((Though/although থাকলে একই বাক্যে আবার but বসে না)) — Though he is poor, he is honest (but he is honest ভুল)। ★",
+        "**Or / nor**\n\nOr বিকল্প বা সতর্কতা: accept the job __or__ wait; Hurry up __or__ you will be late। Nor আসে negative-এর পরে 'এটাও না' অর্থে: Neither they met us __nor__ we met them। But মাঝে মাঝে preposition-ও হয়, তখন অর্থ except/ছাড়া: Everyone __but__ Rahim was present; no choice __but__ to go home। ★",
+        "**So / for**\n\nদ্বিতীয় অংশ প্রথমটার ফল হলে so: She broke a cup, __so__ she bought another। For কারণ বোঝায়, অর্থ because: We kept in touch, __for__ some street lights were broken; I love the park, __for__ I love animals — এখানে for conjunction। কিন্তু sorry __for__ what he had done-এ for preposition। অবস্থান দেখে কাজ বুঝতে হয়। ★",
+        "বাক্যের শুরুতে And/But/Or বসতেই পারে, তখন ভাবটা হয় 'এছাড়াও / যাই হোক / অন্যভাবে' — স্কুল-ব্যাকরণের 'শুরুতে বসে না' নিয়মটা পরীক্ষার জন্য নয়।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "কারণ: because, since, as, for বনাম because of ★",
+       "paras": [
+        "**Because / since / as + clause**\n\nকারণের clause আগে বা পরে দুই জায়গাতেই বসতে পারে: She went home __because__ she was tired; __Since/As__ I am minor, I cannot drive। Since/as সাধারণত জানা কারণে, because নতুন/জোরালো কারণে বেশি ব্যবহৃত হয়।",
+        "**Because of / due to / owing to / on account of + noun phrase**\n\n— a traffic jam-এর আগে because of the নয়, [[because there was]] a traffic jam; আবার — my sister's marriage-এর আগে [[because of]]। শূন্যস্থানের পরে subject+verb আছে কিনা, এটাই সিদ্ধান্ত। ★",
+        "**Due to-র ফাঁদ**\n\nDue to মূলত adjective phrase, be verb-এর পরে স্বাভাবিক: The delay was due to rain। বাক্যের শুরুতে কারণ বোঝাতে পরীক্ষায় because of/owing to-ই নিরাপদ, যদিও আধুনিক ব্যবহারে due to-ও চলে।",
+        "**Tense মিল**\n\nPrincipal clause past হলে because-clause-ও সাধারণত past: It was difficult __because it was raining__ (is raining নয়)।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "ফল ও উদ্দেশ্য: so, therefore, so that, in order to ★",
+       "paras": [
+        "**So / therefore / hence / consequently / thus**\n\nআগের কথার যুক্তিসংগত ফল: 2a equals 10 and __therefore__ a equals 5; Succeeding is a challenge, __therefore__ colleges provide services। Therefore/consequently/hence conjunctive adverb — semicolon বা full stop-এর পরে comma দিয়ে বসতে পারে: He did not study; __nevertheless__, he passed।",
+        "**So that / in order that + clause**\n\nউদ্দেশ্য 'যাতে/যেন': We eat __so that__ we may live; He advised us __so that__ we could encourage the children। So that-এর পর সাধারণত can/could/may/might/will/would বসে। ((So that-এর বদলে শুধু so বসালে উদ্দেশ্য বোঝায় না, ফল বোঝায়))। ★",
+        "**In order to / so as to + base verb**\n\nএকই subject হলে: I'll go shopping __in order to buy__ clothes। পরে clause থাকলে in order that, পরে verb-এর base form থাকলে in order to।",
+        "**So...that / such...that**\n\nএত...যে: He spoke __so softly that__ we asked her to speak louder; __such__ was the weather __that__ nobody went out; He is __so rude that__ he doesn't know how to behave। So + adjective/adverb + that; such + noun phrase + that। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "ছাড়: although, though, even though বনাম despite ★",
+       "paras": [
+        "**Although / though / even though + clause**\n\nযদিও: __Although__ the restaurant was small, the food was excellent; __Even though__ she can't drive, she has bought a car। Though clause-এর শেষেও বসতে পারে: We didn't win, we were happy __though__। Even though-তে জোর সবচেয়ে বেশি, সত্য ঘটনার ক্ষেত্রে; even if কাল্পনিক/সম্ভাব্য শর্তে। ★",
+        "**Despite / in spite of / notwithstanding + noun phrase বা -ing**\n\nসত্ত্বেও: __Despite__ all his attempts, he failed; __In spite of__ his being innocent...; __Despite being__ a good student...; __Notwithstanding__ some members' objections...। ((Despite-এর পরে কখনো of নয়; in spite-এর পরে of ছাড়া হয় না))। ★",
+        "**Much as**\n\nযদিও অর্থে বাক্যের শুরুতে: __Much as I__ respect your point of view, I cannot agree। আর as much as মানে যতটা পরিমাণ: have __as much as__ you like — দুটো গুলিয়ে ফেলা পরীক্ষার প্রিয় ফাঁদ।",
+        "**Still / nevertheless / however**\n\nতবুও: Although he did not try hard, he was __still__ able to win; TV has advantages. __However__, it has disadvantages। However দুই স্বাধীন বাক্যের মাঝে semicolon + however + comma আকারে বসে: She likes oranges; __however__, she dislikes apples। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "শর্ত: if, unless, provided, in case, even if ★",
+       "paras": [
+        "**If**\n\nসাধারণ শর্ত ও চিরন্তন সত্য: Water boils __if__ you heat it to 100°। ভবিষ্যৎ বোঝালেও if-clause-এ present indefinite: If it rains, I will stay।",
+        "**Unless = if not**\n\nযদি না: I will not go __unless__ I am invited; __Unless__ you start now, you will be late। Unless নিজেই negative, তাই ((এর পরের clause-এ আবার not বসে না))। Until-এর সঙ্গে গুলিয়ো না: until সময়, unless শর্ত। ★",
+        "**Provided (that) / providing that**\n\nএই শর্তে যে: I shall help you __provided__ you obey me — এখানে provided conjunction, অর্থ if। The flight will take off __provided that__ the weather is good।",
+        "**In case**\n\nপূর্বসতর্কতা, 'যদি ঘটে সেই জন্য আগে থেকে': Take your umbrella __in case__ it rains; Write down the number __in case__ I forget। If-এর সঙ্গে তফাত: I'll open an umbrella __if__ it rains (ঘটলে তখন), কিন্তু in case-এ কাজটা আগেই করা হয়। In case-এর পরেও present indefinite। আর ((in case of + noun)) হলো preposition phrase। ★",
+        "**Even if**\n\nযদিও/তবুও কাল্পনিক শর্তে: Hospitable people talk to foreigners __even if__ they have not been introduced; I cannot touch the roof __even if I stand__ on a chair। সত্য ঘটনায় even though।",
+        "**Otherwise / or else / else**\n\nনইলে: Show your ticket, __otherwise__ you will not be allowed to enter; Walk fast, __otherwise/else__ you will miss the match। সতর্কতার বাক্যে or-ও একই কাজ করে।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "সময়: when, while, until, since, as soon as ★",
+       "paras": [
+        "**When / whenever / while**\n\nWhen নির্দিষ্ট সময়, whenever যখনই: I visit the Taj Mahal __whenever__ I go to Agra। While চলমান কাজের পাশাপাশি আরেক কাজ: I saw Babu __while I was getting off__ the car; while-এর পর সাধারণত continuous, বা subject+be বাদ দিয়ে while + -ing: He was reading __while waiting__ for the bus। While বিপরীত তুলনাতেও আসে: Karim is tall, __while__ Rahim is taller (অন্যদিকে)। ★",
+        "**Until / till**\n\nযতক্ষণ না/পর্যন্ত: Wait __till/until__ I come; I will wait to call __until__ I hear from the client। Until নিজেই negative ভাবের, তাই পরের clause affirmative: until I come (until I do not come নয় — তবে I shall wait for you __till__ you do not return-এ অর্থ 'যতক্ষণ তুমি না ফেরো' বলে till-ই উত্তর, until/unless নয়)। ভবিষ্যৎ বোঝালেও until-clause present: Don't go out until it __stops__ raining। ★",
+        "**Since — সময় ও কারণ দুই-ই**\n\nসময়ে: Present indefinite/perfect + since + past indefinite — They have lived here __since they were children__; It is two years __since I had__ a holiday; Five years __have passed since__ I met you। কারণে: __Since__ we were late, we took a taxi। Since-এর আগে past indefinite থাকলে পরে past perfect হতে পারে।",
+        "**As soon as / no sooner / scarcely / hardly**\n\nহতেই: He left __as soon as__ the rain stopped (দুই পাশে past indefinite)। জোড়া আকারে inversion হয়: __No sooner had__ he left __than__ I came; __Scarcely/Hardly had__ he come __when__ it started raining। ((No sooner-এর জোড়া than, scarcely/hardly-র জোড়া when/before — উল্টালে ভুল))। ★",
+        "**Before / after**\n\nঅতীতের দুই কাজে আগেরটায় past perfect: I reached the station __after__ the train had left; Before the Aryans came...। ভবিষ্যতে before/after-clause present: I shall write to him before I __return__। After clause যুক্ত করলে conjunction, noun-এর আগে preposition: guests arrived __after we had left__ (conjunction)।",
+        "**Now that / as long as / once**\n\nএখন যেহেতু: __Now that__ the exams are over, we can plan a tour। যতক্ষণ: I will stay __as long as__ there is a room free; no mind waiting __as long as__ it doesn't take more than an hour।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "As-এর অনেক রূপ ★",
+       "paras": [
+        "**As = কারণ, সময়, যেভাবে**\n\nকারণ: __As__ the sun was shining, I went out; You can drive my car __as__ you drive carefully (যেহেতু)। সময়: __As__ the day went on, the weather got worse। যেভাবে: Do exactly __as__ your doctor says; This is the way __how__ he talks — এখানে how, কারণ the way-এর পর how-ই বসে পরীক্ষার মতে।",
+        "**As...as / so...as**\n\nতুলনায় হ্যাঁ-বোধকে as...as, না-বোধকে so...as (as...as-ও চলে): Last week was __as hot as__ this week; Nothing seems __so exciting as__ the first ride; She is __not so beautiful as__ her mother; No animal is __so big as__ the blue whale। মাঝে adjective/adverb-এর positive degree। ★",
+        "**As well as / as much as / as long as**\n\nAs well as = এবং/ছাড়াও: Smoking is addictive __as well as__ expensive। As much as = যত খুশি: eat __as much as__ you like। As long as = যতক্ষণ/যদি শর্ত থাকে।",
+        "**As if / as though = যেন**\n\nঅবাস্তব মনে হলে present-এর পর past, be verb হলে were: He speaks __as if he were__ a scientist; They treat me __as if I were__ their own son। Past-এর পর past perfect: Tulip shouted as though he __had seen__ the ghost। সত্যি সম্ভাবনা হলে স্বাভাবিক tense: It looks as if she __will__ start crying। ★",
+        "**Such as / in that**\n\nSuch as = যেমন/মতো: volcanic regions __such as__ Iceland। In that = এই দিক দিয়ে যে: He is better than you __in that__ he helps the poor।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Lest, let alone, whether — বিশেষ তিনটি ★",
+       "paras": [
+        "**Lest = পাছে, যাতে না**\n\nগঠন: lest + subject + should/might + base verb, আর lest-যুক্ত অংশে ((কখনো not/no নয়))। Walk fast __lest you should miss__ the train; Hurry up __lest you might be__ late; Give me to drink, __lest I should die__ of thirst। শূন্যস্থানের পরে should/might দেখলেই lest-এর দিকে ঝোঁকো। ★",
+        "**Let alone = দূরের কথা**\n\nসহজটাই পারে না, কঠিনটা তো নয়ই: He cannot walk a mile, __let alone__ five miles; We cannot afford a fan, __let alone__ an air conditioner; afraid of answering the telephone, __let alone speak__ in public।",
+        "**Whether = কিনা**\n\nLet me know __whether__ you will return or not; __Whether__ his parents allow him or not, John intends to go; uncertain __whether__ computers should take the credit। Or not থাকলে whether-ই বসে, if নয়। প্রশ্ন-ভাবের clause-এ if/whether দুটোই হতে পারে: Ask him __if__ he likes it। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Correlative জোড়া ও parallelism ★",
+       "paras": [
+        "**Either–or / neither–nor**\n\nদুটির একটি / কোনোটিই নয়: The players are __either__ tired __or__ nervous; He is __neither__ punctual __nor__ efficient; He washed __neither__ his hand __nor__ his face। Subject যুক্ত হলে verb কাছের subject অনুযায়ী: Either Rahim or his friends __have__ done the work।",
+        "**Not only–but also / both–and**\n\nশুধু এটাই নয়, ওটাও: His reply was __not only__ prompt __but also__ complete; Rakib speaks __not only__ English __but also__ Japanese; He __not only composes__ the music, but also sings। দুই অংশের গঠন একই হতে হয় — not only-এর পর noun হলে but also-র পরেও noun, verb হলে verb। মাঝে শুধু also থাকলে আগে but বসাতে হয়: not only large size __but__ also...। বাক্যের শুরুতে Not only এলে inversion: Not only is he rich, but he is also famous। ★",
+        "**Whether–or, as–as, so–as, such–that, the same–as**\n\nThis is the same book __as/that__ you wanted; He is so weak __that__ he cannot walk।",
+        "**No sooner–than, scarcely/hardly–when**\n\nউল্টো ক্রম (inversion) বাধ্যতামূলক: No sooner __had we sat down than__ the phone rang; Hardly __had he finished writing when__ the bell rang। সাধারণ বাক্যে as soon as দিয়ে একই অর্থ, তখন inversion নয়। ★"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Linker বা conjunctive adverb ★",
+       "paras": [
+        "However, moreover, therefore, nevertheless, consequently, hence, furthermore, besides, instead, otherwise, still, yet — এগুলো linker: দুই স্বাধীন বাক্যের সম্পর্ক জানায়। গঠন: প্রথম বাক্য; linker, দ্বিতীয় বাক্য। Farhana speaks English fluently; __moreover__, she knows French (অতিরিক্ত তথ্য); His sister works three jobs; __however__, she doesn't earn much (বিপরীত)। ★",
+        "**Moreover / besides / in addition** অতিরিক্ত, **however / nevertheless / on the contrary** বিপরীত, **therefore / consequently / hence / as a result** ফল, **for example / namely** উদাহরণ, **instead** বদলে: — getting a suntan, I caught a cold = __instead of__। Besides (ছাড়াও, preposition/adverb) আর beside (পাশে) গুলিয়ো না: teaches Mathematics __besides__ English। ★",
+        "কোন শব্দ linker নয় — এমন প্রশ্নে budget-এর মতো সাধারণ noun বাদ যায়; so, namely, too linker হিসেবে ব্যবহৃত হয়।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Conjunction বনাম preposition বনাম adverb ★",
+       "paras": [
+        "একই শব্দ কাজ বদলে part of speech বদলায়। পরের অংশ দেখো: clause থাকলে conjunction, noun phrase থাকলে preposition, একা বসলে adverb।",
+        "**But**: poor __but__ honest (conjunction); everyone __but__ Rahim (preposition = except); I cannot __but__ admire (but-এর পর base verb)। **For**: for I love animals (conjunction = because); sorry __for__ what he did (preposition)। **Since**: since I met you (conjunction); since morning (preposition)। **After/before**: after we left (conjunction); after lunch (preposition)। **Like**: like I am invisible (conjunction, clause-এর আগে); like his father (preposition)। ★",
+        "**Though বনাম although অবস্থান**: though clause-এর শুরু, মাঝ বা শেষে বসতে পারে; although সাধারণত শুরু বা মাঝে। Despite preposition, also adverb — বাক্যের শেষে though বসলে সেটাই উত্তর হয় অনেক সময়।"
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Clause যুক্ত করা wh-word ও that",
+       "paras": [
+        "That, whether, what, why, how, where, when, who, which — এরা noun clause বা adverbial clause শুরু করে: There is no doubt __that__ we will win; You know __why__ I did it; determine __how__ the fire started; live in a place __where there__ is plenty of sunshine; eat most of __what__ they produce, and __whatever__ they don't eat, they sell। ★",
+        "**Whereas** বিপরীত তুলনায়: A baby might show fear, __whereas__ he is likely to smile। **Wherever/whenever** যেখানেই/যখনই: ask for help __whenever__ you need it।",
+        "Relative pronoun-ও clause যুক্ত করে, কিন্তু কাজটা noun-কে বর্ণনা করা: a stranger __who__ stole the money; the teacher __whose__ evaluations were highest। Conjunction-এর অধ্যায়ে এগুলো আসে চেনার জন্য।"
+       ]
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে ফাঁদ-ছক ★",
+       "rows": [
+        [
+         "জোড়া",
+         "কখন কোনটা",
+         "মনে রাখো"
+        ],
+        [
+         "because / because of",
+         "clause-এর আগে / noun phrase-এর আগে",
+         "because there was a jam; because of the jam"
+        ],
+        [
+         "although / despite",
+         "clause-এর আগে / noun phrase বা -ing-এর আগে",
+         "despite-এর পর of নয়"
+        ],
+        [
+         "in case / in case of",
+         "clause-এর আগে / noun-এর আগে",
+         "in case it rains; in case of rain"
+        ],
+        [
+         "even if / even though",
+         "কাল্পনিক শর্ত / সত্য ঘটনা",
+         "even if I stand; even though she can't drive"
+        ],
+        [
+         "unless / until",
+         "শর্ত (যদি না) / সময় (যতক্ষণ না)",
+         "দুটোর পরেই not নয়"
+        ],
+        [
+         "lest / so that",
+         "যাতে না (+should) / যাতে (+can/could)",
+         "lest you should fail; so that we may live"
+        ],
+        [
+         "no sooner / scarcely",
+         "than / when",
+         "No sooner had...than; Scarcely had...when"
+        ],
+        [
+         "as...as / so...as",
+         "হ্যাঁ-বোধক / না-বোধক তুলনা",
+         "as hot as; not so beautiful as"
+        ],
+        [
+         "besides / beside",
+         "ছাড়াও / পাশে",
+         "besides English; beside me"
+        ],
+        [
+         "much as / as much as",
+         "যদিও / যতটা পরিমাণ",
+         "Much as I respect...; as much as you like"
+        ],
+        [
+         "whether / if",
+         "or not থাকলে whether",
+         "whether you return or not"
+        ],
+        [
+         "though + but",
+         "একসঙ্গে নয়",
+         "Though poor, he is honest"
+        ]
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "ফাঁদ",
+       "rows": [
+        [
+         "ফাঁদ",
+         "কেন ভুল",
+         "ঠিকটা"
+        ],
+        [
+         "Though he is poor, but he is honest",
+         "though আর but একই বিপরীত ভাব দুবার",
+         "Though he is poor, he is honest"
+        ],
+        [
+         "Despite of / in spite (of ছাড়া)",
+         "despite-এর পর of হয় না, in spite-এর পর of লাগে",
+         "despite the rain; in spite of the rain"
+        ],
+        [
+         "Unless you do not work hard",
+         "unless নিজেই negative",
+         "Unless you work hard"
+        ],
+        [
+         "Until I do not come (সাধারণ অর্থে)",
+         "until-এর পর affirmative clause",
+         "Until I come"
+        ],
+        [
+         "Lest you should not fail",
+         "lest-এ not বসে না",
+         "Lest you should fail"
+        ],
+        [
+         "No sooner...when / scarcely...than",
+         "জোড়া উল্টে গেছে",
+         "No sooner...than; scarcely...when"
+        ],
+        [
+         "Because a traffic jam",
+         "because-এর পর clause লাগে",
+         "because there was a traffic jam / because of a traffic jam"
+        ],
+        [
+         "Although the rain, match was not cancelled",
+         "although-এর পর clause লাগে",
+         "In spite of the rain..."
+        ],
+        [
+         "As if he was a king (পরীক্ষার মতে)",
+         "অবাস্তবতায় were",
+         "as if he were a king"
+        ],
+        [
+         "Not only prompt as well as complete",
+         "not only-এর জোড়া but also",
+         "not only prompt but also complete"
+        ],
+        [
+         "She likes oranges, however, she dislikes apples",
+         "however দুই স্বাধীন বাক্য comma দিয়ে যুক্ত করে না",
+         "She likes oranges; however, she dislikes apples"
+        ],
+        [
+         "He is rich and talent",
+         "and-এর দুই পাশে একই part of speech",
+         "He is rich and talented"
+        ]
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "FAN BOYS সাতটি আর তাদের অর্থ: for (কারণ), and (যোগ), nor (এটাও না), but (কিন্তু), or (বিকল্প/নইলে), yet (তৎসত্ত্বেও), so (ফল)। ★",
+        "Clause না noun phrase — এই পরীক্ষায় because/because of, although/despite, in case/in case of, though/in spite of আলাদা করা। ★",
+        "জোড়াগুলো: either–or, neither–nor, not only–but also, no sooner–than, scarcely/hardly–when, as–as, so–as, whether–or not, so–that। ★",
+        "শর্তের সূক্ষ্ম তফাত: if সাধারণ, unless = if not, provided = এই শর্তে, in case = আগাম সতর্কতা, even if = কাল্পনিক, even though = সত্য। ★",
+        "সময়ের tense: until/as soon as/when/in case-এর পর present indefinite; since-এর tense-জোড়া; while + continuous।",
+        "Lest + should/might, as if + were, let alone, much as, in that, notwithstanding — ছোট কিন্তু বারবার আসা বিশেষ ব্যবহার।",
+        "Linker-এর punctuation: semicolon + however/moreover/therefore + comma।"
+       ]
+      },
+      {
+       "type": "revision",
+       "title": "শেষ রাতের রিভিশন",
+       "items": [
+        "সমান অংশে co-ordinating (FAN BOYS), নির্ভরশীল clause-এ subordinating, জোড়ায় correlative, বহুশব্দে compound।",
+        "যোগ and/as well as/moreover, বিপরীত but/yet/although/despite/however, বিকল্প or, কারণ because/since/as/for, ফল so/therefore, উদ্দেশ্য so that/in order to।",
+        "পরে clause হলে because/although/in case; পরে noun phrase হলে because of/despite/in spite of/in case of।",
+        "If শর্ত, unless যদি না, provided এই শর্তে, in case আগাম সতর্কতা, otherwise নইলে, lest পাছে (+should, not নয়)।",
+        "Until/till যতক্ষণ না (পরে affirmative), while চলমান, since সময়ে tense-জোড়া, as soon as হতেই।",
+        "No sooner had...than, scarcely/hardly had...when; either–or, neither–nor, not only–but also — দুই পাশে একই গঠন।",
+        "As...as হ্যাঁ-বোধকে, so...as না-বোধকে; as if-এর পর were; let alone দূরের কথা; whether...or not কিনা।",
+        "Though থাকলে but নয়; despite-এর পর of নয়; however-এর আগে semicolon।"
+       ]
+      }
+     ],
+     "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/english-16-conjunction.pdf"
+    },
+    {
      "id": "english-grammar-overview",
      "title": "English Grammar Overview",
      "book": "",
