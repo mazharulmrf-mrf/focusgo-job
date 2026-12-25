@@ -2294,7 +2294,7 @@
    "name": "গণিত ও গাণিতিক যুক্তি",
    "topics": [
     {
-     "title": "অনুপাত ও মিশ্রণ",
+     "title": "অনুপাত ও শতকরা",
      "videos": [
       {
        "youtubeId": "MVAXv7BV1Kg",
@@ -2313,17 +2313,6 @@
        "title": "প্রাকটিস পার্ট সমাধান ( অনুপাত-সমানুপাত অধ্যায়) Khairuls Basic Math-2025 Edition",
        "channel": "Khairul's Math",
        "duration": "১:৫৪:৩৫"
-      }
-     ]
-    },
-    {
-     "title": "অনুপাত ও শতকরা",
-     "videos": [
-      {
-       "youtubeId": "MVAXv7BV1Kg",
-       "title": "অনুপাত ও সমানুপাত | BCS, Bank Job Math | P2A",
-       "channel": "P2A",
-       "duration": "৫১:৫৮"
       },
       {
        "youtubeId": "MGNne-7qmGI",
@@ -2354,167 +2343,18 @@
        "title": "শতকরা (পর্ব ২) | BCS Foundation Course Math | P2A",
        "channel": "P2A",
        "duration": "১:০৩:০৯"
-      }
-     ]
-    },
-    {
-     "title": "গড় ও বয়স",
-     "videos": [
-      {
-       "youtubeId": "wcfEpoM3T5I",
-       "title": "BCS সাধারণ গণিত | বয়স ও গড়ের অংক (Age & Average) | ডে-১৪ | ব্যাংক, প্রাইমারি, নিবন্ধন",
-       "channel": "EduCrafters",
-       "duration": "১৮:২৪"
       },
       {
-       "youtubeId": "zIWjTh7hiMo",
-       "title": "গড় (বয়স সংক্রান্ত গড় - ২ নির্ণয়)🔥(Average) লেকচার - ৬ | BCS/Bank Job/প্রাইমারী/নিবন্ধন/রেলওয়ে ।",
-       "channel": "Job Math (জব ম্যাথ)",
-       "duration": "১২:১৩"
+       "youtubeId": "cX8HnmG5ZC4",
+       "title": "অনুপাত সমানুপাত মিশ্রণ | Math Class | Turning Point Job Aid",
+       "channel": "Turning Point Job Aid",
+       "duration": "৩২:৪৯"
       },
       {
-       "youtubeId": "6unm_L_Nb48",
-       "title": "BCS সাধারণ গণিত | বয়স ও অনুপাতের অংক | ডে-১২ | ব্যাংক, প্রাইমারি, নিবন্ধন",
-       "channel": "EduCrafters",
-       "duration": "১:৪৭:১৮"
-      }
-     ]
-    },
-    {
-     "title": "জ্যামিতি",
-     "videos": [
-      {
-       "youtubeId": "frGSPcAg8E0",
-       "title": "জ্যামিতি (পর্ব ১): রেখা, কোণ ও ত্রিভুজ | BCS Foundation Course | P2A",
-       "channel": "P2A",
-       "duration": "৩:৪৫:১৯"
-      },
-      {
-       "youtubeId": "mmea2MUbhDk",
-       "title": "ব্যাংকের সব স্থানাঙ্ক জ্যামিতির প্রশ্ন এক ক্লাসে সমাধান | Basic to Advanced",
-       "channel": "Khairul's Math",
-       "duration": "৪৩:১৭"
-      },
-      {
-       "youtubeId": "harieDxgeB4",
-       "title": "ব্যাংকের  পরীক্ষার Coordinate Geometry  বা স্থানাংক জ্যামিতি নিয়ে আদ্যোপ্রান্ত আলোচনা",
-       "channel": "Md. Golam Rabbi",
-       "duration": "১:০৬:০৮"
-      }
-     ]
-    },
-    {
-     "title": "ত্রিকোণমিতি",
-     "videos": [
-      {
-       "youtubeId": "1aRLndWKbw0",
-       "title": "ত্রিকোণমিতির প্রশ্ন মুখে মুখে সমাধান করার সহজ টেকনিক । Khairul Alam",
-       "channel": "Khairul's Math",
-       "duration": "১:৪৯:২৩"
-      },
-      {
-       "youtubeId": "I-l86p45btI",
-       "title": "ত্রিকোণমিতি (পর্ব ১) | Campus to Career | P2A",
-       "channel": "P2A",
-       "duration": "১:১৫:১৯"
-      },
-      {
-       "youtubeId": "SPVHQket-LY",
-       "title": "ত্রিকোণমিতি - ১ লাইভ ক্লাস / চাকুরী Math  / Shihab Uddin Howlader",
-       "channel": "Math = পানি : Shihab Uddin Howlader",
-       "duration": "৩:৩৬:০৮"
-      }
-     ]
-    },
-    {
-     "title": "দূরত্ব ও গতি",
-     "videos": [
-      {
-       "youtubeId": "p_xa-7XuU9I",
-       "title": "সময় দূরত্ব ও গতিবেগ।Time Distance and Speed । Part-01। ব্যাসিক আলোচনা",
-       "channel": "Khairul's Math",
-       "duration": "২:০৭:১৫"
-      },
-      {
-       "youtubeId": "kS-BntcqlFs",
-       "title": "সময় দূরত্ব ও গতিবেগের ২০২৫ সালের গুরুত্বপূর্ণ কিছু প্রশ্নের  স্মার্ট সমাধান।",
-       "channel": "Khairul's Math",
-       "duration": "২৩:২৩"
-      },
-      {
-       "youtubeId": "uk5GoEHfWU8",
-       "title": "প্রাকটিস পার্ট সমাধান ( সময়, দূরত্ব ও গতিবেগ অধ্যায়) Khairuls Basic Math-2025 Edition",
-       "channel": "Khairul's Math",
-       "duration": "২৬:৪৮"
-      }
-     ]
-    },
-    {
-     "title": "পরিসংখ্যান ও সম্ভাবনা",
-     "videos": [
-      {
-       "youtubeId": "nGGrhYnQq6o",
-       "title": "সম্ভাব্যতা (পর্ব ১): ধারণা ও সূত্র | চাকরির গণিত | P2A",
-       "channel": "P2A",
-       "duration": "৯:২৩"
-      },
-      {
-       "youtubeId": "yKlufD2yjgk",
-       "title": "সম্ভাব্যতা: থিওরি ও প্রশ্ন সমাধান | Bank, BCS, Primary | P2A",
-       "channel": "P2A",
-       "duration": "১:১৯:২১"
-      },
-      {
-       "youtubeId": "q6bEuCBcgx4",
-       "title": "পরিসংখ্যান ও সম্ভাব্যতা | BCS Preliminary Preparation",
-       "channel": "10MS BCS & Govt. Jobs",
-       "duration": "৩০:৫২"
-      }
-     ]
-    },
-    {
-     "title": "বিন্যাস, সমাবেশ ও সম্ভাবনা",
-     "videos": [
-      {
-       "youtubeId": "zgy-DEvDrvA",
-       "title": "বিন্যাস ও সমাবেশ | BCS, Bank Job Math | P2A",
+       "youtubeId": "3L9v896ucO4",
+       "title": "শতকরা (পর্ব ২) | চাকরির গণিত: BCS, Bank, Primary | P2A",
        "channel": "P2A",
        "duration": "১:৩৯:৫০"
-      },
-      {
-       "youtubeId": "uhKC9GZUf30",
-       "title": "গণিত বিষয়ক বিন্যাস ও সমাবেশ নিয়ে জাদুকরী ক্লাস এবং পরীক্ষায় ১ নিশ্চিত কমন !! Biddabari",
-       "channel": "Biddabari",
-       "duration": "১:৫৭:২৭"
-      },
-      {
-       "youtubeId": "VesU6RtS1Js",
-       "title": "JOB & MBA Math Class ||  বিন্যাস সমাবেশ || permutation and combination || Bank, BCS and more Prep",
-       "channel": "Pathshala MBA Prep.",
-       "duration": "১:১৩:২৫"
-      }
-     ]
-    },
-    {
-     "title": "বীজগণিত",
-     "videos": [
-      {
-       "youtubeId": "coqYpQQcNk4",
-       "title": "Algebra math short tricks || বীজগণিত মান নির্ণয় শর্ট টেকনিক || Job math || BCS math || bijgonit ||",
-       "channel": "5 Minute math class",
-       "duration": "৬:০৮:১১"
-      },
-      {
-       "youtubeId": "e9XKL8M_yQk",
-       "title": "বীজগণিত মান নির্ণয় | মান নির্ণয় শর্টকাট | Math tricks in Bengali",
-       "channel": "MPBian-Mottasin Pahlovi BUETian",
-       "duration": "১:৫৭:৪৪"
-      },
-      {
-       "youtubeId": "zgy-DEvDrvA",
-       "title": "বিন্যাস ও সমাবেশ | BCS, Bank Job Math | P2A",
-       "channel": "P2A",
-       "duration": "১৫:৫৪"
       }
      ]
     },
@@ -2538,12 +2378,7 @@
        "title": "লাভ-ক্ষতি (পর্ব ১) | চাকরির গণিত: BCS, Bank, Primary | P2A",
        "channel": "P2A",
        "duration": "৪০:২৬"
-      }
-     ]
-    },
-    {
-     "title": "লাভ-ক্ষতি ও সুদ",
-     "videos": [
+      },
       {
        "youtubeId": "VOOoUq7CVtk",
        "title": "লাভ-ক্ষতি: বেসিক থেকে অ্যাডভান্স | চাকরির গণিত | BCS, Bank | P2A",
@@ -2561,52 +2396,6 @@
        "title": "১ ক্লাসেই \"লাভক্ষতি\" এর ১০০% শেষ | Profit & loss : Job Math @MottasinPahloviBUETian",
        "channel": "MPBian-Mottasin Pahlovi BUETian",
        "duration": "৩:০৮"
-      }
-     ]
-    },
-    {
-     "title": "সংখ্যা ও ভগ্নাংশ",
-     "videos": [
-      {
-       "youtubeId": "dAdGYa-9hq0",
-       "title": "বিসিএস প্রস্তুতি: বাস্তব সংখ্যার পূর্ণাঙ্গ গণিত ক্লাস | বিদ্যাবাড়ির প্রিমিয়াম রেকর্ডেড ক্লাস",
-       "channel": "Biddabari",
-       "duration": "৩৪:০৮"
-      },
-      {
-       "youtubeId": "rzfVs2f2Vho",
-       "title": "দশমিক সংখ্যা পদ্ধতি ও ভগ্নাংশ (পর্ব ১) | Job Math | P2A",
-       "channel": "P2A",
-       "duration": "১:০৮:৫৩"
-      },
-      {
-       "youtubeId": "sIl2qYUH_L0",
-       "title": "🔥ভগ্নাংশ একদম সহজে শিখুন | BCS, NTRCA ও সকল চাকরির পরীক্ষার গণিত | রফিক স্যার",
-       "channel": "Mentorship",
-       "duration": "২:০২:৫৭"
-      }
-     ]
-    },
-    {
-     "title": "সময় ও কাজ",
-     "videos": [
-      {
-       "youtubeId": "AcI-jliMeqg",
-       "title": "সময় ও কাজ (লেকচার ৯) | BCS Math Crash Course | P2A",
-       "channel": "P2A",
-       "duration": "২:৩৮:৩৯"
-      },
-      {
-       "youtubeId": "oali5tvookc",
-       "title": "কাজ ও সময়: ব্যাংক ম্যাথ সমাধান | 6 AM Club | P2A",
-       "channel": "P2A",
-       "duration": "১:০৮:৩২"
-      },
-      {
-       "youtubeId": "FctIBdcTc_s",
-       "title": "Time and work related math (Alternative Time) Part-01 সময় ও কাজ সম্পর্কিত অংক (পার্ট-০১)",
-       "channel": "Khairul's Math",
-       "duration": "১:৩৭:২২"
       }
      ]
     },
@@ -2634,139 +2423,105 @@
      ]
     },
     {
-     "title": "সেট, লগ ও সূচক",
+     "title": "গড় ও বয়স",
      "videos": [
       {
-       "youtubeId": "taC5QWGo1q4",
-       "title": "প্রাকটিস পার্ট সমাধান ( সূচক অধ্যায় ) Khairuls Basic Math-2025 Edition",
+       "youtubeId": "wcfEpoM3T5I",
+       "title": "BCS সাধারণ গণিত | বয়স ও গড়ের অংক (Age & Average) | ডে-১৪ | ব্যাংক, প্রাইমারি, নিবন্ধন",
+       "channel": "EduCrafters",
+       "duration": "১৮:২৪"
+      },
+      {
+       "youtubeId": "zIWjTh7hiMo",
+       "title": "গড় (বয়স সংক্রান্ত গড় - ২ নির্ণয়)🔥(Average) লেকচার - ৬ | BCS/Bank Job/প্রাইমারী/নিবন্ধন/রেলওয়ে ।",
+       "channel": "Job Math (জব ম্যাথ)",
+       "duration": "১২:১৩"
+      },
+      {
+       "youtubeId": "6unm_L_Nb48",
+       "title": "BCS সাধারণ গণিত | বয়স ও অনুপাতের অংক | ডে-১২ | ব্যাংক, প্রাইমারি, নিবন্ধন",
+       "channel": "EduCrafters",
+       "duration": "১:৪৭:১৮"
+      }
+     ]
+    },
+    {
+     "title": "সময় ও কাজ",
+     "videos": [
+      {
+       "youtubeId": "AcI-jliMeqg",
+       "title": "সময় ও কাজ (লেকচার ৯) | BCS Math Crash Course | P2A",
+       "channel": "P2A",
+       "duration": "২:৩৮:৩৯"
+      },
+      {
+       "youtubeId": "oali5tvookc",
+       "title": "কাজ ও সময়: ব্যাংক ম্যাথ সমাধান | 6 AM Club | P2A",
+       "channel": "P2A",
+       "duration": "১:০৮:৩২"
+      },
+      {
+       "youtubeId": "FctIBdcTc_s",
+       "title": "Time and work related math (Alternative Time) Part-01 সময় ও কাজ সম্পর্কিত অংক (পার্ট-০১)",
        "channel": "Khairul's Math",
-       "duration": "১৭:২৫"
-      },
-      {
-       "youtubeId": "LjXxlKYVIEo",
-       "title": "টপিক:-সূচক যে কোনও পরীক্ষায় ২/৩ মার্ক নিশ্চিত কমন ইনশাআল্লাহ || Job Medicine Official",
-       "channel": "Job Medicine Official",
-       "duration": "৪:৩২:১১"
-      },
-      {
-       "youtubeId": "XPiiij4jS7Q",
-       "title": "গণিত : সেট |  এক ক্লাসে  full chapter",
-       "channel": "MPBian-Mottasin Pahlovi BUETian",
-       "duration": "২৯:৩৮"
+       "duration": "১:৩৭:২২"
       }
      ]
     },
     {
-     "title": "অনুপাত, গড় ও মিশ্রণ",
+     "title": "দূরত্ব ও গতি",
      "videos": [
       {
-       "youtubeId": "MVAXv7BV1Kg",
-       "title": "অনুপাত ও সমানুপাত | BCS, Bank Job Math | P2A",
-       "channel": "P2A",
-       "duration": "১:৪৭:১২"
-      },
-      {
-       "youtubeId": "cX8HnmG5ZC4",
-       "title": "অনুপাত সমানুপাত মিশ্রণ | Math Class | Turning Point Job Aid",
-       "channel": "Turning Point Job Aid",
-       "duration": "৩২:৪৯"
-      },
-      {
-       "youtubeId": "KW0svG0kZpc",
-       "title": "অনুপাত-সমানুপাত: বেসিক + শর্টকাট একসাথে এক ভিডিওতেই | @MottasinPahloviBUETian",
-       "channel": "MPBian-Mottasin Pahlovi BUETian",
-       "duration": "৪৩:৩৪"
-      }
-     ]
-    },
-    {
-     "title": "জ্যামিতি ও পরিমিতি",
-     "videos": [
-      {
-       "youtubeId": "F_n03GeqkAA",
-       "title": "বৃ্ত্ত, ত্রিকোনমিতি, পরিমিতি, ঘন জ্যামিতি নিয়ে মমিনুল স্যারের অসাধারণ ক্লাস || Job Medicine Official",
-       "channel": "Job Medicine Official",
-       "duration": "৩:৪৫:১৯"
-      },
-      {
-       "youtubeId": "lLS-KSMyBIo",
-       "title": "জ্যামিতি | পার্ট ১ |  সকল চাকুরি পরীক্ষায় ৩/৪ মার্ক কমন",
-       "channel": "MPBian-Mottasin Pahlovi BUETian",
-       "duration": "৪১:০৪"
-      },
-      {
-       "youtubeId": "aIuK7Ix1uqY",
-       "title": "চাকরীর পরীক্ষায় জ্যামিতি থেকে যে অংকগুলো বার বার আসে || পর্ব- ০১  || #bcs_math #bank_math math_moja",
-       "channel": "Math Moja",
-       "duration": "১:৩৪:৫৮"
-      }
-     ]
-    },
-    {
-     "title": "জ্যামিতি ও সম্ভাবনা",
-     "videos": [
-      {
-       "youtubeId": "frGSPcAg8E0",
-       "title": "জ্যামিতি (পর্ব ১): রেখা, কোণ ও ত্রিভুজ | BCS Foundation Course | P2A",
-       "channel": "P2A",
-       "duration": "২:০৩:৪৬"
-      },
-      {
-       "youtubeId": "yKlufD2yjgk",
-       "title": "সম্ভাব্যতা: থিওরি ও প্রশ্ন সমাধান | Bank, BCS, Primary | P2A",
-       "channel": "P2A",
-       "duration": "৪৩:১৭"
-      },
-      {
-       "youtubeId": "70VZ6eCILZg",
-       "title": "জ্যামিতি (পর্ব ৫): সুষম বহুভুজ | BCS Foundation Course | P2A",
-       "channel": "P2A",
-       "duration": "১:৩৮:৩২"
-      }
-     ]
-    },
-    {
-     "title": "পাটিগণিত",
-     "videos": [
-      {
-       "youtubeId": "zgy-DEvDrvA",
-       "title": "বিন্যাস ও সমাবেশ | BCS, Bank Job Math | P2A",
-       "channel": "P2A",
-       "duration": "১:১৪:২৩"
-      },
-      {
-       "youtubeId": "3L9v896ucO4",
-       "title": "শতকরা (পর্ব ২) | চাকরির গণিত: BCS, Bank, Primary | P2A",
-       "channel": "P2A",
-       "duration": "১:৩৯:৫০"
-      }
-     ]
-    },
-    {
-     "title": "মানসিক দক্ষতা ও তথ্য",
-     "videos": [
-      {
-       "youtubeId": "JVWJHx18iR0",
-       "title": "49th BCS Mental Ability Part Solution (৪৯তম বিসিএস প্রিলি:মানসিক দক্ষতার বিস্তারিত ও শর্টকাট সমাধান)",
+       "youtubeId": "p_xa-7XuU9I",
+       "title": "সময় দূরত্ব ও গতিবেগ।Time Distance and Speed । Part-01। ব্যাসিক আলোচনা",
        "channel": "Khairul's Math",
-       "duration": "১৪:৫৫"
+       "duration": "২:০৭:১৫"
       },
       {
-       "youtubeId": "DdrfIDWEET0",
-       "title": "Mental Ability important class by Khairul Alam (খায়রুল স্যারের মানসিক দক্ষতার ক্লাস)",
+       "youtubeId": "kS-BntcqlFs",
+       "title": "সময় দূরত্ব ও গতিবেগের ২০২৫ সালের গুরুত্বপূর্ণ কিছু প্রশ্নের  স্মার্ট সমাধান।",
        "channel": "Khairul's Math",
-       "duration": "২:১৮:০৮"
+       "duration": "২৩:২৩"
       },
       {
-       "youtubeId": "ci6ipQzWVX0",
-       "title": "46th BCS Mental Ability Part Solution (৪৬তম বিসিএস প্রিলি:মানসিক দক্ষতার বিস্তারিত ও শর্টকাট সমাধান)",
+       "youtubeId": "uk5GoEHfWU8",
+       "title": "প্রাকটিস পার্ট সমাধান ( সময়, দূরত্ব ও গতিবেগ অধ্যায়) Khairuls Basic Math-2025 Edition",
        "channel": "Khairul's Math",
-       "duration": "২৪:৫৩"
+       "duration": "২৬:৪৮"
+      },
+      {
+       "youtubeId": "TkPjawtX2bw",
+       "title": "সময় ও দূরত্ব BCS Bank Primary Math ~   জাকির স্যার ",
+       "channel": " Job Solution ",
+       "duration": "১:৫৭"
       }
      ]
     },
     {
-     "title": "সংখ্যা, লসাগু ও গসাগু",
+     "title": "সংখ্যা ও ভগ্নাংশ",
+     "videos": [
+      {
+       "youtubeId": "dAdGYa-9hq0",
+       "title": "বিসিএস প্রস্তুতি: বাস্তব সংখ্যার পূর্ণাঙ্গ গণিত ক্লাস | বিদ্যাবাড়ির প্রিমিয়াম রেকর্ডেড ক্লাস",
+       "channel": "Biddabari",
+       "duration": "৩৪:০৮"
+      },
+      {
+       "youtubeId": "rzfVs2f2Vho",
+       "title": "দশমিক সংখ্যা পদ্ধতি ও ভগ্নাংশ (পর্ব ১) | Job Math | P2A",
+       "channel": "P2A",
+       "duration": "১:০৮:৫৩"
+      },
+      {
+       "youtubeId": "sIl2qYUH_L0",
+       "title": "🔥ভগ্নাংশ একদম সহজে শিখুন | BCS, NTRCA ও সকল চাকরির পরীক্ষার গণিত | রফিক স্যার",
+       "channel": "Mentorship",
+       "duration": "২:০২:৫৭"
+      }
+     ]
+    },
+    {
+     "title": "লসাগু ও গসাগু",
      "videos": [
       {
        "youtubeId": "xsdOvY-6ZF0",
@@ -2789,19 +2544,163 @@
      ]
     },
     {
-     "title": "সময়, কাজ ও দূরত্ব",
+     "title": "বীজগাণিতিক রাশি",
      "videos": [
       {
-       "youtubeId": "p_xa-7XuU9I",
-       "title": "সময় দূরত্ব ও গতিবেগ।Time Distance and Speed । Part-01। ব্যাসিক আলোচনা",
-       "channel": "Khairul's Math",
-       "duration": "১৮:৩০"
+       "youtubeId": "coqYpQQcNk4",
+       "title": "Algebra math short tricks || বীজগণিত মান নির্ণয় শর্ট টেকনিক || Job math || BCS math || bijgonit ||",
+       "channel": "5 Minute math class",
+       "duration": "৬:০৮:১১"
       },
       {
-       "youtubeId": "TkPjawtX2bw",
-       "title": "সময় ও দূরত্ব BCS Bank Primary Math ~   জাকির স্যার ",
-       "channel": " Job Solution ",
-       "duration": "১:৫৭"
+       "youtubeId": "e9XKL8M_yQk",
+       "title": "বীজগণিত মান নির্ণয় | মান নির্ণয় শর্টকাট | Math tricks in Bengali",
+       "channel": "MPBian-Mottasin Pahlovi BUETian",
+       "duration": "১:৫৭:৪৪"
+      }
+     ]
+    },
+    {
+     "title": "সূচক ও লগারিদম",
+     "videos": [
+      {
+       "youtubeId": "taC5QWGo1q4",
+       "title": "প্রাকটিস পার্ট সমাধান ( সূচক অধ্যায় ) Khairuls Basic Math-2025 Edition",
+       "channel": "Khairul's Math",
+       "duration": "১৭:২৫"
+      },
+      {
+       "youtubeId": "LjXxlKYVIEo",
+       "title": "টপিক:-সূচক যে কোনও পরীক্ষায় ২/৩ মার্ক নিশ্চিত কমন ইনশাআল্লাহ || Job Medicine Official",
+       "channel": "Job Medicine Official",
+       "duration": "৪:৩২:১১"
+      }
+     ]
+    },
+    {
+     "title": "সেট ও ফাংশন",
+     "videos": [
+      {
+       "youtubeId": "XPiiij4jS7Q",
+       "title": "গণিত : সেট |  এক ক্লাসে  full chapter",
+       "channel": "MPBian-Mottasin Pahlovi BUETian",
+       "duration": "২৯:৩৮"
+      }
+     ]
+    },
+    {
+     "title": "জ্যামিতি ও পরিমিতি",
+     "videos": [
+      {
+       "youtubeId": "frGSPcAg8E0",
+       "title": "জ্যামিতি (পর্ব ১): রেখা, কোণ ও ত্রিভুজ | BCS Foundation Course | P2A",
+       "channel": "P2A",
+       "duration": "৩:৪৫:১৯"
+      },
+      {
+       "youtubeId": "mmea2MUbhDk",
+       "title": "ব্যাংকের সব স্থানাঙ্ক জ্যামিতির প্রশ্ন এক ক্লাসে সমাধান | Basic to Advanced",
+       "channel": "Khairul's Math",
+       "duration": "৪৩:১৭"
+      },
+      {
+       "youtubeId": "harieDxgeB4",
+       "title": "ব্যাংকের  পরীক্ষার Coordinate Geometry  বা স্থানাংক জ্যামিতি নিয়ে আদ্যোপ্রান্ত আলোচনা",
+       "channel": "Md. Golam Rabbi",
+       "duration": "১:০৬:০৮"
+      },
+      {
+       "youtubeId": "F_n03GeqkAA",
+       "title": "বৃ্ত্ত, ত্রিকোনমিতি, পরিমিতি, ঘন জ্যামিতি নিয়ে মমিনুল স্যারের অসাধারণ ক্লাস || Job Medicine Official",
+       "channel": "Job Medicine Official",
+       "duration": "৩:৪৫:১৯"
+      },
+      {
+       "youtubeId": "lLS-KSMyBIo",
+       "title": "জ্যামিতি | পার্ট ১ |  সকল চাকুরি পরীক্ষায় ৩/৪ মার্ক কমন",
+       "channel": "MPBian-Mottasin Pahlovi BUETian",
+       "duration": "৪১:০৪"
+      },
+      {
+       "youtubeId": "aIuK7Ix1uqY",
+       "title": "চাকরীর পরীক্ষায় জ্যামিতি থেকে যে অংকগুলো বার বার আসে || পর্ব- ০১  || #bcs_math #bank_math math_moja",
+       "channel": "Math Moja",
+       "duration": "১:৩৪:৫৮"
+      },
+      {
+       "youtubeId": "70VZ6eCILZg",
+       "title": "জ্যামিতি (পর্ব ৫): সুষম বহুভুজ | BCS Foundation Course | P2A",
+       "channel": "P2A",
+       "duration": "১:৩৮:৩২"
+      }
+     ]
+    },
+    {
+     "title": "ত্রিকোণমিতি",
+     "videos": [
+      {
+       "youtubeId": "1aRLndWKbw0",
+       "title": "ত্রিকোণমিতির প্রশ্ন মুখে মুখে সমাধান করার সহজ টেকনিক । Khairul Alam",
+       "channel": "Khairul's Math",
+       "duration": "১:৪৯:২৩"
+      },
+      {
+       "youtubeId": "I-l86p45btI",
+       "title": "ত্রিকোণমিতি (পর্ব ১) | Campus to Career | P2A",
+       "channel": "P2A",
+       "duration": "১:১৫:১৯"
+      },
+      {
+       "youtubeId": "SPVHQket-LY",
+       "title": "ত্রিকোণমিতি - ১ লাইভ ক্লাস / চাকুরী Math  / Shihab Uddin Howlader",
+       "channel": "Math = পানি : Shihab Uddin Howlader",
+       "duration": "৩:৩৬:০৮"
+      }
+     ]
+    },
+    {
+     "title": "পরিসংখ্যান ও সম্ভাবনা",
+     "videos": [
+      {
+       "youtubeId": "nGGrhYnQq6o",
+       "title": "সম্ভাব্যতা (পর্ব ১): ধারণা ও সূত্র | চাকরির গণিত | P2A",
+       "channel": "P2A",
+       "duration": "৯:২৩"
+      },
+      {
+       "youtubeId": "yKlufD2yjgk",
+       "title": "সম্ভাব্যতা: থিওরি ও প্রশ্ন সমাধান | Bank, BCS, Primary | P2A",
+       "channel": "P2A",
+       "duration": "১:১৯:২১"
+      },
+      {
+       "youtubeId": "q6bEuCBcgx4",
+       "title": "পরিসংখ্যান ও সম্ভাব্যতা | BCS Preliminary Preparation",
+       "channel": "10MS BCS & Govt. Jobs",
+       "duration": "৩০:৫২"
+      }
+     ]
+    },
+    {
+     "title": "বিন্যাস ও সমাবেশ",
+     "videos": [
+      {
+       "youtubeId": "zgy-DEvDrvA",
+       "title": "বিন্যাস ও সমাবেশ | BCS, Bank Job Math | P2A",
+       "channel": "P2A",
+       "duration": "১:৩৯:৫০"
+      },
+      {
+       "youtubeId": "uhKC9GZUf30",
+       "title": "গণিত বিষয়ক বিন্যাস ও সমাবেশ নিয়ে জাদুকরী ক্লাস এবং পরীক্ষায় ১ নিশ্চিত কমন !! Biddabari",
+       "channel": "Biddabari",
+       "duration": "১:৫৭:২৭"
+      },
+      {
+       "youtubeId": "VesU6RtS1Js",
+       "title": "JOB & MBA Math Class ||  বিন্যাস সমাবেশ || permutation and combination || Bank, BCS and more Prep",
+       "channel": "Pathshala MBA Prep.",
+       "duration": "১:১৩:২৫"
       }
      ]
     }
@@ -3783,6 +3682,18 @@
        "title": "স্পেশাল বিসিএস (স্বাস্থ্য) - এর মানসিক দক্ষতার উপর বিশেষ ক্লাস!",
        "channel": "Live MCQ™",
        "duration": "৩:০৩:২৪"
+      },
+      {
+       "youtubeId": "JVWJHx18iR0",
+       "title": "49th BCS Mental Ability Part Solution (৪৯তম বিসিএস প্রিলি:মানসিক দক্ষতার বিস্তারিত ও শর্টকাট সমাধান)",
+       "channel": "Khairul's Math",
+       "duration": "১৪:৫৫"
+      },
+      {
+       "youtubeId": "ci6ipQzWVX0",
+       "title": "46th BCS Mental Ability Part Solution (৪৬তম বিসিএস প্রিলি:মানসিক দক্ষতার বিস্তারিত ও শর্টকাট সমাধান)",
+       "channel": "Khairul's Math",
+       "duration": "২৪:৫৩"
       }
      ]
     }
