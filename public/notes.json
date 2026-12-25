@@ -47435,6 +47435,201 @@
           "pdf": "",
           "addedAt": "2026-12-26",
           "starSources": []
+        },
+        {
+          "book": "জব সলিউশন ও প্রশ্নব্যাংক",
+          "id": "database-o-programming",
+          "sections": [
+            {
+              "text": "[[Python]] High-level ও AI/ML-এ বেশি আসে ★; [[SQL = Structured Query Language]] ★।",
+              "title": "এক লাইনে মূল কথা",
+              "type": "overview"
+            },
+            {
+              "text": "[[Machine Language]] Binary Code, Translation লাগে না। [[Assembly]] Low-level, Mnemonics ব্যবহার করে। High-level [[Python]], [[C++]]; প্রথম High-level [[FORTRAN]]। নিয়ম [[Syntax]]; Compiler পুরো Source-কে Machine Language-এ অনুবাদ করে [[Object Code]] বানায়।",
+              "title": "ভাষার স্তর",
+              "type": "para"
+            },
+            {
+              "rows": [
+                [
+                  "Python",
+                  "High-level, Readability, AI/ML, Data Science"
+                ],
+                [
+                  "Prolog",
+                  "Artificial Intelligence-এর পুরনো প্রশ্নে উত্তর"
+                ],
+                [
+                  "Swift",
+                  "iOS App"
+                ],
+                [
+                  "Java",
+                  "Android; মালিক Oracle"
+                ],
+                [
+                  "JavaScript",
+                  "Web Client-side Interactivity"
+                ],
+                [
+                  "HTML",
+                  "Programming Language নয়"
+                ]
+              ],
+              "title": "ভাষা ও কাজ ★",
+              "type": "table"
+            },
+            {
+              "text": "ধাপে ধাপে সমস্যা সমাধানের পদ্ধতি [[Algorithm]]। প্রোগ্রামের ভুল [[Bug]], খুঁজে ঠিক করা [[Debugging]]। Compiler ধরে [[Syntax Error]], চলার সময় [[Run-time Error]]। Pseudo Code প্রোগ্রামের মতো স্বাভাবিক ভাষার বিবরণ।",
+              "title": "Algorithm ও Bug",
+              "type": "para"
+            },
+            {
+              "text": "[[SQL]] Structured Query Language; View Recompile [[ALTER VIEW]]। [[MS Access]] জনপ্রিয় DBMS। Normalize করা হয় [[Redundancy দূর করতে]]। ভিন্ন Attribute-এর একই নাম [[Homonym]]; Entity উদাহরণ [[Student]]। DFD = [[Data Flow Diagram]]।",
+              "title": "ডেটাবেস",
+              "type": "para"
+            },
+            {
+              "rows": [
+                [
+                  "int",
+                  "Whole Number"
+                ],
+                [
+                  "&&",
+                  "Logical Operator"
+                ],
+                [
+                  "do while",
+                  "অন্তত একবার চলবেই"
+                ],
+                [
+                  "Array {10,20,30,40,50}[3]",
+                  "[[40]]; Index 0 থেকে"
+                ],
+                [
+                  "float(x)",
+                  "Python-এ String থেকে Float"
+                ],
+                [
+                  "append",
+                  "শেষে যোগ করা"
+                ]
+              ],
+              "title": "কোডের ছোট তথ্য",
+              "type": "table"
+            },
+            {
+              "rows": [
+                [
+                  "Polymorphism",
+                  "প্রসঙ্গভেদে ভিন্ন অর্থ"
+                ],
+                [
+                  "Class",
+                  "নতুন Type তৈরি করে; Core Data Type নয়"
+                ],
+                [
+                  "Constructor",
+                  "Object Initialize হলে ডাকা হয়"
+                ],
+                [
+                  "Destructor",
+                  "C++-এ [[~]] চিহ্ন"
+                ],
+                [
+                  "Balanced BST Search",
+                  "[[O(log n)]]"
+                ],
+                [
+                  "Quick Sort",
+                  "Typical Implementation-এ Stable নয়"
+                ]
+              ],
+              "title": "OOP ও Complexity",
+              "type": "table"
+            },
+            {
+              "text": "Dataset থেকে Pattern খোঁজা [[Data Mining]]; Market Basket Analysis [[Association]]। Big Data Three Vs-এ [[Visibility নেই]]। Real-time Big Data-তে [[Apache Spark]]।",
+              "title": "Data ও Big Data",
+              "type": "para"
+            },
+            {
+              "items": [
+                "[[Algorithm]]",
+                "[[Pseudo Code]]",
+                "[[Source Code]]",
+                "[[Compiler]]",
+                "[[Object Code]]"
+              ],
+              "title": "প্রোগ্রাম তৈরির ধারা",
+              "type": "chain"
+            },
+            {
+              "items": [
+                "Python সব কাজের, Prolog পুরনো AI, HTML Programming নয়।",
+                "Normalize মানে বাড়তি Redundancy ছাঁটাই।",
+                "do while আগে করে, পরে শর্ত দেখে।"
+              ],
+              "title": "মনে রাখার কৌশল",
+              "type": "memory"
+            },
+            {
+              "rows": [
+                [
+                  "Python বনাম Prolog",
+                  "আধুনিক AI/ML Python, পুরনো AI প্রশ্নে Prolog"
+                ],
+                [
+                  "Machine বনাম Assembly",
+                  "Binary/Translation নয় বনাম Low-level/Mnemonics"
+                ],
+                [
+                  "Array Index",
+                  "0 থেকে শুরু"
+                ],
+                [
+                  "Union",
+                  "Relational Algebra-তে Unary নয়"
+                ]
+              ],
+              "title": "পরীক্ষার ফাঁদ",
+              "type": "trap"
+            },
+            {
+              "items": [
+                "[[Python]], [[FORTRAN]], [[HTML নয়]]",
+                "[[SQL]], [[Normalize]], [[MS Access]]",
+                "[[Algorithm]], [[Bug]], [[Debugging]]"
+              ],
+              "title": "সবচেয়ে গুরুত্বপূর্ণ",
+              "type": "important"
+            },
+            {
+              "items": [
+                "High-level/AI-ML [[Python]]; পুরনো AI [[Prolog]]",
+                "প্রথম High-level [[FORTRAN]]; Machine Binary",
+                "SQL Structured Query Language; Normalize Redundancy দূর করে",
+                "Algorithm ধাপে ধাপে পদ্ধতি; Bug ভুল, Debugging ঠিক করা",
+                "do while অন্তত একবার; int Whole Number",
+                "Big Data-তে Visibility নেই; Spark Real-time"
+              ],
+              "title": "শেষ রাতের রিভিশন",
+              "type": "revision"
+            }
+          ],
+          "tags": [
+            "ডেটাবেস",
+            "প্রোগ্রামিং",
+            "SQL",
+            "Python"
+          ],
+          "title": "ডেটাবেস ও প্রোগ্রামিং",
+          "page": "",
+          "pdf": "",
+          "addedAt": "2026-12-26",
+          "starSources": []
         }
       ]
     }
