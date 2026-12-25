@@ -454,6 +454,461 @@
           "ex": "Police detained the former senior secretary."
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "words": [
+        {
+          "w": "arson",
+          "pos": "n.",
+          "m": "অগ্নিসংযোগ; ইচ্ছাকৃতভাবে আগুন লাগানো",
+          "ex": "Arson attacks damaged two bank branches overnight."
+        },
+        {
+          "w": "blockade",
+          "pos": "n.",
+          "m": "অবরোধ",
+          "ex": "The highway blockade suspended bus services to several districts."
+        },
+        {
+          "w": "tremor",
+          "pos": "n.",
+          "m": "কম্পন; ভূকম্প",
+          "ex": "A strong tremor struck off Japan's northern coast."
+        },
+        {
+          "w": "foil",
+          "pos": "v.",
+          "m": "ব্যর্থ করে দেওয়া; নস্যাৎ করা",
+          "ex": "Border guards foiled another push-in attempt."
+        },
+        {
+          "w": "acquit",
+          "pos": "v.",
+          "m": "খালাস দেওয়া; নির্দোষ ঘোষণা করা",
+          "ex": "The court acquitted the woman after eleven years on death row."
+        },
+        {
+          "w": "elusive",
+          "pos": "adj.",
+          "m": "ধরা-ছোঁয়ার বাইরে; অধরা",
+          "ex": "Recovery of bad loans remains elusive for many banks."
+        },
+        {
+          "w": "lingering",
+          "pos": "adj.",
+          "m": "দীর্ঘস্থায়ী; রয়ে যাওয়া",
+          "ex": "The lingering hostage crisis worried the families."
+        },
+        {
+          "w": "administrator",
+          "pos": "n.",
+          "m": "প্রশাসক",
+          "ex": "An administrator was appointed to run the dissolved bank board."
+        },
+        {
+          "w": "resistance",
+          "pos": "n.",
+          "m": "প্রতিরোধ",
+          "ex": "He symbolises resistance, not violence, politicians said."
+        },
+        {
+          "w": "measles",
+          "pos": "n.",
+          "m": "হাম (রোগ)",
+          "ex": "More children died with measles symptoms across the country."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "words": [
+        {
+          "w": "autopsy",
+          "pos": "n.",
+          "m": "ময়নাতদন্ত",
+          "ex": "Autopsies will determine the cause of the deaths."
+        },
+        {
+          "w": "liquidation",
+          "pos": "n.",
+          "m": "অবসায়ন; সম্পদ বিক্রি করে দায় মেটানো",
+          "ex": "The bank is moving towards liquidation, the central bank said."
+        },
+        {
+          "w": "precautionary",
+          "pos": "adj.",
+          "m": "সতর্কতামূলক",
+          "ex": "The shutdowns were described as precautionary measures."
+        },
+        {
+          "w": "intrusion",
+          "pos": "n.",
+          "m": "অনধিকার প্রবেশ; অনুপ্রবেশ",
+          "ex": "Intrusions into state systems were confirmed by investigators."
+        },
+        {
+          "w": "incite",
+          "pos": "v.",
+          "m": "উসকানি দেওয়া; উত্তেজিত করা",
+          "ex": "The posts were used to incite attacks on newspapers."
+        },
+        {
+          "w": "vulnerability",
+          "pos": "n.",
+          "m": "দুর্বলতা; ঝুঁকির জায়গা",
+          "ex": "Attackers exploited a vulnerability in the system."
+        },
+        {
+          "w": "siphon",
+          "pos": "v.",
+          "m": "গোপনে সরিয়ে নেওয়া (অর্থ)",
+          "ex": "Hackers siphoned money from customer accounts."
+        },
+        {
+          "w": "paralysed",
+          "pos": "adj.",
+          "m": "অচল হয়ে পড়া",
+          "ex": "The district was largely paralysed by the lockdown."
+        },
+        {
+          "w": "standstill",
+          "pos": "n.",
+          "m": "সম্পূর্ণ অচল অবস্থা",
+          "ex": "Protesters brought the highway to a standstill."
+        },
+        {
+          "w": "platoon",
+          "pos": "n.",
+          "m": "সৈন্যদলের ছোট ইউনিট",
+          "ex": "Many platoons were deployed to maintain law and order."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "words": [
+        {
+          "w": "extradition",
+          "pos": "n.",
+          "m": "প্রত্যর্পণ (অপরাধীকে অন্য দেশে ফেরত পাঠানো)",
+          "ex": "Dhaka sought her return under the extradition treaty."
+        },
+        {
+          "w": "fugitive",
+          "pos": "n.",
+          "m": "পলাতক ব্যক্তি",
+          "ex": "The fugitive leader was asked to obtain a travel document."
+        },
+        {
+          "w": "magisterial",
+          "pos": "adj.",
+          "m": "ম্যাজিস্ট্রেট-সংক্রান্ত; নির্বাহী বিচারিক",
+          "ex": "Army officers were granted magisterial powers."
+        },
+        {
+          "w": "crackdown",
+          "pos": "n.",
+          "m": "কঠোর অভিযান; দমন অভিযান",
+          "ex": "The government hardened its crackdown on the banned party."
+        },
+        {
+          "w": "deputation",
+          "pos": "n.",
+          "m": "প্রেষণ; অন্য দপ্তরে সাময়িক নিয়োগ",
+          "ex": "Officers serving on deputation received the new powers."
+        },
+        {
+          "w": "unverified",
+          "pos": "adj.",
+          "m": "যাচাই করা হয়নি এমন",
+          "ex": "The allegations remain unverified, the report noted."
+        },
+        {
+          "w": "speculation",
+          "pos": "n.",
+          "m": "জল্পনা; অনুমান",
+          "ex": "Speculation grew over her possible return this month."
+        },
+        {
+          "w": "unanimously",
+          "pos": "adv.",
+          "m": "সর্বসম্মতভাবে",
+          "ex": "He was elected chairman unanimously by the board."
+        },
+        {
+          "w": "lease",
+          "pos": "n.",
+          "m": "ইজারা; ভাড়াচুক্তি",
+          "ex": "The firms will introduce auto lease financing for small enterprises."
+        },
+        {
+          "w": "relocate",
+          "pos": "v.",
+          "m": "অন্য জায়গায় সরানো",
+          "ex": "They may be relocated to a European country."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "words": [
+        {
+          "w": "quota",
+          "pos": "n.",
+          "m": "সংরক্ষিত আসন; কোটা",
+          "ex": "The university cancelled its dependent quota for admission."
+        },
+        {
+          "w": "abolish",
+          "pos": "v.",
+          "m": "বিলুপ্ত করা; রদ করা",
+          "ex": "Students demanded that the quota be abolished permanently."
+        },
+        {
+          "w": "vandalise",
+          "pos": "v.",
+          "m": "ভাঙচুর করা",
+          "ex": "Several houses were vandalised during the clash."
+        },
+        {
+          "w": "assailant",
+          "pos": "n.",
+          "m": "আক্রমণকারী",
+          "ex": "The assailants fled after throwing a petrol bomb."
+        },
+        {
+          "w": "instalment",
+          "pos": "n.",
+          "m": "কিস্তি",
+          "ex": "Employees were collecting loan instalments when attacked."
+        },
+        {
+          "w": "encroachment",
+          "pos": "n.",
+          "m": "দখল; অনধিকার প্রবেশ",
+          "ex": "The decision could lead to encroachment in the sanctuary."
+        },
+        {
+          "w": "sanctuary",
+          "pos": "n.",
+          "m": "অভয়ারণ্য",
+          "ex": "Wildlife sanctuaries protect the Sundarbans ecosystem."
+        },
+        {
+          "w": "secularism",
+          "pos": "n.",
+          "m": "ধর্মনিরপেক্ষতা",
+          "ex": "Multiculturalism is distinct from secularism, he argued."
+        },
+        {
+          "w": "multiculturalism",
+          "pos": "n.",
+          "m": "বহুসংস্কৃতিবাদ",
+          "ex": "Multiculturalism gives communities freedom to preserve their identity."
+        },
+        {
+          "w": "factional",
+          "pos": "adj.",
+          "m": "দলাদলি-সংক্রান্ত; গোষ্ঠীগত",
+          "ex": "Two people were killed in a factional clash."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "words": [
+        {
+          "w": "reprimand",
+          "pos": "v.",
+          "m": "তিরস্কার করা; ভর্ৎসনা করা",
+          "ex": "The player was reprimanded over the nightclub incident."
+        },
+        {
+          "w": "freight",
+          "pos": "n.",
+          "m": "মালবাহী পরিবহন; পণ্য",
+          "ex": "Freight train services through the route were suspended."
+        },
+        {
+          "w": "refund",
+          "pos": "v.",
+          "m": "ফেরত দেওয়া (অর্থ)",
+          "ex": "Banks must refund losses caused by their own failures."
+        },
+        {
+          "w": "audit",
+          "pos": "v.",
+          "m": "নিরীক্ষা করা; হিসাব পরীক্ষা করা",
+          "ex": "Banks were ordered to audit cyberattack losses."
+        },
+        {
+          "w": "inflation",
+          "pos": "n.",
+          "m": "মূল্যস্ফীতি",
+          "ex": "Inflation fell to its lowest level in fifty-two months."
+        },
+        {
+          "w": "premature",
+          "pos": "adj.",
+          "m": "অকাল; সময়ের আগেই করা",
+          "ex": "Economists called the rate cut premature."
+        },
+        {
+          "w": "bribe",
+          "pos": "n.",
+          "m": "ঘুষ",
+          "ex": "The officer was detained while allegedly taking a bribe."
+        },
+        {
+          "w": "milestone",
+          "pos": "n.",
+          "m": "মাইলফলক; গুরুত্বপূর্ণ অর্জন",
+          "ex": "Egg exports marked a milestone for the livestock industry."
+        },
+        {
+          "w": "consignment",
+          "pos": "n.",
+          "m": "চালান; পাঠানো পণ্যের পরিমাণ",
+          "ex": "The first consignment of eggs was sent to Bhutan."
+        },
+        {
+          "w": "hiatus",
+          "pos": "n.",
+          "m": "বিরতি; সাময়িক বন্ধ থাকা",
+          "ex": "The awards returned after a five-year hiatus."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "words": [
+        {
+          "w": "procurement",
+          "pos": "n.",
+          "m": "ক্রয়; সংগ্রহ প্রক্রিয়া",
+          "ex": "The fighter jet procurement deal was signed in Dhaka."
+        },
+        {
+          "w": "epicentre",
+          "pos": "n.",
+          "m": "ভূমিকম্পের কেন্দ্র",
+          "ex": "The epicentre of the earthquake was near Netrokona."
+        },
+        {
+          "w": "magnitude",
+          "pos": "n.",
+          "m": "মাত্রা; পরিমাণ",
+          "ex": "The quake measured 5.1 in magnitude."
+        },
+        {
+          "w": "sabotage",
+          "pos": "n.",
+          "m": "নাশকতা",
+          "ex": "Rail sabotage cut off northern districts by train."
+        },
+        {
+          "w": "derailment",
+          "pos": "n.",
+          "m": "লাইনচ্যুতি",
+          "ex": "Damaged tracks led to the derailment of the express train."
+        },
+        {
+          "w": "dividend",
+          "pos": "n.",
+          "m": "লভ্যাংশ",
+          "ex": "The company approved a dividend for shareholders."
+        },
+        {
+          "w": "gutted",
+          "pos": "adj.",
+          "m": "আগুনে পুড়ে ভেতর ধ্বংস হয়ে যাওয়া",
+          "ex": "Fires gutted hundreds of shelters in the camps."
+        },
+        {
+          "w": "synchronise",
+          "pos": "v.",
+          "m": "সমন্বিত করা; একই ছন্দে আনা",
+          "ex": "The power plant was synchronised with the national grid."
+        },
+        {
+          "w": "modernisation",
+          "pos": "n.",
+          "m": "আধুনিকায়ন",
+          "ex": "The jets are part of an air force modernisation programme."
+        },
+        {
+          "w": "vigilance",
+          "pos": "n.",
+          "m": "সতর্কতা; নজরদারি",
+          "ex": "Authorities tightened vigilance along the border."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "words": [
+        {
+          "w": "tiered",
+          "pos": "adj.",
+          "m": "স্তরভিত্তিক; ধাপে ধাপে সাজানো",
+          "ex": "The policy introduced a tiered deposit system."
+        },
+        {
+          "w": "intensify",
+          "pos": "v.",
+          "m": "তীব্র করা; বাড়িয়ে তোলা",
+          "ex": "The new rules could intensify competition among stations."
+        },
+        {
+          "w": "astronaut",
+          "pos": "n.",
+          "m": "মহাকাশচারী",
+          "ex": "Astronauts ventured outside the space station on Christmas Eve."
+        },
+        {
+          "w": "venture",
+          "pos": "v.",
+          "m": "সাহস করে যাওয়া; ঝুঁকি নিয়ে এগোনো",
+          "ex": "They ventured outside despite the risks."
+        },
+        {
+          "w": "revive",
+          "pos": "v.",
+          "m": "পুনরুজ্জীবিত করা; চাঙা করা",
+          "ex": "Cheaper money may revive private investment."
+        },
+        {
+          "w": "squeeze",
+          "pos": "v.",
+          "m": "চাপে ফেলা; সংকুচিত করা",
+          "ex": "Government borrowing squeezes credit for businesses."
+        },
+        {
+          "w": "operational",
+          "pos": "adj.",
+          "m": "কার্যকর; চালু থাকা",
+          "ex": "Most surveyed factories are only partially operational."
+        },
+        {
+          "w": "graduation",
+          "pos": "n.",
+          "m": "উত্তরণ (স্বল্পোন্নত দেশের তালিকা থেকে)",
+          "ex": "A special fund was weighed for LDC graduation reforms."
+        },
+        {
+          "w": "potential",
+          "pos": "n.",
+          "m": "সম্ভাবনা; সুপ্ত ক্ষমতা",
+          "ex": "Unlocking the potential of non-tax revenue is essential."
+        },
+        {
+          "w": "revenue",
+          "pos": "n.",
+          "m": "রাজস্ব; আয়",
+          "ex": "Non-tax revenue can ease pressure on the budget."
+        }
+      ]
     }
   ]
 }
