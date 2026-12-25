@@ -46760,6 +46760,259 @@
               ]
             }
           ]
+        },
+        {
+          "id": "software-operating-system",
+          "title": "সফটওয়্যার ও অপারেটিং সিস্টেম",
+          "book": "পরীক্ষায় আসা প্রশ্ন",
+          "sections": [
+            {
+              "type": "overview",
+              "title": "এক লাইনে মূল কথা",
+              "text": "অপারেটিং সিস্টেম [[System Software]]; লগইন যাচাই [[Authentication]] ★, ফাইল-ফোল্ডারের ছবি [[Icons]] ★।"
+            },
+            {
+              "type": "para",
+              "title": "মূল ধারণা",
+              "text": "নির্দেশনার সমষ্টি [[Software]]। [[Windows]] অপারেটিং সিস্টেম; OS ছাড়া [[Boot]] হয় না, চালু হওয়ার প্রক্রিয়া [[Booting]]। OS-এর মূল অংশ [[Kernel]] রিসোর্স পরিচালনা করে এবং [[Virtual Computer]] তৈরি করে।"
+            },
+            {
+              "type": "table",
+              "title": "সফটওয়্যারের প্রকারভেদ ★",
+              "rows": [
+                [
+                  "System Software",
+                  "[[Windows 11]], [[Microsoft Windows]]"
+                ],
+                [
+                  "Application Software",
+                  "[[Windows Media Player]], [[Microsoft PowerPoint]]"
+                ],
+                [
+                  "Application নয়",
+                  "[[Windows NT]]"
+                ],
+                [
+                  "Utility Software",
+                  "[[Antivirus]], [[WinZip]]"
+                ],
+                [
+                  "Compression Utility নয়",
+                  "[[Wikipedia]]"
+                ],
+                [
+                  "Antivirus/OS নয়",
+                  "[[Oracle]]"
+                ],
+                [
+                  "Core Banking Software",
+                  "[[T24]]"
+                ],
+                [
+                  "বাংলা টাইপ সফটওয়্যার",
+                  "[[বিজয়]]; সরকারি নথির ফন্ট [[SutonnyMJ]]"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Windows-এর কাজ ★",
+              "rows": [
+                [
+                  "Authentication",
+                  "Login Name ও Password যাচাই ★"
+                ],
+                [
+                  "Icons",
+                  "File/Folder-এর গ্রাফিক্যাল ছবি ★"
+                ],
+                [
+                  "Ctrl + Alt + Del",
+                  "[[Task Manager]] / Reboot"
+                ],
+                [
+                  "Clipboard",
+                  "Cut করা অংশ সাময়িকভাবে থাকে"
+                ],
+                [
+                  "Shift + Delete",
+                  "স্থায়ীভাবে মোছা"
+                ],
+                [
+                  "Task Bar",
+                  "Windows Startup পর্দায় দেখা যায়"
+                ],
+                [
+                  "GUI",
+                  "Icons ও Window-ভিত্তিক Interface"
+                ],
+                [
+                  "Title Bar / Menu Bar",
+                  "নামের বার / পছন্দের বার"
+                ],
+                [
+                  "Root Directory",
+                  "Storage-এর প্রধান Folder"
+                ],
+                [
+                  "con",
+                  "এই নামে Folder খোলা যায় না"
+                ],
+                [
+                  "Cropping",
+                  "ছবির অপ্রয়োজনীয় অংশ কাটা"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Malware ও নিরাপত্তা ★",
+              "rows": [
+                [
+                  "Virus",
+                  "[[ক্ষতিকারক প্রোগ্রাম]]/Software"
+                ],
+                [
+                  "Spyware",
+                  "নজরদারি ও তথ্য সংগ্রহ করে পাঠায়"
+                ],
+                [
+                  "Worm",
+                  "ব্যবহারকারীর হস্তক্ষেপ ছাড়াই নেটওয়ার্কে ছড়ায়"
+                ],
+                [
+                  "Trojan Horse",
+                  "[[Malware]]"
+                ],
+                [
+                  "Ransomware",
+                  "File Encrypt/Lock করে মুক্তিপণ চায়"
+                ],
+                [
+                  "Stealth Virus",
+                  "Memory-তে থেকে শনাক্তকরণ কঠিন করে"
+                ],
+                [
+                  "Bug",
+                  "Malware নয়"
+                ],
+                [
+                  "Spam",
+                  "Security/Privacy Risk-এর ব্যতিক্রম হিসেবে পরীক্ষায় এসেছে ★"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Open Source, Linux ও ফাইল ★",
+              "rows": [
+                [
+                  "Open-source",
+                  "Source Code সর্বসাধারণের জন্য উন্মুক্ত; [[Fedora]], [[CentOS]]"
+                ],
+                [
+                  "Android",
+                  "[[Linux]]-ভিত্তিক"
+                ],
+                [
+                  "Closed-source",
+                  "[[Microsoft Office]]"
+                ],
+                [
+                  "Cloud Computing",
+                  "এক ভৌত মেশিন অনেক ব্যবহারকারীর মধ্যে ভাগ করা"
+                ],
+                [
+                  ".ini",
+                  "[[System/Configuration File]]"
+                ],
+                [
+                  ".wma",
+                  "Windows Media Audio"
+                ],
+                [
+                  "Autorun",
+                  "CD/DVD/Pen Drive থেকে Install শুরুর প্রোগ্রাম"
+                ],
+                [
+                  "Disk Defragmentation",
+                  "ফাইল পুনর্বিন্যস্ত করা"
+                ]
+              ]
+            },
+            {
+              "type": "chain",
+              "title": "কোন প্রশ্নে কোন উত্তর",
+              "items": [
+                "নাম-পাসওয়ার্ড যাচাই → [[Authentication]]",
+                "ছবি দিয়ে File/Folder → [[Icons]]",
+                "Cut করা অংশ → [[Clipboard]]",
+                "স্থায়ী Delete → [[Shift + Delete]]",
+                "OS-এর Core → [[Kernel]]"
+              ]
+            },
+            {
+              "type": "memory",
+              "title": "মনে রাখার কৌশল",
+              "items": [
+                "Spy = নজরদারি = [[Spyware]]; Worm নিজে ছড়ায়; Ransom = মুক্তিপণ = [[Ransomware]]।",
+                "[[Windows NT]] Application নয়, [[Oracle]] Antivirus/OS নয়।",
+                "Ctrl-Alt-Del মানেই [[Task Manager]]।"
+              ]
+            },
+            {
+              "type": "trap",
+              "title": "পরীক্ষার ফাঁদ",
+              "rows": [
+                [
+                  "Windows NT",
+                  "Application Software নয়"
+                ],
+                [
+                  "Oracle",
+                  "Antivirus-ও নয়, OS-ও নয়"
+                ],
+                [
+                  "Microsoft Office",
+                  "Closed Source, Open Source নয়"
+                ],
+                [
+                  "GUI",
+                  "Interface, Image Format নয়"
+                ],
+                [
+                  "Delete বনাম Shift+Delete",
+                  "স্থায়ী মোছা শুধু Shift+Delete-এ"
+                ]
+              ]
+            },
+            {
+              "type": "important",
+              "title": "সবচেয়ে গুরুত্বপূর্ণ",
+              "items": [
+                "[[Authentication]], [[Icons]], [[Spam]] ব্যতিক্রম",
+                "[[Ctrl + Alt + Del]], [[Clipboard]], [[Shift + Delete]]",
+                "[[Kernel]], [[Booting]], [[Utility Software]]",
+                "[[Spyware]], [[Worm]], [[Ransomware]]"
+              ]
+            },
+            {
+              "type": "revision",
+              "title": "শেষ রাতের রিভিশন",
+              "items": [
+                "Login যাচাই [[Authentication]]; File-এর ছবি [[Icons]]",
+                "[[Ctrl + Alt + Del]] Task Manager; Cut অংশ [[Clipboard]]",
+                "স্থায়ী Delete [[Shift + Delete]]; Startup-এ [[Task Bar]]",
+                "OS ছাড়া Boot নয়; [[Booting]] চালু হওয়া; Core [[Kernel]]",
+                "[[Spyware]] নজরদারি, [[Worm]] নিজে ছড়ায়, [[Ransomware]] Lock করে",
+                "[[Android/CentOS/Fedora]] Linux-ভিত্তিক; [[Microsoft Office]] Closed Source"
+              ]
+            }
+          ],
+          "page": "",
+          "pdf": "",
+          "addedAt": "2026-12-26",
+          "starSources": []
         }
       ]
     }
