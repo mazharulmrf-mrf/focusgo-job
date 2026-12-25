@@ -18601,7 +18601,7 @@
     },
     {
      "id": "pray-somoccharito",
-     "title": "প্রায় সমোচ্চারিত শব্দ",
+     "title": "প্রায়-সমোচ্চারিত ভিন্নার্থক শব্দ",
      "book": "",
      "page": "",
      "tags": [],
@@ -22429,7 +22429,7 @@
     },
     {
      "id": "bakyo-shongkochon",
-     "title": "বাক্য সংকোচন",
+     "title": "এক কথায় প্রকাশ",
      "book": "",
      "page": "",
      "tags": [],
@@ -23141,7 +23141,7 @@
     },
     {
      "id": "bagortho-o-proyog",
-     "title": "বাগর্থ ও প্রয়োগ",
+     "title": "একই শব্দের ভিন্নার্থে প্রয়োগ",
      "book": "",
      "page": "",
      "tags": [],
@@ -27220,7 +27220,7 @@
       }
      ],
      "tags": [],
-     "title": "অলঙ্কার",
+     "title": "অলংকার",
      "pdf": "https://raw.githubusercontent.com/mazharulmrf-mrf/focusgo-job/main/public/notes-pdf/olongkar.pdf",
      "addedAt": 1797411285192,
      "starSources": [
@@ -43357,7 +43357,7 @@
    ]
   },
   {
-   "name": "General Knowledge (Bangladesh)",
+   "name": "বাংলাদেশ বিষয়াবলি",
    "topics": [
     {
      "book": "",
@@ -45741,7 +45741,7 @@
    ]
   },
   {
-   "name": "ব্যাংকিং ও ফাইন্যান্স",
+   "name": "ব্যাংকিং ও অর্থনীতি",
    "topics": [
     {
      "id": "banking-dharona-o-kaj",
