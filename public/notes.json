@@ -47013,6 +47013,220 @@
           "pdf": "",
           "addedAt": "2026-12-26",
           "starSources": []
+        },
+        {
+          "book": "জব সলিউশন ও প্রশ্নব্যাংক",
+          "id": "ms-office",
+          "sections": [
+            {
+              "text": "Word লেখা, Excel হিসাব, PowerPoint উপস্থাপনা; Excel-এ Function-এর নাম ভুল হলে [[#Name?]] ★।",
+              "title": "এক লাইনে মূল কথা",
+              "type": "overview"
+            },
+            {
+              "text": "[[Microsoft Word]] Application/Word Processing Software; চালু ফাইল [[winword.exe]], পরীক্ষায় default extension [[DOC]]। Ready-made style [[Templates]], এক চিঠি অনেক ঠিকানায় [[Mail Merge]], সমার্থক শব্দে [[Thesaurus]]। আলাদা page formatting-এর অংশ [[Section]]; ছাপার রূপ [[Print Layout]]।",
+              "title": "MS Word",
+              "type": "para"
+            },
+            {
+              "rows": [
+                [
+                  "Ctrl+N / Ctrl+O",
+                  "নতুন / Document খোলা"
+                ],
+                [
+                  "Ctrl+A",
+                  "পুরো Document Select"
+                ],
+                [
+                  "Ctrl+E / Ctrl+U",
+                  "Center Align / Underline"
+                ],
+                [
+                  "Ctrl+Enter",
+                  "Page Break"
+                ],
+                [
+                  "F7",
+                  "Spelling ও Grammar যাচাই ★"
+                ],
+                [
+                  "F8 তিনবার",
+                  "Paragraph Select"
+                ],
+                [
+                  "Ctrl+Shift+E",
+                  "Track Changes"
+                ]
+              ],
+              "title": "Word শর্টকাট ★",
+              "type": "table"
+            },
+            {
+              "rows": [
+                [
+                  "Bullets and Numbering",
+                  "[[Home]] Tab"
+                ],
+                [
+                  "Font/Size",
+                  "[[Formatting Toolbar]]; Size 8–72"
+                ],
+                [
+                  "Typeface",
+                  "[[Format]] Menu"
+                ],
+                [
+                  "Header/Footer",
+                  "Default-এ প্রতিটি পৃষ্ঠায় ছাপা হয়"
+                ],
+                [
+                  "Background",
+                  "Print Preview-তে দেখা যায় না"
+                ]
+              ],
+              "title": "Word মেনু ও ফরম্যাটিং",
+              "type": "table"
+            },
+            {
+              "text": "[[Excel]] Spreadsheet Program। File [[Workbook]], ভেতরে [[Worksheet]], মৌলিক একক [[Cell]], পরিচয় [[Cell Address]]। Formula শুরু [[=]] দিয়ে; Cell Fix করতে [[$]]। Automation [[Macros]]।",
+              "title": "MS Excel",
+              "type": "para"
+            },
+            {
+              "rows": [
+                [
+                  "F2 / F9 / F11",
+                  "Cell Edit / Formula Recalculate / Chart"
+                ],
+                [
+                  "Ctrl+H / Ctrl+F6",
+                  "Replace / Workbook Switch"
+                ],
+                [
+                  "#Name?",
+                  "Function-এর নাম ভুল ★"
+                ],
+                [
+                  "=MIN(AVERAGE(20,24),PRODUCT(15,20))",
+                  "উত্তর [[22]]"
+                ],
+                [
+                  "=MAX(AVERAGE(20,24),PRODUCT(15,20))",
+                  "উত্তর [[300]]"
+                ]
+              ],
+              "title": "Excel শর্টকাট ও হিসাব ★",
+              "type": "table"
+            },
+            {
+              "text": "সব Slide ছোট ছবির মতো [[Slide Sorter]] View ★; Slide বদলের Effect [[Slide Transition]]; Show শুরু [[F5]]। [[MS Access]] Database Package।",
+              "title": "PowerPoint ও Access",
+              "type": "para"
+            },
+            {
+              "rows": [
+                [
+                  "Word Ruler-এ নেই",
+                  "Center Indent"
+                ],
+                [
+                  "Slide Layout-এ নেই",
+                  "Animations"
+                ],
+                [
+                  "Section Break নয়",
+                  "Previous Page"
+                ],
+                [
+                  "Spelling Dialogue-এ নেই",
+                  "Edit"
+                ],
+                [
+                  "Excel Function নয়",
+                  "COUNTD"
+                ],
+                [
+                  "Workbook Sheet নয়",
+                  "Data Sheet"
+                ],
+                [
+                  "Font Style নয়",
+                  "Superscript"
+                ]
+              ],
+              "title": "কোনটি নয় — ফাঁদ",
+              "type": "table"
+            },
+            {
+              "items": [
+                "[[Workbook]]",
+                "[[Worksheet]]",
+                "[[Cell]]",
+                "[[Formula = দিয়ে শুরু]]"
+              ],
+              "title": "Excel-এর গঠন",
+              "type": "chain"
+            },
+            {
+              "items": [
+                "F7 ভুল ধরা, F9 নতুন হিসাব, F5 Slide Show।",
+                "নাম ভুল মানেই [[#Name?]]।",
+                "এক চিঠি অনেক ঠিকানা = [[Mail Merge]]।"
+              ],
+              "title": "মনে রাখার কৌশল",
+              "type": "memory"
+            },
+            {
+              "rows": [
+                [
+                  "Animation বনাম Transition",
+                  "Slide বদলের Effect Transition"
+                ],
+                [
+                  "Workbook বনাম Worksheet",
+                  "File Workbook, পাতা Worksheet, ঘর Cell"
+                ],
+                [
+                  "Superscript",
+                  "Font Style নয়"
+                ]
+              ],
+              "title": "পরীক্ষার ফাঁদ",
+              "type": "trap"
+            },
+            {
+              "items": [
+                "[[#Name?]], [[Slide Sorter]], [[F7]], [[F9]]",
+                "[[Cell]], [[Section]], [[Print Layout]], [[Mail Merge]]"
+              ],
+              "title": "সবচেয়ে গুরুত্বপূর্ণ",
+              "type": "important"
+            },
+            {
+              "items": [
+                "Word: [[winword.exe]], [[DOC]], [[Mail Merge]], [[Section]]",
+                "Ctrl+E Center, Ctrl+U Underline, F7 Spelling",
+                "Excel: Workbook→Worksheet→Cell, Formula [[=]] দিয়ে",
+                "Function নাম ভুলে [[#Name?]]; F9 Recalculate",
+                "PowerPoint: [[Slide Sorter]], F5 Show, [[Slide Transition]]",
+                "[[MS Access]] Database Package"
+              ],
+              "title": "শেষ রাতের রিভিশন",
+              "type": "revision"
+            }
+          ],
+          "tags": [
+            "MS Word",
+            "MS Excel",
+            "PowerPoint",
+            "শর্টকাট"
+          ],
+          "title": "এমএস অফিস",
+          "page": "",
+          "pdf": "",
+          "addedAt": "2026-12-26",
+          "starSources": []
         }
       ]
     }
