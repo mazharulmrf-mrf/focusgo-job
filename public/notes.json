@@ -47227,6 +47227,214 @@
           "pdf": "",
           "addedAt": "2026-12-26",
           "starSources": []
+        },
+        {
+          "book": "জব সলিউশন ও প্রশ্নব্যাংক",
+          "id": "internet-o-network",
+          "sections": [
+            {
+              "text": "[[URL = Uniform Resource Locator]] ★; ই-মেইল পাঠায় [[SMTP]], গ্রহণ করে [[POP3]] ★।",
+              "title": "এক লাইনে মূল কথা",
+              "type": "overview"
+            },
+            {
+              "text": "Web-এ প্রবেশের Software [[Browser]]; প্রথম Page [[Homepage]]; Refresh [[F5]]। Internet সংযোগে [[Modem]]; ফিরে আসা ব্যবহারকারী শনাক্তে [[Cookies]]।",
+              "title": "ইন্টারনেট ও ওয়েব",
+              "type": "para"
+            },
+            {
+              "text": "Domain Name-কে IPv4-এর সঙ্গে যুক্ত করে DNS [[A Record]]। Device শনাক্ত করে [[IP Address]]; IPv4-এর অংশ সর্বোচ্চ [[255]]। [[IPv6]] [[128 Bit]]; OSI Model-এ [[7 Layer]]।",
+              "title": "URL, DNS ও IP",
+              "type": "para"
+            },
+            {
+              "rows": [
+                [
+                  "SMTP",
+                  "ই-মেইল পাঠানো"
+                ],
+                [
+                  "POP3",
+                  "ই-মেইল গ্রহণ"
+                ],
+                [
+                  "HTTPS",
+                  "নিরাপদ Web Page Transfer; Port [[443]]"
+                ],
+                [
+                  "TCP",
+                  "নির্ভরযোগ্য Data Transmission"
+                ],
+                [
+                  "SFTP/FTP",
+                  "নিরাপদ/সাধারণ File Transfer"
+                ]
+              ],
+              "title": "প্রোটোকল ও পোর্ট ★",
+              "type": "table"
+            },
+            {
+              "rows": [
+                [
+                  "PAN",
+                  "[[Bluetooth]]; দূরত্ব সবচেয়ে কম"
+                ],
+                [
+                  "LAN",
+                  "কাছাকাছি ভবন/এলাকা"
+                ],
+                [
+                  "WAN",
+                  "দূরের Office LAN যুক্ত করে"
+                ],
+                [
+                  "Bluetooth",
+                  "[[Radio Frequency]] ব্যবহার করে"
+                ],
+                [
+                  "Wi-Fi",
+                  "Wireless Fidelity; ভিত্তি [[IEEE 802.11]]"
+                ],
+                [
+                  "NFC",
+                  "Near Field Communication; কাছের Payment/Sharing"
+                ]
+              ],
+              "title": "নেটওয়ার্ক ও Wireless ★",
+              "type": "table"
+            },
+            {
+              "rows": [
+                [
+                  "Star",
+                  "Computer-to-Computer সরাসরি Transfer নয়"
+                ],
+                [
+                  "Mesh",
+                  "Redundancy সবচেয়ে বেশি, Cabling-ও সবচেয়ে বেশি"
+                ],
+                [
+                  "Mesh হিসাব",
+                  "5 থেকে 7 Computer-এ অতিরিক্ত Line [[11টি]]"
+                ]
+              ],
+              "title": "Topology ★",
+              "type": "table"
+            },
+            {
+              "rows": [
+                [
+                  "Switch",
+                  "একই Local Network-এর Computer যুক্ত করে"
+                ],
+                [
+                  "Gateway",
+                  "ভিন্ন Network/Protocol যুক্ত ও অনুবাদ করে"
+                ],
+                [
+                  "Firewall",
+                  "Unauthorized Access আটকায়"
+                ],
+                [
+                  "Phishing",
+                  "ভুয়া বার্তায় Password/তথ্য চুরি"
+                ],
+                [
+                  "Spam",
+                  "অনাকাঙ্ক্ষিত Bulk E-mail"
+                ],
+                [
+                  "VPN",
+                  "Virtual Private Network"
+                ],
+                [
+                  "CAPTCHA",
+                  "Bot আটকায়"
+                ]
+              ],
+              "title": "Device ও নিরাপত্তা",
+              "type": "table"
+            },
+            {
+              "text": "Network-এ Computation/Storage/Application Service [[Cloud Computing]]; [[SaaS = Software as a Service]]। Internet-সংযুক্ত Device-এর Network [[IoT]]। Amazon থেকে কেনা [[B2C]], Bikroy [[C2C]]।",
+              "title": "Cloud ও IoT",
+              "type": "para"
+            },
+            {
+              "items": [
+                "প্রেরক",
+                "[[SMTP]]",
+                "Mail Server",
+                "[[POP3]]",
+                "প্রাপক"
+              ],
+              "title": "ই-মেইল যেভাবে যায়",
+              "type": "chain"
+            },
+            {
+              "items": [
+                "S=Send=SMTP, P=Pick up=POP3।",
+                "Bluetooth = PAN + Radio।",
+                "Star সরাসরি নয়, Mesh মজবুত কিন্তু তার বেশি।"
+              ],
+              "title": "মনে রাখার কৌশল",
+              "type": "memory"
+            },
+            {
+              "rows": [
+                [
+                  "SMTP বনাম POP3",
+                  "পাঠানো বনাম গ্রহণ"
+                ],
+                [
+                  "LAN বনাম WAN",
+                  "কাছে বনাম দূরে"
+                ],
+                [
+                  "Spam বনাম Phishing",
+                  "Bulk Mail বনাম তথ্য চুরির ফাঁদ"
+                ],
+                [
+                  "IPv4 বনাম IPv6",
+                  "অংশ ≤255 বনাম 128 Bit"
+                ]
+              ],
+              "title": "পরীক্ষার ফাঁদ",
+              "type": "trap"
+            },
+            {
+              "items": [
+                "[[URL]], [[SMTP/POP3]], [[Bluetooth=PAN]]",
+                "[[A Record]], [[HTTPS 443]], [[TCP]]",
+                "[[Star/Mesh]], [[Firewall]], [[Phishing]]"
+              ],
+              "title": "সবচেয়ে গুরুত্বপূর্ণ",
+              "type": "important"
+            },
+            {
+              "items": [
+                "URL Uniform Resource Locator; A Record Domain→IPv4",
+                "SMTP পাঠায়, POP3 গ্রহণ করে; BCC Blind Carbon Copy",
+                "Bluetooth PAN + Radio; Wi-Fi IEEE 802.11",
+                "LAN কাছে, WAN দূরে; Switch একই Local Network-এ",
+                "Star সরাসরি নয়; Mesh Redundancy/Cabling বেশি",
+                "HTTPS 443; Firewall আটকায়; Phishing তথ্য চুরি"
+              ],
+              "title": "শেষ রাতের রিভিশন",
+              "type": "revision"
+            }
+          ],
+          "tags": [
+            "ইন্টারনেট",
+            "নেটওয়ার্ক",
+            "প্রোটোকল",
+            "টপোলজি"
+          ],
+          "title": "ইন্টারনেট ও নেটওয়ার্ক",
+          "page": "",
+          "pdf": "",
+          "addedAt": "2026-12-26",
+          "starSources": []
         }
       ]
     }
