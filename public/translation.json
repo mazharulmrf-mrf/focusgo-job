@@ -1,6 +1,419 @@
 {
   "days": [
     {
+      "date": "2027-01-01",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "A new year does not change a country by itself; it only offers a clean page. What matters is whether institutions learn from the errors of the year that has passed. For an examinee, the same rule applies with greater force. A resolution without a daily routine is merely a wish dressed as a plan.",
+          "model": "নতুন বছর নিজে থেকে কোনো দেশকে বদলে দেয় না; এটি কেবল একটি পরিষ্কার পৃষ্ঠা উপহার দেয়। আসল কথা হলো, প্রতিষ্ঠানগুলো গত বছরের ভুল থেকে শিক্ষা নেয় কি না। একজন পরীক্ষার্থীর ক্ষেত্রে একই নিয়ম আরও জোরালোভাবে প্রযোজ্য। দৈনিক রুটিন ছাড়া সংকল্প হলো পরিকল্পনার ছদ্মবেশে একটি ইচ্ছা মাত্র।",
+          "vocab": [
+            {
+              "w": "clean page",
+              "m": "পরিষ্কার পৃষ্ঠা"
+            },
+            {
+              "w": "institution",
+              "m": "প্রতিষ্ঠান"
+            },
+            {
+              "w": "examinee",
+              "m": "পরীক্ষার্থী"
+            },
+            {
+              "w": "resolution",
+              "m": "সংকল্প"
+            },
+            {
+              "w": "dressed as",
+              "m": "ছদ্মবেশে"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "সরকারি সেবা ডিজিটাল হলেই নাগরিকের ভোগান্তি শেষ হয় না। সেবাটি সহজ ভাষায়, কম ধাপে এবং মোবাইলেই পাওয়া গেলে তবেই মানুষ অফিসের দ্বারে দ্বারে ঘোরা থেকে মুক্তি পায়। পাশাপাশি যাঁরা প্রযুক্তিতে অভ্যস্ত নন, তাঁদের জন্য সহায়তা কেন্দ্র থাকা জরুরি। নইলে ডিজিটাল ব্যবস্থা নতুন এক বৈষম্য তৈরি করে।",
+          "model": "Public services do not end citizens' suffering merely by going digital. People are freed from running from office to office only when a service is available on a mobile phone, in simple language and in few steps. At the same time, help centres are essential for those who are not used to technology. Otherwise, a digital system creates a new inequality.",
+          "vocab": [
+            {
+              "w": "ভোগান্তি",
+              "m": "suffering / hassle"
+            },
+            {
+              "w": "দ্বারে দ্বারে ঘোরা",
+              "m": "running from office to office"
+            },
+            {
+              "w": "অভ্যস্ত",
+              "m": "used to"
+            },
+            {
+              "w": "সহায়তা কেন্দ্র",
+              "m": "help centre"
+            },
+            {
+              "w": "বৈষম্য",
+              "m": "inequality"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "Inflation hurts the poor first because food takes the largest share of their income. When prices rise faster than wages, a family quietly cuts protein, medicine and schooling before it cuts anything else. That is why controlling inflation is not only an economic target. It is also a measure of how fairly a society protects its weakest members.",
+          "model": "মূল্যস্ফীতি গরিবকে সবার আগে আঘাত করে, কারণ তাদের আয়ের সবচেয়ে বড় অংশ যায় খাবারে। দাম মজুরির চেয়ে দ্রুত বাড়লে একটি পরিবার অন্য কিছুর আগে নীরবে প্রোটিন, ওষুধ ও পড়াশোনা কমিয়ে দেয়। তাই মূল্যস্ফীতি নিয়ন্ত্রণ শুধু অর্থনৈতিক লক্ষ্য নয়। সমাজ তার দুর্বলতম সদস্যদের কতটা ন্যায্যভাবে রক্ষা করে, তারও একটি মাপকাঠি এটি।",
+          "vocab": [
+            {
+              "w": "inflation",
+              "m": "মূল্যস্ফীতি"
+            },
+            {
+              "w": "share of income",
+              "m": "আয়ের অংশ"
+            },
+            {
+              "w": "wages",
+              "m": "মজুরি"
+            },
+            {
+              "w": "quietly cuts",
+              "m": "নীরবে কমিয়ে দেয়"
+            },
+            {
+              "w": "measure",
+              "m": "মাপকাঠি"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "ব্যাংক খাতে আস্থা একদিনে তৈরি হয় না, কিন্তু একদিনেই ভেঙে যেতে পারে। আমানতকারীর টাকা নিরাপদ না থাকলে মানুষ সঞ্চয় থেকে মুখ ফিরিয়ে নেয়। তখন বিনিয়োগের জন্য দীর্ঘমেয়াদি অর্থের জোগান কমে যায়। তাই খেলাপি ঋণ কমানো ও স্বচ্ছ হিসাব প্রকাশ ব্যাংক সংস্কারের প্রথম শর্ত।",
+          "model": "Trust in the banking sector is not built in a day, but it can break in a day. If depositors' money is not safe, people turn away from saving. The supply of long-term funds for investment then shrinks. Reducing default loans and publishing transparent accounts are therefore the first conditions of banking reform.",
+          "vocab": [
+            {
+              "w": "আস্থা",
+              "m": "trust"
+            },
+            {
+              "w": "আমানতকারী",
+              "m": "depositor"
+            },
+            {
+              "w": "সঞ্চয়",
+              "m": "saving"
+            },
+            {
+              "w": "খেলাপি ঋণ",
+              "m": "default loan"
+            },
+            {
+              "w": "স্বচ্ছ হিসাব",
+              "m": "transparent accounts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "A river is not merely a channel of water; it is a road, a fishery and a source of fertile silt. When rivers are encroached upon, navigation shrinks and floods become more destructive. Protecting a river therefore means protecting livelihoods far beyond its banks. Development that strangles a river eventually strangles itself.",
+          "model": "নদী কেবল পানির খাল নয়; এটি একটি সড়ক, মৎস্যক্ষেত্র এবং উর্বর পলির উৎস। নদী দখল হয়ে গেলে নৌচলাচল সংকুচিত হয় এবং বন্যা আরও ধ্বংসাত্মক হয়ে ওঠে। তাই নদী রক্ষা মানে তার তীরের অনেক দূরের জীবিকাও রক্ষা করা। যে উন্নয়ন নদীকে শ্বাসরোধ করে, শেষ পর্যন্ত তা নিজেকেই শ্বাসরোধ করে।",
+          "vocab": [
+            {
+              "w": "channel",
+              "m": "খাল / প্রবাহপথ"
+            },
+            {
+              "w": "fertile silt",
+              "m": "উর্বর পলি"
+            },
+            {
+              "w": "encroached upon",
+              "m": "দখল হয়ে যাওয়া"
+            },
+            {
+              "w": "navigation",
+              "m": "নৌচলাচল"
+            },
+            {
+              "w": "strangles",
+              "m": "শ্বাসরোধ করে"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "জলবায়ু পরিবর্তনের অভিঘাত বাংলাদেশে সবচেয়ে বেশি টের পান উপকূলের মানুষ। লবণাক্ত পানি জমিতে ঢুকলে ধানের ফলন কমে, খাবার পানির সংকট বাড়ে। বাঁধ মেরামতের পাশাপাশি লবণসহিষ্ণু জাত ও বৃষ্টির পানি সংরক্ষণ এখন জরুরি। অভিযোজনকে ব্যয় নয়, ভবিষ্যতের বিনিয়োগ হিসেবে দেখতে হবে।",
+          "model": "Coastal people feel the impact of climate change most in Bangladesh. When saline water enters the land, rice yields fall and the crisis of drinking water deepens. Alongside repairing embankments, salt-tolerant varieties and rainwater harvesting are now urgent. Adaptation must be seen not as an expense but as an investment in the future.",
+          "vocab": [
+            {
+              "w": "অভিঘাত",
+              "m": "impact"
+            },
+            {
+              "w": "লবণাক্ত",
+              "m": "saline"
+            },
+            {
+              "w": "ফলন",
+              "m": "yield"
+            },
+            {
+              "w": "লবণসহিষ্ণু জাত",
+              "m": "salt-tolerant variety"
+            },
+            {
+              "w": "অভিযোজন",
+              "m": "adaptation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "Good governance begins with a simple habit: decisions must leave a written trail. When files move without reasons recorded, discretion quietly turns into favour. Citizens cannot question what they cannot see. Transparency is therefore not a courtesy of the state; it is a safeguard of the republic.",
+          "model": "সুশাসন শুরু হয় একটি সহজ অভ্যাস দিয়ে: সিদ্ধান্তের লিখিত চিহ্ন থাকতে হবে। কারণ লিপিবদ্ধ না করে নথি চললে বিবেচনামূলক ক্ষমতা নীরবে অনুগ্রহে রূপ নেয়। নাগরিক যা দেখতে পান না, তা নিয়ে প্রশ্নও তুলতে পারেন না। তাই স্বচ্ছতা রাষ্ট্রের সৌজন্য নয়; এটি প্রজাতন্ত্রের একটি সুরক্ষা।",
+          "vocab": [
+            {
+              "w": "governance",
+              "m": "শাসন / সুশাসন"
+            },
+            {
+              "w": "written trail",
+              "m": "লিখিত চিহ্ন"
+            },
+            {
+              "w": "discretion",
+              "m": "বিবেচনামূলক ক্ষমতা"
+            },
+            {
+              "w": "favour",
+              "m": "অনুগ্রহ"
+            },
+            {
+              "w": "safeguard",
+              "m": "সুরক্ষা"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "প্রাথমিক শিক্ষায় ঝরে পড়া কমাতে শুধু ভর্তি বাড়ালেই চলবে না। শিশু কেন স্কুল ছাড়ে, সেই কারণ খুঁজতে হবে—দারিদ্র্য, দূরত্ব, নাকি পাঠ বুঝতে না পারা। শিক্ষকের প্রশিক্ষণ ও মায়ের সচেতনতা একসঙ্গে কাজ করলে ফল মেলে। শিক্ষা শেষ পর্যন্ত একটি সামাজিক চুক্তি।",
+          "model": "To reduce dropout in primary education, merely increasing enrolment will not do. We must find why a child leaves school — poverty, distance, or failure to understand the lessons. Results come when teacher training and mothers' awareness work together. Education is, in the end, a social contract.",
+          "vocab": [
+            {
+              "w": "ঝরে পড়া",
+              "m": "dropout"
+            },
+            {
+              "w": "ভর্তি",
+              "m": "enrolment"
+            },
+            {
+              "w": "সচেতনতা",
+              "m": "awareness"
+            },
+            {
+              "w": "সামাজিক চুক্তি",
+              "m": "social contract"
+            },
+            {
+              "w": "কারণ খোঁজা",
+              "m": "to find the reason"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "Artificial intelligence can draft, summarise and translate at remarkable speed, but speed is not judgement. A machine does not know which fact matters to a village, a court or a patient. Human beings must therefore remain answerable for the final decision. Technology should widen our reach, not replace our responsibility.",
+          "model": "কৃত্রিম বুদ্ধিমত্তা অসাধারণ গতিতে খসড়া তৈরি, সারসংক্ষেপ ও অনুবাদ করতে পারে, কিন্তু গতি বিচারবোধ নয়। একটি গ্রাম, আদালত বা রোগীর কাছে কোন তথ্যটি গুরুত্বপূর্ণ, যন্ত্র তা জানে না। তাই চূড়ান্ত সিদ্ধান্তের জন্য মানুষকেই জবাবদিহি করতে হবে। প্রযুক্তির কাজ আমাদের নাগাল বাড়ানো, দায়িত্বের বিকল্প হওয়া নয়।",
+          "vocab": [
+            {
+              "w": "draft",
+              "m": "খসড়া তৈরি করা"
+            },
+            {
+              "w": "summarise",
+              "m": "সারসংক্ষেপ করা"
+            },
+            {
+              "w": "judgement",
+              "m": "বিচারবোধ"
+            },
+            {
+              "w": "answerable",
+              "m": "জবাবদিহি করতে হয় এমন"
+            },
+            {
+              "w": "widen our reach",
+              "m": "নাগাল বাড়ানো"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "রপ্তানি বাড়াতে শুধু তৈরি পোশাকের ওপর নির্ভরতা ঝুঁকিপূর্ণ। ওষুধ, চামড়াজাত পণ্য ও তথ্যপ্রযুক্তি সেবায় বাংলাদেশের সম্ভাবনা বাড়ছে। তবে নতুন বাজারে ঢুকতে মান নিয়ন্ত্রণ ও সময়মতো সরবরাহ অপরিহার্য। বৈচিত্র্যই রপ্তানি খাতের টেকসই পথ।",
+          "model": "Depending only on ready-made garments to raise exports is risky. Bangladesh's potential is growing in pharmaceuticals, leather goods and information-technology services. But to enter new markets, quality control and timely delivery are indispensable. Diversification is the sustainable path for the export sector.",
+          "vocab": [
+            {
+              "w": "নির্ভরতা",
+              "m": "dependence"
+            },
+            {
+              "w": "চামড়াজাত পণ্য",
+              "m": "leather goods"
+            },
+            {
+              "w": "মান নিয়ন্ত্রণ",
+              "m": "quality control"
+            },
+            {
+              "w": "অপরিহার্য",
+              "m": "indispensable"
+            },
+            {
+              "w": "বৈচিত্র্য",
+              "m": "diversification"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "Public health succeeds quietly. A vaccinated child, a clean tube-well and a mother who reaches a clinic in time rarely make headlines. Yet these small victories decide whether a nation grows up healthy. Prevention is cheaper than cure, and far kinder.",
+          "model": "জনস্বাস্থ্য নীরবে সফল হয়। টিকা পাওয়া শিশু, পরিষ্কার নলকূপ এবং সময়মতো ক্লিনিকে পৌঁছানো মা খুব কমই শিরোনাম হন। তবু এই ছোট ছোট জয়ই ঠিক করে দেয় একটি জাতি সুস্থভাবে বড় হবে কি না। প্রতিরোধ চিকিৎসার চেয়ে সস্তা, এবং অনেক বেশি মানবিক।",
+          "vocab": [
+            {
+              "w": "public health",
+              "m": "জনস্বাস্থ্য"
+            },
+            {
+              "w": "vaccinated",
+              "m": "টিকা পাওয়া"
+            },
+            {
+              "w": "headlines",
+              "m": "শিরোনাম"
+            },
+            {
+              "w": "prevention",
+              "m": "প্রতিরোধ"
+            },
+            {
+              "w": "cure",
+              "m": "চিকিৎসা / আরোগ্য"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "কৃষিতে যন্ত্রের ব্যবহার বাড়লে উৎপাদন খরচ কমে, কিন্তু ছোট কৃষকের পক্ষে যন্ত্র কেনা কঠিন। ভাড়াভিত্তিক সেবা ও সমবায়ের মাধ্যমে এই বাধা দূর করা যায়। একই সঙ্গে মাটির স্বাস্থ্য রক্ষায় জৈব সারের ব্যবহার বাড়াতে হবে। আধুনিক কৃষি মানে শুধু যন্ত্র নয়, জ্ঞানও।",
+          "model": "Greater use of machinery in agriculture lowers production costs, but buying machines is hard for small farmers. This barrier can be removed through rental services and cooperatives. At the same time, the use of organic fertiliser must increase to protect soil health. Modern agriculture means not only machines, but knowledge as well.",
+          "vocab": [
+            {
+              "w": "উৎপাদন খরচ",
+              "m": "production cost"
+            },
+            {
+              "w": "ভাড়াভিত্তিক সেবা",
+              "m": "rental service"
+            },
+            {
+              "w": "সমবায়",
+              "m": "cooperative"
+            },
+            {
+              "w": "জৈব সার",
+              "m": "organic fertiliser"
+            },
+            {
+              "w": "মাটির স্বাস্থ্য",
+              "m": "soil health"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "items": [
+        {
+          "dir": "en2bn",
+          "passage": "A free press is often described as the fourth estate, but its real strength lies elsewhere. It forces power to explain itself in public, every single day. Mistakes by journalists deserve criticism, yet the remedy is more reporting, not less freedom. A society that fears questions eventually fears the truth.",
+          "model": "মুক্ত সংবাদমাধ্যমকে প্রায়ই চতুর্থ স্তম্ভ বলা হয়, কিন্তু এর আসল শক্তি অন্য জায়গায়। এটি ক্ষমতাকে প্রতিদিন প্রকাশ্যে নিজের ব্যাখ্যা দিতে বাধ্য করে। সাংবাদিকদের ভুল সমালোচনার যোগ্য, তবু এর প্রতিকার আরও বেশি প্রতিবেদন, কম স্বাধীনতা নয়। যে সমাজ প্রশ্নকে ভয় পায়, সে শেষ পর্যন্ত সত্যকেই ভয় পায়।",
+          "vocab": [
+            {
+              "w": "fourth estate",
+              "m": "চতুর্থ স্তম্ভ"
+            },
+            {
+              "w": "explain itself",
+              "m": "নিজের ব্যাখ্যা দেওয়া"
+            },
+            {
+              "w": "remedy",
+              "m": "প্রতিকার"
+            },
+            {
+              "w": "reporting",
+              "m": "প্রতিবেদন"
+            },
+            {
+              "w": "fears questions",
+              "m": "প্রশ্নকে ভয় পায়"
+            }
+          ]
+        },
+        {
+          "dir": "bn2en",
+          "passage": "নির্বাচন শুধু ভোটের দিনের আয়োজন নয়, এটি আস্থার পরীক্ষা। ভোটার তালিকা নির্ভুল হলে, প্রচারে সমান সুযোগ থাকলে এবং ফলাফল স্বচ্ছভাবে ঘোষিত হলে সেই আস্থা গড়ে ওঠে। পরাজিত পক্ষ ফল মেনে নিলে গণতন্ত্র শক্তিশালী হয়। তাই নির্বাচন কমিশনের নিরপেক্ষতাই সবচেয়ে বড় সম্পদ।",
+          "model": "An election is not merely an arrangement for polling day; it is a test of trust. That trust is built when the voter list is accurate, campaigning offers equal opportunity, and results are declared transparently. Democracy grows stronger when the losing side accepts the result. The Election Commission's neutrality is therefore its greatest asset.",
+          "vocab": [
+            {
+              "w": "আস্থার পরীক্ষা",
+              "m": "test of trust"
+            },
+            {
+              "w": "ভোটার তালিকা",
+              "m": "voter list"
+            },
+            {
+              "w": "নির্ভুল",
+              "m": "accurate"
+            },
+            {
+              "w": "নিরপেক্ষতা",
+              "m": "neutrality"
+            },
+            {
+              "w": "সম্পদ",
+              "m": "asset"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "items": [
         {
@@ -408,360 +821,6 @@
             {
               "w": "কাগজেই থেকে যাওয়া",
               "m": "remain on paper"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "Crossing the $500 billion threshold is a milestone, not a verdict on prosperity. With inflation easing to 7.97 percent in November, below 8 percent for the first time in 52 months, Bangladesh has breathing space, yet a tax-to-GDP ratio of only 6.8 percent leaves the state chronically under-resourced. Aviation, contributing about $6.8 billion and supporting some 520,000 jobs, can widen the growth frontier if maintenance and other high-value services are brought onshore. A trillion-dollar economy by 2034 will demand revenue mobilisation and productivity gains, not merely buoyant remittances.",
-          "model": "৫০০ বিলিয়ন ডলারের সীমা ছাড়ানো একটি মাইলফলক, সমৃদ্ধির চূড়ান্ত রায় নয়। নভেম্বরে মূল্যস্ফীতি ৭.৯৭ শতাংশে নেমে ৫২ মাসের মধ্যে প্রথমবার ৮ শতাংশের নিচে আসায় বাংলাদেশ কিছুটা স্বস্তির অবকাশ পেয়েছে, তবু কর-জিডিপি অনুপাত মাত্র ৬.৮ শতাংশ থাকায় রাষ্ট্র দীর্ঘস্থায়ীভাবে সম্পদ-সংকটে রয়েছে। প্রায় ৬.৮ বিলিয়ন ডলার অবদান রাখা ও প্রায় ৫ লাখ ২০ হাজার কর্মসংস্থান জোগানো এভিয়েশন খাত প্রবৃদ্ধির সীমানা বাড়াতে পারে, যদি রক্ষণাবেক্ষণসহ উচ্চমূল্যের সেবাগুলো দেশের ভেতরে আনা যায়। ২০৩৪ সালের মধ্যে ট্রিলিয়ন ডলারের অর্থনীতি গড়তে হলে শুধু উচ্ছ্বসিত রেমিট্যান্স নয়, রাজস্ব আহরণ ও উৎপাদনশীলতার উন্নতিও লাগবে।",
-          "vocab": [
-            {
-              "w": "threshold",
-              "m": "সীমা / প্রান্তসীমা"
-            },
-            {
-              "w": "breathing space",
-              "m": "স্বস্তির অবকাশ"
-            },
-            {
-              "w": "chronically under-resourced",
-              "m": "দীর্ঘস্থায়ীভাবে সম্পদ-সংকটে থাকা"
-            },
-            {
-              "w": "brought onshore",
-              "m": "দেশের ভেতরে আনা"
-            },
-            {
-              "w": "revenue mobilisation",
-              "m": "রাজস্ব আহরণ"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "আন্তর্জাতিক স্বীকৃতি তখনই অর্থবহ হয়, যখন তা দেশীয় উদ্ভাবনের বাণিজ্যিকীকরণে রূপ নেয়। জাকার্তায় এপিক্টা অ্যাওয়ার্ডসে বাংলাদেশের ১২টি পুরস্কার—যার অর্ধেকই শিক্ষার্থীদের উদ্ভাবন থেকে এসেছে—প্রমাণ করে প্রতিভার ঘাটতি নয়, পৃষ্ঠপোষকতার ধারাবাহিকতাই মূল সংকট। কৃত্রিম বুদ্ধিমত্তানির্ভর স্বাস্থ্যপ্রযুক্তি থেকে সামাজিক কল্যাণে যন্ত্র-শিক্ষণভিত্তিক সমাধান পর্যন্ত এই সাফল্য বিস্তৃত। এখন প্রয়োজন প্রাথমিক অর্থায়ন, নিয়ন্ত্রক সহায়তা ও বাজারে প্রবেশের পথ, যাতে পুরস্কারপ্রাপ্ত প্রকল্পগুলো পরীক্ষামূলক পর্যায়েই আটকে না থাকে।",
-          "model": "International recognition becomes meaningful only when it translates into the commercialisation of domestic innovation. Bangladesh's 12 awards at the APICTA Awards in Jakarta — half of them from student innovations — prove that the core crisis is not a dearth of talent but a lack of sustained patronage. The success spans AI-driven health technology to machine-learning solutions for social welfare. What is now needed is seed financing, regulatory support and a route to market, so that award-winning projects do not remain stuck at the pilot stage.",
-          "vocab": [
-            {
-              "w": "বাণিজ্যিকীকরণ",
-              "m": "commercialisation"
-            },
-            {
-              "w": "পৃষ্ঠপোষকতার ধারাবাহিকতা",
-              "m": "sustained patronage"
-            },
-            {
-              "w": "প্রতিভার ঘাটতি",
-              "m": "dearth of talent"
-            },
-            {
-              "w": "প্রাথমিক অর্থায়ন",
-              "m": "seed financing"
-            },
-            {
-              "w": "পরীক্ষামূলক পর্যায়",
-              "m": "pilot stage"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "Targeted transfers succeed only when the beneficiary registry is credible and leakage is kept in check. The Family Card for one lakh women and the Farmer Card for 2.17 lakh farmers, launched in Chattogram on 13 December, must therefore prove their last-mile delivery, not merely their fiscal outlay. Digital payment can curb intermediaries, but exclusion errors would quietly defeat the purpose. A social safety net is judged by whom it reaches, not by how loudly it is announced.",
-          "model": "লক্ষ্যভিত্তিক হস্তান্তর তখনই সফল হয়, যখন উপকারভোগীর তালিকা বিশ্বাসযোগ্য থাকে এবং অপচয়-ছিদ্র নিয়ন্ত্রণে থাকে। ১৩ ডিসেম্বর চট্টগ্রামে চালু হওয়া এক লাখ নারীর ফ্যামিলি কার্ড ও ২ লাখ ১৭ হাজার কৃষকের কৃষক কার্ডকে তাই শুধু রাজস্ব বরাদ্দ নয়, শেষ ধাপ পর্যন্ত পৌঁছানোর সক্ষমতাও প্রমাণ করতে হবে। ডিজিটাল পরিশোধ মধ্যস্বত্বভোগী কমাতে পারে, তবে বাদ পড়ার ভুল নীরবে উদ্দেশ্যটাই ব্যর্থ করে দেবে। সামাজিক সুরক্ষা বেষ্টনী বিচার হয় তা কাদের কাছে পৌঁছাল দিয়ে, কত জোরে ঘোষণা দেওয়া হলো তা দিয়ে নয়।",
-          "vocab": [
-            {
-              "w": "targeted transfers",
-              "m": "লক্ষ্যভিত্তিক হস্তান্তর"
-            },
-            {
-              "w": "beneficiary registry",
-              "m": "উপকারভোগীর তালিকা"
-            },
-            {
-              "w": "leakage",
-              "m": "অপচয়-ছিদ্র / অর্থ চুইয়ে পড়া"
-            },
-            {
-              "w": "last-mile delivery",
-              "m": "শেষ ধাপ পর্যন্ত পৌঁছে দেওয়া"
-            },
-            {
-              "w": "exclusion errors",
-              "m": "বাদ পড়ার ভুল"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "প্রতিবন্ধী ব্যক্তিদের সহানুভূতির বস্তু নয়, অধিকারভিত্তিক দৃষ্টিভঙ্গিতে দেখাই প্রকৃত অন্তর্ভুক্তির শর্ত। ১০ সাংসদের সংসদীয় ককাস সেই প্রাতিষ্ঠানিক বাধা দূর করতে পারে, যা নীতিনির্ধারণে প্রতিনিধিত্বের অভাবে বছরের পর বছর টিকে আছে। অন্তর্ভুক্তিমূলক বাজেট ছাড়া শিক্ষা, স্বাস্থ্য ও কর্মসংস্থানের প্রতিশ্রুতি কাগজেই থেকে যাবে। ককাসের সাফল্য মাপা হবে আইনের বাস্তবায়ন ও জবাবদিহির চাপ দিয়ে, উদ্বোধনী অনুষ্ঠানের ভাষণ দিয়ে নয়।",
-          "model": "The real condition of inclusion is to view persons with disabilities not as objects of pity, but through a rights-based approach. The ten-member parliamentary caucus can remove the institutional barriers that have persisted for years for want of representation in policymaking. Without disability-inclusive budgeting, promises on education, health and employment will remain on paper. The caucus will be judged by implementation of the law and pressure for accountability, not by speeches at its launch.",
-          "vocab": [
-            {
-              "w": "সহানুভূতির বস্তু",
-              "m": "objects of pity"
-            },
-            {
-              "w": "অধিকারভিত্তিক দৃষ্টিভঙ্গি",
-              "m": "rights-based approach"
-            },
-            {
-              "w": "প্রাতিষ্ঠানিক বাধা",
-              "m": "institutional barriers"
-            },
-            {
-              "w": "নীতিনির্ধারণে প্রতিনিধিত্ব",
-              "m": "representation in policymaking"
-            },
-            {
-              "w": "অন্তর্ভুক্তিমূলক বাজেট",
-              "m": "disability-inclusive budgeting"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "Bangladesh cannot postpone its hardest reforms any longer. Nobel laureate Michael Kremer argues that the country must frontload difficult decisions: restore stability to a banking sector burdened by non-performing loans, place energy pricing on a sustainable footing, and mobilise domestic revenue, now only 8 percent of GDP. Independent asset quality reviews must expose losses honestly, while unviable institutions cannot be kept alive through regulatory forbearance. Without fiscal space, public investment in education, health and infrastructure will remain constrained.",
-          "model": "বাংলাদেশ আর তার সবচেয়ে কঠিন সংস্কারগুলো পিছিয়ে দিতে পারে না। নোবেলজয়ী মাইকেল ক্রেমারের মতে, দেশটিকে কঠিন সিদ্ধান্তগুলো আগেভাগেই নিতে হবে: খেলাপি ঋণে ভারাক্রান্ত ব্যাংক খাতে স্থিতি ফেরাতে হবে, জ্বালানির মূল্যনির্ধারণকে টেকসই ভিত্তির ওপর দাঁড় করাতে হবে এবং দেশীয় রাজস্ব বাড়াতে হবে, যা এখন জিডিপির মাত্র ৮ শতাংশ। স্বাধীন সম্পদ-মান পর্যালোচনায় ক্ষতির প্রকৃত চিত্র সততার সঙ্গে প্রকাশ করতে হবে, আর অকার্যকর প্রতিষ্ঠানগুলোকে নিয়ন্ত্রক ছাড়ের মাধ্যমে বাঁচিয়ে রাখা যাবে না। রাজস্ব-পরিসর না থাকলে শিক্ষা, স্বাস্থ্য ও অবকাঠামোতে সরকারি বিনিয়োগ সীমিতই থেকে যাবে।",
-          "vocab": [
-            {
-              "w": "frontload",
-              "m": "আগেভাগেই সম্পন্ন করা"
-            },
-            {
-              "w": "asset quality review",
-              "m": "সম্পদ-মান পর্যালোচনা"
-            },
-            {
-              "w": "regulatory forbearance",
-              "m": "নিয়ন্ত্রক ছাড় / শিথিলতা"
-            },
-            {
-              "w": "unviable institutions",
-              "m": "অকার্যকর প্রতিষ্ঠান"
-            },
-            {
-              "w": "fiscal space",
-              "m": "রাজস্ব-পরিসর"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "সংস্কৃতিকে রাজধানীকেন্দ্রিক রাখলে সাংস্কৃতিক ঐতিহ্য তৃণমূল পর্যায়ে পৌঁছায় না। ছয় মাসব্যাপী জাতীয় সাংস্কৃতিক উৎসব ২০২৬–২৭ সব জেলা ও উপজেলায় ছড়িয়ে দিয়ে সেই বিকেন্দ্রীকরণেরই চেষ্টা করা হচ্ছে। সৃজনশীল খাতে জিডিপির অন্তত ১.৫ শতাংশ অবদান ও পাঁচ লাখ কর্মসংস্থানের লক্ষ্য উচ্চাভিলাষী হলেও অর্জনযোগ্য। বার্ষিক কালচারাল মিনিস্ট্রি অ্যাওয়ার্ড সৃজনশীল পেশাজীবীদের প্রাতিষ্ঠানিক স্বীকৃতি দিলে এই খাত শুধু উৎসবের আয়োজনে সীমাবদ্ধ থাকবে না।",
-          "model": "If culture remains capital-centric, cultural heritage does not reach the grassroots. The six-month National Cultural Festival 2026–27, spread across all districts and upazilas, is precisely an attempt at such decentralisation. The target of at least 1.5 percent of GDP and five lakh jobs from the creative sector is ambitious yet attainable. If the annual Cultural Ministry Award gives creative professionals institutional recognition, the sector will not remain confined to festival arrangements alone.",
-          "vocab": [
-            {
-              "w": "রাজধানীকেন্দ্রিক",
-              "m": "capital-centric"
-            },
-            {
-              "w": "তৃণমূল পর্যায়",
-              "m": "grassroots level"
-            },
-            {
-              "w": "বিকেন্দ্রীকরণ",
-              "m": "decentralisation"
-            },
-            {
-              "w": "উচ্চাভিলাষী",
-              "m": "ambitious"
-            },
-            {
-              "w": "প্রাতিষ্ঠানিক স্বীকৃতি",
-              "m": "institutional recognition"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "Bangladesh's sovereign rating remains at B2 with a stable outlook, yet the reassurance is thinner than it sounds. Moody's still places the banking sector's operating environment in the 'very weak plus' category, while non-performing loans reached 33.8 percent by September 2026. A rating that has not fallen is not the same as a balance sheet that has healed. Unless recapitalisation is credible and loss-sharing is spelled out, the cost of forbearance will keep accumulating beneath the surface.",
-          "model": "বাংলাদেশের সার্বভৌম ঋণমান স্থিতিশীল পূর্বাভাসসহ ‘বি২’-তেই রয়েছে, তবু এই আশ্বস্ততা শুনতে যতটা মনে হয়, ততটা জোরালো নয়। মুডিস এখনো ব্যাংক খাতের পরিচালন পরিবেশকে ‘ভেরি উইক প্লাস’ শ্রেণিতে রেখেছে, আর ২০২৬ সালের সেপ্টেম্বর নাগাদ খেলাপি ঋণ পৌঁছেছে ৩৩.৮ শতাংশে। ঋণমান না কমা আর ব্যালান্স শিট সেরে ওঠা এক কথা নয়। মূলধন পুনর্গঠন বিশ্বাসযোগ্য না হলে এবং ক্ষতির বোঝা ভাগাভাগির রূপরেখা স্পষ্ট না হলে, সহনশীলতার খরচ আড়ালে জমতেই থাকবে।",
-          "vocab": [
-            {
-              "w": "thinner than it sounds",
-              "m": "শুনতে যতটা মনে হয় ততটা জোরালো নয়"
-            },
-            {
-              "w": "operating environment",
-              "m": "পরিচালন পরিবেশ"
-            },
-            {
-              "w": "recapitalisation",
-              "m": "মূলধন পুনর্গঠন"
-            },
-            {
-              "w": "loss-sharing",
-              "m": "ক্ষতির বোঝা ভাগাভাগি"
-            },
-            {
-              "w": "forbearance",
-              "m": "সহনশীলতা / ছাড় দিয়ে চলা"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "নারী উদ্যোক্তাদের সবচেয়ে বড় বাধা প্রতিভার অভাব নয়, স্বীকৃতির ঘাটতি ও মূলধনপ্রাপ্তির বৈষম্য। প্রাতিষ্ঠানিক পক্ষপাতের কারণে অনেক উদ্ভাবনী উদ্যোগ শুরুতেই থেমে যায়, যদিও সেগুলোর বাজারসম্ভাবনা থাকে প্রচুর। ‘অপরাজেয় নারী উদ্যোক্তা পুরস্কার ২০২৬’ সাত শ্রেণিতে সাতজনকে পাঁচ লাখ টাকা করে দিয়ে সেই ঘাটতি পূরণের ইঙ্গিত দিচ্ছে। তবে পুরস্কারের চেয়ে জরুরি টেকসই অর্থায়ন, যাতে স্বীকৃতি একদিনের অনুষ্ঠানে সীমাবদ্ধ না থাকে।",
-          "model": "The biggest obstacle for women entrepreneurs is not a lack of talent, but a deficit of recognition and unequal access to capital. Because of institutional bias, many innovative ventures stall at the very outset, even though their market potential is considerable. The 'Aparajeya Nari Uddokta Award 2026', giving five lakh taka each to seven women in seven categories, signals an attempt to bridge that deficit. Yet more important than an award is sustainable financing, so that recognition does not remain confined to a one-day ceremony.",
-          "vocab": [
-            {
-              "w": "স্বীকৃতির ঘাটতি",
-              "m": "deficit of recognition"
-            },
-            {
-              "w": "মূলধনপ্রাপ্তির বৈষম্য",
-              "m": "unequal access to capital"
-            },
-            {
-              "w": "প্রাতিষ্ঠানিক পক্ষপাত",
-              "m": "institutional bias"
-            },
-            {
-              "w": "বাজারসম্ভাবনা",
-              "m": "market potential"
-            },
-            {
-              "w": "টেকসই অর্থায়ন",
-              "m": "sustainable financing"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "As the 30-year Ganges water-sharing treaty approaches its expiry on 12 December 2026, Bangladesh, the lower riparian state, faces uncertainty over its dry-season share at Farakka. Signed in 1996, the pact allocates lean-season flows through a tiered formula, but it can be renewed only by mutual consent. Without a successor arrangement, the allocation rules that have governed January-to-May sharing for three decades will simply lapse. Dhaka therefore needs not merely an extension, but a more predictable guarantee when river flows dwindle.",
-          "model": "৩০ বছর মেয়াদি গঙ্গা পানি বণ্টন চুক্তির মেয়াদ ১২ ডিসেম্বর ২০২৬-এ শেষ হতে চলায় ভাটির দেশ বাংলাদেশ ফারাক্কায় শুষ্ক মৌসুমের নিজের ভাগ নিয়ে অনিশ্চয়তার মুখে পড়েছে। ১৯৯৬ সালে স্বাক্ষরিত এই চুক্তিতে স্তরভিত্তিক সূত্রে স্বল্পপ্রবাহের মৌসুমের পানি বণ্টন করা হয়, তবে পারস্পরিক সম্মতিতেই কেবল এটি নবায়ন করা যায়। উত্তরসূরি কোনো ব্যবস্থা না হলে জানুয়ারি থেকে মে পর্যন্ত বণ্টন নিয়ন্ত্রণকারী তিন দশকের বরাদ্দ-বিধি স্রেফ মেয়াদোত্তীর্ণ হয়ে যাবে। তাই ঢাকার দরকার শুধু মেয়াদ বাড়ানো নয়, নদীর প্রবাহ কমে গেলে আরও অনুমানযোগ্য নিশ্চয়তা।",
-          "vocab": [
-            {
-              "w": "lower riparian state",
-              "m": "ভাটির দেশ"
-            },
-            {
-              "w": "lean-season flow",
-              "m": "স্বল্পপ্রবাহের মৌসুমের পানিপ্রবাহ"
-            },
-            {
-              "w": "tiered formula",
-              "m": "স্তরভিত্তিক সূত্র"
-            },
-            {
-              "w": "mutual consent",
-              "m": "পারস্পরিক সম্মতি"
-            },
-            {
-              "w": "lapse",
-              "m": "মেয়াদোত্তীর্ণ হয়ে যাওয়া"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "জীবনযাত্রার ব্যয় আয়ের চেয়ে দ্রুত বাড়লে পরিবারগুলো ক্রমেই ঋণনির্ভর হয়ে পড়ে। বাংলাদেশ ব্যাংকের হিসাবে, সেপ্টেম্বর ২০২৬ শেষে ভোক্তা ঋণের স্থিতি দাঁড়িয়েছে ১,৬৯,০৪০ কোটি টাকায়, যা এক বছরে বেড়েছে ১৮,৬৯৯ কোটি টাকা। এই ঋণগ্রস্ততা ক্রয়ক্ষমতার সংকোচনকেই প্রকট করে, কারণ ধার করা অর্থের বড় অংশই যাচ্ছে আবাসন ও নিত্যপ্রয়োজনীয় খাতে। সঞ্চয়প্রবণতা ফিরিয়ে আনতে না পারলে পরিবার পর্যায়ের আর্থিক ঝুঁকি আরও গভীর হবে।",
-          "model": "When the cost of living rises faster than income, households become increasingly dependent on borrowing. According to Bangladesh Bank, outstanding consumer loans stood at Tk 169,040 crore at the end of September 2026, up by Tk 18,699 crore in a year. This indebtedness lays bare the contraction in purchasing power, as much of the borrowed money goes into housing and essentials. Unless the propensity to save is restored, financial risk at the household level will deepen further.",
-          "vocab": [
-            {
-              "w": "ঋণনির্ভর",
-              "m": "dependent on borrowing"
-            },
-            {
-              "w": "ঋণগ্রস্ততা",
-              "m": "indebtedness"
-            },
-            {
-              "w": "ক্রয়ক্ষমতার সংকোচন",
-              "m": "contraction in purchasing power"
-            },
-            {
-              "w": "সঞ্চয়প্রবণতা",
-              "m": "propensity to save"
-            },
-            {
-              "w": "আর্থিক ঝুঁকি",
-              "m": "financial risk"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "items": [
-        {
-          "dir": "en2bn",
-          "model": "বাংলাদেশের অর্থনীতি একটি কঠিন সময় পার করছে। এশীয় উন্নয়ন ব্যাংক সম্প্রতি ২০২৬-২৭ অর্থবছরের জন্য দেশের প্রবৃদ্ধির পূর্বাভাস কমিয়ে ৩.৫ শতাংশ করেছে, অন্যদিকে মূল্যস্ফীতির পূর্বাভাস বাড়িয়ে ৯.৫ শতাংশ করেছে। ধীর প্রবৃদ্ধি আর ঊর্ধ্বমূল্যের এমন সমন্বয় সাধারণ মানুষকে সত্যিকার চাপের মধ্যে ফেলে, কারণ জীবনযাত্রার ব্যয় আয়ের চেয়ে দ্রুত বাড়ছেই। অর্থনীতিবিদদের মতে, সরকার অর্থনীতিকে আবার স্থিতিশীল পথে ফেরাতে চাইলে ব্যাংক খাতে শৃঙ্খলা ফিরিয়ে আনা এবং করের ভিত্তি প্রশস্ত করা এখন অনিবার্য।",
-          "passage": "Bangladesh's economy is passing through a testing period. The Asian Development Bank has recently cut its growth forecast for the country to 3.5 percent for fiscal 2026-27, while raising its inflation projection to 9.5 percent. Such a combination of slower growth and higher prices puts ordinary people under real pressure, as the cost of living continues to rise faster than incomes. Economists argue that restoring discipline in the banking sector and broadening the tax base are now unavoidable if the government wants to put the economy back on a stable path.",
-          "vocab": [
-            {
-              "w": "projection",
-              "m": "প্রক্ষেপণ (পূর্বাভাস)"
-            },
-            {
-              "w": "cost of living",
-              "m": "জীবনযাত্রার ব্যয়"
-            },
-            {
-              "w": "tax base",
-              "m": "করের ভিত্তি"
-            },
-            {
-              "w": "restoring discipline",
-              "m": "শৃঙ্খলা ফিরিয়ে আনা"
-            },
-            {
-              "w": "unavoidable",
-              "m": "অনিবার্য"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "model": "Bangladesh's education sector has long been plagued by various crises. The shortage of quality teachers, inadequate budget allocation, and the mismatch between the curriculum and the demands of the job market are the three most discussed problems. Experts say that the quality of education cannot be improved merely by constructing new buildings; investing in teacher training and increasing allocation for research could be the sustainable solution. Although the government has recently announced an increase in allocation for the education sector, questions remain about the pace of implementation.",
-          "passage": "দেশের শিক্ষা খাতে দীর্ঘদিন ধরেই নানা সংকট বিরাজ করছে। মানসম্মত শিক্ষকের অভাব, অপর্যাপ্ত বাজেট বরাদ্দ এবং পাঠ্যক্রমের সঙ্গে চাকরির বাজারের চাহিদার অসামঞ্জস্য — এই তিনটি সমস্যাই সবচেয়ে বেশি আলোচিত। বিশেষজ্ঞরা বলছেন, শুধু নতুন ভবন নির্মাণ করে শিক্ষার মান বাড়ানো যাবে না; শিক্ষক প্রশিক্ষণে বিনিয়োগ এবং গবেষণায় বরাদ্দ বাড়ানোই হতে পারে টেকসই সমাধান। সরকার সম্প্রতি শিক্ষা খাতে বরাদ্দ বাড়ানোর ঘোষণা দিলেও বাস্তবায়নের গতি নিয়ে প্রশ্ন থেকেই যাচ্ছে।",
-          "vocab": [
-            {
-              "m": "to prevail / to exist",
-              "w": "বিরাজ করা"
-            },
-            {
-              "m": "inadequate",
-              "w": "অপর্যাপ্ত"
-            },
-            {
-              "m": "mismatch",
-              "w": "অসামঞ্জস্য"
-            },
-            {
-              "m": "sustainable",
-              "w": "টেকসই"
-            },
-            {
-              "m": "of good quality; up to the standard",
-              "w": "মানসম্মত"
             }
           ]
         }
