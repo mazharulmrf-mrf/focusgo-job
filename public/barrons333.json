@@ -1,16 +1,15 @@
 {
- "version": 4,
- "updatedAt": "2026-12-25T21:05:00+06:00",
+ "version": 5,
+ "updatedAt": "2026-12-27",
  "words": [
   {
    "w": "Abate",
-   "p": "অ্যাবেট",
    "m": "কমে যাওয়া, থেমে আসা",
-   "enMeaning": "to become less strong or less intense; rain, anger or pain slowly goes down",
+   "enMeaning": "to become less strong",
    "s": "The rain will abate soon.",
    "sb": "বৃষ্টি শীঘ্রই কমে যাবে।",
-   "memo": "A + bate — বেটা রাগ কমাও! রাগ হোক বা বৃষ্টি, abate মানে কমে আসা।",
-   "e": "🌧️",
+   "memo": "গ্রাফের রেখা নিচে নামছে — রাগ, ব্যথা বা ঝড়ের জোর কমে আসাই abate।",
+   "e": "📉",
    "g": [
     "#0d5c66",
     "#F6A609"
@@ -54,13 +53,12 @@
   },
   {
    "w": "Aberrant",
-   "p": "অ্যাবেরান্ট",
    "m": "অস্বাভাবিক, পথভ্রষ্ট",
-   "enMeaning": "different from what is normal; not following the usual pattern, strange or wrong in behaviour",
+   "enMeaning": "different from what is normal",
    "s": "His aberrant behavior surprised everyone.",
    "sb": "তার অস্বাভাবিক আচরণ সবাইকে অবাক করল।",
-   "memo": "A + ber + rant — সবার লাইন থেকে বের হয়ে র‍্যান্ট করা মানেই aberrant, স্বাভাবিকের বাইরে।",
-   "e": "🧭",
+   "memo": "সবাই সোজা লাইনে, একজন লাইন ছেড়ে বাইরে — স্বাভাবিক পথ থেকে সরে যাওয়াই aberrant।",
+   "e": "🛤️",
    "g": [
     "#107C88",
     "#7C4DBE"
@@ -104,12 +102,11 @@
   },
   {
    "w": "Abeyance",
-   "p": "অ্যাবেয়ান্স",
    "m": "স্থগিত অবস্থা, ঝুলে থাকা",
-   "enMeaning": "put on hold for a time; a plan is waiting, not started or not finished yet",
+   "enMeaning": "put on hold for a time",
    "s": "The plan is in abeyance for now.",
    "sb": "পরিকল্পনাটা আপাতত স্থগিত আছে।",
-   "memo": "A-bey-ance — বেয়াইয়ের বাড়ি যাওয়া ঝুলে আছে, মানে abeyance-এ স্থগিত!",
+   "memo": "ফাইলটা টেবিলে ঝুলে আছে, কাজ শুরুও হয়নি শেষও হয়নি — স্থগিত অবস্থাই abeyance।",
    "e": "⏸️",
    "g": [
     "#0E6B7A",
@@ -154,12 +151,11 @@
   },
   {
    "w": "Abscond",
-   "p": "অ্যাবস্কন্ড",
    "m": "চুপিচুপি পালিয়ে লুকানো",
-   "enMeaning": "to run away secretly and hide; usually to escape punishment or debt",
+   "enMeaning": "to run away secretly and hide",
    "s": "The thief tried to abscond at night.",
    "sb": "চোরটা রাতে পালিয়ে লুকানোর চেষ্টা করল।",
-   "memo": "Abs + cond — হাজিরা খাতা থেকে absent হয়ে কন্ডু (লুকানো জায়গায়) পালানোই abscond।",
+   "memo": "রাতে চুপিচুপি দৌড়ে পালিয়ে লুকানো — শাস্তি এড়াতে পালানোই abscond।",
    "e": "🏃",
    "g": [
     "#083F4A",
@@ -204,13 +200,12 @@
   },
   {
    "w": "Abstemious",
-   "p": "অ্যাবস্টিমিয়াস",
    "m": "খাওয়া-দাওয়ায় সংযমী, পরিমিত",
-   "enMeaning": "eating and drinking very little; careful not to take too much food or alcohol",
+   "enMeaning": "eating and drinking very little",
    "s": "He is abstemious and eats very little.",
    "sb": "সে সংযমী এবং খুব কম খায়।",
-   "memo": "Abs + temious — প্লেট থেকে absent থাকা টেম্পারেট মানুষই abstemious, কম খায়।",
-   "e": "🥗",
+   "memo": "প্লেটে অল্প খাবার, তাতেই থামা — খাওয়া-দাওয়ায় সংযমই abstemious।",
+   "e": "🍽️",
    "g": [
     "#107C88",
     "#4CAF50"
@@ -254,13 +249,12 @@
   },
   {
    "w": "Admonish",
-   "p": "অ্যাডমনিশ",
    "m": "সতর্ক করা, তিরস্কার করা",
-   "enMeaning": "to warn someone or scold them for a mistake; tell them not to do it again",
+   "enMeaning": "to warn or scold",
    "s": "The teacher admonished the late student.",
    "sb": "শিক্ষক দেরি করা ছাত্রকে তিরস্কার করলেন।",
-   "memo": "Ad + monish — মনিষকে অ্যাড করে বকা দিলে admonish, মানে সতর্ক করা।",
-   "e": "⚠️",
+   "memo": "আঙুল তুলে সতর্ক করা: “আর এমন করো না!” — তিরস্কার করে সাবধান করাই admonish।",
+   "e": "☝️",
    "g": [
     "#0d5c66",
     "#D64545"
@@ -304,12 +298,11 @@
   },
   {
    "w": "Adulterate",
-   "p": "অ্যাডাল্টারেট",
    "m": "ভেজাল মিশিয়ে নষ্ট করা",
-   "enMeaning": "to make something impure by mixing bad or cheap things in it; like mixing water in milk",
+   "enMeaning": "to make impure by mixing in something bad",
    "s": "Some sellers adulterate milk with water.",
    "sb": "কিছু বিক্রেতা দুধে পানি মিশিয়ে ভেজাল দেয়।",
-   "memo": "Adult + erate — বড়রা (adult) দুধে পানি মেশালে adulterate, ভেজাল!",
+   "memo": "খাঁটি দুধে পানি মেশানো হলো — ভেজাল মিশিয়ে নষ্ট করাই adulterate।",
    "e": "🥛",
    "g": [
     "#0E6B7A",
@@ -354,12 +347,11 @@
   },
   {
    "w": "Aesthetic",
-   "p": "এসথেটিক",
    "m": "শৈল্পিক, সৌন্দর্যবোধসম্পন্ন",
-   "enMeaning": "related to beauty and art; having good taste for beautiful things",
+   "enMeaning": "related to beauty and art",
    "s": "She has a good aesthetic sense.",
    "sb": "তার সৌন্দর্যবোধ খুব ভালো।",
-   "memo": "Aes + thetic — 'এস্থেটিক' ছবি দেখলেই মন বলে আহা! সৌন্দর্যের বোধই aesthetic।",
+   "memo": "সুন্দর ছবি-সাজ দেখে মন ভরে যায় — সৌন্দর্যবোধই aesthetic।",
    "e": "🎨",
    "g": [
     "#107C88",
@@ -404,12 +396,11 @@
   },
   {
    "w": "Aggregate",
-   "p": "অ্যাগ্রিগেট",
    "m": "জড়ো করা, জমা করা",
-   "enMeaning": "to collect many things together into one total; gather into a group or a sum",
+   "enMeaning": "to collect into one total",
    "s": "They aggregate data from many sources.",
    "sb": "তারা অনেক উৎস থেকে তথ্য জড়ো করে।",
-   "memo": "Aggre + gate — গেটের সামনে সবাই জড়ো হলে aggregate, মানে একত্র করা।",
+   "memo": "ছড়ানো জিনিস এক ঝুড়িতে জড়ো করা — সব মিলিয়ে একত্র করাই aggregate।",
    "e": "🧺",
    "g": [
     "#083F4A",
@@ -454,13 +445,12 @@
   },
   {
    "w": "Alacrity",
-   "p": "অ্যাল্যাক্রিটি",
    "m": "খুশি মনে তৎপরতা, আগ্রহ",
-   "enMeaning": "quick and happy readiness; doing something eagerly without delay",
+   "enMeaning": "quick and happy readiness",
    "s": "She accepted the task with alacrity.",
    "sb": "সে খুশি মনে তৎপরভাবে কাজটা নিল।",
-   "memo": "Ala + crity — আলা! ক্রিকেট খেলতে ডাকলেই দৌড় — সেই উৎসাহই alacrity।",
-   "e": "⚡",
+   "memo": "ডাক পেতেই খুশি মনে দৌড় — আগ্রহ নিয়ে তৎপর হওয়াই alacrity।",
+   "e": "🏃",
    "g": [
     "#F6A609",
     "#107C88"
@@ -504,12 +494,11 @@
   },
   {
    "w": "Alleviate",
-   "p": "অ্যালিভিয়েট",
    "m": "কষ্ট কমানো, লাঘব করা",
-   "enMeaning": "to make pain or a problem less; to give some relief",
+   "enMeaning": "to make pain less",
    "s": "This medicine will alleviate your pain.",
    "sb": "এই ওষুধ তোমার ব্যথা কমাবে।",
-   "memo": "Alle + viate — আল্লাহ! ব্যথা কমল — alleviate মানে কষ্ট লাঘব করা।",
+   "memo": "ওষুধে ব্যথা কমে এল — কষ্ট লাঘব করাই alleviate।",
    "e": "💊",
    "g": [
     "#107C88",
@@ -554,13 +543,12 @@
   },
   {
    "w": "Amalgamate",
-   "p": "অ্যামালগামেট",
    "m": "মিলিয়ে এক করা, একীভূত করা",
-   "enMeaning": "to join two or more things into one; combine companies or groups into a single unit",
+   "enMeaning": "to join into one",
    "s": "The two banks will amalgamate soon.",
    "sb": "দুটি ব্যাংক শীঘ্রই একীভূত হবে।",
-   "memo": "A + mal + gamate — আম আর মাল্টা গাম দিয়ে জোড়া দিলে amalgamate, এক হয়ে যাওয়া।",
-   "e": "🔀",
+   "memo": "দুটি আলাদা দল হাত মিলিয়ে এক হয়ে গেল — মিলিয়ে এক করাই amalgamate।",
+   "e": "🤝",
    "g": [
     "#0d5c66",
     "#7FB069"
@@ -604,13 +592,12 @@
   },
   {
    "w": "Ambiguous",
-   "p": "অ্যামবিগিউয়াস",
    "m": "অস্পষ্ট, দ্ব্যর্থক",
-   "enMeaning": "having more than one possible meaning; unclear, so people can understand it in different ways",
+   "enMeaning": "having more than one meaning",
    "s": "His answer was ambiguous.",
    "sb": "তার উত্তরটা ছিল অস্পষ্ট।",
-   "memo": "Ambi + guous — দুই দিকে (ambi) গুছানো কথা, কোনটা ঠিক বোঝা যায় না — ambiguous।",
-   "e": "🌫️",
+   "memo": "এক কথার দুই মানে, কোনটা ঠিক বোঝা যায় না — অস্পষ্ট-দ্ব্যর্থকই ambiguous।",
+   "e": "❓",
    "g": [
     "#0E6B7A",
     "#9B8EC4"
@@ -654,12 +641,11 @@
   },
   {
    "w": "Ambivalence",
-   "p": "অ্যামবিভ্যালেন্স",
    "m": "দ্বিধা, পরস্পরবিরোধী অনুভূতি",
-   "enMeaning": "having opposite feelings at the same time; liking and disliking something together, so feeling unsure",
+   "enMeaning": "having opposite feelings at the same time",
    "s": "She felt ambivalence about the offer.",
    "sb": "প্রস্তাবটা নিয়ে তার মনে দ্বিধা ছিল।",
-   "memo": "Ambi + valence — দুই দিকের টান, হ্যাঁ-ও না-ও — এই দোলাচলই ambivalence।",
+   "memo": "দাঁড়িপাল্লার দুই দিকে সমান টান — হ্যাঁ-ও না-ও অনুভূতিই ambivalence।",
    "e": "⚖️",
    "g": [
     "#107C88",
@@ -704,13 +690,12 @@
   },
   {
    "w": "Ameliorate",
-   "p": "অ্যামিলিয়রেট",
    "m": "উন্নত করা, ভালো করা",
-   "enMeaning": "to make a bad situation better; improve something that was poor or painful",
+   "enMeaning": "to make a bad situation better",
    "s": "We must ameliorate living conditions.",
    "sb": "আমাদের জীবনযাত্রার মান উন্নত করতে হবে।",
-   "memo": "A + meliorate — আম খেলে মন ভালো, অবস্থা ভালো করাই ameliorate।",
-   "e": "📈",
+   "memo": "ভাঙা রাস্তা মেরামত করে চলার মতো করা — খারাপ অবস্থা ভালো করাই ameliorate।",
+   "e": "🛠️",
    "g": [
     "#083F4A",
     "#F6A609"
@@ -754,13 +739,12 @@
   },
   {
    "w": "Anachronism",
-   "p": "অ্যানাক্রনিজম",
    "m": "কালবিরোধী জিনিস, ভুল সময়ের জিনিস",
-   "enMeaning": "something placed in the wrong time period; like a mobile phone in an ancient story",
+   "enMeaning": "something placed in the wrong time period",
    "s": "A sword in a modern film is an anachronism.",
    "sb": "আধুনিক সিনেমায় তলোয়ার হলো কালবিরোধী জিনিস।",
-   "memo": "Ana + chronism — ক্রোনো মানে সময়; সময়ের বাইরে পড়ে গেলেই anachronism।",
-   "e": "⌛",
+   "memo": "প্রাচীন দুর্গের যুগে মোবাইল ফোন — ভুল সময়ের জিনিসই anachronism।",
+   "e": "📱",
    "g": [
     "#0d5c66",
     "#C9A227"
@@ -804,13 +788,12 @@
   },
   {
    "w": "Analogous",
-   "p": "অ্যানালগাস",
    "m": "তুলনীয়, সদৃশ",
-   "enMeaning": "similar in some way and easy to compare; one thing helps explain another",
+   "enMeaning": "similar and comparable",
    "s": "The heart is analogous to a pump.",
    "sb": "হৃদপিণ্ড পাম্পের সঙ্গে তুলনীয়।",
-   "memo": "Analogy থেকে analogous — উপমা দিয়ে তুলনা করা যায় মানেই সদৃশ।",
-   "e": "🔁",
+   "memo": "আয়নায় যেমন একই রকম ছবি — তুলনীয় ও সদৃশ হলেই analogous।",
+   "e": "🪞",
    "g": [
     "#107C88",
     "#4A90D9"
@@ -854,13 +837,12 @@
   },
   {
    "w": "Anarchy",
-   "p": "অ্যানার্কি",
    "m": "শাসনহীনতা, বিশৃঙ্খলা",
-   "enMeaning": "no government or ruler; complete disorder where nobody is in control",
+   "enMeaning": "no government",
    "s": "The country fell into anarchy.",
    "sb": "দেশটা বিশৃঙ্খলায় পড়ে গেল।",
-   "memo": "An + archy — আর্চি (শাসক) নেই, তাই anarchy — কেউ শাসন করে না, সব বিশৃঙ্খল।",
-   "e": "🔥",
+   "memo": "শাসকের চেয়ার খালি, কেউ নিয়ম মানে না — শাসনহীন বিশৃঙ্খলাই anarchy।",
+   "e": "🏴",
    "g": [
     "#083F4A",
     "#D64545"
@@ -904,13 +886,12 @@
   },
   {
    "w": "Anomalous",
-   "p": "অ্যানমালাস",
    "m": "অস্বাভাবিক, অনিয়মিত",
-   "enMeaning": "not normal or regular; different from what is expected",
+   "enMeaning": "not normal",
    "s": "This is an anomalous result.",
    "sb": "এটা একটা অস্বাভাবিক ফলাফল।",
-   "memo": "Anomaly থেকে anomalous — নিয়মের বাইরের ফল দেখলেই বলো anomalous!",
-   "e": "❓",
+   "memo": "ঘোড়ার দলে একটা ইউনিকর্ন — নিয়মের বাইরে অস্বাভাবিক হলেই anomalous।",
+   "e": "🦄",
    "g": [
     "#0E6B7A",
     "#E85D9E"
@@ -954,13 +935,12 @@
   },
   {
    "w": "Antipathy",
-   "p": "অ্যান্টিপ্যাথি",
    "m": "বিতৃষ্ণা, অপছন্দ",
-   "enMeaning": "strong dislike or hatred for someone or something; a feeling of not wanting to be near it",
+   "enMeaning": "strong dislike",
    "s": "He has an antipathy to lies.",
    "sb": "মিথ্যার প্রতি তার বিতৃষ্ণা আছে।",
-   "memo": "Anti + pathy — অনুভূতির বিরুদ্ধে (anti) গেলেই antipathy, মানে অপছন্দ।",
-   "e": "🚫",
+   "memo": "দেখলেই গা গুলিয়ে ওঠে, কাছে যেতে মন চায় না — তীব্র অপছন্দই antipathy।",
+   "e": "🤢",
    "g": [
     "#107C88",
     "#8E3B3B"
@@ -1004,12 +984,11 @@
   },
   {
    "w": "Apathy",
-   "p": "অ্যাপ্যাথি",
    "m": "উদাসীনতা, আগ্রহহীনতা",
-   "enMeaning": "no interest or care; feeling nothing about something important",
+   "enMeaning": "no interest or care",
    "s": "Voter apathy is a big problem.",
    "sb": "ভোটারদের উদাসীনতা বড় সমস্যা।",
-   "memo": "A + pathy — প্যাথি (অনুভূতি) নেই, তাই apathy — কোনো কিছুতেই মন নেই।",
+   "memo": "সামনে ঘটনা ঘটছে, মুখে কোনো ভাব নেই — আগ্রহহীনতাই apathy।",
    "e": "😑",
    "g": [
     "#0d5c66",
@@ -1054,13 +1033,12 @@
   },
   {
    "w": "Appease",
-   "p": "অ্যাপিজ",
    "m": "শান্ত করা, তুষ্ট করা",
-   "enMeaning": "to make an angry person calm by giving what they want; satisfy them to stop a conflict",
+   "enMeaning": "to calm by giving what is wanted",
    "s": "He tried to appease his angry friend.",
    "sb": "সে তার রাগী বন্ধুকে শান্ত করার চেষ্টা করল।",
-   "memo": "Ap + pease — peace আনতে appease; রাগীকে শান্ত করাই কাজ।",
-   "e": "🕊️",
+   "memo": "রাগী শিশুকে মিষ্টি দিয়ে শান্ত করা — তুষ্ট করে শান্ত করাই appease।",
+   "e": "🍬",
    "g": [
     "#107C88",
     "#A8DADC"
@@ -1104,12 +1082,11 @@
   },
   {
    "w": "Apprise",
-   "p": "অ্যাপ্রাইজ",
    "m": "জানানো, অবহিত করা",
-   "enMeaning": "to inform someone; tell them news or facts they need to know",
+   "enMeaning": "to inform",
    "s": "Please apprise me of the result.",
    "sb": "অনুগ্রহ করে ফলাফলটা আমাকে জানাও।",
-   "memo": "Ap + prise — প্রাইজ পাওয়ার খবর জানিয়ে দিলে apprise, মানে অবহিত করা।",
+   "memo": "খবরটা জানিয়ে দেওয়া হলো — অবহিত করাই apprise।",
    "e": "📢",
    "g": [
     "#0E6B7A",
@@ -1154,12 +1131,11 @@
   },
   {
    "w": "Approbation",
-   "p": "অ্যাপ্রোবেশন",
    "m": "অনুমোদন, প্রশংসা",
-   "enMeaning": "praise or official approval; people say something is good and acceptable",
+   "enMeaning": "praise or approval",
    "s": "The plan won public approbation.",
    "sb": "পরিকল্পনাটা জনগণের অনুমোদন পেল।",
-   "memo": "Approve থেকে approbation — অনুমোদনের হাততালিই approbation।",
+   "memo": "কাজ দেখে সবাই হাততালি দিয়ে অনুমোদন দিল — প্রশংসা-অনুমোদনই approbation।",
    "e": "👏",
    "g": [
     "#083F4A",
@@ -1204,13 +1180,12 @@
   },
   {
    "w": "Appropriate",
-   "p": "অ্যাপ্রোপ্রিয়েট",
    "m": "নিজের করে নেওয়া, দখল করা",
-   "enMeaning": "to take something for your own use, often without permission; take control of money or land",
+   "enMeaning": "to take for your own use",
    "s": "He appropriated the money for himself.",
    "sb": "সে টাকাটা নিজের জন্য নিয়ে নিল।",
-   "memo": "Ap + propriate — property নিজের করে নিলে appropriate (ক্রিয়া), দখল করা।",
-   "e": "✋",
+   "memo": "অন্যের জিনিস হাত বাড়িয়ে নিজের করে নেওয়া — দখল করে নেওয়াই appropriate (ক্রিয়া)।",
+   "e": "🫳",
    "g": [
     "#107C88",
     "#C9A227"
@@ -1254,12 +1229,11 @@
   },
   {
    "w": "Arduous",
-   "p": "আরডুয়াস",
    "m": "কঠিন, শ্রমসাধ্য",
-   "enMeaning": "very hard and needing a lot of effort; tiring work that is difficult to finish",
+   "enMeaning": "very hard and needing a lot of effort",
    "s": "It was an arduous journey.",
    "sb": "এটা ছিল একটা কঠিন যাত্রা।",
-   "memo": "Ardu + ous — আর দুই পা চললেই হাঁপ! এত কঠিন কাজই arduous।",
+   "memo": "খাড়া পাহাড়ে ভারী বোঝা নিয়ে ওঠা — কঠিন ও শ্রমসাধ্যই arduous।",
    "e": "⛰️",
    "g": [
     "#0d5c66",
@@ -1304,13 +1278,12 @@
   },
   {
    "w": "Artless",
-   "p": "আর্টলেস",
    "m": "কপটতাহীন, সরল ও সৎ",
-   "enMeaning": "simple, honest and without tricks; natural, not trying to deceive anyone",
+   "enMeaning": "simple and honest",
    "s": "Her artless smile won our hearts.",
    "sb": "তার সরল হাসি আমাদের মন জয় করল।",
-   "memo": "Art + less — ছলচাতুরীর আর্ট নেই, তাই artless মানে সরল-সৎ।",
-   "e": "😊",
+   "memo": "শিশুর মতো সরল, কোনো ছলচাতুরী নেই — কপটতাহীনই artless।",
+   "e": "👶",
    "g": [
     "#107C88",
     "#F2C14E"
@@ -1354,12 +1327,11 @@
   },
   {
    "w": "Ascetic",
-   "p": "অ্যাসেটিক",
    "m": "তপস্বীসুলভ, আত্মত্যাগী",
-   "enMeaning": "living a very simple life and avoiding pleasure; like a monk who gives up comfort",
+   "enMeaning": "living a very simple life and avoiding pleasure",
    "s": "He leads an ascetic life.",
    "sb": "সে তপস্বীর মতো জীবন যাপন করে।",
-   "memo": "As + cetic — আসে, ত্যাগ করে চলে যায়; ভোগ ছাড়া জীবনই ascetic।",
+   "memo": "ভোগ-বিলাস ছেড়ে সাদামাটা তপস্বীর জীবন — আত্মত্যাগীই ascetic।",
    "e": "🧘",
    "g": [
     "#0E6B7A",
@@ -1404,12 +1376,11 @@
   },
   {
    "w": "Assiduous",
-   "p": "অ্যাসিডুয়াস",
    "m": "পরিশ্রমী, অধ্যবসায়ী",
-   "enMeaning": "working hard and carefully without stopping; diligent and regular in effort",
+   "enMeaning": "working hard and carefully",
    "s": "She is an assiduous student.",
    "sb": "সে একজন পরিশ্রমী ছাত্রী।",
-   "memo": "Assi + duous — আসি, পড়ি, আবার আসি — নিয়মিত পরিশ্রমই assiduous।",
+   "memo": "প্রতিদিন নিয়ম করে পড়তে বসা — অধ্যবসায়ী পরিশ্রমই assiduous।",
    "e": "📚",
    "g": [
     "#083F4A",
@@ -1454,13 +1425,12 @@
   },
   {
    "w": "Assuage",
-   "p": "অ্যাসুয়েজ",
    "m": "ব্যথা কমানো, ক্ষুধা মেটানো, রাগ শান্ত করা",
-   "enMeaning": "to make pain, hunger or anger less; calm or satisfy a strong feeling",
+   "enMeaning": "to make pain or anger less",
    "s": "Food assuaged his hunger.",
    "sb": "খাবার তার ক্ষুধা মেটাল।",
-   "memo": "As + suage — আসো, সুজি খাও — ক্ষুধা-ব্যথা-রাগ সব কমে, এটাই assuage।",
-   "e": "🍲",
+   "memo": "ব্যথায় মলম লাগালে যেমন কমে — ব্যথা-রাগ কমিয়ে শান্ত করাই assuage।",
+   "e": "🩹",
    "g": [
     "#107C88",
     "#E8833A"
@@ -1504,13 +1474,12 @@
   },
   {
    "w": "Attenuate",
-   "p": "অ্যাটেনিউয়েট",
    "m": "পাতলা করা, দুর্বল করা",
-   "enMeaning": "to make something thinner or weaker; reduce its strength or amount",
+   "enMeaning": "to make weaker",
    "s": "The signal attenuates with distance.",
    "sb": "দূরত্ব বাড়লে সংকেত দুর্বল হয়ে যায়।",
-   "memo": "At + tenuate — টেনে টেনে পাতলা করলে attenuate, শক্তিও কমে যায়।",
-   "e": "📶",
+   "memo": "সিগন্যালের দাগ একে একে কমছে — পাতলা ও দুর্বল করে দেওয়াই attenuate।",
+   "e": "📉",
    "g": [
     "#0d5c66",
     "#9B8EC4"
@@ -1554,12 +1523,11 @@
   },
   {
    "w": "Audacious",
-   "p": "অডেশাস",
    "m": "সাহসী, দুঃসাহসী",
-   "enMeaning": "very brave and bold; willing to take risks that others fear",
+   "enMeaning": "very brave and bold",
    "s": "It was an audacious plan.",
    "sb": "এটা ছিল একটা দুঃসাহসী পরিকল্পনা।",
-   "memo": "Aud + acious — অডি গাড়ি নিয়ে লাফ! এমন দুঃসাহসই audacious।",
+   "memo": "সিংহের মতো নির্ভয়ে এগিয়ে যাওয়া — দুঃসাহসী হলেই audacious।",
    "e": "🦁",
    "g": [
     "#F6A609",
@@ -1604,12 +1572,11 @@
   },
   {
    "w": "Austere",
-   "p": "অস্টিয়ার",
    "m": "কঠোর, সাদামাটা ও অনাড়ম্বর",
-   "enMeaning": "very strict and simple, with no decoration or comfort; plain and serious in style or life",
+   "enMeaning": "strict and plain, with no comfort",
    "s": "He lives in an austere room.",
    "sb": "সে একটা সাদামাটা ঘরে থাকে।",
-   "memo": "Au + stere — অস্টিয়ার স্যার, হাসি নেই, সাজ নেই — কঠোর ও সাদামাটা।",
+   "memo": "সাজ নেই, হাসি নেই, পাথরের মতো কঠোর — অনাড়ম্বর ও কঠোরই austere।",
    "e": "🪨",
    "g": [
     "#083F4A",
@@ -1654,12 +1621,11 @@
   },
   {
    "w": "Autonomous",
-   "p": "অটোনোমাস",
    "m": "স্বশাসিত, স্বাধীন",
-   "enMeaning": "ruling or controlling itself; independent and not controlled by others",
+   "enMeaning": "independent",
    "s": "The region is now autonomous.",
    "sb": "অঞ্চলটা এখন স্বশাসিত।",
-   "memo": "Auto + nomous — অটো মানে নিজে; নিজে নিজে শাসন করলেই autonomous।",
+   "memo": "নিজের সিদ্ধান্ত নিজেই নেয়, বাইরের শাসন নেই — স্বশাসিতই autonomous।",
    "e": "🗽",
    "g": [
     "#107C88",
@@ -1704,12 +1670,11 @@
   },
   {
    "w": "Aver",
-   "p": "অ্যাভার",
    "m": "জোর দিয়ে বলা, আনুষ্ঠানিকভাবে ঘোষণা করা",
-   "enMeaning": "to say something strongly and confidently as true; formally declare a fact",
+   "enMeaning": "to declare strongly as true",
    "s": "He averred that he was innocent.",
    "sb": "সে জোর দিয়ে বলল যে সে নির্দোষ।",
-   "memo": "A + ver — 'আমি সত্যি বলছি!' জোর গলায় বলাই aver।",
+   "memo": "জোর গলায় “এটাই সত্য” বলে ঘোষণা — aver মানেই জোর দিয়ে বলা।",
    "e": "🗣️",
    "g": [
     "#0E6B7A",
@@ -1754,12 +1719,11 @@
   },
   {
    "w": "Banal",
-   "p": "ব্যানাল",
    "m": "গতানুগতিক, একঘেয়ে, নতুনত্বহীন",
-   "enMeaning": "very ordinary and boring because it is used too often; nothing new or interesting",
+   "enMeaning": "ordinary and boring from overuse",
    "s": "The film has a banal story.",
    "sb": "সিনেমাটার গল্প একঘেয়ে।",
-   "memo": "Ba + nal — বানাল গল্প, হাজারবার শোনা — নতুন কিছু নেই মানেই banal।",
+   "memo": "হাজারবার শোনা গল্পে হাই ওঠে — একঘেয়ে ও নতুনত্বহীনই banal।",
    "e": "🥱",
    "g": [
     "#0d5c66",
@@ -1804,12 +1768,11 @@
   },
   {
    "w": "Belie",
-   "p": "বিলাই",
    "m": "বিরোধিতা করা, ভুল ধারণা দেওয়া",
-   "enMeaning": "to show the opposite of what something seems; give a false idea about the real truth",
+   "enMeaning": "to give a false idea of the truth",
    "s": "His smile belies his sadness.",
    "sb": "তার হাসি তার দুঃখকে আড়াল করে ভুল ধারণা দেয়।",
-   "memo": "Be + lie — lie (মিথ্যা) লুকিয়ে আছে; বাইরে এক, ভিতরে আরেক — belie।",
+   "memo": "বাইরে হাসির মুখোশ, ভিতরে অন্য সত্য — ভুল ধারণা দেওয়াই belie।",
    "e": "🎭",
    "g": [
     "#107C88",
@@ -1854,12 +1817,11 @@
   },
   {
    "w": "Beneficent",
-   "p": "বেনেফিসেন্ট",
    "m": "দয়ালু, উপকারী",
-   "enMeaning": "kind and helpful to others; doing good things for people",
+   "enMeaning": "kind and helpful",
    "s": "A beneficent man helped the poor.",
    "sb": "একজন দয়ালু মানুষ গরিবদের সাহায্য করলেন।",
-   "memo": "Bene + ficent — bene মানে ভালো; ভালো কাজ করা মানুষই beneficent।",
+   "memo": "দুই হাতে অন্যের উপকার করা — দয়ালু ও উপকারীই beneficent।",
    "e": "🤲",
    "g": [
     "#083F4A",
@@ -1904,13 +1866,12 @@
   },
   {
    "w": "Bolster",
-   "p": "বোলস্টার",
    "m": "সমর্থন করা, শক্তিশালী করা",
-   "enMeaning": "to support something and make it stronger; help it stay firm or improve",
+   "enMeaning": "to support and strengthen",
    "s": "Good sleep will bolster your health.",
    "sb": "ভালো ঘুম তোমার স্বাস্থ্য শক্তিশালী করবে।",
-   "memo": "Bol + ster — বালিশ (bolster) পিঠে ঠেকনা দেয়; ঠেকনা দিয়ে শক্ত করাই bolster।",
-   "e": "🛡️",
+   "memo": "পিঠের পেছনে বালিশের ঠেকনা — সমর্থন দিয়ে শক্ত করাই bolster।",
+   "e": "🛋️",
    "g": [
     "#107C88",
     "#2EC4B6"
@@ -1954,12 +1915,11 @@
   },
   {
    "w": "Bombastic",
-   "p": "বমবাস্টিক",
    "m": "আড়ম্বরপূর্ণ, ফাঁপা বড় বড় কথা",
-   "enMeaning": "using big, showy words to sound important; language that is pompous but empty",
+   "enMeaning": "using empty, showy words",
    "s": "His bombastic speech bored us.",
    "sb": "তার ফাঁপা বড় বড় কথার বক্তৃতা আমাদের বিরক্ত করল।",
-   "memo": "Bomb + astic — বোমার মতো ফাটে, কিন্তু ভিতরে ফাঁপা — bombastic কথা।",
+   "memo": "বেলুনের মতো বড়, ভিতরে শুধু হাওয়া — ফাঁপা বড় কথাই bombastic।",
    "e": "🎈",
    "g": [
     "#0E6B7A",
@@ -2004,12 +1964,11 @@
   },
   {
    "w": "Boorish",
-   "p": "বুরিশ",
    "m": "অসভ্য, রুক্ষ",
-   "enMeaning": "rude and bad-mannered; behaving roughly without respect for others",
+   "enMeaning": "rude and bad-mannered",
    "s": "His boorish manners offended guests.",
    "sb": "তার অসভ্য আচরণ অতিথিদের কষ্ট দিল।",
-   "memo": "Boor + ish — বুড়ো বোয়ার মতো রুক্ষ আচরণই boorish, ভদ্রতা নেই।",
+   "memo": "বুনো শুয়োরের মতো রুক্ষ আচরণ — অসভ্য ও অভদ্রই boorish।",
    "e": "🐗",
    "g": [
     "#0d5c66",
@@ -2054,12 +2013,11 @@
   },
   {
    "w": "Burgeon",
-   "p": "বার্জন",
    "m": "বেড়ে ওঠা, কুঁড়ি ফোটা",
-   "enMeaning": "to grow or develop quickly; like a plant sending out new buds",
+   "enMeaning": "to grow quickly",
    "s": "Flowers burgeon in spring.",
    "sb": "বসন্তে ফুল ফুটে ওঠে।",
-   "memo": "Bur + geon — বার্জে গাছ গজিয়ে ওঠে; বেড়ে ওঠাই burgeon।",
+   "memo": "কুঁড়ি ফুটে গাছ বেড়ে উঠছে — দ্রুত বেড়ে ওঠাই burgeon।",
    "e": "🌱",
    "g": [
     "#107C88",
@@ -2104,13 +2062,12 @@
   },
   {
    "w": "Burnish",
-   "p": "বার্নিশ",
    "m": "ঘষে চকচকে করা, পালিশ করা",
-   "enMeaning": "to rub something until it shines; polish metal to make it bright",
+   "enMeaning": "to polish until it shines",
    "s": "He burnished the old lamp.",
    "sb": "সে পুরনো বাতিটা ঘষে চকচকে করল।",
-   "memo": "Burn + ish — বার্নিশ লাগিয়ে ঘষলেই ঝকঝকে, এটাই burnish।",
-   "e": "✨",
+   "memo": "ময়লা মুদ্রা ঘষে ঘষে চকচকে করা — পালিশ করে উজ্জ্বল করাই burnish।",
+   "e": "🪙",
    "g": [
     "#F6A609",
     "#083F4A"
@@ -2154,12 +2111,11 @@
   },
   {
    "w": "Buttress",
-   "p": "বাট্রেস",
    "m": "ঠেকনা দেওয়া, সমর্থন করা",
-   "enMeaning": "to support something and keep it from falling; strengthen an argument with more proof",
+   "enMeaning": "to support and strengthen",
    "s": "Facts buttress his argument.",
    "sb": "তথ্য তার যুক্তিকে সমর্থন করে।",
-   "memo": "Butt + ress — দেয়ালের পাশে ঠেকনা (buttress) না দিলে পড়ে যাবে; সমর্থনই কাজ।",
+   "memo": "দেয়ালের পাশে ঠেকনা না দিলে পড়ে যাবে — সমর্থন দিয়ে ধরে রাখাই buttress।",
    "e": "🏛️",
    "g": [
     "#0E6B7A",
@@ -2204,12 +2160,11 @@
   },
   {
    "w": "Capricious",
-   "p": "ক্যাপ্রিশাস",
    "m": "খামখেয়ালি, অনিশ্চিত",
-   "enMeaning": "changing suddenly without reason; unpredictable in mood or behaviour",
+   "enMeaning": "changing suddenly without reason",
    "s": "The weather here is capricious.",
    "sb": "এখানকার আবহাওয়া খামখেয়ালি।",
-   "memo": "Capri + cious — ক্যাপ্রি প্যান্টের মতো, আজ এক রং কাল আরেক — capricious মন।",
+   "memo": "পাশার দানের মতো আজ এক মন, কাল আরেক — খামখেয়ালিই capricious।",
    "e": "🎲",
    "g": [
     "#107C88",
@@ -2254,13 +2209,12 @@
   },
   {
    "w": "Castigation",
-   "p": "ক্যাস্টিগেশন",
    "m": "শাস্তি, কঠোর সমালোচনা",
-   "enMeaning": "severe punishment or strong criticism; scolding someone very harshly for a mistake",
+   "enMeaning": "severe criticism or punishment",
    "s": "He faced castigation for his error.",
    "sb": "ভুলের জন্য সে কঠোর সমালোচনার মুখে পড়ল।",
-   "memo": "Casti + gation — কাস্তে দিয়ে কাটার মতো কঠোর বকাই castigation।",
-   "e": "🔨",
+   "memo": "সবার সামনে কঠোর বকাঝকা — তীব্র সমালোচনা বা শাস্তিই castigation।",
+   "e": "📣",
    "g": [
     "#083F4A",
     "#D64545"
@@ -2304,12 +2258,11 @@
   },
   {
    "w": "Catalyst",
-   "p": "ক্যাটালিস্ট",
    "m": "অনুঘটক, গতি বাড়িয়ে দেয় এমন জিনিস",
-   "enMeaning": "something that makes a change happen faster; in chemistry, it speeds up a reaction without being used up",
+   "enMeaning": "something that speeds up change",
    "s": "Heat acts as a catalyst here.",
    "sb": "তাপ এখানে অনুঘটক হিসেবে কাজ করে।",
-   "memo": "Cata + lyst — ক্যাটালিস্ট নিজে বদলায় না, কিন্তু বিক্রিয়ার গতি বাড়িয়ে দেয়।",
+   "memo": "নিজে বদলায় না, কিন্তু বিক্রিয়ার গতি বাড়িয়ে দেয় — অনুঘটকই catalyst।",
    "e": "🧪",
    "g": [
     "#107C88",
@@ -2354,13 +2307,12 @@
   },
   {
    "w": "Caustic",
-   "p": "কস্টিক",
    "m": "ক্ষয়কারী, কটু ও তীক্ষ্ণ (কথা)",
-   "enMeaning": "able to burn or destroy by chemical action; also, words that are sharp and hurtful",
+   "enMeaning": "sharply critical and hurtful",
    "s": "She made a caustic remark.",
    "sb": "সে একটা কটু মন্তব্য করল।",
-   "memo": "Caus + tic — কস্টিক সোডা পুড়িয়ে দেয়; তেমন জ্বালানো কথাই caustic।",
-   "e": "🧴",
+   "memo": "অ্যাসিডের মতো জ্বালানো কথা — কটু ও তীক্ষ্ণ মন্তব্যই caustic।",
+   "e": "🧪",
    "g": [
     "#0d5c66",
     "#E8833A"
@@ -2404,12 +2356,11 @@
   },
   {
    "w": "Chicanery",
-   "p": "শিকেইনারি",
    "m": "চালাকি, প্রতারণা",
-   "enMeaning": "clever tricks used to cheat or deceive people; dishonest behaviour to gain an advantage",
+   "enMeaning": "tricks used to cheat",
    "s": "He won by chicanery, not skill.",
    "sb": "সে দক্ষতায় নয়, চালাকি করে জিতল।",
-   "memo": "Chic + anery — শিক-শাক চালাকি করে ঠকানোই chicanery।",
+   "memo": "শিয়ালের মতো চালাকি করে ঠকানো — প্রতারণার কৌশলই chicanery।",
    "e": "🦊",
    "g": [
     "#0E6B7A",
@@ -2454,12 +2405,11 @@
   },
   {
    "w": "Coagulate",
-   "p": "কোয়াগুলেট",
    "m": "জমাট বাঁধা, ঘন হওয়া",
-   "enMeaning": "to become thick and solid; like blood forming a clot or milk curdling",
+   "enMeaning": "to become thick and solid",
    "s": "Blood coagulates to stop bleeding.",
    "sb": "রক্তপাত বন্ধ করতে রক্ত জমাট বাঁধে।",
-   "memo": "Coa + gulate — কোয়া (ঘন) হয়ে গেলে coagulate, যেমন দই জমে।",
+   "memo": "রক্ত জমাট বেঁধে ঘন হয়ে গেল — জমাট বাঁধাই coagulate।",
    "e": "🩸",
    "g": [
     "#083F4A",
@@ -2504,12 +2454,11 @@
   },
   {
    "w": "Coda",
-   "p": "কোডা",
    "m": "সমাপনী অংশ (গান বা লেখার শেষাংশ)",
-   "enMeaning": "the final part of a song or piece of writing; a closing section that ends it",
+   "enMeaning": "the closing part of a work",
    "s": "The coda ends the song softly.",
    "sb": "সমাপনী অংশটা গানটা নরমভাবে শেষ করে।",
-   "memo": "Co + da — কোডা মানে শেষের দা-টান; গানের শেষ অংশই coda।",
+   "memo": "গানের একদম শেষের সুর — সমাপনী অংশই coda।",
    "e": "🎵",
    "g": [
     "#107C88",
@@ -2554,13 +2503,12 @@
   },
   {
    "w": "Cogent",
-   "p": "কোজেন্ট",
    "m": "বিশ্বাসযোগ্য, জোরালো (যুক্তি)",
-   "enMeaning": "clear, strong and convincing; an argument that makes people believe it",
+   "enMeaning": "clear and convincing",
    "s": "She gave a cogent argument.",
    "sb": "সে একটা জোরালো যুক্তি দিল।",
-   "memo": "Co + gent — কোজেন্ট যুক্তি শুনলে সবাই বলে, হ্যাঁ ঠিকই তো!",
-   "e": "💡",
+   "memo": "যুক্তিটা ঠিক নিশানায় লাগল, সবাই মানল — জোরালো ও বিশ্বাসযোগ্য যুক্তিই cogent।",
+   "e": "🎯",
    "g": [
     "#0d5c66",
     "#F6A609"
@@ -2604,12 +2552,11 @@
   },
   {
    "w": "Commensurate",
-   "p": "কমেনশারেট",
    "m": "সমানুপাতিক, যথাযথ মাত্রার",
-   "enMeaning": "equal in size, amount or importance; matching what something deserves, like pay matching work",
+   "enMeaning": "equal in amount or importance",
    "s": "Pay should be commensurate with work.",
    "sb": "বেতন কাজের সমানুপাতিক হওয়া উচিত।",
-   "memo": "Com + mensurate — মাপ (measure) মিলিয়ে সমান হলে commensurate।",
+   "memo": "দাঁড়িপাল্লার দুই দিক সমান মাপের — সমানুপাতিকই commensurate।",
    "e": "📏",
    "g": [
     "#107C88",
@@ -2654,12 +2601,11 @@
   },
   {
    "w": "Compendium",
-   "p": "কমপেনডিয়াম",
    "m": "সংক্ষিপ্ত সারসংগ্রহ",
-   "enMeaning": "a short book or collection that gives the main information on a subject; a brief summary of many facts",
+   "enMeaning": "a brief summary of a subject",
    "s": "This book is a compendium of grammar.",
    "sb": "এই বইটা ব্যাকরণের সংক্ষিপ্ত সারসংগ্রহ।",
-   "memo": "Com + pendium — কম পৃষ্ঠায় সব পেন্ডিং বিষয় একসঙ্গে — compendium।",
+   "memo": "মোটা বিষয়ের ছোট সারসংগ্রহ বই — সংক্ষিপ্ত সংকলনই compendium।",
    "e": "📖",
    "g": [
     "#0E6B7A",
@@ -2704,12 +2650,11 @@
   },
   {
    "w": "Complaisant",
-   "p": "কমপ্লেজ্যান্ট",
    "m": "খুশি করতে আগ্রহী, অতিরিক্ত ভদ্র",
-   "enMeaning": "too eager to please others; very polite and ready to agree to keep people happy",
+   "enMeaning": "too eager to please",
    "s": "He is too complaisant to say no.",
    "sb": "সে এতটাই খুশি-করতে-আগ্রহী যে না বলতে পারে না।",
-   "memo": "Com + plaisant — please করতে করতে কমপ্লেজ্যান্ট, সবার মন রাখতে ব্যস্ত।",
+   "memo": "সবাইকে খুশি করতে মাথা নুইয়ে থাকা — অতিরিক্ত ভদ্রই complaisant।",
    "e": "🙇",
    "g": [
     "#083F4A",
@@ -2754,12 +2699,11 @@
   },
   {
    "w": "Compliant",
-   "p": "কমপ্লায়ান্ট",
    "m": "মেনে চলা, নিয়ম মানতে রাজি",
-   "enMeaning": "willing to obey rules or requests; following what is required without resistance",
+   "enMeaning": "willing to obey rules",
    "s": "Students must be compliant with rules.",
    "sb": "ছাত্রদের নিয়ম মেনে চলতে হবে।",
-   "memo": "Comply থেকে compliant — নিয়ম comply করলেই compliant, বাধ্য।",
+   "memo": "নিয়ম মেনে চলতে রাজি — বাধ্য ও অনুগতই compliant।",
    "e": "✅",
    "g": [
     "#107C88",
@@ -2809,9 +2753,8 @@
     "#F6A609"
    ],
    "m": "মিটমাটকারী, শান্ত করার মতো",
-   "enMeaning": "trying to make peace and end a fight; soft words or actions that calm anger and bring people together",
-   "memo": "কানে শান্ত কথা ঢাললেই ঝগড়া থামে — মিটমাটের সেই সুরই conciliatory।",
-   "p": "কনসিলিয়েটরি",
+   "enMeaning": "trying to make peace",
+   "memo": "ঝগড়ার মাঝে শান্তির পায়রা — মিটমাটের চেষ্টাই conciliatory।",
    "s": "He used a conciliatory tone to end the quarrel.",
    "sb": "সে ঝগড়া শেষ করতে মিটমাটের সুরে কথা বলল।",
    "w": "Conciliatory",
@@ -2859,9 +2802,8 @@
     "#2a9d8f"
    ],
    "m": "ক্ষমা করে উপেক্ষা করা, মৌন সমর্থন দেওয়া",
-   "enMeaning": "to accept bad behavior without punishment; you see the wrong but quietly allow it",
-   "memo": "Con + done — ‘কাজটা done হয়ে গেছে, ছেড়ে দাও’ বলে ক্ষমা করে দেওয়াই condone।",
-   "p": "কনডোন",
+   "enMeaning": "to accept wrongdoing without punishment",
+   "memo": "ভুল দেখেও চোখ বুজে ছেড়ে দেওয়া — ক্ষমা করে উপেক্ষাই condone।",
    "s": "We cannot condone cheating in exams.",
    "sb": "পরীক্ষায় নকলকে আমরা মেনে নিতে পারি না।",
    "w": "Condone",
@@ -2909,9 +2851,8 @@
     "#e76f51"
    ],
    "m": "বিভ্রান্ত করা, হতবুদ্ধি করা",
-   "enMeaning": "to confuse someone completely; you cannot understand or explain what is happening",
-   "memo": "Con + found — found মানে পাওয়া, কিন্তু ‘কোথায় পাব?’ খুঁজতে খুঁজতে বিভ্রান্ত হওয়াই confound।",
-   "p": "কনফাউন্ড",
+   "enMeaning": "to confuse completely",
+   "memo": "মাথা ঘুরে গেল, কিছুই বোঝা যাচ্ছে না — হতবুদ্ধি করাই confound।",
    "s": "The tricky question confounded everyone.",
    "sb": "কঠিন প্রশ্নটা সবাইকে হতবুদ্ধি করে দিল।",
    "w": "Confound",
@@ -2953,15 +2894,14 @@
    ]
   },
   {
-   "e": "🎨",
+   "e": "🍷",
    "g": [
     "#146c7a",
     "#f4a261"
    ],
    "m": "শিল্পের বিচারক ও রসিক, শিল্পপ্রেমী",
-   "enMeaning": "a person who knows art, food or music very well; he can judge what is truly good",
-   "memo": "‘কনো-সার’ — স্যার যিনি শিল্পের ভালো-মন্দ ঠিক ধরতে পারেন, তিনিই connoisseur।",
-   "p": "কনোসার",
+   "enMeaning": "an expert judge of art or food",
+   "memo": "এক চুমুকেই ভালো-মন্দ ধরে ফেলেন — শিল্প-খাবারের বিচারকই connoisseur।",
    "s": "He is a connoisseur of classical music.",
    "sb": "তিনি শাস্ত্রীয় সংগীতের একজন রসিক বিচারক।",
    "w": "Connoisseur",
@@ -3003,15 +2943,14 @@
    ]
   },
   {
-   "e": "💬",
+   "e": "🗣️",
    "g": [
     "#0e6b7a",
     "#ffd166"
    ],
    "m": "দাবি, বক্তব্য বা মত",
-   "enMeaning": "a claim or strong opinion in an argument; what you say is true and try to prove",
-   "memo": "Con + tension — নিজের দাবি নিয়ে জোর আর টেনশন থাকলেই contention।",
-   "p": "কনটেনশন",
+   "enMeaning": "a claim in an argument",
+   "memo": "“আমার দাবি এটাই” বলে জোরে বলা — বিতর্কে নিজের বক্তব্যই contention।",
    "s": "My contention is that practice makes perfect.",
    "sb": "আমার বক্তব্য হলো, অনুশীলনেই দক্ষতা আসে।",
    "w": "Contention",
@@ -3059,9 +2998,8 @@
     "#06d6a0"
    ],
    "m": "ঝগড়াটে, বিতর্কপ্রিয়",
-   "enMeaning": "always ready to argue or fight; small matters quickly become big quarrels",
-   "memo": "Contention থেকে contentious — সবসময় দাবি নিয়ে ঝগড়া বাঁধায় যে, সে contentious।",
-   "p": "কনটেনশাস",
+   "enMeaning": "always ready to argue",
+   "memo": "ছোট কথাতেই ঝগড়া বাঁধিয়ে ফেলে — বিতর্কপ্রিয়ই contentious।",
    "s": "He is a contentious person.",
    "sb": "সে খুব ঝগড়াটে মানুষ।",
    "w": "Contentious",
@@ -3109,9 +3047,8 @@
     "#ff9e6d"
    ],
    "m": "অনুতপ্ত, ক্ষমাপ্রার্থী",
-   "enMeaning": "feeling sorry for doing wrong; you regret it and want to be forgiven",
-   "memo": "‘কন-ট্রাইট’ — try করে ক্ষমা চাইতে চাইতে অনুতপ্ত মুখটাই contrite।",
-   "p": "কন্ট্রাইট",
+   "enMeaning": "feeling sorry for wrongdoing",
+   "memo": "ভুল করে অনুতপ্ত মুখে ক্ষমা চাওয়া — অনুতাপই contrite।",
    "s": "She felt contrite after hurting her friend.",
    "sb": "বন্ধুকে কষ্ট দিয়ে সে অনুতপ্ত হলো।",
    "w": "Contrite",
@@ -3159,9 +3096,8 @@
     "#8ecae6"
    ],
    "m": "ধাঁধা, কঠিন সমস্যা",
-   "enMeaning": "a very hard problem or riddle; no clear or easy answer can be found",
-   "memo": "‘কন-আন-ড্রাম’ — ড্রাম বাজিয়ে ভাবলেও উত্তর মেলে না, এমন ধাঁধাই conundrum।",
-   "p": "কনানড্রাম",
+   "enMeaning": "a very hard problem",
+   "memo": "ধাঁধার টুকরো কিছুতেই মেলে না — কঠিন সমস্যাই conundrum।",
    "s": "This puzzle is a real conundrum.",
    "sb": "এই ধাঁধাটা সত্যিই একটা কঠিন সমস্যা।",
    "w": "Conundrum",
@@ -3209,9 +3145,8 @@
     "#F6A609"
    ],
    "m": "এক জায়গায় মিলিত হওয়া, কাছাকাছি আসা",
-   "enMeaning": "to come together at one point; separate roads, lines or people meet in one place",
-   "memo": "Con (একসঙ্গে) + verge (কিনারা) — সবাই এক কিনারায় এসে মিললেই converge।",
-   "p": "কনভার্জ",
+   "enMeaning": "to come together at one point",
+   "memo": "সব রাস্তা এক বিন্দুতে এসে মিলল — এক জায়গায় মিলিত হওয়াই converge।",
    "s": "All the roads converge at the town centre.",
    "sb": "সব রাস্তা শহরের কেন্দ্রে এসে মিলেছে।",
    "w": "Converge",
@@ -3259,9 +3194,8 @@
     "#2a9d8f"
    ],
    "m": "জটিল, প্যাঁচানো",
-   "enMeaning": "very twisted and hard to follow; too many turns make it difficult to understand",
-   "memo": "Convoluted মানেই ঘুরপ্যাঁচ — প্যাঁচে প্যাঁচে জড়ানো জিনিসই convoluted।",
-   "p": "কনভলিউটেড",
+   "enMeaning": "twisted and hard to follow",
+   "memo": "প্যাঁচে প্যাঁচে জড়ানো সুতো — জটিল ও ঘুরপ্যাঁচই convoluted।",
    "s": "His explanation was too convoluted.",
    "sb": "তার ব্যাখ্যাটা খুব বেশি প্যাঁচানো ছিল।",
    "w": "Convoluted",
@@ -3309,9 +3243,8 @@
     "#e76f51"
    ],
    "m": "কাপুরুষ, ভীরু",
-   "enMeaning": "very cowardly and afraid; no courage to face danger or difficulty",
-   "memo": "Brave-এর উল্টো craven — বাঁচতে চেয়ে পালায় যে কাপুরুষ, সে craven।",
-   "p": "ক্রেইভেন",
+   "enMeaning": "very cowardly",
+   "memo": "বিপদ দেখলেই মুরগির মতো পালায় — কাপুরুষই craven।",
    "s": "A craven soldier ran away from battle.",
    "sb": "এক কাপুরুষ সৈনিক যুদ্ধ থেকে পালিয়ে গেল।",
    "w": "Craven",
@@ -3359,9 +3292,8 @@
     "#f4a261"
    ],
    "m": "ভয় দেখানো, দমিয়ে দেওয়া",
-   "enMeaning": "to frighten and make someone lose courage; a big task makes you feel you cannot do it",
-   "memo": "Daunt শুনতে ‘ডাঁট’ — ডাঁট দেখিয়ে ভয় পাওয়ানোই daunt।",
-   "p": "ডন্ট",
+   "enMeaning": "to frighten and discourage",
+   "memo": "বড় কাজ দেখে ভয়ে সাহস হারানো — ভয় দেখিয়ে দমিয়ে দেওয়াই daunt।",
    "s": "Do not let failure daunt you.",
    "sb": "ব্যর্থতা যেন তোমাকে দমিয়ে না দেয়।",
    "w": "Daunt",
@@ -3409,9 +3341,8 @@
     "#ffd166"
    ],
    "m": "শালীনতা, ভদ্র আচরণ",
-   "enMeaning": "polite and proper behavior in public; behaving in a calm, respectful and suitable way",
-   "memo": "Decor (সাজ) থেকে decorum — ঘর সাজানোর মতো আচরণ সাজিয়ে রাখাই decorum।",
-   "p": "ডিকোরাম",
+   "enMeaning": "polite, proper behaviour",
+   "memo": "ভদ্র পোশাকের মতো সাজানো আচরণ — শালীনতাই decorum।",
    "s": "Please maintain decorum in the classroom.",
    "sb": "শ্রেণিকক্ষে শালীনতা বজায় রাখো।",
    "w": "Decorum",
@@ -3453,15 +3384,14 @@
    ]
   },
   {
-   "e": "⚠️",
+   "e": "💸",
    "g": [
     "#083f47",
     "#06d6a0"
    ],
    "m": "দায়িত্ব পালনে ব্যর্থতা",
-   "enMeaning": "failure to do what you must do; you do not pay, appear or act on time",
-   "memo": "De + fault — fault মানে ঘাটতি; কাজ না করাটাই default।",
-   "p": "ডিফল্ট",
+   "enMeaning": "failure to do what is required",
+   "memo": "ঋণের কিস্তি সময়মতো দেওয়া হলো না — দায়িত্ব পালনে ব্যর্থতাই default।",
    "s": "He was punished for his default in duty.",
    "sb": "দায়িত্ব পালনে ব্যর্থতার জন্য সে শাস্তি পেল।",
    "w": "Default",
@@ -3509,9 +3439,8 @@
     "#ff9e6d"
    ],
    "m": "শ্রদ্ধা, অন্যের ইচ্ছাকে সম্মান করা",
-   "enMeaning": "respect shown to another person's wishes; you listen and give way because you honor them",
-   "memo": "Defer মানে পিছিয়ে দেওয়া — নিজের মত পিছিয়ে বড়দের মতকে আগে রাখাই deference।",
-   "p": "ডেফারেন্স",
+   "enMeaning": "respect for another's wishes",
+   "memo": "নিজের মত পিছিয়ে বড়দের মতকে সম্মান — শ্রদ্ধা দেখানোই deference।",
    "s": "We should show deference to our elders.",
    "sb": "আমাদের বড়দের প্রতি শ্রদ্ধা দেখানো উচিত।",
    "w": "Deference",
@@ -3559,9 +3488,8 @@
     "#8ecae6"
    ],
    "m": "বর্ণনা করা, রেখা টেনে দেখানো",
-   "enMeaning": "to describe or draw clearly in detail; show the exact shape, limits or main points",
-   "memo": "De + line — line টেনে টেনে ছবির মতো বর্ণনা করাই delineate।",
-   "p": "ডিলিনিয়েট",
+   "enMeaning": "to describe clearly",
+   "memo": "রেখা টেনে টেনে স্পষ্ট করে বর্ণনা — খুঁটিয়ে দেখানোই delineate।",
    "s": "The teacher delineated the plan clearly.",
    "sb": "শিক্ষক পরিকল্পনাটা স্পষ্টভাবে বর্ণনা করলেন।",
    "w": "Delineate",
@@ -3603,15 +3531,14 @@
    ]
   },
   {
-   "e": "⚫",
+   "e": "🖋️",
    "g": [
     "#0d5c66",
     "#F6A609"
    ],
    "m": "বদনাম করা, কালিমা লেপন করা",
-   "enMeaning": "to attack someone's reputation unfairly; saying bad things to make others think less of them",
-   "memo": "Denigrate-এর ‘নিগ্র’ অংশে কালো রঙের ইঙ্গিত — কারো নামে কালি মাখানোই denigrate।",
-   "p": "ডেনিগ্রেট",
+   "enMeaning": "to attack someone's reputation",
+   "memo": "কারো নামের পাশে কালির দাগ লাগানো — বদনাম করে ছোট করাই denigrate।",
    "s": "Do not denigrate others to look good.",
    "sb": "নিজেকে ভালো দেখাতে অন্যকে বদনাম কোরো না।",
    "w": "Denigrate",
@@ -3659,9 +3586,8 @@
     "#2a9d8f"
    ],
    "m": "উপহাস করা, ঠাট্টা করা",
-   "enMeaning": "to laugh at someone with contempt; mocking them as silly or worthless",
-   "memo": "De + ride — কাউকে নিয়ে ঠাট্টার ‘রাইড’ নেওয়াই deride।",
-   "p": "ডিরাইড",
+   "enMeaning": "to mock with contempt",
+   "memo": "মুখ টিপে হেসে ঠাট্টা করা — উপহাস করাই deride।",
    "s": "They derided his idea.",
    "sb": "তারা তার ধারণা নিয়ে উপহাস করল।",
    "w": "Deride",
@@ -3703,15 +3629,14 @@
    ]
   },
   {
-   "e": "📑",
+   "e": "📋",
    "g": [
     "#0a4d56",
     "#e76f51"
    ],
    "m": "মৌলিক নয়, অন্যের থেকে নেওয়া",
-   "enMeaning": "not original, copied from something else; made by taking ideas from another work",
-   "memo": "Derive (উৎপন্ন হওয়া) থেকে derivative — অন্য থেকে derive করা, নিজের তৈরি নয়।",
-   "p": "ডেরিভেটিভ",
+   "enMeaning": "not original",
+   "memo": "আসল ছবি নয়, তার ফটোকপি — অন্যের থেকে নেওয়া, মৌলিক নয়, সেটাই derivative।",
    "s": "His work is derivative, not original.",
    "sb": "তার কাজ মৌলিক নয়, অন্যের থেকে নেওয়া।",
    "w": "Derivative",
@@ -3759,9 +3684,8 @@
     "#f4a261"
    ],
    "m": "শুকিয়ে ফেলা",
-   "enMeaning": "to dry something completely; all the water or moisture is removed",
-   "memo": "‘দেশি কাঠ’ রোদে শুকিয়ে খটখটে হয়ে যায় — desiccate মানেই শুকিয়ে ফেলা।",
-   "p": "ডেসিকেট",
+   "enMeaning": "to dry completely",
+   "memo": "রোদে শুকিয়ে খটখটে হয়ে যাওয়া — পুরোপুরি শুকিয়ে ফেলাই desiccate।",
    "s": "The hot sun desiccated the leaves.",
    "sb": "প্রখর রোদ পাতাগুলো শুকিয়ে ফেলল।",
    "w": "Desiccate",
@@ -3803,15 +3727,14 @@
    ]
   },
   {
-   "e": "🎲",
+   "e": "🌀",
    "g": [
     "#0e6b7a",
     "#ffd166"
    ],
    "m": "লক্ষ্যহীন, এলোমেলো",
-   "enMeaning": "without a clear plan or purpose; jumping from one thing to another at random",
-   "memo": "এদিক-ওদিক লাফিয়ে লাফিয়ে করা লক্ষ্যহীন কাজই desultory।",
-   "p": "ডেসাল্টরি",
+   "enMeaning": "without a clear plan",
+   "memo": "লক্ষ্য ছাড়া এদিক-ওদিক ঘুরে বেড়ানো কাজ — এলোমেলো ও উদ্দেশ্যহীনই desultory।",
    "s": "He made a desultory attempt to study.",
    "sb": "সে এলোমেলোভাবে পড়ার চেষ্টা করল।",
    "w": "Desultory",
@@ -3853,15 +3776,14 @@
    ]
   },
   {
-   "e": "🚫",
+   "e": "🚔",
    "g": [
     "#083f47",
     "#06d6a0"
    ],
    "m": "বাধা, নিরুৎসাহিত করে এমন জিনিস",
-   "enMeaning": "something that stops people from doing wrong; fear of punishment or loss holds them back",
-   "memo": "Deter মানে থামানো — যা দেখে অপরাধী থেমে যায়, সেটাই deterrent।",
-   "p": "ডিটারেন্ট",
+   "enMeaning": "something that stops wrongdoing",
+   "memo": "রাস্তায় পুলিশ দেখে অপরাধী থেমে গেল — ভয়ে থামিয়ে দেয় এমন বাধাই deterrent।",
    "s": "Strict punishment is a deterrent to crime.",
    "sb": "কঠোর শাস্তি অপরাধের বিরুদ্ধে একটি বাধা।",
    "w": "Deterrent",
@@ -3909,9 +3831,8 @@
     "#ff9e6d"
    ],
    "m": "তীব্র বকাঝকা, কটু সমালোচনা",
-   "enMeaning": "a long, angry speech of blame; bitter words attacking a person or idea",
-   "memo": "Dia + tribe — পুরো tribe-কে ডেকে বকা দেওয়ার মতো তীব্র scolding-ই diatribe।",
-   "p": "ডায়াট্রাইব",
+   "enMeaning": "a long, angry attack in words",
+   "memo": "মেগাফোনে তীব্র বকাঝকা — কটু সমালোচনার ঝড়ই diatribe।",
    "s": "He launched a diatribe against corruption.",
    "sb": "তিনি দুর্নীতির বিরুদ্ধে তীব্র বকাঝকা শুরু করলেন।",
    "w": "Diatribe",
@@ -3959,9 +3880,8 @@
     "#8ecae6"
    ],
    "m": "দুই ভাগে বিভাজন, বিপরীত দুই অংশ",
-   "enMeaning": "a split into two opposite parts; things are divided as this or that, with no middle",
-   "memo": "Di (দুই) + chotomy (কাটা) — দুই টুকরো করে কাটলেই dichotomy।",
-   "p": "ডাইকটমি",
+   "enMeaning": "a split into two opposite parts",
+   "memo": "একটা জিনিস দুই বিপরীত ভাগে কাটা — দুই ভাগে বিভাজনই dichotomy।",
    "s": "There is a dichotomy between theory and practice.",
    "sb": "তত্ত্ব ও প্রয়োগের মধ্যে স্পষ্ট বিভাজন আছে।",
    "w": "Dichotomy",
@@ -4009,9 +3929,8 @@
     "#F6A609"
    ],
    "m": "লজ্জা, সংকোচ, আত্মবিশ্বাসের অভাব",
-   "enMeaning": "shyness and lack of confidence; feeling unsure and holding back from speaking or acting",
-   "memo": "Confidence-এর উল্টো diffidence — confidence কম মানেই সংকোচ।",
-   "p": "ডিফিডেন্স",
+   "enMeaning": "shyness",
+   "memo": "লজ্জায় মুখ লুকিয়ে ফেলা — আত্মবিশ্বাসের অভাবই diffidence।",
    "s": "Her diffidence kept her silent.",
    "sb": "তার সংকোচ তাকে চুপ করে রাখল।",
    "w": "Diffidence",
@@ -4059,9 +3978,8 @@
     "#2a9d8f"
    ],
    "m": "ছড়িয়ে থাকা; বেশি কথায় এলোমেলো",
-   "enMeaning": "spread out over a wide area; also using too many words without a clear point",
-   "memo": "গ্যাসের মতো কথা চারদিকে ছড়িয়ে গেলেই তা diffuse।",
-   "p": "ডিফিউস",
+   "enMeaning": "spread out over a wide area",
+   "memo": "ধোঁয়ার মতো চারদিকে ছড়িয়ে পড়া — ছড়িয়ে থাকাই diffuse।",
    "s": "His diffuse speech bored everyone.",
    "sb": "তার এলোমেলো লম্বা বক্তৃতা সবাইকে বিরক্ত করল।",
    "w": "Diffuse",
@@ -4109,9 +4027,8 @@
     "#e76f51"
    ],
    "m": "মূল বিষয় থেকে সরে যাওয়া",
-   "enMeaning": "wandering away from the main subject; talking about other things before coming back",
-   "memo": "Di + gress (যাওয়া) — মূল পথ থেকে অন্য দিকে যাওয়াই digression।",
-   "p": "ডাইগ্রেশন",
+   "enMeaning": "wandering from the main subject",
+   "memo": "মূল রাস্তা ছেড়ে পাশের গলিতে ঢোকা — প্রসঙ্গ থেকে সরে যাওয়াই digression।",
    "s": "Avoid digression in your essay.",
    "sb": "রচনায় মূল বিষয় থেকে সরে যেয়ো না।",
    "w": "Digression",
@@ -4159,9 +4076,8 @@
     "#f4a261"
    ],
    "m": "শোকগীতি, বিলাপের গান",
-   "enMeaning": "a sad song for the dead; music that expresses grief and mourning",
-   "memo": "Dirge মানেই দুঃখের সুর — কান্নার গানই dirge।",
-   "p": "ডার্জ",
+   "enMeaning": "a sad song for the dead",
+   "memo": "মোমবাতির আলোয় শোকের গান — বিলাপের সুরই dirge।",
    "s": "A dirge was played at the funeral.",
    "sb": "শেষকৃত্যে শোকগীতি বাজানো হলো।",
    "w": "Dirge",
@@ -4203,15 +4119,14 @@
    ]
   },
   {
-   "e": "💡",
+   "e": "👓",
    "g": [
     "#0e6b7a",
     "#ffd166"
    ],
    "m": "ভুল ধারণা দূর করা",
-   "enMeaning": "to free someone from a wrong idea; showing the truth so a false belief goes away",
-   "memo": "Dis + abuse — ভুল ধারণার abuse দূর করাই disabuse।",
-   "p": "ডিসঅ্যাবিউজ",
+   "enMeaning": "to free from a wrong idea",
+   "memo": "চশমা পরতেই ভুল ধারণা পরিষ্কার হলো — ভ্রান্ত ধারণা দূর করাই disabuse।",
    "s": "Let me disabuse you of that idea.",
    "sb": "তোমার সেই ভুল ধারণাটা আমি দূর করে দিই।",
    "w": "Disabuse",
@@ -4259,9 +4174,8 @@
     "#06d6a0"
    ],
    "m": "বিচক্ষণ, সূক্ষ্মভাবে বুঝতে পারে এমন",
-   "enMeaning": "able to notice fine differences and judge well; quickly seeing what is good, true or important",
-   "memo": "Discern মানে আলাদা করে দেখা — ভালো-মন্দ আলাদা করে চেনে যে, সে discerning।",
-   "p": "ডিসার্নিং",
+   "enMeaning": "able to judge fine differences",
+   "memo": "সূক্ষ্ম পার্থক্যও চোখে ধরা পড়ে — বিচক্ষণ দৃষ্টিই discerning।",
    "s": "She has a discerning eye for quality.",
    "sb": "মান বোঝার ব্যাপারে তার বিচক্ষণ চোখ আছে।",
    "w": "Discerning",
@@ -4309,9 +4223,8 @@
     "#ff9e6d"
    ],
    "m": "বেসুরো, পরস্পরবিরোধী",
-   "enMeaning": "not in harmony, clashing with each other; sounds or opinions that do not agree",
-   "memo": "Dis (না) + cord (সুরের তার) — তারে তারে মিল না থাকলেই discordant।",
-   "p": "ডিসকর্ড্যান্ট",
+   "enMeaning": "clashing",
+   "memo": "বেসুরো বেহালার তার — সুরে মিল না থাকাই discordant।",
    "s": "Discordant notes ruined the song.",
    "sb": "বেসুরো সুর গানটা নষ্ট করে দিল।",
    "w": "Discordant",
@@ -4359,9 +4272,8 @@
     "#8ecae6"
    ],
    "m": "বদনাম করা, আস্থা নষ্ট করা",
-   "enMeaning": "to damage trust in a person or idea; making people stop believing or respecting it",
-   "memo": "Dis + credit (সুনাম) — credit কেড়ে নিলেই discredit।",
-   "p": "ডিসক্রেডিট",
+   "enMeaning": "to damage trust in",
+   "memo": "সুনামের গ্রাফ নিচে নেমে গেল — আস্থা নষ্ট করাই discredit।",
    "s": "False news can discredit a person.",
    "sb": "মিথ্যা খবর একজন মানুষের বদনাম করতে পারে।",
    "w": "Discredit",
@@ -4409,9 +4321,8 @@
     "#F6A609"
    ],
    "m": "অমিল, অসঙ্গতি",
-   "enMeaning": "a difference that should not be there; two facts, numbers or stories do not match",
-   "memo": "দুই হিসাব কিছুতেই মেলে না — সেই অমিলটাই discrepancy।",
-   "p": "ডিসক্রেপ্যান্সি",
+   "enMeaning": "a difference that should not exist",
+   "memo": "দুই হিসাব মিলছে না, খুঁজে দেখতে হচ্ছে — অমিলই discrepancy।",
    "s": "There is a discrepancy in the accounts.",
    "sb": "হিসাবের মধ্যে অমিল আছে।",
    "w": "Discrepancy",
@@ -4453,15 +4364,14 @@
    ]
   },
   {
-   "e": "🔹",
+   "e": "🧩",
    "g": [
     "#107C88",
     "#2a9d8f"
    ],
    "m": "আলাদা, পৃথক অংশে বিভক্ত",
-   "enMeaning": "separate and distinct, not joined; each part stands on its own",
-   "memo": "Discrete মানে আলাদা আলাদা টুকরো — জোড়া লাগানো নয়।",
-   "p": "ডিসক্রিট",
+   "enMeaning": "separate and distinct",
+   "memo": "আলাদা আলাদা টুকরো, একটার সঙ্গে আরেকটা জোড়া নয় — পৃথক অংশই discrete।",
    "s": "The course has three discrete parts.",
    "sb": "কোর্সটির তিনটি আলাদা অংশ আছে।",
    "w": "Discrete",
@@ -4509,9 +4419,8 @@
     "#e76f51"
    ],
    "m": "অসৎ, ভান করা, অকপট নয়",
-   "enMeaning": "not honest or sincere; pretending to know less or feel differently than you really do",
-   "memo": "Dis + ingenuous (অকপট) — অকপট নয় মানেই disingenuous।",
-   "p": "ডিসইনজেনিউয়াস",
+   "enMeaning": "not honest or sincere",
+   "memo": "মুখোশ পরে সরল সাজার ভান — অসৎ ভানই disingenuous।",
    "s": "His apology seemed disingenuous.",
    "sb": "তার ক্ষমা চাওয়াটা ভান মনে হলো।",
    "w": "Disingenuous",
@@ -4559,9 +4468,8 @@
     "#f4a261"
    ],
    "m": "নিরপেক্ষ, পক্ষপাতহীন",
-   "enMeaning": "fair and without personal gain; judging without favor to any side",
-   "memo": "Dis + interested — নিজের স্বার্থে interested নয়, তাই নিরপেক্ষ disinterested।",
-   "p": "ডিসইন্টারেস্টেড",
+   "enMeaning": "fair, with no personal gain",
+   "memo": "দাঁড়িপাল্লা সমান, কোনো পক্ষে ঝোঁক নেই — নিরপেক্ষই disinterested।",
    "s": "A judge must be disinterested.",
    "sb": "একজন বিচারককে নিরপেক্ষ হতে হবে।",
    "w": "Disinterested",
@@ -4609,9 +4517,8 @@
     "#ffd166"
    ],
    "m": "অসংলগ্ন, জোড়া ছাড়া",
-   "enMeaning": "not connected smoothly; parts are separated and do not form a clear whole",
-   "memo": "Dis + jointed (জোড়া লাগানো) — জোড়া ছাড়া ছাড়া মানেই disjointed।",
-   "p": "ডিসজয়েন্টেড",
+   "enMeaning": "not connected smoothly",
+   "memo": "হাড়ের জোড়া খুলে আলাদা হয়ে গেছে — অসংলগ্নই disjointed।",
    "s": "His disjointed speech was hard to follow.",
    "sb": "তার অসংলগ্ন বক্তৃতা বোঝা কঠিন ছিল।",
    "w": "Disjointed",
@@ -4659,9 +4566,8 @@
     "#06d6a0"
    ],
    "m": "বাতিল করা, বিবেচনা থেকে বাদ দেওয়া",
-   "enMeaning": "to reject or remove from consideration; deciding something is not important enough to keep",
-   "memo": "Dis + miss — miss করে পাঠিয়ে দেওয়া, মানে বাতিল করে দেওয়াই dismiss।",
-   "p": "ডিসমিস",
+   "enMeaning": "to reject from consideration",
+   "memo": "হাত নেড়ে বিদায় করে দেওয়া — বাতিল করে বাদ দেওয়াই dismiss।",
    "s": "The court dismissed the case.",
    "sb": "আদালত মামলাটি খারিজ করে দিল।",
    "w": "Dismiss",
@@ -4709,9 +4615,8 @@
     "#ff9e6d"
    ],
    "m": "ছোট করা, তুচ্ছ করা",
-   "enMeaning": "to speak of someone as small or worthless; lowering their value in others' eyes",
-   "memo": "Par (সমান) থেকে নামিয়ে ছোট করে দেখানোই disparage।",
-   "p": "ডিসপ্যারেজ",
+   "enMeaning": "to speak of as worthless",
+   "memo": "বুড়ো আঙুল নামিয়ে তুচ্ছ করা — ছোট করে দেখানোই disparage।",
    "s": "Do not disparage his efforts.",
    "sb": "তার প্রচেষ্টাকে তুচ্ছ কোরো না।",
    "w": "Disparage",
@@ -4753,15 +4658,14 @@
    ]
   },
   {
-   "e": "🔀",
+   "e": "🍊",
    "g": [
     "#0d5c66",
     "#8ecae6"
    ],
    "m": "সম্পূর্ণ ভিন্ন, সম্পর্কহীন",
-   "enMeaning": "completely different in kind; things that have little or no connection with each other",
-   "memo": "Separate-এর মতো শোনায় disparate — একেবারে আলাদা ও ভিন্ন।",
-   "p": "ডিসপারেট",
+   "enMeaning": "completely different",
+   "memo": "আপেলের দলে একটা কমলা — একেবারে আলাদা ধরনের জিনিসই disparate।",
    "s": "They came from disparate backgrounds.",
    "sb": "তারা সম্পূর্ণ ভিন্ন পটভূমি থেকে এসেছে।",
    "w": "Disparate",
@@ -4809,9 +4713,8 @@
     "#F6A609"
    ],
    "m": "ভান করা, লুকানো",
-   "enMeaning": "to hide your real feelings or intentions; pretending to be something you are not",
-   "memo": "Semble মানে মনে হওয়া — যা নয় তা মনে হওয়ার ভানই dissemble।",
-   "p": "ডিসেম্বল",
+   "enMeaning": "to hide real feelings",
+   "memo": "আসল অনুভূতি লুকিয়ে অন্য ভান — ভান করে লুকানোই dissemble।",
    "s": "He dissembled his anger with a smile.",
    "sb": "সে হাসি দিয়ে রাগ লুকিয়ে রাখল।",
    "w": "Dissemble",
@@ -4859,9 +4762,8 @@
     "#2a9d8f"
    ],
    "m": "ছড়িয়ে দেওয়া, বিতরণ করা",
-   "enMeaning": "to spread information widely; giving news or ideas to many people, like scattering seeds",
-   "memo": "Seminate মানে বীজ — বীজ ছড়ানোর মতো তথ্য ছড়ানোই disseminate।",
-   "p": "ডিসেমিনেট",
+   "enMeaning": "to spread information widely",
+   "memo": "বীজ ছিটিয়ে দেওয়ার মতো খবর চারদিকে ছড়ানো — ছড়িয়ে দেওয়াই disseminate।",
    "s": "Schools disseminate knowledge.",
    "sb": "বিদ্যালয় জ্ঞান ছড়িয়ে দেয়।",
    "w": "Disseminate",
@@ -4909,9 +4811,8 @@
     "#e76f51"
    ],
    "m": "ভেঙে যাওয়া, বিলুপ্তি; নৈতিক শৈথিল্য",
-   "enMeaning": "breaking apart and coming to an end; also loose morals with no self-control",
-   "memo": "Solution-এ গলে ভেঙে যাওয়ার মতোই dissolution মানে বিলুপ্তি।",
-   "p": "ডিসলিউশন",
+   "enMeaning": "breaking apart and ending",
+   "memo": "বরফ গলে ভেঙে শেষ হয়ে যাওয়া — বিলুপ্তিই dissolution।",
    "s": "The dissolution of the company shocked workers.",
    "sb": "কোম্পানির বিলুপ্তি কর্মীদের অবাক করল।",
    "w": "Dissolution",
@@ -4953,15 +4854,14 @@
    ]
   },
   {
-   "e": "🔊",
+   "e": "🎹",
    "g": [
     "#146c7a",
     "#f4a261"
    ],
    "m": "বেসুর, অমিল, সংঘাত",
-   "enMeaning": "a clash of sounds or ideas; no harmony, things feel uncomfortable together",
-   "memo": "Dis + sonance (শব্দ) — শব্দে শব্দে মিল না থাকলেই dissonance।",
-   "p": "ডিসোনান্স",
+   "enMeaning": "a clash of sounds or ideas",
+   "memo": "পিয়ানোর বেসুরো তার একসঙ্গে বাজছে — সুরে-মতে অমিলই dissonance।",
    "s": "There is dissonance between his words and actions.",
    "sb": "তার কথা ও কাজের মধ্যে অমিল আছে।",
    "w": "Dissonance",
@@ -5009,9 +4909,8 @@
     "#ffd166"
    ],
    "m": "ফুলে ওঠা, প্রসারিত হওয়া",
-   "enMeaning": "to swell out from pressure inside; becoming larger and stretched, like a filled balloon",
-   "memo": "Dis + tend (টানা) — টেনে টেনে ফুলিয়ে বড় করাই distend।",
-   "p": "ডিসটেন্ড",
+   "enMeaning": "to swell out",
+   "memo": "বেলুন ফুলে টানটান হয়ে ওঠা — ফুলে প্রসারিত হওয়াই distend।",
    "s": "His stomach distended after the heavy meal.",
    "sb": "ভারী খাবারের পর তার পেট ফুলে উঠল।",
    "w": "Distend",
@@ -5059,9 +4958,8 @@
     "#06d6a0"
    ],
    "m": "পরিশোধন করা, সার বের করা",
-   "enMeaning": "to purify by heating and cooling; also taking out only the main, essential part",
-   "memo": "‘ডিস্টিল্ড ওয়াটার’ মনে করো — ফোঁটা ফোঁটা করে বিশুদ্ধ করাই distill।",
-   "p": "ডিস্টিল",
+   "enMeaning": "to purify",
+   "memo": "ফোঁটা ফোঁটা করে বিশুদ্ধ পানি — পরিশোধন করে সার বের করাই distill।",
    "s": "We distill water to purify it.",
    "sb": "পানি বিশুদ্ধ করতে আমরা তা পরিশোধন করি।",
    "w": "Distill",
@@ -5109,9 +5007,8 @@
     "#ff9e6d"
    ],
    "m": "ভিন্ন দিকে যাওয়া, আলাদা হওয়া",
-   "enMeaning": "to go in different directions from one point; paths, opinions or lines move apart",
-   "memo": "Di (দুই) + verge — দুই দিকে ছড়িয়ে যাওয়াই diverge; converge-এর উল্টো।",
-   "p": "ডাইভার্জ",
+   "enMeaning": "to go in different directions",
+   "memo": "এক রাস্তা দুই দিকে ভাগ হয়ে গেল — ভিন্ন দিকে যাওয়াই diverge।",
    "s": "The two roads diverge here.",
    "sb": "দুটি রাস্তা এখানে ভিন্ন দিকে গেছে।",
    "w": "Diverge",
@@ -5159,9 +5056,8 @@
     "#8ecae6"
    ],
    "m": "কেড়ে নেওয়া, বঞ্চিত করা",
-   "enMeaning": "to strip away or take away; removing power, rights, clothes or property from someone",
-   "memo": "Vest মানে পোশাক — পোশাক খুলে নেওয়ার মতো ক্ষমতা কেড়ে নেওয়াই divest।",
-   "p": "ডাইভেস্ট",
+   "enMeaning": "to strip away",
+   "memo": "গায়ের কোট খুলে নেওয়ার মতো ক্ষমতা কেড়ে নেওয়া — বঞ্চিত করাই divest।",
    "s": "He was divested of his power.",
    "sb": "তাকে ক্ষমতা থেকে বঞ্চিত করা হলো।",
    "w": "Divest",
@@ -5209,9 +5105,8 @@
     "#F6A609"
    ],
    "m": "লিখিত প্রমাণ দেওয়া, নথিভুক্ত করা",
-   "enMeaning": "to provide written proof; recording facts with papers or evidence to support them",
-   "memo": "Document মানেই কাগজ — কাগজে প্রমাণ রাখাই document করা।",
-   "p": "ডকুমেন্ট",
+   "enMeaning": "to provide written proof",
+   "memo": "কাগজে লিখিত প্রমাণ রেখে দেওয়া — নথিভুক্ত করাই document।",
    "s": "Please document every expense.",
    "sb": "প্রতিটি খরচ নথিভুক্ত করো।",
    "w": "Document",
@@ -5259,9 +5154,8 @@
     "#2a9d8f"
    ],
    "m": "মতান্ধ, নিজের মতই ঠিক এমন",
-   "enMeaning": "insisting your opinion is the only truth; refusing to accept doubt or other views",
-   "memo": "Dog + matic — কুকুর যেমন হাড় ছাড়ে না, dogmatic মানুষ নিজের মত ছাড়ে না।",
-   "p": "ডগম্যাটিক",
+   "enMeaning": "insisting only your opinion is true",
+   "memo": "কুকুর যেমন হাড় ছাড়ে না, নিজের মত ছাড়ে না — মতান্ধই dogmatic।",
    "s": "He is dogmatic about his beliefs.",
    "sb": "সে তার বিশ্বাস নিয়ে মতান্ধ।",
    "w": "Dogmatic",
@@ -5309,9 +5203,8 @@
     "#e76f51"
    ],
    "m": "ঘুমন্ত, সুপ্ত, নিষ্ক্রিয়",
-   "enMeaning": "sleeping or inactive for now; alive but not active, it may wake up later",
-   "memo": "Dormitory-র dorm মানে ঘুমানোর জায়গা — ঘুমিয়ে থাকার মতো সুপ্তই dormant।",
-   "p": "ডরম্যান্ট",
+   "enMeaning": "inactive for now",
+   "memo": "ঘুমিয়ে আছে, এখন নিষ্ক্রিয় — সুপ্ত অবস্থাই dormant।",
    "s": "The volcano has been dormant for years.",
    "sb": "আগ্নেয়গিরিটি বহু বছর ধরে সুপ্ত আছে।",
    "w": "Dormant",
@@ -5359,9 +5252,8 @@
     "#f4a261"
    ],
    "m": "সহজে ঠকে এমন লোক",
-   "enMeaning": "a person who is easily fooled; others can cheat or trick him without difficulty",
-   "memo": "Dupe শুনতে ‘ডুব’ — সহজে ডুবিয়ে ঠকানো যায় যাকে, সে dupe।",
-   "p": "ডিউপ",
+   "enMeaning": "a person easily fooled",
+   "memo": "টোপ গিলে ফেলা মাছের মতো সহজে ঠকে — সহজে প্রতারিত লোকই dupe।",
    "s": "He was a dupe in their clever plan.",
    "sb": "তাদের চালাক পরিকল্পনায় সে সহজে ঠকে গেল।",
    "w": "Dupe",
@@ -5409,9 +5301,8 @@
     "#ffd166"
    ],
    "m": "উচ্ছ্বসিত, উদ্দীপনায় ভরপুর",
-   "enMeaning": "full of energy and excitement; cheerful enthusiasm that bubbles over",
-   "memo": "Boil-এর মতো — ফুটন্ত পানির মতো উচ্ছ্বাস ফুটে উঠলেই ebullient।",
-   "p": "ইবালিয়েন্ট",
+   "enMeaning": "full of energy and excitement",
+   "memo": "উৎসবের মতো উচ্ছ্বাস ফুটে উঠছে — উদ্দীপনায় ভরপুরই ebullient।",
    "s": "She was ebullient after winning.",
    "sb": "জেতার পর সে উচ্ছ্বাসে ভরপুর ছিল।",
    "w": "Ebullient",
@@ -5453,15 +5344,14 @@
    ]
   },
   {
-   "e": "🧺",
+   "e": "🎨",
    "g": [
     "#083f47",
     "#06d6a0"
    ],
    "m": "নানা উৎস থেকে বেছে নেওয়া",
-   "enMeaning": "chosen from many different sources; taking the best parts from various styles or ideas",
-   "memo": "Collect-এর মতো শোনায় — এখান-ওখান থেকে collect করে বানানোই eclectic।",
-   "p": "ইক্লেক্টিক",
+   "enMeaning": "chosen from many sources",
+   "memo": "নানা রঙের প্যালেট থেকে বেছে বেছে নেওয়া — নানা উৎস থেকে বাছাই করাই eclectic।",
    "s": "His taste in music is eclectic.",
    "sb": "সংগীতে তার রুচি নানা ধরনের থেকে বেছে নেওয়া।",
    "w": "Eclectic",
@@ -5509,9 +5399,8 @@
     "#ff9e6d"
    ],
    "m": "কার্যকারিতা, ফল দেওয়ার ক্ষমতা",
-   "enMeaning": "power to produce the desired result; how well something actually works",
-   "memo": "Effect থেকে efficacy — effect দেওয়ার ক্ষমতাই efficacy।",
-   "p": "এফিকেসি",
+   "enMeaning": "power to produce a result",
+   "memo": "ওষুধটা কাজ করল কিনা — ফল দেওয়ার ক্ষমতাই efficacy।",
    "s": "The efficacy of this medicine is proven.",
    "sb": "এই ওষুধের কার্যকারিতা প্রমাণিত।",
    "w": "Efficacy",
@@ -5553,15 +5442,14 @@
    ]
   },
   {
-   "e": "🫣",
+   "e": "😏",
    "g": [
     "#0d5c66",
     "#8ecae6"
    ],
    "m": "নির্লজ্জ সাহস, বেহায়াপনা",
-   "enMeaning": "shameless boldness; daring to do or say something rude without embarrassment",
-   "memo": "Ef + front — সবার front-এ দাঁড়িয়ে নির্লজ্জভাবে বলাই effrontery।",
-   "p": "ইফ্রান্টারি",
+   "enMeaning": "shameless boldness",
+   "memo": "সবার সামনে নির্লজ্জভাবে দাঁড়িয়ে বলা — বেহায়া সাহসই effrontery।",
    "s": "He had the effrontery to lie to the teacher.",
    "sb": "শিক্ষকের কাছে মিথ্যা বলার নির্লজ্জ সাহস তার ছিল।",
    "w": "Effrontery",
@@ -5603,15 +5491,14 @@
    ]
   },
   {
-   "e": "🕊️",
+   "e": "🪦",
    "g": [
     "#0d5c66",
     "#F6A609"
    ],
    "m": "শোকের কবিতা বা গান",
-   "enMeaning": "a sad poem or song for someone who has died; it expresses sorrow and mourning",
-   "memo": "এলি + জি — জি আর নেই, তাই তাঁর স্মরণে শোকের কবিতা, সেটাই elegy।",
-   "p": "এলিজি",
+   "enMeaning": "a sad poem for the dead",
+   "memo": "কবরের পাশে শোকের কবিতা পড়া হচ্ছে — মৃতের স্মরণে শোকগীতিই elegy।",
    "s": "The poet wrote an elegy for his friend.",
    "sb": "কবি তাঁর বন্ধুর জন্য একটি শোকের কবিতা লিখলেন।",
    "w": "Elegy",
@@ -5659,9 +5546,8 @@
     "#2EC4B6"
    ],
    "m": "আলোচনা করে বের করে আনা",
-   "enMeaning": "to bring out information or a response from someone, usually by asking questions or discussing",
-   "memo": "ইলি, সিট থেকে উঠে প্রশ্ন করো — আলোচনা করে সত্যিটা বের করে আনাই elicit।",
-   "p": "ইলিসিট",
+   "enMeaning": "to draw out a response",
+   "memo": "প্রশ্ন করে করে মনের কথা বের করে আনা — elicit মানেই তাই।",
    "s": "Good questions can elicit honest answers.",
    "sb": "ভালো প্রশ্ন সৎ উত্তর বের করে আনতে পারে।",
    "w": "Elicit",
@@ -5703,15 +5589,14 @@
    ]
   },
   {
-   "e": "✨",
+   "e": "🎀",
    "g": [
     "#0B4F6C",
     "#107C88"
    ],
    "m": "সাজানো; গল্প বাড়িয়ে রঙ চড়ানো",
-   "enMeaning": "to make something more attractive by adding details; also, to make a story more interesting by adding extra, often untrue, details",
-   "memo": "Em + bell + ish — ঘণ্টা বাজিয়ে সাজিয়ে-গুছিয়ে বললেই embellish, গল্পে বাড়তি রঙ!",
-   "p": "এমবেলিশ",
+   "enMeaning": "to add extra details to a story",
+   "memo": "সাধারণ গল্পে ফিতা-রঙ চড়িয়ে সাজানো — বাড়িয়ে রঙ চড়ানোই embellish।",
    "s": "He embellished the story with extra details.",
    "sb": "সে বাড়তি বিবরণ দিয়ে গল্পটায় রঙ চড়াল।",
    "w": "Embellish",
@@ -5759,9 +5644,8 @@
     "#F6A609"
    ],
    "m": "অভিজ্ঞতার ওপর ভিত্তি করে",
-   "enMeaning": "based on real experience, observation or experiment, not just on theory or ideas",
-   "memo": "Empire চালানোর অভিজ্ঞতা থেকে শেখা — বইয়ের কথা নয়, অভিজ্ঞতাই empirical।",
-   "p": "এমপিরিক্যাল",
+   "enMeaning": "based on observation or experience",
+   "memo": "বইয়ের কথা নয়, পরীক্ষা করে দেখা ফল — অভিজ্ঞতা-পর্যবেক্ষণভিত্তিকই empirical।",
    "s": "The theory needs empirical evidence.",
    "sb": "তত্ত্বটির জন্য অভিজ্ঞতালব্ধ প্রমাণ দরকার।",
    "w": "Empirical",
@@ -5803,15 +5687,14 @@
    ]
   },
   {
-   "e": "🏃",
+   "e": "🏅",
    "g": [
     "#14532D",
     "#107C88"
    ],
    "m": "অনুকরণ করা; সমকক্ষ হতে চেষ্টা করা",
-   "enMeaning": "to copy someone you admire and try to be as good as them, or even better",
-   "memo": "এ মিউ, লেট করো না — হিরোকে নকল করে তার মতো হতে চেষ্টাই emulate।",
-   "p": "এমিউলেট",
+   "enMeaning": "to copy and try to equal",
+   "memo": "চ্যাম্পিয়নের মতো হতে তার পথ অনুসরণ করা — অনুকরণ করে সমকক্ষ হওয়ার চেষ্টাই emulate।",
    "s": "Young players emulate their heroes.",
    "sb": "তরুণ খেলোয়াড়রা তাদের হিরোদের অনুকরণ করে।",
    "w": "Emulate",
@@ -5859,9 +5742,8 @@
     "#7FB069"
    ],
    "m": "নির্দিষ্ট এলাকা বা জনগোষ্ঠীর মধ্যে প্রচলিত",
-   "enMeaning": "regularly found in a particular place or among a particular group of people; it belongs to that area or group",
-   "memo": "En + demi + c — ডেমি-দেশে আটকে থাকা রোগ, নির্দিষ্ট এলাকাতেই endemic।",
-   "p": "এনডেমিক",
+   "enMeaning": "regularly found in one place",
+   "memo": "এই এলাকাতেই প্রতি বছর মশার রোগ ফিরে আসে — নির্দিষ্ট এলাকায় প্রচলিতই endemic।",
    "s": "Malaria is endemic in this region.",
    "sb": "এই অঞ্চলে ম্যালেরিয়া স্থানীয়ভাবে প্রচলিত।",
    "w": "Endemic",
@@ -5909,9 +5791,8 @@
     "#62B6CB"
    ],
    "m": "দুর্বল করে দেওয়া",
-   "enMeaning": "to make someone feel very weak and without energy or strength",
-   "memo": "E + nerve + ate — নার্ভ খেয়ে ফেললে শক্তি শেষ, enervate মানে দুর্বল করা।",
-   "p": "এনারভেট",
+   "enMeaning": "to make very weak",
+   "memo": "গরমে শরীরের সব শক্তি শেষ — দুর্বল করে দেওয়াই enervate।",
    "s": "The heat enervated the workers.",
    "sb": "গরমে শ্রমিকরা দুর্বল হয়ে পড়ল।",
    "w": "Enervate",
@@ -5959,9 +5840,8 @@
     "#FF8C42"
    ],
    "m": "সৃষ্টি করা; জন্ম দেওয়া",
-   "enMeaning": "to cause something to exist or happen; to produce a feeling, situation or result",
-   "memo": "En + gender — জন্মের সঙ্গে যোগ, engender মানে কিছু সৃষ্টি করা।",
-   "p": "এনজেন্ডার",
+   "enMeaning": "to cause something to exist or happen",
+   "memo": "বীজ থেকে নতুন গাছের জন্ম — সৃষ্টি করাই engender।",
    "s": "Kindness engenders trust.",
    "sb": "দয়া বিশ্বাসের জন্ম দেয়।",
    "w": "Engender",
@@ -6009,9 +5889,8 @@
     "#F6A609"
    ],
    "m": "বাড়ানো; উন্নত করা",
-   "enMeaning": "to improve something or make it better, stronger or more valuable",
-   "memo": "হ্যান্স বাড়িয়ে দিল মান — enhance মানে বাড়ানো বা উন্নত করা।",
-   "p": "এনহ্যান্স",
+   "enMeaning": "to improve or increase",
+   "memo": "মান বাড়িয়ে আরও ভালো করা — উন্নত করাই enhance।",
    "s": "Exercise can enhance your mood.",
    "sb": "ব্যায়াম তোমার মেজাজ ভালো করতে পারে।",
    "w": "Enhance",
@@ -6059,9 +5938,8 @@
     "#2EC4B6"
    ],
    "m": "ক্ষণস্থায়ী; অল্পক্ষণের",
-   "enMeaning": "lasting for a very short time; it disappears quickly, like happiness or fame that does not stay long",
-   "memo": "এ ফে-মেরাল ফুল — ফুটেই ঝরে যায়, ephemeral মানেই ক্ষণস্থায়ী।",
-   "p": "ইফেমেরাল",
+   "enMeaning": "lasting a very short time",
+   "memo": "ফুল ফুটেই ঝরে যায় — ক্ষণস্থায়ীই ephemeral।",
    "s": "Fame can be ephemeral.",
    "sb": "খ্যাতি ক্ষণস্থায়ী হতে পারে।",
    "w": "Ephemeral",
@@ -6109,9 +5987,8 @@
     "#107C88"
    ],
    "m": "মনের শান্তভাব; ধীরস্থিরতা",
-   "enMeaning": "a calm and steady mind, especially in a difficult or stressful situation; you do not get upset easily",
-   "memo": "Equal + animity — মন সবসময় সমান শান্ত, সেটাই equanimity।",
-   "p": "ইকুয়ানিমিটি",
+   "enMeaning": "a calm, steady mind",
+   "memo": "ঝড়ের মাঝেও মন শান্ত — ধীরস্থিরতাই equanimity।",
    "s": "She faced the crisis with equanimity.",
    "sb": "সে ধীরস্থিরভাবে সংকটের মুখোমুখি হলো।",
    "w": "Equanimity",
@@ -6159,9 +6036,8 @@
     "#F6A609"
    ],
    "m": "মিথ্যা বলা; সত্য লুকিয়ে বিভ্রান্ত করা",
-   "enMeaning": "to speak in a confusing way on purpose to hide the truth or avoid giving a clear answer",
-   "memo": "Equi + vocate — দুই দিকে কথা ঘোরানো, সত্য লুকানোই equivocate।",
-   "p": "ইকুইভোকেট",
+   "enMeaning": "to speak unclearly to hide the truth",
+   "memo": "দুই দিকে কথা ঘুরিয়ে সত্য লুকানো — বিভ্রান্ত করাই equivocate।",
    "s": "Do not equivocate; give a clear answer.",
    "sb": "কথা ঘোরাবে না; স্পষ্ট উত্তর দাও।",
    "w": "Equivocate",
@@ -6209,9 +6085,8 @@
     "#107C88"
    ],
    "m": "পণ্ডিত; বিদ্বান",
-   "enMeaning": "having a lot of knowledge from reading and studying; very learned and scholarly",
-   "memo": "এ রুটি-ডাইট — বই রুটির মতো খেয়ে খেয়ে পণ্ডিত, erudite!",
-   "p": "এরুডাইট",
+   "enMeaning": "very learned",
+   "memo": "বইয়ের পাহাড় পড়ে পণ্ডিত — বিদ্বানই erudite।",
    "s": "He is an erudite professor.",
    "sb": "তিনি একজন পণ্ডিত অধ্যাপক।",
    "w": "Erudite",
@@ -6259,9 +6134,8 @@
     "#7FB069"
    ],
    "m": "দুর্বোধ্য; অল্প কয়েকজনের জানা",
-   "enMeaning": "very difficult to understand and known only to a small group of people with special knowledge",
-   "memo": "Eso + teric — ভেতরের গোপন কথা, শুধু বাছাই করা কয়েকজনই বোঝে, esoteric।",
-   "p": "এসোটেরিক",
+   "enMeaning": "known only to a small group",
+   "memo": "তালাবদ্ধ গোপন জ্ঞান, অল্প কয়েকজনই জানে — দুর্বোধ্যই esoteric।",
    "s": "The book contains esoteric ideas.",
    "sb": "বইটিতে দুর্বোধ্য ধারণা রয়েছে।",
    "w": "Esoteric",
@@ -6309,9 +6183,8 @@
     "#62B6CB"
    ],
    "m": "প্রশংসাবাণী, বিশেষত মৃত্যুর পর",
-   "enMeaning": "a speech or piece of writing that praises someone highly, especially after their death",
-   "memo": "Eu = ভালো + logy = কথা — ভালো কথা বলে প্রশংসা করাই eulogy।",
-   "p": "ইউলজি",
+   "enMeaning": "a speech praising someone, especially after death",
+   "memo": "মঞ্চে দাঁড়িয়ে প্রশংসাবাণী — বিশেষত মৃতের প্রশংসাই eulogy।",
    "s": "He gave a eulogy at the funeral.",
    "sb": "তিনি জানাজায়/অন্ত্যেষ্টিতে প্রশংসাবাণী দিলেন।",
    "w": "Eulogy",
@@ -6353,15 +6226,14 @@
    ]
   },
   {
-   "e": "🕊️",
+   "e": "🍯",
    "g": [
     "#107C88",
     "#FF8C42"
    ],
    "m": "অপ্রিয় কথার নরম বিকল্প",
-   "enMeaning": "a softer or nicer word used instead of a harsh or unpleasant word; for example, saying 'passed away' instead of 'died'",
-   "memo": "Eu = ভালো + phemism = কথা — কড়া কথাকে নরম করে বলাই euphemism।",
-   "p": "ইউফেমিজম",
+   "enMeaning": "a softer word for a harsh one",
+   "memo": "কড়া কথায় মধু মাখিয়ে নরম করে বলা — অপ্রিয় কথার নরম বিকল্পই euphemism।",
    "s": "'Passed away' is a euphemism for 'died'.",
    "sb": "'মারা গেছেন'-এর নরম বিকল্প হলো 'চলে গেছেন'।",
    "w": "Euphemism",
@@ -6409,9 +6281,8 @@
     "#F6A609"
    ],
    "m": "আরও খারাপ করা; তিক্ত করা",
-   "enMeaning": "to make a bad situation, problem or feeling even worse",
-   "memo": "Ex + acerbate — অ্যাসিড ঢেলে জ্বালা বাড়ানোর মতো, অবস্থা আরও খারাপ করা।",
-   "p": "এক্স্যাসারবেট",
+   "enMeaning": "to make a bad situation worse",
+   "memo": "জ্বলন্ত আগুনে আরও তেল ঢালা — অবস্থা আরও খারাপ করাই exacerbate।",
    "s": "Stress can exacerbate the pain.",
    "sb": "মানসিক চাপ ব্যথা আরও বাড়িয়ে দিতে পারে।",
    "w": "Exacerbate",
@@ -6459,9 +6330,8 @@
     "#2EC4B6"
    ],
    "m": "দোষ থেকে মুক্ত করা",
-   "enMeaning": "to prove or show that someone is not guilty or not to blame for something",
-   "memo": "Ex + culpa (দোষ) — দোষ বের করে দেওয়া, exculpate মানে নির্দোষ প্রমাণ করা।",
-   "p": "এক্সকালপেট",
+   "enMeaning": "to prove someone not guilty",
+   "memo": "আদালতে নির্দোষ প্রমাণিত — দোষ থেকে মুক্তিই exculpate।",
    "s": "The evidence exculpated him.",
    "sb": "প্রমাণ তাকে দোষ থেকে মুক্ত করল।",
    "w": "Exculpate",
@@ -6509,9 +6379,8 @@
     "#107C88"
    ],
    "m": "জরুরি অবস্থা; জরুরি প্রয়োজন",
-   "enMeaning": "an urgent situation or pressing need that requires immediate action or attention",
-   "memo": "Exi + gency — এজেন্সি থেকে জরুরি ডাক, exigency মানেই জরুরি অবস্থা।",
-   "p": "এক্সিজেন্সি",
+   "enMeaning": "an urgent need",
+   "memo": "সাইরেন বাজছে, জরুরি ব্যবস্থা চাই — জরুরি অবস্থাই exigency।",
    "s": "We must act in this exigency.",
    "sb": "এই জরুরি অবস্থায় আমাদের ব্যবস্থা নিতেই হবে।",
    "w": "Exigency",
@@ -6553,15 +6422,14 @@
    ]
   },
   {
-   "e": "🔮",
+   "e": "📈",
    "g": [
     "#107C88",
     "#F6A609"
    ],
    "m": "অনুমান করে এগিয়ে বলা; প্রক্ষেপণ",
-   "enMeaning": "guessing what will happen in the future by using known facts and extending the pattern forward",
-   "memo": "Extra + polation — বাড়তি টেনে ভবিষ্যৎ অনুমান করাই extrapolation।",
-   "p": "এক্সট্রাপোলেশন",
+   "enMeaning": "predicting from known facts",
+   "memo": "গ্রাফের রেখা বাড়িয়ে ভবিষ্যৎ আন্দাজ করা — জানা তথ্য থেকে অনুমানই extrapolation।",
    "s": "This forecast is based on extrapolation.",
    "sb": "এই পূর্বাভাস অনুমানের ওপর ভিত্তি করে করা।",
    "w": "Extrapolation",
@@ -6609,9 +6477,8 @@
     "#107C88"
    ],
    "m": "রসিকতাপূর্ণ, প্রায়ই অনুপযুক্ত সময়ে",
-   "enMeaning": "trying to be funny or joking, often at a serious or inappropriate time when it is not suitable",
-   "memo": "Face + tious — মুখে হাসি নিয়ে মজা করা, facetious মানে রসিক।",
-   "p": "ফ্যাসিশাস",
+   "enMeaning": "joking at a serious time",
+   "memo": "গম্ভীর মুহূর্তে মুচকি হেসে রসিকতা — অনুপযুক্ত মজাই facetious।",
    "s": "He made a facetious remark.",
    "sb": "সে একটি রসিকতাপূর্ণ মন্তব্য করল।",
    "w": "Facetious",
@@ -6659,9 +6526,8 @@
     "#7FB069"
    ],
    "m": "সহজ করা; ঘটাতে সাহায্য করা",
-   "enMeaning": "to make something easier or help it happen more smoothly",
-   "memo": "Facility দিলে কাজ সহজ হয় — facilitate মানেই সহজ করা।",
-   "p": "ফ্যাসিলিটেট",
+   "enMeaning": "to make easier",
+   "memo": "রাস্তা মসৃণ করে যাত্রা সহজ করা — সহজ করে দেওয়াই facilitate।",
    "s": "The new road will facilitate trade.",
    "sb": "নতুন রাস্তাটি বাণিজ্য সহজ করবে।",
    "w": "Facilitate",
@@ -6703,15 +6569,14 @@
    ]
   },
   {
-   "e": "❌",
+   "e": "🧩",
    "g": [
     "#1B4965",
     "#62B6CB"
    ],
    "m": "ভুল; বিভ্রান্তিকর",
-   "enMeaning": "based on a wrong idea or false reasoning; it seems true but actually misleads you",
-   "memo": "Fall + acious — পড়ে যাওয়া যুক্তি, fallacious মানেই ভুল ও বিভ্রান্তিকর।",
-   "p": "ফ্যালেশাস",
+   "enMeaning": "based on false reasoning",
+   "memo": "ভুল টুকরো জোড়া দেওয়া যুক্তি — ভিত্তি ভুল হলেই fallacious।",
    "s": "That is a fallacious argument.",
    "sb": "ওটি একটি ভুল যুক্তি।",
    "w": "Fallacious",
@@ -6759,9 +6624,8 @@
     "#FF8C42"
    ],
    "m": "নির্বোধ; বোকা অথচ আত্মতুষ্ট",
-   "enMeaning": "very foolish and silly, yet feeling pleased with yourself as if you are clever",
-   "memo": "Fat + uous — মাথায় চর্বি, বুদ্ধি নেই, তবু নিজেকে নিয়ে খুশি — fatuous।",
-   "p": "ফ্যাচুয়াস",
+   "enMeaning": "foolish yet self-satisfied",
+   "memo": "বোকা হয়েও নিজেকে নিয়ে খুব খুশি — আত্মতুষ্ট নির্বোধই fatuous।",
    "s": "It was a fatuous comment.",
    "sb": "ওটি ছিল একটি নির্বোধ মন্তব্য।",
    "w": "Fatuous",
@@ -6803,15 +6667,14 @@
    ]
   },
   {
-   "e": "🦌",
+   "e": "🙇",
    "g": [
     "#0d5c66",
     "#F6A609"
    ],
    "m": "তোষামোদ করে খুশি করার চেষ্টা",
-   "enMeaning": "trying too hard to please someone powerful by praising them excessively and behaving in a servile way",
-   "memo": "Fawn হরিণশাবকের মতো লেজ নেড়ে তোষামোদ করাই fawning।",
-   "p": "ফনিং",
+   "enMeaning": "flattering to please someone",
+   "memo": "বসের সামনে মাথা নুইয়ে তোষামোদ করা — খুশি করতে বাড়াবাড়িই fawning।",
    "s": "He gave a fawning smile to the boss.",
    "sb": "সে বসের দিকে তোষামোদি হাসি দিল।",
    "w": "Fawning",
@@ -6859,9 +6722,8 @@
     "#2EC4B6"
    ],
    "m": "যথাযথ; সুন্দরভাবে প্রকাশিত",
-   "enMeaning": "very suitable and well chosen; expressed in a pleasing and appropriate way",
-   "memo": "Felici = সুখী — ঠিক শব্দ বাছলে সবাই খুশি, felicitous মানে যথাযথ।",
-   "p": "ফেলিসিটাস",
+   "enMeaning": "very suitable and well chosen",
+   "memo": "ঠিক শব্দটা ঠিক জায়গায় বসল — যথাযথ প্রকাশই felicitous।",
    "s": "She chose a felicitous phrase.",
    "sb": "সে একটি যথাযথ বাক্যাংশ বেছে নিল।",
    "w": "Felicitous",
@@ -6909,9 +6771,8 @@
     "#107C88"
    ],
    "m": "তীব্র আবেগ; উদ্দীপনা",
-   "enMeaning": "very strong and intense feeling or enthusiasm for something you believe in",
-   "memo": "Fever-এর মতো জ্বলন্ত আবেগ — fervor মানে তীব্র উদ্দীপনা।",
-   "p": "ফার্ভার",
+   "enMeaning": "intense enthusiasm",
+   "memo": "বুকের ভিতর জ্বলন্ত আবেগ — তীব্র উদ্দীপনাই fervor।",
    "s": "They sang with great fervor.",
    "sb": "তারা প্রবল উদ্দীপনা নিয়ে গান গাইল।",
    "w": "Fervor",
@@ -6959,9 +6820,8 @@
     "#F6A609"
    ],
    "m": "ঝিমিয়ে পড়া; দুর্বল হয়ে আসা",
-   "enMeaning": "to become weaker or lose strength and energy; to droop or slow down",
-   "memo": "হাওয়া না থাকলে পতাকা (flag) ঝুলে পড়ে — flag মানে দুর্বল হয়ে আসা।",
-   "p": "ফ্ল্যাগ",
+   "enMeaning": "to become weaker",
+   "memo": "হাওয়া না থাকলে পতাকা ঝুলে পড়ে — দুর্বল হয়ে আসাই flag।",
    "s": "His energy began to flag.",
    "sb": "তার শক্তি ঝিমিয়ে আসতে শুরু করল।",
    "w": "Flag",
@@ -7009,9 +6869,8 @@
     "#107C88"
    ],
    "m": "অনভিজ্ঞ; নতুন",
-   "enMeaning": "new and inexperienced; just starting to learn or develop, like a young bird learning to fly",
-   "memo": "পাখির ছানা সবে উড়তে শিখছে — fledgling মানেই অনভিজ্ঞ নতুন।",
-   "p": "ফ্লেজলিং",
+   "enMeaning": "new and inexperienced",
+   "memo": "সবে ডিম ফুটে বেরোনো ছানা — অনভিজ্ঞ নতুনই fledgling।",
    "s": "He is a fledgling writer.",
    "sb": "সে একজন অনভিজ্ঞ লেখক।",
    "w": "Fledgling",
@@ -7059,9 +6918,8 @@
     "#7FB069"
    ],
    "m": "অমান্য করা; তুচ্ছ করা",
-   "enMeaning": "to openly disobey or show no respect for a rule, law or tradition",
-   "memo": "Fl + out — নিয়মকে বাইরে ছুড়ে ফেলা, flout মানে অমান্য করা।",
-   "p": "ফ্লাউট",
+   "enMeaning": "to openly disobey a rule",
+   "memo": "নিয়মের সাইনবোর্ড অমান্য করে এগিয়ে যাওয়া — তুচ্ছ করে অমান্যই flout।",
    "s": "Do not flout the rules.",
    "sb": "নিয়ম অমান্য করো না।",
    "w": "Flout",
@@ -7103,15 +6961,14 @@
    ]
   },
   {
-   "e": "🌪️",
+   "e": "🔥",
    "g": [
     "#1B4965",
     "#62B6CB"
    ],
    "m": "উসকে দেওয়া; ঝামেলা সৃষ্টি করা",
-   "enMeaning": "to stir up trouble, anger or violent feelings among people; to encourage bad behaviour to grow",
-   "memo": "Foam-এর ফেনা তোলার মতো ঝামেলা পাকানোই foment।",
-   "p": "ফোমেন্ট",
+   "enMeaning": "to stir up trouble",
+   "memo": "আগুনে ফুঁ দিয়ে ঝামেলা বাড়ানো — উসকে দিয়ে অশান্তি সৃষ্টিই foment।",
    "s": "They fomented unrest in the city.",
    "sb": "তারা শহরে অশান্তি উসকে দিল।",
    "w": "Foment",
@@ -7159,9 +7016,8 @@
     "#FF8C42"
    ],
    "m": "আগেই ব্যবস্থা নিয়ে ঠেকানো",
-   "enMeaning": "to prevent something bad from happening by taking action before it occurs",
-   "memo": "Fore = আগে + stall = থামানো — আগেই থামিয়ে দেওয়াই forestall।",
-   "p": "ফরস্টল",
+   "enMeaning": "to prevent by acting early",
+   "memo": "বিপদ আসার আগেই ঢাল তুলে ঠেকানো — আগাম ব্যবস্থায় প্রতিরোধই forestall।",
    "s": "We acted early to forestall a crisis.",
    "sb": "সংকট ঠেকাতে আমরা আগেই ব্যবস্থা নিলাম।",
    "w": "Forestall",
@@ -7209,9 +7065,8 @@
     "#F6A609"
    ],
    "m": "মিতব্যয়িতা; সাশ্রয়",
-   "enMeaning": "being careful with money and resources; spending little and avoiding waste",
-   "memo": "টাকা ফুরানোর ভয়ে হিসাব করে খরচ — frugality মানেই মিতব্যয়িতা।",
-   "p": "ফ্রুগ্যালিটি",
+   "enMeaning": "careful spending",
+   "memo": "মাটির ব্যাংকে হিসাব করে সঞ্চয় — মিতব্যয়িতাই frugality।",
    "s": "Frugality helped her save money.",
    "sb": "মিতব্যয়িতা তাকে টাকা সঞ্চয়ে সাহায্য করল।",
    "w": "Frugality",
@@ -7253,15 +7108,14 @@
    ]
   },
   {
-   "e": "🕳️",
+   "e": "🪣",
    "g": [
     "#107C88",
     "#2EC4B6"
    ],
    "m": "ব্যর্থ; অর্থহীন",
-   "enMeaning": "useless and pointless; it will not succeed or produce any good result, no matter how hard you try",
-   "memo": "Fu + tile — টাইলসে পানি ঢালার মতো ব্যর্থ চেষ্টা, futile।",
-   "p": "ফিউটাইল",
+   "enMeaning": "useless",
+   "memo": "ফুটো বালতিতে পানি ভরার চেষ্টা — ব্যর্থ ও অর্থহীন চেষ্টাই futile।",
    "s": "It is futile to argue now.",
    "sb": "এখন তর্ক করা অর্থহীন।",
    "w": "Futile",
@@ -7309,9 +7163,8 @@
     "#107C88"
    ],
    "m": "অস্বীকার করা",
-   "enMeaning": "to deny something or say that it is not true; to contradict a statement",
-   "memo": "Gain = বিপরীতে + say = বলা — উল্টো বলা মানেই অস্বীকার, gainsay।",
-   "p": "গেইনসে",
+   "enMeaning": "to deny",
+   "memo": "হাত নেড়ে “না, এটা সত্য নয়” — অস্বীকার করাই gainsay।",
    "s": "No one can gainsay the facts.",
    "sb": "কেউ তথ্যগুলো অস্বীকার করতে পারে না।",
    "w": "Gainsay",
@@ -7359,9 +7212,8 @@
     "#F6A609"
    ],
    "m": "বাচাল; অতিরিক্ত কথা বলা",
-   "enMeaning": "talking too much, especially about unimportant things; very talkative",
-   "memo": "গড়গড় করে কথা বলতেই থাকে — garrulous মানেই বাচাল।",
-   "p": "গ্যারুলাস",
+   "enMeaning": "talking too much",
+   "memo": "কথা বলতেই থাকে, থামার নাম নেই — বাচালই garrulous।",
    "s": "My garrulous neighbor talks all day.",
    "sb": "আমার বাচাল প্রতিবেশী সারাদিন কথা বলে।",
    "w": "Garrulous",
@@ -7403,15 +7255,14 @@
    ]
   },
   {
-   "e": "👉",
+   "e": "📌",
    "g": [
     "#14532D",
     "#107C88"
    ],
    "m": "খোঁচা দিয়ে এগিয়ে দেওয়া; উসকানো",
-   "enMeaning": "to push or provoke someone into doing something, often by annoying or encouraging them repeatedly",
-   "memo": "Go + ad — 'যাও যাও' বলে খোঁচা দেওয়াই goad।",
-   "p": "গোড",
+   "enMeaning": "to provoke into action",
+   "memo": "খোঁচা দিয়ে গরুকে এগিয়ে দেওয়ার মতো উসকানো — goad মানেই খুঁচিয়ে এগিয়ে দেওয়া।",
    "s": "He goaded her into action.",
    "sb": "সে তাকে খোঁচা দিয়ে কাজে নামাল।",
    "w": "Goad",
@@ -7459,9 +7310,8 @@
     "#7FB069"
    ],
    "m": "অতিরিক্ত দাম নেওয়া",
-   "enMeaning": "to charge someone far too much money for something; to overcharge unfairly",
-   "memo": "পকেট খুঁড়ে (gouge) বেশি টাকা বের করা — অতিরিক্ত দাম নেওয়া।",
-   "p": "গাউজ",
+   "enMeaning": "to overcharge",
+   "memo": "পকেট থেকে অতিরিক্ত টাকা বের করে নেওয়া — চড়া দাম নেওয়াই gouge।",
    "s": "Shops should not gouge customers.",
    "sb": "দোকানগুলোর ক্রেতাদের কাছ থেকে অতিরিক্ত দাম নেওয়া উচিত নয়।",
    "w": "Gouge",
@@ -7503,15 +7353,14 @@
    ]
   },
   {
-   "e": "🎩",
+   "e": "🎤",
    "g": [
     "#1B4965",
     "#62B6CB"
    ],
    "m": "জাঁকজমকপূর্ণ বড় বড় কথা বলা",
-   "enMeaning": "using big, impressive-sounding words to sound important, in a pompous and exaggerated way",
-   "memo": "Grand + loquent (কথা) — বড় বড় জাঁকজমক কথা, grandiloquent।",
-   "p": "গ্র্যান্ডিলোকোয়েন্ট",
+   "enMeaning": "using pompous, showy words",
+   "memo": "মাইক হাতে জাঁকজমক বড় বড় কথা — আড়ম্বরপূর্ণ বক্তব্যই grandiloquent।",
    "s": "His grandiloquent speech bored us.",
    "sb": "তার বড় বড় কথার বক্তৃতা আমাদের বিরক্ত করল।",
    "w": "Grandiloquent",
@@ -7559,9 +7408,8 @@
     "#FF8C42"
    ],
    "m": "মিশুক; সঙ্গপ্রিয়",
-   "enMeaning": "liking to be with other people; sociable and enjoying company rather than being alone",
-   "memo": "Greg দল বেঁধে আড্ডা দেয় — gregarious মানেই সঙ্গপ্রিয়।",
-   "p": "গ্রেগেরিয়াস",
+   "enMeaning": "liking to be with people",
+   "memo": "দল বেঁধে আড্ডা দিতে ভালোবাসে — সঙ্গপ্রিয়ই gregarious।",
    "s": "She is a gregarious person.",
    "sb": "সে একজন মিশুক মানুষ।",
    "w": "Gregarious",
@@ -7609,9 +7457,8 @@
     "#F6A609"
    ],
    "m": "ছলনাহীন; সরল",
-   "enMeaning": "honest and innocent, without deceit or trickery; you say what you really think",
-   "memo": "Guile = ছল + less = নেই — ছলনাহীন সরলই guileless।",
-   "p": "গাইললেস",
+   "enMeaning": "honest and innocent",
+   "memo": "মুখে সরল হাসি, ছলনা নেই — ছলনাহীনই guileless।",
    "s": "He has a guileless smile.",
    "sb": "তার হাসি ছলনাহীন।",
    "w": "Guileless",
@@ -7659,9 +7506,8 @@
     "#2EC4B6"
    ],
    "m": "সহজে প্রতারিত হয় এমন",
-   "enMeaning": "too ready to believe what others say, so easily tricked or deceived",
-   "memo": "সব কথা গিলে ফেলে বিশ্বাস করে — gullible মানেই সহজে ঠকানো যায়।",
-   "p": "গালিবল",
+   "enMeaning": "easily tricked into believing",
+   "memo": "সব কথা টোপের মতো গিলে ফেলে — সহজে প্রতারিতই gullible।",
    "s": "Gullible people believe every rumor.",
    "sb": "সহজে প্রতারিত মানুষ প্রতিটি গুজব বিশ্বাস করে।",
    "w": "Gullible",
@@ -7709,9 +7555,8 @@
     "#107C88"
    ],
    "m": "দীর্ঘ আবেগময় উত্তেজিত বক্তৃতা",
-   "enMeaning": "a long, loud and passionate speech, often angry, meant to criticise or persuade people forcefully",
-   "memo": "হা, রং চড়িয়ে লম্বা বক্তৃতা — harangue মানেই আবেগময় দীর্ঘ ভাষণ।",
-   "p": "হ্যারাং",
+   "enMeaning": "a long, angry speech",
+   "memo": "লম্বা আবেগময় উত্তেজিত বক্তৃতা — harangue মানেই দীর্ঘ ভাষণ।",
    "s": "He delivered a harangue against corruption.",
    "sb": "তিনি দুর্নীতির বিরুদ্ধে দীর্ঘ উত্তেজিত বক্তৃতা দিলেন।",
    "w": "Harangue",
@@ -7753,15 +7598,14 @@
    ]
   },
   {
-   "e": "🧪",
+   "e": "🧱",
    "g": [
     "#107C88",
     "#F6A609"
    ],
    "m": "একই ধরনের",
-   "enMeaning": "made up of things that are all the same kind or very similar to each other",
-   "memo": "Homo = একই + geneous = ধরন — homogeneous মানেই একই ধরনের।",
-   "p": "হোমোজিনিয়াস",
+   "enMeaning": "all of the same kind",
+   "memo": "সব ইট একই মাপের, একই ধরনের — একই ধরনের উপাদানেই homogeneous।",
    "s": "The mixture is homogeneous.",
    "sb": "মিশ্রণটি একই ধরনের/সুষম।",
    "w": "Homogeneous",
@@ -7809,9 +7653,8 @@
     "#107C88"
    ],
    "m": "অতিরঞ্জন; বাড়িয়ে বলা",
-   "enMeaning": "exaggerating something greatly to make it sound much bigger or more important than it really is",
-   "memo": "Hyper = বেশি — বাড়িয়ে ছুড়ে বলাই hyperbole, অতিরঞ্জন।",
-   "p": "হাইপারবোলি",
+   "enMeaning": "great exaggeration",
+   "memo": "বেলুনের মতো ফুলিয়ে বাড়িয়ে বলা — অতিরঞ্জনই hyperbole।",
    "s": "'I waited forever' is hyperbole.",
    "sb": "'অনন্তকাল অপেক্ষা করলাম' — এটি অতিরঞ্জন।",
    "w": "Hyperbole",
@@ -7859,9 +7702,8 @@
     "#7FB069"
    ],
    "m": "প্রচলিত ঐতিহ্যের বিরোধী",
-   "enMeaning": "attacking or opposing widely accepted beliefs, traditions or cherished ideas",
-   "memo": "Icon ভাঙা — পুরনো ঐতিহ্য ভেঙে ফেলার মানসিকতাই iconoclastic।",
-   "p": "আইকনোক্লাস্টিক",
+   "enMeaning": "opposing accepted beliefs",
+   "memo": "পুরনো মূর্তি-ঐতিহ্য ভেঙে ফেলা — প্রচলিত ধারার বিরোধিতাই iconoclastic।",
    "s": "He has iconoclastic views.",
    "sb": "তার মতামত প্রচলিত ঐতিহ্যের বিরোধী।",
    "w": "Iconoclastic",
@@ -7909,9 +7751,8 @@
     "#62B6CB"
    ],
    "m": "মূর্তিপূজা; অতিরিক্ত ভক্তি",
-   "enMeaning": "worshipping idols or images as gods; also, admiring someone or something excessively, almost like worship",
-   "memo": "Idol + atry — মূর্তিকে পূজা করা বা অতিরিক্ত ভক্তিই idolatry।",
-   "p": "আইডোলাট্রি",
+   "enMeaning": "excessive admiration or worship",
+   "memo": "মূর্তির সামনে অতিরিক্ত ভক্তি — অন্ধ পূজাই idolatry।",
    "s": "The story warns against idolatry.",
    "sb": "গল্পটি মূর্তিপূজার বিরুদ্ধে সতর্ক করে।",
    "w": "Idolatry",
@@ -7959,9 +7800,8 @@
     "#FF8C42"
    ],
    "m": "অপরিবর্তনীয়",
-   "enMeaning": "never changing and impossible to change; it stays exactly the same forever",
-   "memo": "Im + mutable (বদলানো যায়) — বদলানো যায় না, immutable।",
-   "p": "ইমিউটেবল",
+   "enMeaning": "never changing",
+   "memo": "পাথরের মতো, কিছুতেই বদলায় না — অপরিবর্তনীয়ই immutable।",
    "s": "The laws of nature are immutable.",
    "sb": "প্রকৃতির নিয়ম অপরিবর্তনীয়।",
    "w": "Immutable",
@@ -8003,15 +7843,14 @@
    ]
   },
   {
-   "e": "🚬",
+   "e": "🩼",
    "g": [
     "#0d5c66",
     "#F6A609"
    ],
    "m": "ক্ষতি করা; দুর্বল করা",
-   "enMeaning": "to damage or weaken something so that it does not work as well as before",
-   "memo": "Im + pair — জোড়া ভেঙে ক্ষতি করা, impair মানে দুর্বল করা।",
-   "p": "ইমপেয়ার",
+   "enMeaning": "to damage or weaken",
+   "memo": "আঘাতে হাঁটার ক্ষমতা কমে গেল — ক্ষতি করে দুর্বল করাই impair।",
    "s": "Smoking can impair your health.",
    "sb": "ধূমপান তোমার স্বাস্থ্যের ক্ষতি করতে পারে।",
    "w": "Impair",
@@ -8059,9 +7898,8 @@
     "#2EC4B6"
    ],
    "m": "অনুভূতিহীন; নির্বিকার",
-   "enMeaning": "showing no emotion or feeling on your face; calm and unmoved even in a difficult situation",
-   "memo": "Im + passive — আবেগ নেই, পাথরের মতো মুখ, impassive।",
-   "p": "ইমপ্যাসিভ",
+   "enMeaning": "showing no emotion",
+   "memo": "মুখে কোনো ভাব নেই — নির্বিকারই impassive।",
    "s": "He remained impassive during the news.",
    "sb": "খবরটি শুনেও সে নির্বিকার রইল।",
    "w": "Impassive",
@@ -8109,9 +7947,8 @@
     "#107C88"
    ],
    "m": "বাধা দেওয়া; আটকানো",
-   "enMeaning": "to slow down or block progress; to make it harder for something or someone to move forward",
-   "memo": "Im + pede (পা) — পায়ে বেড়ি, এগোতে বাধা দেওয়াই impede।",
-   "p": "ইমপিড",
+   "enMeaning": "to block progress",
+   "memo": "রাস্তায় বাধা দিয়ে গতি আটকানো — বাধা দেওয়াই impede।",
    "s": "Mud impeded our progress.",
    "sb": "কাদা আমাদের অগ্রগতিতে বাধা দিল।",
    "w": "Impede",
@@ -8159,9 +7996,8 @@
     "#F6A609"
    ],
    "m": "অভেদ্য; ভেতর দিয়ে যেতে দেয় না",
-   "enMeaning": "not allowing liquid or gas to pass through it; nothing can go through its surface",
-   "memo": "Im + permeable — পানি ঢুকতেই পারে না, impermeable মানে অভেদ্য।",
-   "p": "ইমপারমিয়েবল",
+   "enMeaning": "not letting liquid through",
+   "memo": "ছাতার মতো পানি ভেতরে ঢুকতে পারে না — অভেদ্যই impermeable।",
    "s": "This cloth is impermeable to water.",
    "sb": "এই কাপড় দিয়ে পানি ঢুকতে পারে না।",
    "w": "Impermeable",
@@ -8209,9 +8045,8 @@
     "#107C88"
    ],
    "m": "শান্ত; অবিচল",
-   "enMeaning": "very calm and not easily upset, worried or disturbed, even under pressure",
-   "memo": "Im + perturb (অস্থির করা) — অস্থির করা যায় না, imperturbable মানে শান্ত।",
-   "p": "ইমপার্টার্বেবল",
+   "enMeaning": "very calm and not easily upset",
+   "memo": "চারদিকে হইচই, মন তবু শান্ত — অবিচলই imperturbable।",
    "s": "She stayed imperturbable under pressure.",
    "sb": "চাপের মধ্যেও সে শান্ত ও অবিচল রইল।",
    "w": "Imperturbable",
@@ -8259,9 +8094,8 @@
     "#7FB069"
    ],
    "m": "অভেদ্য; ক্ষতি বা কষ্টে বিচলিত হয় না",
-   "enMeaning": "impossible to penetrate or damage; not affected by harm, criticism or distress",
-   "memo": "Im + pervious — ভেদ করাই যায় না, impervious মানে অভেদ্য ও অনড়।",
-   "p": "ইমপারভিয়াস",
+   "enMeaning": "impossible to penetrate or affect",
+   "memo": "ঢালে আঘাত লেগে ফিরে আসে, ভেদ হয় না — অভেদ্যই impervious।",
    "s": "The material is impervious to water.",
    "sb": "উপাদানটি দিয়ে পানি ঢুকতে পারে না।",
    "w": "Impervious",
@@ -8309,9 +8143,8 @@
     "#62B6CB"
    ],
    "m": "শান্ত করা যায় না এমন; অদম্য",
-   "enMeaning": "impossible to calm down, satisfy or change; firm and relentless in anger or opposition",
-   "memo": "Im + placable (শান্ত করা যায়) — শান্ত করা অসম্ভব, implacable।",
-   "p": "ইমপ্ল্যাকেবল",
+   "enMeaning": "impossible to calm or satisfy",
+   "memo": "রাগ কিছুতেই শান্ত হয় না — অদম্যই implacable।",
    "s": "He is an implacable enemy.",
    "sb": "সে একজন অদম্য শত্রু।",
    "w": "Implacable",
@@ -8359,9 +8192,8 @@
     "#FF8C42"
    ],
    "m": "অন্তর্নিহিত; না বললেও বোঝা যায়",
-   "enMeaning": "understood without being said directly; the meaning is hidden inside but clear from the situation",
-   "memo": "Im + plicit — ভেতরে লুকানো অর্থ, না বললেও বোঝা যায়, implicit।",
-   "p": "ইমপ্লিসিট",
+   "enMeaning": "understood without being said",
+   "memo": "না বললেও ইঙ্গিতে বোঝা যায় — অন্তর্নিহিতই implicit।",
    "s": "There was an implicit agreement.",
    "sb": "একটি অন্তর্নিহিত সমঝোতা ছিল।",
    "w": "Implicit",
@@ -8404,13 +8236,12 @@
   },
   {
    "w": "Implode",
-   "p": "ইমপ্লোড",
    "m": "ভেতরের দিকে ফেটে যাওয়া, ধসে পড়া",
-   "enMeaning": "to collapse inward; the building falls into itself instead of bursting outward",
+   "enMeaning": "to collapse inward",
    "s": "The old building will implode in seconds.",
    "sb": "পুরনো ভবনটি কয়েক সেকেন্ডেই ভেতরের দিকে ধসে পড়বে।",
-   "memo": "Im (ভেতরে) + plode (ফাটা) — বাইরে নয়, ভেতরে ফাটে! Explode-এর উল্টো ভাই Implode।",
-   "e": "💥",
+   "memo": "বাড়িটা বাইরে না ফেটে ভেতরের দিকে ধসে পড়ল — ভেতরে ধসে যাওয়াই implode।",
+   "e": "🏚️",
    "g": [
     "#0d5c66",
     "#F6A609"
@@ -8454,12 +8285,11 @@
   },
   {
    "w": "Inadvertently",
-   "p": "ইন্যাডভার্টেন্টলি",
    "m": "অনিচ্ছাকৃতভাবে; অসাবধানতায়",
-   "enMeaning": "by accident, without meaning to; you did it because you were not careful",
+   "enMeaning": "by accident",
    "s": "I inadvertently deleted the file.",
    "sb": "আমি অসাবধানতায় ফাইলটা মুছে ফেলেছি।",
-   "memo": "In + advert (খেয়াল) — খেয়াল না করেই করে ফেলা, মানে অনিচ্ছাকৃতভাবে!",
+   "memo": "খেয়াল না করেই ভুলটা হয়ে গেল — অনিচ্ছাকৃতভাবেই inadvertently।",
    "e": "🙈",
    "g": [
     "#107C88",
@@ -8504,12 +8334,11 @@
   },
   {
    "w": "Inchoate",
-   "p": "ইনকোয়েট",
    "m": "সদ্য শুরু হওয়া; প্রাথমিক, অপরিণত",
-   "enMeaning": "just begun and not yet fully formed; still in an early, unfinished stage",
+   "enMeaning": "just begun",
    "s": "He has an inchoate plan for a business.",
    "sb": "ব্যবসার জন্য তার একটা প্রাথমিক পরিকল্পনা আছে।",
-   "memo": "Inchoate শুনতে 'ইনকো-এইট' — এখনো কাঁচা, মাত্র শুরু, পাকা হয়নি!",
+   "memo": "সবে গজানো কাঁচা চারা — প্রাথমিক ও অপরিণতই inchoate।",
    "e": "🌱",
    "g": [
     "#0e6b7a",
@@ -8554,12 +8383,11 @@
   },
   {
    "w": "Incongruity",
-   "p": "ইনকংগ্রুইটি",
    "m": "অসামঞ্জস্য, বেমানান ভাব; হাস্যকর অমিল",
-   "enMeaning": "a strange mismatch; something does not fit with the rest and looks absurd",
+   "enMeaning": "a strange mismatch",
    "s": "There is an incongruity in his story.",
    "sb": "তার গল্পে একটা অসামঞ্জস্য আছে।",
-   "memo": "In (না) + congruity (মিল) — মিল নেই মানেই বেমানান, incongruity!",
+   "memo": "ভুল টুকরো জোর করে বসানো, বেমানান লাগে — অসামঞ্জস্যই incongruity।",
    "e": "🧩",
    "g": [
     "#107C88",
@@ -8604,13 +8432,12 @@
   },
   {
    "w": "Inconsequential",
-   "p": "ইনকনসিকোয়েনশাল",
    "m": "তুচ্ছ, গুরুত্বহীন",
-   "enMeaning": "not important at all; too small to matter or change anything",
+   "enMeaning": "not important",
    "s": "It is an inconsequential mistake.",
    "sb": "এটা একটা তুচ্ছ ভুল।",
-   "memo": "Consequence (ফল/গুরুত্ব) নেই যার, সে-ই inconsequential — একদম তুচ্ছ!",
-   "e": "🍃",
+   "memo": "পালকের মতো হালকা, কোনো গুরুত্বই নেই — তুচ্ছ হলেই inconsequential।",
+   "e": "🪶",
    "g": [
     "#0d5c66",
     "#80ed99"
@@ -8654,12 +8481,11 @@
   },
   {
    "w": "Incorporate",
-   "p": "ইনকর্পোরেট",
    "m": "বড় কিছুর সঙ্গে যুক্ত করা; একীভূত করা",
-   "enMeaning": "to add something into a larger whole so it becomes part of it",
+   "enMeaning": "to include in a larger whole",
    "s": "We will incorporate your idea into the plan.",
    "sb": "আমরা তোমার ধারণাটা পরিকল্পনার সঙ্গে যুক্ত করব।",
-   "memo": "In + corporate (কোম্পানি) — ছোটটাকে বড় কোম্পানির ভেতরে ঢুকিয়ে এক করা!",
+   "memo": "ছোট অংশ বড় কাঠামোর সঙ্গে যুক্ত হলো — একীভূত করাই incorporate।",
    "e": "🔗",
    "g": [
     "#107C88",
@@ -8704,13 +8530,12 @@
   },
   {
    "w": "Indeterminate",
-   "p": "ইনডিটারমিনেট",
    "m": "অনিশ্চিত; নির্দিষ্ট নয়, অস্পষ্ট",
-   "enMeaning": "not clearly fixed or decided; the exact amount, time or result is still uncertain",
+   "enMeaning": "not clearly fixed",
    "s": "The meeting is at an indeterminate time.",
    "sb": "সভাটা অনিশ্চিত সময়ে হবে।",
-   "memo": "Determine (ঠিক করা) হয়নি — তাই indeterminate মানে অনিশ্চিত!",
-   "e": "❓",
+   "memo": "কুয়াশায় সংখ্যাটা ঠিক পড়া যাচ্ছে না — অনিশ্চিত ও অস্পষ্টই indeterminate।",
+   "e": "🌫️",
    "g": [
     "#0a5c66",
     "#ffd166"
@@ -8754,12 +8579,11 @@
   },
   {
    "w": "Indigence",
-   "p": "ইন্ডিজেন্স",
    "m": "দারিদ্র্য, অভাব",
-   "enMeaning": "extreme poverty; having almost no money for basic needs",
+   "enMeaning": "extreme poverty",
    "s": "Many families live in indigence.",
    "sb": "অনেক পরিবার দারিদ্র্যের মধ্যে বাস করে।",
-   "memo": "Indigence শুনতে 'ইন-দিজেন্স' — পকেটে কিছু নেই, শুধু অভাব আর দারিদ্র্য!",
+   "memo": "খালি বাটি, খাবার কেনার টাকাও নেই — দারিদ্র্যই indigence।",
    "e": "🥣",
    "g": [
     "#107C88",
@@ -8804,12 +8628,11 @@
   },
   {
    "w": "Indolent",
-   "p": "ইন্ডোলেন্ট",
    "m": "অলস",
-   "enMeaning": "lazy; avoiding work and preferring to do nothing",
+   "enMeaning": "lazy",
    "s": "The indolent boy sleeps all day.",
    "sb": "অলস ছেলেটা সারাদিন ঘুমায়।",
-   "memo": "In + dolent — 'ইনডো' লেন্ট? কাজে মন নেই, শুধু শুয়ে থাকা অলস!",
+   "memo": "স্লথের মতো সারাদিন শুয়ে থাকা — অলসই indolent।",
    "e": "🦥",
    "g": [
     "#0d5c66",
@@ -8854,12 +8677,11 @@
   },
   {
    "w": "Inert",
-   "p": "ইনার্ট",
    "m": "নিষ্ক্রিয়; নড়াচড়ার শক্তি নেই এমন",
-   "enMeaning": "not moving or active; having no power to move or react by itself",
+   "enMeaning": "not moving or active",
    "s": "The gas is inert and safe.",
    "sb": "গ্যাসটা নিষ্ক্রিয় ও নিরাপদ।",
-   "memo": "Inert = নড়ে না! পাথরের মতো চুপচাপ, কোনো প্রতিক্রিয়া নেই।",
+   "memo": "পাথরের মতো নড়ে না, সাড়াও দেয় না — নিষ্ক্রিয়ই inert।",
    "e": "🪨",
    "g": [
     "#107C88",
@@ -8904,12 +8726,11 @@
   },
   {
    "w": "Ingenuous",
-   "p": "ইনজেনিউয়াস",
    "m": "সরল ও বিশ্বাসী; নিষ্পাপ, অনভিজ্ঞ",
-   "enMeaning": "simple, innocent and trusting; believing people easily because you have little experience",
+   "enMeaning": "simple, innocent and trusting",
    "s": "She gave an ingenuous smile.",
    "sb": "সে সরল-নিষ্পাপ হাসি দিল।",
-   "memo": "Genuine (খাঁটি) থেকে ingenuous — খাঁটি সরল মন, কাউকে সন্দেহ করে না!",
+   "memo": "সরল বিশ্বাসী মুখ, সন্দেহ করে না — নিষ্পাপই ingenuous।",
    "e": "😊",
    "g": [
     "#0e7c86",
@@ -8954,12 +8775,11 @@
   },
   {
    "w": "Inherent",
-   "p": "ইনহেরেন্ট",
    "m": "স্বভাবগত, জন্মগতভাবে নিহিত",
-   "enMeaning": "built into something by nature; a basic part of it that cannot be separated",
+   "enMeaning": "built in by nature",
    "s": "Risk is inherent in business.",
    "sb": "ব্যবসায় ঝুঁকি স্বভাবগতভাবেই থাকে।",
-   "memo": "In + here (এখানে) — ভেতরেই আছে, আলাদা করা যায় না, inherent!",
+   "memo": "জিনের ভিতরেই গাঁথা স্বভাব — জন্মগতভাবেই নিহিত inherent।",
    "e": "🧬",
    "g": [
     "#107C88",
@@ -9004,12 +8824,11 @@
   },
   {
    "w": "Innocuous",
-   "p": "ইনকিউয়াস",
    "m": "ক্ষতিহীন, নিরীহ",
-   "enMeaning": "harmless; it will not hurt or offend anyone",
+   "enMeaning": "harmless",
    "s": "It is an innocuous comment.",
    "sb": "এটা একটা ক্ষতিহীন মন্তব্য।",
-   "memo": "Innocent (নিরীহ) এর ভাই innocuous — কারো ক্ষতি করে না!",
+   "memo": "পায়রার মতো নিরীহ, কারো ক্ষতি করে না — ক্ষতিহীনই innocuous।",
    "e": "🕊️",
    "g": [
     "#0d5c66",
@@ -9054,13 +8873,12 @@
   },
   {
    "w": "Insensible",
-   "p": "ইনসেন্সিবল",
    "m": "অচেতন; অনুভূতিহীন, সাড়াহীন",
-   "enMeaning": "unconscious or unable to feel; not aware of what is happening around you",
+   "enMeaning": "unconscious",
    "s": "He lay insensible on the floor.",
    "sb": "সে মেঝেতে অচেতন হয়ে পড়ে ছিল।",
-   "memo": "Sense (অনুভূতি) নেই — insensible মানে অচেতন, সাড়া নেই!",
-   "e": "😴",
+   "memo": "ডাকলেও সাড়া নেই, অনুভূতিও নেই — অচেতন-সাড়াহীনই insensible।",
+   "e": "😶",
    "g": [
     "#107C88",
     "#4361ee"
@@ -9104,12 +8922,11 @@
   },
   {
    "w": "Insinuate",
-   "p": "ইনসিনিউয়েট",
    "m": "ইঙ্গিতে বলা, আভাস দেওয়া; চুপিচুপি ঢোকা",
-   "enMeaning": "to hint at something bad without saying it directly; also to slip in quietly",
+   "enMeaning": "to hint at something bad",
    "s": "Are you insinuating that I lied?",
    "sb": "তুমি কি ইঙ্গিতে বলছ যে আমি মিথ্যা বলেছি?",
-   "memo": "In + sinuate (বাঁকা পথে) — সোজা না বলে বাঁকা ইঙ্গিতে ঢুকিয়ে দেওয়া!",
+   "memo": "ভুরু তুলে ইঙ্গিতে খারাপ কথা বোঝানো — আভাস দেওয়াই insinuate।",
    "e": "🤨",
    "g": [
     "#0a5c66",
@@ -9154,13 +8971,12 @@
   },
   {
    "w": "Insipid",
-   "p": "ইনসিপিড",
    "m": "স্বাদহীন; নীরস, ম্যাড়মেড়ে",
-   "enMeaning": "without taste or interest; flat, dull and boring",
+   "enMeaning": "without taste or interest",
    "s": "The soup tastes insipid.",
    "sb": "স্যুপটা স্বাদহীন লাগছে।",
-   "memo": "Sip (চুমুক) দিয়েও স্বাদ নেই — insipid মানেই পানসে, নীরস!",
-   "e": "🥱",
+   "memo": "লবণ ছাড়া পানসে স্যুপ — স্বাদহীন ও নীরস হলেই insipid।",
+   "e": "🍲",
    "g": [
     "#107C88",
     "#adb5bd"
@@ -9204,12 +9020,11 @@
   },
   {
    "w": "Insularity",
-   "p": "ইনসুলারিটি",
    "m": "সংকীর্ণমনা ভাব; বিচ্ছিন্নতা",
-   "enMeaning": "narrow-minded thinking; caring only about your own small group and staying cut off from others",
+   "enMeaning": "narrow-minded isolation",
    "s": "Insularity can harm a society.",
    "sb": "সংকীর্ণমনা ভাব সমাজের ক্ষতি করতে পারে।",
-   "memo": "Insula মানে দ্বীপ — দ্বীপের মতো আলাদা, বাইরের জগৎ থেকে বিচ্ছিন্ন ও সংকীর্ণ!",
+   "memo": "দ্বীপের মতো বাইরের জগৎ থেকে বিচ্ছিন্ন — সংকীর্ণমনাই insularity।",
    "e": "🏝️",
    "g": [
     "#0d5c66",
@@ -9254,12 +9069,11 @@
   },
   {
    "w": "Intractable",
-   "p": "ইনট্র্যাক্টেবল",
    "m": "অবাধ্য, একগুঁয়ে; বশ মানানো কঠিন",
-   "enMeaning": "hard to control or deal with; stubborn and refusing to obey or change",
+   "enMeaning": "hard to control",
    "s": "He is an intractable child.",
    "sb": "সে একটা অবাধ্য শিশু।",
-   "memo": "Tract (টানা/বশ করা) যায় না যাকে — intractable মানে একগুঁয়ে, বশ মানে না!",
+   "memo": "ষাঁড়ের মতো বশ মানে না — একগুঁয়ে ও অবাধ্যই intractable।",
    "e": "🐂",
    "g": [
     "#107C88",
@@ -9304,12 +9118,11 @@
   },
   {
    "w": "Intransigence",
-   "p": "ইনট্র্যানসিজেন্স",
    "m": "আপসে অস্বীকৃতি; একগুঁয়েমি",
-   "enMeaning": "refusing to compromise at all; holding your position stubbornly no matter what",
+   "enMeaning": "refusing to compromise",
    "s": "His intransigence blocked the deal.",
    "sb": "তার একগুঁয়েমি চুক্তিটা আটকে দিল।",
-   "memo": "Trans (পার হওয়া) + না — নিজের জায়গা থেকে এক চুলও নড়বে না, আপস নেই!",
+   "memo": "ইটের দেয়ালের মতো এক চুলও নড়ে না — আপসহীনতাই intransigence।",
    "e": "🧱",
    "g": [
     "#0e6b7a",
@@ -9354,12 +9167,11 @@
   },
   {
    "w": "Inundate",
-   "p": "ইনানডেট",
    "m": "প্লাবিত করা, ডুবিয়ে দেওয়া; অভিভূত করা",
-   "enMeaning": "to flood completely; or to overwhelm someone with too much at once",
+   "enMeaning": "to flood completely",
    "s": "Emails inundate my inbox daily.",
    "sb": "প্রতিদিন ইমেইলে আমার ইনবক্স প্লাবিত হয়ে যায়।",
-   "memo": "Inundate শুনতে বন্যা — পানি হোক বা ইমেইল, ডুবিয়ে দেয় সব!",
+   "memo": "বন্যার পানিতে সব ডুবে গেল — প্লাবিত করাই inundate।",
    "e": "🌊",
    "g": [
     "#107C88",
@@ -9404,12 +9216,11 @@
   },
   {
    "w": "Inured",
-   "p": "ইনিউর্ড",
    "m": "অভ্যস্ত; কষ্টে শক্ত হয়ে যাওয়া",
-   "enMeaning": "used to something hard; pain or difficulty no longer affects you much",
+   "enMeaning": "used to hardship",
    "s": "He is inured to hard work.",
    "sb": "সে কঠিন পরিশ্রমে অভ্যস্ত।",
-   "memo": "Inured — কষ্ট সইতে সইতে শক্ত, এখন আর গায়ে লাগে না, অভ্যস্ত!",
+   "memo": "কষ্ট সইতে সইতে শক্ত হয়ে গেছে — অভ্যস্তই inured।",
    "e": "💪",
    "g": [
     "#0d5c66",
@@ -9454,12 +9265,11 @@
   },
   {
    "w": "Invective",
-   "p": "ইনভেক্টিভ",
    "m": "গালিগালাজ, কটু বাক্য, অপমানজনক কথা",
-   "enMeaning": "angry, insulting language; harsh words used to attack someone",
+   "enMeaning": "angry, insulting language",
    "s": "He shouted invective at the referee.",
    "sb": "সে রেফারিকে গালিগালাজ করল।",
-   "memo": "In + vector (ছোড়া) — মুখ থেকে গালি ছুড়ে মারা, invective!",
+   "memo": "মুখ থেকে গালির ঝড় — কটু বাক্যই invective।",
    "e": "🤬",
    "g": [
     "#107C88",
@@ -9504,12 +9314,11 @@
   },
   {
    "w": "Irascible",
-   "p": "ইর‍্যাসিবল",
    "m": "খিটখিটে, সহজে রেগে যায় এমন",
-   "enMeaning": "easily made angry; quickly irritated by small things",
+   "enMeaning": "easily angered",
    "s": "The irascible old man shouted often.",
    "sb": "খিটখিটে বুড়ো লোকটা প্রায়ই চিৎকার করতেন।",
-   "memo": "Ira মানে রাগ — irascible মানেই রাগী, ছুঁলেই জ্বলে ওঠে!",
+   "memo": "ছুঁলেই রেগে জ্বলে ওঠে — খিটখিটে মেজাজই irascible।",
    "e": "😡",
    "g": [
     "#0a5c66",
@@ -9554,12 +9363,11 @@
   },
   {
    "w": "Irresolute",
-   "p": "ইরেজলিউট",
    "m": "দ্বিধাগ্রস্ত, সিদ্ধান্তহীন; দুর্বলচিত্ত",
-   "enMeaning": "unable to decide what to do; weak and full of doubt",
+   "enMeaning": "unable to decide",
    "s": "He stood irresolute at the door.",
    "sb": "সে দরজায় দ্বিধাগ্রস্ত হয়ে দাঁড়িয়ে রইল।",
-   "memo": "Resolve (সিদ্ধান্ত) নেই — irresolute মানে এদিক না ওদিক, দ্বিধায় ভোগা!",
+   "memo": "এদিক না ওদিক, সিদ্ধান্ত নিতে পারছে না — দ্বিধাগ্রস্তই irresolute।",
    "e": "🤔",
    "g": [
     "#107C88",
@@ -9604,12 +9412,11 @@
   },
   {
    "w": "Itinerary",
-   "p": "আইটিনারারি",
    "m": "ভ্রমণের পরিকল্পনা বা সূচি",
-   "enMeaning": "a plan for a trip; where you will go, when, and what you will do",
+   "enMeaning": "a trip plan",
    "s": "Our itinerary includes Cox's Bazar.",
    "sb": "আমাদের ভ্রমণসূচিতে কক্সবাজার আছে।",
-   "memo": "Itinerary = ট্যুরের রুটিন — কোথায় কবে যাব, সব লেখা থাকে!",
+   "memo": "মানচিত্রে দিন অনুযায়ী ভ্রমণের রুট — সফরসূচিই itinerary।",
    "e": "🗺️",
    "g": [
     "#0d5c66",
@@ -9654,12 +9461,11 @@
   },
   {
    "w": "Laconic",
-   "p": "ল্যাকনিক",
    "m": "সংক্ষিপ্ত ও যথাযথ কথাবার্তা",
-   "enMeaning": "using very few words; short, direct and to the point",
+   "enMeaning": "using very few words",
    "s": "He gave a laconic reply.",
    "sb": "সে সংক্ষিপ্ত জবাব দিল।",
-   "memo": "Laconic মানে কম কথায় কাজ সারা — 'হ্যাঁ' বললেই শেষ!",
+   "memo": "কম কথায় কাজ সারা, মুখ প্রায় বন্ধ — সংক্ষিপ্ত কথাই laconic।",
    "e": "🤐",
    "g": [
     "#107C88",
@@ -9704,12 +9510,11 @@
   },
   {
    "w": "Lassitude",
-   "p": "ল্যাসিটিউড",
    "m": "ক্লান্তি, অবসাদ, আলস্য",
-   "enMeaning": "deep tiredness and lack of energy; feeling too weary to do anything",
+   "enMeaning": "deep tiredness",
    "s": "Lassitude made him stay in bed.",
    "sb": "অবসাদে সে বিছানাতেই থেকে গেল।",
-   "memo": "Lassitude শুনতে 'ল্যাসি' — গা ম্যাজম্যাজ, উঠতেই ইচ্ছা করে না!",
+   "memo": "বিছানা ছেড়ে উঠতেই ইচ্ছা করে না — ক্লান্তি-অবসাদই lassitude।",
    "e": "🛌",
    "g": [
     "#0e7c86",
@@ -9754,13 +9559,12 @@
   },
   {
    "w": "Latent",
-   "p": "লেটেন্ট",
    "m": "সুপ্ত, লুকানো; সম্ভাবনাময় কিন্তু বিকশিত নয়",
-   "enMeaning": "hidden for now but present; it may appear or develop later",
+   "enMeaning": "hidden but present",
    "s": "She has latent talent for singing.",
    "sb": "তার গানের সুপ্ত প্রতিভা আছে।",
-   "memo": "Latent = লুকিয়ে থাকা — ভেতরে আছে, এখনো বের হয়নি!",
-   "e": "💤",
+   "memo": "মাটির নিচে বীজ লুকিয়ে আছে, এখনো গজায়নি — সুপ্ত ও লুকানোই latent।",
+   "e": "🌱",
    "g": [
     "#107C88",
     "#7209b7"
@@ -9804,12 +9608,11 @@
   },
   {
    "w": "Laud",
-   "p": "লড",
    "m": "প্রশংসা করা",
-   "enMeaning": "to praise someone or something highly",
+   "enMeaning": "to praise highly",
    "s": "We laud his brave act.",
    "sb": "আমরা তার সাহসী কাজের প্রশংসা করি।",
-   "memo": "Laud শুনতে 'লাউড' — জোরে জোরে প্রশংসা করা!",
+   "memo": "হাততালি দিয়ে প্রশংসা করা — laud মানেই প্রশংসা।",
    "e": "👏",
    "g": [
     "#0d5c66",
@@ -9854,12 +9657,11 @@
   },
   {
    "w": "Lethargic",
-   "p": "লেথার্জিক",
    "m": "তন্দ্রাচ্ছন্ন, ঝিমিয়ে পড়া; নিস্তেজ",
-   "enMeaning": "very sleepy and without energy; slow, dull and unwilling to move",
+   "enMeaning": "sleepy and without energy",
    "s": "I feel lethargic after lunch.",
    "sb": "দুপুরের খাবারের পর আমার ঝিমুনি আসে।",
-   "memo": "Lethargic — খেয়ে উঠে চোখ বুজে আসে, শরীর নিস্তেজ!",
+   "memo": "চোখ বুজে আসছে, শরীর নিস্তেজ — তন্দ্রাচ্ছন্নই lethargic।",
    "e": "🥴",
    "g": [
     "#107C88",
@@ -9904,12 +9706,11 @@
   },
   {
    "w": "Levee",
-   "p": "লেভি",
    "m": "বন্যা ঠেকাতে পাথর/মাটির বাঁধ",
-   "enMeaning": "a wall of earth or stone built beside a river to stop flooding",
+   "enMeaning": "a riverbank wall against flooding",
    "s": "The levee protects the village.",
    "sb": "বাঁধটা গ্রামটাকে রক্ষা করে।",
-   "memo": "Levee মানে বাঁধ — নদীর পানি আটকে গ্রাম বাঁচায়!",
+   "memo": "নদীর পাড়ে মাটির বাঁধ পানি আটকায় — বন্যা ঠেকানোর বাঁধই levee।",
    "e": "🏞️",
    "g": [
     "#0a5c66",
@@ -9954,12 +9755,11 @@
   },
   {
    "w": "Levity",
-   "p": "লেভিটি",
    "m": "হালকা মেজাজ, গুরুত্বের অভাব; চপলতা",
-   "enMeaning": "treating serious things lightly; a playful lack of seriousness",
+   "enMeaning": "treating serious things lightly",
    "s": "His levity annoyed the teacher.",
    "sb": "তার হালকা মেজাজ শিক্ষককে বিরক্ত করল।",
-   "memo": "Levity = হালকা ভাব — সিরিয়াস জায়গায় হেসে ফেলা চপলতা!",
+   "memo": "বেলুনের মতো হালকা মেজাজ — গুরুত্বহীন চপলতাই levity।",
    "e": "🎈",
    "g": [
     "#107C88",
@@ -10004,12 +9804,11 @@
   },
   {
    "w": "Log",
-   "p": "লগ",
    "m": "ভ্রমণ বা দৈনন্দিন কাজের রেকর্ড/খাতা",
-   "enMeaning": "a written record of a journey or of daily activities, kept day by day",
+   "enMeaning": "a daily written record",
    "s": "The pilot kept a log of the flight.",
    "sb": "পাইলট ফ্লাইটের রেকর্ড রাখলেন।",
-   "memo": "Log মানে খাতা — জাহাজ বা প্লেনের প্রতিদিনের হিসাব লেখা থাকে!",
+   "memo": "প্রতিদিনের হিসাব লেখা খাতা — রেকর্ড রাখাই log।",
    "e": "📒",
    "g": [
     "#0d5c66",
@@ -10054,12 +9853,11 @@
   },
   {
    "w": "Loquacious",
-   "p": "লোকুয়েশাস",
    "m": "বাচাল, বেশি কথা বলে এমন",
-   "enMeaning": "very talkative; someone who loves talking a lot",
+   "enMeaning": "very talkative",
    "s": "My loquacious friend talks nonstop.",
    "sb": "আমার বাচাল বন্ধুটা একটানা কথা বলে।",
-   "memo": "Loqu মানে কথা — loquacious মানেই কথার ফোয়ারা, থামেই না!",
+   "memo": "কথার ফোয়ারা, থামেই না — বাচালই loquacious।",
    "e": "🗣️",
    "g": [
     "#107C88",
@@ -10104,12 +9902,11 @@
   },
   {
    "w": "Lucid",
-   "p": "লুসিড",
    "m": "স্পষ্ট, সহজবোধ্য, পরিষ্কার",
-   "enMeaning": "clear and easy to understand; the meaning is plain to see",
+   "enMeaning": "clear and easy to understand",
    "s": "He gave a lucid explanation.",
    "sb": "সে স্পষ্ট ব্যাখ্যা দিল।",
-   "memo": "Luc মানে আলো — lucid মানে আলোর মতো পরিষ্কার, বুঝতে সহজ!",
+   "memo": "আলোর মতো পরিষ্কার বোঝা যায় — স্পষ্টই lucid।",
    "e": "💡",
    "g": [
     "#0e6b7a",
@@ -10154,13 +9951,12 @@
   },
   {
    "w": "Luminous",
-   "p": "লুমিনাস",
    "m": "উজ্জ্বল, আলো ছড়ায় এমন",
-   "enMeaning": "shining brightly; giving out light",
+   "enMeaning": "shining brightly",
    "s": "The moon was luminous that night.",
    "sb": "সেই রাতে চাঁদটা উজ্জ্বল ছিল।",
-   "memo": "Lumi মানে আলো — luminous জিনিস নিজেই জ্বলজ্বল করে!",
-   "e": "✨",
+   "memo": "সূর্যের মতো নিজেই আলো ছড়ায় — উজ্জ্বল হলেই luminous।",
+   "e": "☀️",
    "g": [
     "#107C88",
     "#ffe66d"
@@ -10204,13 +10000,12 @@
   },
   {
    "w": "Magnanimity",
-   "p": "ম্যাগনানিমিটি",
    "m": "উদারতা, মহানুভবতা",
-   "enMeaning": "great generosity and kindness, especially forgiving others and not holding grudges",
+   "enMeaning": "great generosity and forgiveness",
    "s": "His magnanimity won everyone's respect.",
    "sb": "তার উদারতা সবার শ্রদ্ধা জয় করল।",
-   "memo": "Magna (বড়) + anim (মন) — বড় মন মানেই উদারতা, magnanimity!",
-   "e": "❤️",
+   "memo": "শত্রুকেও ক্ষমা করে দেওয়ার বড় মন — উদারতাই magnanimity।",
+   "e": "🤲",
    "g": [
     "#0d5c66",
     "#ef476f"
@@ -10254,12 +10049,11 @@
   },
   {
    "w": "Malingerer",
-   "p": "ম্যালিঙ্গারার",
    "m": "কাজ এড়াতে অসুস্থতার ভান করা ব্যক্তি",
-   "enMeaning": "a person who pretends to be ill to avoid work or duty",
+   "enMeaning": "one who pretends illness to avoid work",
    "s": "The malingerer skipped office again.",
    "sb": "অসুস্থতার ভান করা লোকটা আবার অফিস ফাঁকি দিল।",
-   "memo": "Malingerer — 'মা, লিঙ্গার' করছে! কাজের ভয়ে অসুখের ভান!",
+   "memo": "কাজ এড়াতে অসুখের ভান করে শুয়ে থাকা — সেই ভানকারীই malingerer।",
    "e": "🤒",
    "g": [
     "#107C88",
@@ -10304,12 +10098,11 @@
   },
   {
    "w": "Malleable",
-   "p": "ম্যালিয়েবল",
    "m": "পিটিয়ে আকার দেওয়া যায় এমন; সহজে প্রভাবিত হয় এমন",
-   "enMeaning": "easily shaped by hammering; also easily influenced or changed by others",
+   "enMeaning": "easily shaped or influenced",
    "s": "Gold is a malleable metal.",
    "sb": "সোনা পিটিয়ে আকার দেওয়া যায় এমন ধাতু।",
-   "memo": "Mallet (হাতুড়ি) দিয়ে পেটালে বদলে যায় — malleable!",
+   "memo": "হাতুড়ি পিটিয়ে আকার বদলানো যায় — নমনীয়ই malleable।",
    "e": "🔨",
    "g": [
     "#0a5c66",
@@ -10354,12 +10147,11 @@
   },
   {
    "w": "Maverick",
-   "p": "ম্যাভেরিক",
    "m": "বিদ্রোহী, প্রচলিত ধারার বাইরের মানুষ",
-   "enMeaning": "a person who does not follow the usual rules; independent and rebellious",
+   "enMeaning": "one who ignores usual rules",
    "s": "He is a maverick in politics.",
    "sb": "সে রাজনীতিতে একজন বিদ্রোহী ধারার মানুষ।",
-   "memo": "Maverick মানে নিজের রাস্তায় চলে — দলের নিয়ম মানে না!",
+   "memo": "দলের নিয়ম না মেনে নিজের রাস্তায় চলে — বিদ্রোহীই maverick।",
    "e": "🤠",
    "g": [
     "#107C88",
@@ -10404,12 +10196,11 @@
   },
   {
    "w": "Mendacious",
-   "p": "মেনডেশাস",
    "m": "মিথ্যাবাদী, অভ্যাসগতভাবে অসৎ",
-   "enMeaning": "habitually lying; not honest or truthful",
+   "enMeaning": "habitually lying",
    "s": "Do not trust mendacious people.",
    "sb": "মিথ্যাবাদী মানুষদের বিশ্বাস কোরো না।",
-   "memo": "Mendacious শুনতে 'মিথ্যা-শাস' — মিথ্যা বলাই যার অভ্যাস!",
+   "memo": "নাক লম্বা হওয়ার মতো মিথ্যা বলার অভ্যাস — মিথ্যাবাদীই mendacious।",
    "e": "🤥",
    "g": [
     "#0d5c66",
@@ -10454,12 +10245,11 @@
   },
   {
    "w": "Metamorphosis",
-   "p": "মেটামরফোসিস",
    "m": "রূপান্তর, আকারের পরিবর্তন",
-   "enMeaning": "a complete change of form, like a caterpillar turning into a butterfly",
+   "enMeaning": "a complete change of form",
    "s": "A caterpillar undergoes metamorphosis.",
    "sb": "শুঁয়োপোকা রূপান্তরের মধ্য দিয়ে যায়।",
-   "memo": "Meta (বদল) + morph (রূপ) — শুঁয়োপোকা থেকে প্রজাপতি, metamorphosis!",
+   "memo": "শুঁয়োপোকা থেকে প্রজাপতি — রূপান্তরই metamorphosis।",
    "e": "🦋",
    "g": [
     "#107C88",
@@ -10504,12 +10294,11 @@
   },
   {
    "w": "Meticulous",
-   "p": "মেটিকিউলাস",
    "m": "অতিরিক্ত যত্নবান, খুঁটিনাটিতে মনোযোগী",
-   "enMeaning": "extremely careful about small details; nothing is missed or done carelessly",
+   "enMeaning": "extremely careful about details",
    "s": "She is meticulous about details.",
    "sb": "সে খুঁটিনাটি বিষয়ে খুব যত্নবান।",
-   "memo": "Meticulous — একটা দাঁড়ি-কমাও ছাড়ে না, সব খুঁটিয়ে দেখে!",
+   "memo": "আতশকাচে খুঁটিনাটি পর্যন্ত দেখা — অতিরিক্ত যত্নবানই meticulous।",
    "e": "🔍",
    "g": [
     "#0e7c86",
@@ -10554,13 +10343,12 @@
   },
   {
    "w": "Misanthrope",
-   "p": "মিস্যানথ্রোপ",
    "m": "মানববিদ্বেষী, মানুষকে ঘৃণা করে এমন ব্যক্তি",
-   "enMeaning": "a person who hates or distrusts people in general",
+   "enMeaning": "one who hates people",
    "s": "The misanthrope lives alone.",
    "sb": "মানববিদ্বেষী লোকটা একা থাকে।",
-   "memo": "Mis (ঘৃণা) + anthrope (মানুষ) — মানুষ দেখলেই বিরক্ত, misanthrope!",
-   "e": "🚶",
+   "memo": "মানুষ দেখলেই বিরক্তি — মানববিদ্বেষীই misanthrope।",
+   "e": "😠",
    "g": [
     "#107C88",
     "#6c757d"
@@ -10604,13 +10392,12 @@
   },
   {
    "w": "Mitigate",
-   "p": "মিটিগেট",
    "m": "কমানো, লাঘব করা, শান্ত করা",
-   "enMeaning": "to make something less severe or harmful; to reduce its bad effect",
+   "enMeaning": "to make less severe",
    "s": "Trees mitigate air pollution.",
    "sb": "গাছ বায়ুদূষণ কমায়।",
-   "memo": "Mitigate মানে কমানো — কষ্ট হোক বা দূষণ, লাঘব করে দেয়!",
-   "e": "🌳",
+   "memo": "আগুন নিভিয়ে ক্ষতি কমানো — কষ্ট বা ক্ষতি লাঘব করাই mitigate।",
+   "e": "🧯",
    "g": [
     "#0d5c66",
     "#57cc99"
@@ -10654,12 +10441,11 @@
   },
   {
    "w": "Mollify",
-   "p": "মলিফাই",
    "m": "শান্ত করা, নরম করা",
-   "enMeaning": "to calm someone who is angry; to make them feel softer and less upset",
+   "enMeaning": "to calm someone angry",
    "s": "He tried to mollify his angry wife.",
    "sb": "সে রাগী স্ত্রীকে শান্ত করার চেষ্টা করল।",
-   "memo": "Mollify শুনতে 'মলি-ফাই' — নরম কথায় রাগ গলিয়ে শান্ত করা!",
+   "memo": "নরম কথায় জড়িয়ে ধরে রাগ গলানো — শান্ত করাই mollify।",
    "e": "🫂",
    "g": [
     "#107C88",
@@ -10704,12 +10490,11 @@
   },
   {
    "w": "Morose",
-   "p": "মোরোস",
    "m": "বিষণ্ণ, গোমড়ামুখো, খিটখিটে মেজাজের",
-   "enMeaning": "sad, gloomy and bad-tempered; quiet in an unhappy way",
+   "enMeaning": "sad and gloomy",
    "s": "He sat morose in the corner.",
    "sb": "সে কোণায় বিষণ্ণ হয়ে বসে রইল।",
-   "memo": "Morose মানে মুখ গোমড়া — হাসি নেই, শুধু বিষণ্ণতা!",
+   "memo": "গোমড়া মুখ, হাসি নেই — বিষণ্ণই morose।",
    "e": "😞",
    "g": [
     "#0a5c66",
@@ -10754,13 +10539,12 @@
   },
   {
    "w": "Mundane",
-   "p": "মানডেন",
    "m": "জাগতিক; দৈনন্দিন, সাধারণ",
-   "enMeaning": "ordinary and everyday; concerned with daily life, not spiritual or exciting things",
+   "enMeaning": "ordinary and everyday",
    "s": "I am tired of mundane tasks.",
    "sb": "আমি দৈনন্দিন সাধারণ কাজে ক্লান্ত।",
-   "memo": "Mundane = প্রতিদিনের একঘেয়ে কাজ — বাজার, অফিস, আবার বাজার!",
-   "e": "🔄",
+   "memo": "প্রতিদিনের বাজার-অফিস-বাজার — দৈনন্দিন সাধারণ কাজই mundane।",
+   "e": "🗓️",
    "g": [
     "#107C88",
     "#adb5bd"
@@ -10804,13 +10588,12 @@
   },
   {
    "w": "Negate",
-   "p": "নিগেট",
    "m": "বাতিল করা, নাকচ করা, অস্বীকার করা",
-   "enMeaning": "to cancel something out or make it have no effect; to deny it",
+   "enMeaning": "to cancel out",
    "s": "One mistake can negate all progress.",
    "sb": "একটা ভুল সব অগ্রগতি বাতিল করে দিতে পারে।",
-   "memo": "Negative থেকে negate — 'না' বলে সব বাতিল করে দেওয়া!",
-   "e": "🚫",
+   "memo": "আগের সিদ্ধান্তে বড় করে ক্রস — বাতিল করে দেওয়াই negate।",
+   "e": "❌",
    "g": [
     "#0d5c66",
     "#ef476f"
@@ -10854,12 +10637,11 @@
   },
   {
    "w": "Neophyte",
-   "p": "নিওফাইট",
    "m": "নবীন, শিক্ষানবিশ; সদ্য ধর্মান্তরিত",
-   "enMeaning": "a beginner; someone new to a subject, job or religion",
+   "enMeaning": "a beginner",
    "s": "He is a neophyte in programming.",
    "sb": "সে প্রোগ্রামিংয়ে একজন নবীন।",
-   "memo": "Neo (নতুন) + phyte (গাছ) — নতুন চারা গাছ, মানে একদম নবীন!",
+   "memo": "নতুন চারা গাছের মতো নবীন — শিক্ষানবিশই neophyte।",
    "e": "🌿",
    "g": [
     "#107C88",
@@ -10904,12 +10686,11 @@
   },
   {
    "w": "Obdurate",
-   "p": "অবডিউরেট",
    "m": "একগুঁয়ে, অনমনীয়",
-   "enMeaning": "stubbornly refusing to change your mind or give in",
+   "enMeaning": "stubbornly refusing to change",
    "s": "The obdurate man refused to apologize.",
    "sb": "একগুঁয়ে লোকটা ক্ষমা চাইতে অস্বীকার করল।",
-   "memo": "Ob + durate (শক্ত) — পাথরের মতো শক্ত মন, নড়ে না একগুঁয়ে!",
+   "memo": "পাথরের মূর্তির মতো অনড় মন — একগুঁয়েই obdurate।",
    "e": "🗿",
    "g": [
     "#0e6b7a",
@@ -10954,12 +10735,11 @@
   },
   {
    "w": "Obsequious",
-   "p": "অবসিকুইয়াস",
    "m": "অতিরিক্ত তোষামোদকারী, চাটুকার",
-   "enMeaning": "too eager to please powerful people; flattering and servile like a servant",
+   "enMeaning": "too eager to please the powerful",
    "s": "The obsequious clerk flattered his boss.",
    "sb": "চাটুকার কেরানি তার বসকে তোষামোদ করল।",
-   "memo": "Obsequious — বসের পেছনে 'স্যার স্যার' করে ঘোরে, চাটুকার!",
+   "memo": "বসের পেছনে “স্যার স্যার” করে ঘোরা — চাটুকারই obsequious।",
    "e": "🙇",
    "g": [
     "#107C88",
@@ -11004,13 +10784,12 @@
   },
   {
    "w": "Obviate",
-   "p": "অবভিয়েট",
    "m": "অপ্রয়োজনীয় করে তোলা, দূর করা",
-   "enMeaning": "to remove a problem or need, so something is no longer necessary",
+   "enMeaning": "to remove a need or problem",
    "s": "A helmet can obviate serious injury.",
    "sb": "হেলমেট গুরুতর আঘাত দূর করতে পারে।",
-   "memo": "Obviate মানে আগেই সরিয়ে দেওয়া — দরকারই পড়ে না আর!",
-   "e": "🛡️",
+   "memo": "সমস্যাটা আগেই সরিয়ে ফেলায় দরকারই পড়ল না — অপ্রয়োজনীয় করে তোলাই obviate।",
+   "e": "🧹",
    "g": [
     "#0d5c66",
     "#06d6a0"
@@ -11054,13 +10833,12 @@
   },
   {
    "w": "Occlude",
-   "p": "অক্লুড",
    "m": "বন্ধ করা, আটকে দেওয়া",
-   "enMeaning": "to block or close off; to stop something from passing through",
+   "enMeaning": "to block or close off",
    "s": "Clouds occlude the sun.",
    "sb": "মেঘ সূর্যকে আটকে দেয়।",
-   "memo": "Occlude শুনতে 'অ-ক্লোজ' — বন্ধ করে দেওয়া, পথ আটকানো!",
-   "e": "☁️",
+   "memo": "দরজা বন্ধ করে পথ আটকে দেওয়া — বন্ধ করে দেওয়াই occlude।",
+   "e": "🚪",
    "g": [
     "#107C88",
     "#90e0ef"
@@ -11104,12 +10882,11 @@
   },
   {
    "w": "Officious",
-   "p": "অফিশাস",
    "m": "অতিরিক্ত নাক গলায় এমন, সাহায্যে বাড়াবাড়ি করা",
-   "enMeaning": "interfering too much; offering help or advice in a pushy, unwanted way",
+   "enMeaning": "interfering in a pushy way",
    "s": "The officious guard stopped everyone.",
    "sb": "অতিরিক্ত নাক-গলানো প্রহরী সবাইকে থামাল।",
-   "memo": "Office-এর লোকের মতো সব কাজে নাক গলায় — officious!",
+   "memo": "না ডাকলেও সব কাজে নাক গলায় — বাড়াবাড়ি সাহায্যই officious।",
    "e": "👮",
    "g": [
     "#0a5c66",
@@ -11154,12 +10931,11 @@
   },
   {
    "w": "Onerous",
-   "p": "অনারাস",
    "m": "কষ্টসাধ্য, বোঝাস্বরূপ, ভারী দায়িত্বের",
-   "enMeaning": "heavy and difficult to bear; a duty or task that feels like a burden",
+   "enMeaning": "heavy and difficult to bear",
    "s": "It is an onerous task.",
    "sb": "এটা একটা কষ্টসাধ্য কাজ।",
-   "memo": "Onerous শুনতে 'অনেক-রাস' — ঘাড়ে ভারী বোঝা, কষ্টসাধ্য কাজ!",
+   "memo": "ঘাড়ে ভারী বোঝা তুলে হাঁটা — কষ্টসাধ্য দায়িত্বই onerous।",
    "e": "🏋️",
    "g": [
     "#107C88",
@@ -11203,15 +10979,14 @@
    ]
   },
   {
-   "e": "😔",
+   "e": "🏷️",
    "g": [
     "#0d5c66",
     "#8E44AD"
    ],
    "m": "বদনাম, নিন্দা, কলঙ্ক",
-   "enMeaning": "strong public shame and blame; people speak badly about someone because of a disgraceful act",
-   "memo": "Op + probrium — ‘অপ’ মানেই খারাপ! অপকর্ম করলে জোটে opprobrium, মানে বদনাম আর নিন্দা।",
-   "p": "অপপ্রোব্রিয়াম",
+   "enMeaning": "public shame and blame",
+   "memo": "গায়ে লজ্জার তকমা লেগে গেল — বদনাম ও কলঙ্কই opprobrium।",
    "s": "He faced opprobrium for his dishonesty.",
    "sb": "অসততার জন্য তাকে বদনাম সহ্য করতে হলো।",
    "w": "Opprobrium",
@@ -11259,9 +11034,8 @@
     "#F6A609"
    ],
    "m": "দোলা, এদিক-ওদিক ওঠানামা করা, দ্বিধায় থাকা",
-   "enMeaning": "to swing back and forth regularly; also to keep changing your mind between two choices",
-   "memo": "O + scillate — ‘ও’ আকারে দুলতে দুলতে ঘোরা! oscillate মানে দোলা বা ওঠানামা করা।",
-   "p": "অসিলেট",
+   "enMeaning": "to swing back and forth",
+   "memo": "দোলনার মতো এদিক-ওদিক দোলা — ওঠানামাই oscillate।",
    "s": "The fan oscillates from left to right.",
    "sb": "ফ্যানটা বাঁ থেকে ডানে দোলে।",
    "w": "Oscillate",
@@ -11303,15 +11077,14 @@
    ]
   },
   {
-   "e": "✨",
+   "e": "🦚",
    "g": [
     "#0B6E6E",
     "#E67E22"
    ],
    "m": "জাঁকজমকপূর্ণ, লোক দেখানো, মনোযোগ আকর্ষণের চেষ্টা",
-   "enMeaning": "showing off wealth or success in a flashy way, just to make people notice and admire you",
-   "memo": "Osten + tatious — ‘অস্টেন’ শুনলেই মনে হয় ‘অস্টাদি দেখানো’! লোক দেখানো জাঁকই ostentatious।",
-   "p": "অস্টেনটেশাস",
+   "enMeaning": "showy, to attract attention",
+   "memo": "ময়ূরের মতো পেখম মেলে লোক দেখানো — জাঁকজমক প্রদর্শনই ostentatious।",
    "s": "She wore an ostentatious gold dress.",
    "sb": "সে জাঁকজমকপূর্ণ সোনালি পোশাক পরেছিল।",
    "w": "Ostentatious",
@@ -11359,9 +11132,8 @@
     "#2ECC71"
    ],
    "m": "নিখুঁত আদর্শ, উৎকর্ষের মডেল",
-   "enMeaning": "a perfect example of something; someone or something so good that others try to copy it",
-   "memo": "Para + gon — ‘প্যারা’ নেই, একদম পারফেক্ট! paragon মানে নিখুঁত আদর্শের উদাহরণ।",
-   "p": "প্যারাগন",
+   "enMeaning": "a perfect example",
+   "memo": "সেরার ট্রফি পাওয়ার মতো নিখুঁত আদর্শ — উৎকর্ষের মডেলই paragon।",
    "s": "He is a paragon of honesty.",
    "sb": "তিনি সততার এক নিখুঁত আদর্শ।",
    "w": "Paragon",
@@ -11409,9 +11181,8 @@
     "#E74C3C"
    ],
    "m": "একপক্ষীয়, পক্ষপাতদুষ্ট, দলের প্রতি অনুগত",
-   "enMeaning": "strongly supporting one side or party and not judging fairly; biased in favour of your own group",
-   "memo": "Parti + san — ‘পার্টি’র লোক! নিজের দলের পক্ষেই থাকে, তাই partisan মানে পক্ষপাতদুষ্ট।",
-   "p": "পার্টিজান",
+   "enMeaning": "biased toward one side",
+   "memo": "নিজের দলের পতাকা হাতে একপক্ষীয় — পক্ষপাতদুষ্টই partisan।",
    "s": "The newspaper is clearly partisan.",
    "sb": "পত্রিকাটি স্পষ্টতই একপক্ষীয়।",
    "w": "Partisan",
@@ -11453,15 +11224,14 @@
    ]
   },
   {
-   "e": "🦠",
+   "e": "🔁",
    "g": [
     "#0E7A7B",
     "#9B59B6"
    ],
    "m": "রোগসংক্রান্ত, রোগবিদ্যা-বিষয়ক",
-   "enMeaning": "related to disease; also behaving in an extreme, unhealthy way that you cannot control",
-   "memo": "Patho + logical — pathology মানে রোগবিদ্যা, তাই pathological মানেই রোগসংক্রান্ত।",
-   "p": "প্যাথোলজিক্যাল",
+   "enMeaning": "compulsive and extreme",
+   "memo": "একই ভুল বারবার, নিজেকে থামাতে পারে না — বাধ্যতামূলক চরম আচরণই pathological।",
    "s": "He has a pathological fear of dogs.",
    "sb": "কুকুরের প্রতি তার রোগের মতো ভয় আছে।",
    "w": "Pathological",
@@ -11503,15 +11273,14 @@
    ]
   },
   {
-   "e": "💧",
+   "e": "🪙",
    "g": [
     "#107C88",
     "#3498DB"
    ],
    "m": "স্বল্পতা, অভাব, কমতি",
-   "enMeaning": "a very small amount of something; not enough of what is needed",
-   "memo": "Pau + city — শহরে (city) পানি ‘পাও’য়া যায় না! paucity মানে অভাব বা স্বল্পতা।",
-   "p": "পসিটি",
+   "enMeaning": "a very small amount",
+   "memo": "পকেটে মাত্র দুটো মুদ্রা — স্বল্পতা ও অভাবই paucity।",
    "s": "There is a paucity of clean water here.",
    "sb": "এখানে বিশুদ্ধ পানির অভাব আছে।",
    "w": "Paucity",
@@ -11559,9 +11328,8 @@
     "#F39C12"
    ],
    "m": "পাণ্ডিত্য জাহিরকারী, বইপোকা ধরনের",
-   "enMeaning": "showing off your learning and caring too much about small rules and details, like a strict bookish teacher",
-   "memo": "Ped + antic — বইয়ের পোকা সেজে ‘অ্যান্টিক’ দেখায়! pedantic মানে পাণ্ডিত্য দেখানো।",
-   "p": "পেডান্টিক",
+   "enMeaning": "showing off learning over small rules",
+   "memo": "বইপোকার মতো ছোট নিয়ম নিয়ে পাণ্ডিত্য দেখানো — pedantic মানেই তাই।",
    "s": "His pedantic lecture bored everyone.",
    "sb": "তার পাণ্ডিত্য জাহির করা বক্তৃতায় সবাই বিরক্ত হলো।",
    "w": "Pedantic",
@@ -11603,15 +11371,14 @@
    ]
   },
   {
-   "e": "❤️",
+   "e": "🧲",
    "g": [
     "#0B6E6E",
     "#E91E63"
    ],
    "m": "প্রবল ঝোঁক, বিশেষ পছন্দ",
-   "enMeaning": "a strong natural liking for something; you are always drawn to it",
-   "memo": "Pen + chant — কলম (pen) দিয়ে লিখতেই মন ‘চায়’! penchant মানে প্রবল পছন্দ বা ঝোঁক।",
-   "p": "পেনশ্যান্ট",
+   "enMeaning": "a strong liking",
+   "memo": "চুম্বকের মতো মন বারবার সেদিকেই টানে — প্রবল ঝোঁকই penchant।",
    "s": "She has a penchant for spicy food.",
    "sb": "ঝাল খাবারের প্রতি তার প্রবল ঝোঁক আছে।",
    "w": "Penchant",
@@ -11659,9 +11426,8 @@
     "#795548"
    ],
    "m": "চরম দারিদ্র্য, কৃপণতা",
-   "enMeaning": "extreme poverty; having almost no money at all, and sometimes being very unwilling to spend",
-   "memo": "Pen + ury — পকেটে এক পেনিও নেই! penury মানে চরম দারিদ্র্য।",
-   "p": "পেনিউরি",
+   "enMeaning": "extreme poverty",
+   "memo": "পকেটে একটা মুদ্রাও নেই — চরম দারিদ্র্যই penury।",
    "s": "They lived in penury for years.",
    "sb": "তারা বছরের পর বছর চরম দারিদ্র্যে ছিল।",
    "w": "Penury",
@@ -11709,9 +11475,8 @@
     "#27AE60"
    ],
    "m": "দীর্ঘস্থায়ী, বারবার ফিরে আসে এমন",
-   "enMeaning": "lasting for a very long time or coming back again and again, year after year",
-   "memo": "Per + ennial — প্রতি বছর (per year) ফিরে আসে! perennial মানে দীর্ঘস্থায়ী।",
-   "p": "পেরেনিয়াল",
+   "enMeaning": "lasting or returning year after year",
+   "memo": "প্রতি বছর ফিরে আসা গাছ — দীর্ঘস্থায়ীই perennial।",
    "s": "Flooding is a perennial problem here.",
    "sb": "বন্যা এখানকার দীর্ঘস্থায়ী সমস্যা।",
    "w": "Perennial",
@@ -11759,9 +11524,8 @@
     "#C0392B"
    ],
    "m": "বিশ্বাসঘাতক, প্রতারক, অনুগত নয় এমন",
-   "enMeaning": "not loyal and not to be trusted; ready to betray someone who trusts you",
-   "memo": "Per + fidious — ‘ফিদা’ হওয়ার ভান করে পেছন থেকে ছুরি! perfidious মানে বিশ্বাসঘাতক।",
-   "p": "পারফিডিয়াস",
+   "enMeaning": "disloyal",
+   "memo": "বিশ্বাসের আড়ালে পেছন থেকে ছুরি — বিশ্বাসঘাতকই perfidious।",
    "s": "The perfidious friend betrayed him.",
    "sb": "বিশ্বাসঘাতক বন্ধুটি তার সঙ্গে প্রতারণা করল।",
    "w": "Perfidious",
@@ -11803,15 +11567,14 @@
    ]
   },
   {
-   "e": "🥱",
+   "e": "🤖",
    "g": [
     "#107C88",
     "#95A5A6"
    ],
    "m": "দায়সারা, উপর-উপর, আগ্রহহীনভাবে করা",
-   "enMeaning": "done quickly and without real care or interest, just because it has to be done",
-   "memo": "Per + functory — শুধু function টা সারল, মন নেই! perfunctory মানে দায়সারা কাজ।",
-   "p": "পারফাংক্টরি",
+   "enMeaning": "done without real care",
+   "memo": "রোবটের মতো মন ছাড়া দায়সারা কাজ — আগ্রহহীনভাবে করাই perfunctory।",
    "s": "He gave a perfunctory nod.",
    "sb": "সে দায়সারাভাবে মাথা নাড়ল।",
    "w": "Perfunctory",
@@ -11859,9 +11622,8 @@
     "#1ABC9C"
    ],
    "m": "ভেদ্য, ছিদ্রযুক্ত, যার ভেতর দিয়ে পানি বা গ্যাস যেতে পারে",
-   "enMeaning": "allowing liquid or gas to pass through slowly, like water going through cloth or soil",
-   "memo": "Per + meable — ‘পার’ হয়ে যেতে পারে! permeable মানে ভেদ করে যাওয়া যায় এমন।",
-   "p": "পারমিয়েবল",
+   "enMeaning": "allowing liquid or gas through",
+   "memo": "স্পঞ্জের ভেতর দিয়ে পানি যায় — ভেদ্যই permeable।",
    "s": "This cloth is permeable to water.",
    "sb": "এই কাপড়ের ভেতর দিয়ে পানি যেতে পারে।",
    "w": "Permeable",
@@ -11909,9 +11671,8 @@
     "#F6A609"
    ],
    "m": "সর্বত্র ছড়িয়ে থাকা, ব্যাপক",
-   "enMeaning": "spread everywhere and affecting everything; you can find it in all parts of a place or society",
-   "memo": "Per + vasive — সব জায়গায় ‘পার’ হয়ে ছড়িয়ে গেছে! pervasive মানে সর্বব্যাপী।",
-   "p": "পারভেসিভ",
+   "enMeaning": "spread everywhere",
+   "memo": "সারা পৃথিবীতে ছড়িয়ে থাকা — সর্বব্যাপীই pervasive।",
    "s": "Corruption is pervasive in the system.",
    "sb": "ব্যবস্থার সর্বত্র দুর্নীতি ছড়িয়ে আছে।",
    "w": "Pervasive",
@@ -11959,9 +11720,8 @@
     "#5DADE2"
    ],
    "m": "শান্ত, সহজে বিচলিত হয় না এমন",
-   "enMeaning": "calm and slow to get excited or upset; not easily disturbed by anything",
-   "memo": "Phleg + matic — ‘ফ্লেগ’ মানে ঠান্ডা মাথা! phlegmatic মানুষ সহজে উত্তেজিত হয় না।",
-   "p": "ফ্লেগম্যাটিক",
+   "enMeaning": "calm",
+   "memo": "ঠান্ডা মাথা, সহজে উত্তেজিত হয় না — শান্তই phlegmatic।",
    "s": "He remained phlegmatic during the crisis.",
    "sb": "সংকটের সময়ও তিনি শান্ত রইলেন।",
    "w": "Phlegmatic",
@@ -12009,9 +11769,8 @@
     "#D4AC0D"
    ],
    "m": "ধার্মিকতা, ঈশ্বরের প্রতি ভক্তি",
-   "enMeaning": "deep respect and devotion to God; being sincerely religious",
-   "memo": "Pi + ety — ‘পাই’য়ের মতো মিষ্টি ভক্তি! piety মানে ধার্মিকতা ও ভক্তি।",
-   "p": "পাইয়েটি",
+   "enMeaning": "devotion to God",
+   "memo": "মাথা নত করে গভীর ভক্তি — ধার্মিকতাই piety।",
    "s": "Her piety inspired the whole village.",
    "sb": "তার ধার্মিকতা পুরো গ্রামকে অনুপ্রাণিত করল।",
    "w": "Piety",
@@ -12059,9 +11818,8 @@
     "#A9CCE3"
    ],
    "m": "শান্ত করা, তুষ্ট করা",
-   "enMeaning": "to make an angry person calm again by giving them what they want or speaking gently",
-   "memo": "Pla + cate — ‘প্লিজ’ বলে রাগ কমানো! placate মানে তুষ্ট করে শান্ত করা।",
-   "p": "প্ল্যাকেট",
+   "enMeaning": "to calm an angry person",
+   "memo": "রাগীকে শান্তির বার্তায় তুষ্ট করা — শান্ত করাই placate।",
    "s": "He tried to placate the angry crowd.",
    "sb": "সে রাগী জনতাকে শান্ত করার চেষ্টা করল।",
    "w": "Placate",
@@ -12109,9 +11867,8 @@
     "#E67E22"
    ],
    "m": "ছাঁচে গড়া যাওয়ার ক্ষমতা, নমনীয়তা",
-   "enMeaning": "the ability to be shaped or moulded easily and keep the new shape, like soft clay",
-   "memo": "Plastic + ity — প্লাস্টিকের মতো যেভাবে চাও গড়া যায়! plasticity মানে নমনীয়তা।",
-   "p": "প্লাস্টিসিটি",
+   "enMeaning": "ability to be moulded into shape",
+   "memo": "নরম মাটি ছাঁচে গড়া যায় — আকার নেওয়ার ক্ষমতাই plasticity।",
    "s": "Clay has great plasticity.",
    "sb": "কাদামাটির ছাঁচে গড়ার ক্ষমতা অনেক।",
    "w": "Plasticity",
@@ -12153,15 +11910,14 @@
    ]
   },
   {
-   "e": "💬",
+   "e": "🥱",
    "g": [
     "#0E7A7B",
     "#BDC3C7"
    ],
    "m": "গতানুগতিক মন্তব্য, বহু ব্যবহৃত সাধারণ কথা",
-   "enMeaning": "a dull, overused remark that sounds wise but says nothing new, like 'time heals everything'",
-   "memo": "Plati + tude — ‘প্লেট’এ সাজানো পুরনো কথা! platitude মানে বহুশ্রুত সাধারণ মন্তব্য।",
-   "p": "প্ল্যাটিটিউড",
+   "enMeaning": "a dull, overused remark",
+   "memo": "“সময়ই সব ঠিক করে” — হাজারবার শোনা পুরনো কথা, এটাই platitude।",
    "s": "His speech was full of platitudes.",
    "sb": "তার বক্তৃতা ছিল গতানুগতিক কথায় ভরা।",
    "w": "Platitude",
@@ -12203,15 +11959,14 @@
    ]
   },
   {
-   "e": "🎁",
+   "e": "🍽️",
    "g": [
     "#0d5c66",
     "#F6A609"
    ],
    "m": "প্রাচুর্য, অতিরিক্ত পরিমাণ",
-   "enMeaning": "a very large amount of something, more than is needed",
-   "memo": "Ple + thora — ‘প্লে’ করতে করতে থোরা থোরা জমে পাহাড়! plethora মানে অতিরিক্ত প্রাচুর্য।",
-   "p": "প্লেথোরা",
+   "enMeaning": "more than enough",
+   "memo": "থালা উপচে পড়ছে, দরকারের চেয়ে অনেক বেশি — প্রাচুর্য-অতিরিক্তই plethora।",
    "s": "There is a plethora of options.",
    "sb": "বিকল্পের প্রাচুর্য রয়েছে।",
    "w": "Plethora",
@@ -12259,9 +12014,8 @@
     "#E74C3C"
    ],
    "m": "হঠাৎ দ্রুত নেমে যাওয়া, ধপ করে পড়া",
-   "enMeaning": "to fall suddenly and very fast, like prices dropping sharply in one day",
-   "memo": "Plum + met — পাকা প্লাম (plum) গাছ থেকে ধপ করে পড়ল! plummet মানে হঠাৎ পড়ে যাওয়া।",
-   "p": "প্লামেট",
+   "enMeaning": "to fall suddenly and fast",
+   "memo": "দাম ধপ করে নিচে পড়ে গেল — হঠাৎ দ্রুত নামাই plummet।",
    "s": "Prices plummeted after the news.",
    "sb": "খবরটির পর দাম হঠাৎ দ্রুত নেমে গেল।",
    "w": "Plummet",
@@ -12309,9 +12063,8 @@
     "#AAB7B8"
    ],
    "m": "ছিদ্রযুক্ত, চালনির মতো",
-   "enMeaning": "full of tiny holes, so liquid or air can pass through, like a sponge or a sieve",
-   "memo": "Por + ous — pore মানে ছিদ্র, ছিদ্রে ভরা মানেই porous।",
-   "p": "পোরাস",
+   "enMeaning": "full of tiny holes",
+   "memo": "চালনির মতো ছিদ্রে ভরা — ছিদ্রযুক্তই porous।",
    "s": "The porous stone absorbs water.",
    "sb": "ছিদ্রযুক্ত পাথরটি পানি শোষণ করে।",
    "w": "Porous",
@@ -12359,9 +12112,8 @@
     "#2E86C1"
    ],
    "m": "বাস্তববাদী, ব্যবহারিক",
-   "enMeaning": "practical and sensible; dealing with problems in a way that works in real life, not just in theory",
-   "memo": "Prag + matic — ‘প্র্যাকটিক্যাল’এর কাজিন! pragmatic মানে বাস্তববাদী, কল্পনাবিলাসী নয়।",
-   "p": "প্র্যাগম্যাটিক",
+   "enMeaning": "practical and sensible",
+   "memo": "কল্পনা নয়, হাতে-কলমে কাজের সমাধান — বাস্তববাদীই pragmatic।",
    "s": "We need a pragmatic solution.",
    "sb": "আমাদের একটি বাস্তবসম্মত সমাধান দরকার।",
    "w": "Pragmatic",
@@ -12409,9 +12161,8 @@
     "#D4AC0D"
    ],
    "m": "ভূমিকা, প্রারম্ভিক বক্তব্য",
-   "enMeaning": "an introduction at the beginning of a speech or document that explains what will follow",
-   "memo": "Pre + amble — মূল কথার ‘আগে’ (pre) হাঁটা শুরু! preamble মানে ভূমিকা।",
-   "p": "প্রিঅ্যাম্বল",
+   "enMeaning": "an introduction",
+   "memo": "মূল লেখার আগের ভূমিকা — প্রারম্ভিক বক্তব্যই preamble।",
    "s": "The preamble explains the purpose.",
    "sb": "ভূমিকায় উদ্দেশ্যটি ব্যাখ্যা করা হয়েছে।",
    "w": "Preamble",
@@ -12459,9 +12210,8 @@
     "#E67E22"
    ],
    "m": "অনিশ্চিত, ঝুঁকিপূর্ণ",
-   "enMeaning": "uncertain and risky; not safe or steady, so it could easily go wrong or fall",
-   "memo": "Pre + carious — ‘কেয়ার’ না করলেই পড়ে যাবে! precarious মানে ঝুঁকিপূর্ণ ও অনিশ্চিত।",
-   "p": "প্রিক্যারিয়াস",
+   "enMeaning": "uncertain and risky",
+   "memo": "কিনারায় দাঁড়িয়ে, যেকোনো সময় পড়তে পারে — ঝুঁকিপূর্ণই precarious।",
    "s": "He stood in a precarious position.",
    "sb": "সে ঝুঁকিপূর্ণ অবস্থানে দাঁড়িয়ে ছিল।",
    "w": "Precarious",
@@ -12503,15 +12253,14 @@
    ]
   },
   {
-   "e": "🌧️",
+   "e": "🏃",
    "g": [
     "#0B6E6E",
     "#5DADE2"
    ],
    "m": "হঠকারী, তাড়াহুড়ো করা, আকস্মিক",
-   "enMeaning": "done too quickly without thinking carefully; sudden and hasty",
-   "memo": "Preci + pitate — বৃষ্টি (precipitation) হঠাৎ ঝাঁপিয়ে পড়ে! precipitate মানে হঠকারী ও আকস্মিক।",
-   "p": "প্রেসিপিটেট",
+   "enMeaning": "done too quickly without thinking",
+   "memo": "না ভেবে তাড়াহুড়ো করে দৌড় — হঠকারী ও আকস্মিক হলেই precipitate।",
    "s": "His precipitate decision caused trouble.",
    "sb": "তার হঠকারী সিদ্ধান্তে সমস্যা তৈরি হলো।",
    "w": "Precipitate",
@@ -12559,9 +12308,8 @@
     "#F39C12"
    ],
    "m": "অগ্রদূত, পূর্বসূরি",
-   "enMeaning": "someone or something that comes before another and leads to it; an early sign of what is coming",
-   "memo": "Pre + cursor — cursor এর ‘আগে’ (pre) যে আসে! precursor মানে অগ্রদূত।",
-   "p": "প্রিকার্সর",
+   "enMeaning": "something that comes before another",
+   "memo": "সূর্য ওঠার আগের আভা — অগ্রদূতই precursor।",
    "s": "Dark clouds are a precursor of rain.",
    "sb": "কালো মেঘ বৃষ্টির পূর্বলক্ষণ।",
    "w": "Precursor",
@@ -12609,9 +12357,8 @@
     "#9B59B6"
    ],
    "m": "ঔদ্ধত্যপূর্ণ, সীমা ছাড়িয়ে যাওয়া",
-   "enMeaning": "too bold and overconfident; behaving as if you have a right to do something you should not",
-   "memo": "Presume + ptuous — না জেনেই ‘ধরে নিয়ে’ (presume) সীমা ছাড়ানো! presumptuous মানে ঔদ্ধত্যপূর্ণ।",
-   "p": "প্রিজাম্পচুয়াস",
+   "enMeaning": "too bold and overconfident",
+   "memo": "অধিকার না থাকলেও সীমা ছাড়িয়ে যাওয়া — ঔদ্ধত্যই presumptuous।",
    "s": "It was presumptuous to speak for her.",
    "sb": "তার হয়ে কথা বলাটা ছিল ঔদ্ধত্যপূর্ণ।",
    "w": "Presumptuous",
@@ -12659,9 +12406,8 @@
     "#CB4335"
    ],
    "m": "মিথ্যা বলা, সত্য এড়িয়ে যাওয়া",
-   "enMeaning": "to avoid telling the truth by speaking in a confusing or misleading way",
-   "memo": "Pre + varicate — কথা ঘুরিয়ে ‘ভ্যারাইটি’ দেখানো! prevaricate মানে মিথ্যা বলা।",
-   "p": "প্রিভ্যারিকেট",
+   "enMeaning": "to avoid telling the truth",
+   "memo": "কথা ঘুরিয়ে সত্য এড়িয়ে যাওয়া — মিথ্যা বলাই prevaricate।",
    "s": "Do not prevaricate; tell the truth.",
    "sb": "মিথ্যা বলো না; সত্য বলো।",
    "w": "Prevaricate",
@@ -12703,15 +12449,14 @@
    ]
   },
   {
-   "e": "🏖️",
+   "e": "🏔️",
    "g": [
     "#107C88",
     "#48C9B0"
    ],
    "m": "অকলুষিত, আদিম, আগের মতো নির্মল",
-   "enMeaning": "perfectly clean and untouched, just as it was at the beginning; not spoiled by use",
-   "memo": "Pris + tine — ‘প্রথম’ দিনের মতো টাটকা! pristine মানে অকলুষিত ও নির্মল।",
-   "p": "প্রিস্টিন",
+   "enMeaning": "perfectly clean and untouched",
+   "memo": "কেউ ছোঁয়নি এমন নির্মল পাহাড়ি ঝরনা — অকলুষিত ও টাটকাই pristine।",
    "s": "The pristine beach was empty.",
    "sb": "নির্মল সৈকতটি ফাঁকা ছিল।",
    "w": "Pristine",
@@ -12759,9 +12504,8 @@
     "#2ECC71"
    ],
    "m": "সততা, নৈতিক দৃঢ়তা, দুর্নীতিমুক্ততা",
-   "enMeaning": "complete honesty and strong moral character; never taking bribes or doing wrong for gain",
-   "memo": "Prob + ity — ‘প্রুভ’ করা সততা! probity মানে প্রমাণিত সততা ও নৈতিকতা।",
-   "p": "প্রোবিটি",
+   "enMeaning": "complete honesty",
+   "memo": "দাঁড়িপাল্লায় মাপা খাঁটি সততা — নৈতিক দৃঢ়তাই probity।",
    "s": "His probity earned everyone's trust.",
    "sb": "তার সততা সবার আস্থা অর্জন করল।",
    "w": "Probity",
@@ -12803,15 +12547,14 @@
    ]
   },
   {
-   "e": "❓",
+   "e": "⚠️",
    "g": [
     "#0E7A7B",
     "#E67E22"
    ],
    "m": "সমস্যাজনক, সন্দেহজনক, বিভ্রান্তিকর",
-   "enMeaning": "causing problems or doubt; difficult to deal with and not certain to succeed",
-   "memo": "Problem + atic — problem থেকেই problematic, মানে সমস্যায় ভরা!",
-   "p": "প্রবলেম্যাটিক",
+   "enMeaning": "causing problems or doubt",
+   "memo": "কাজটা নিয়ে সন্দেহ আর ঝামেলা দুটোই — সমস্যাজনকই problematic।",
    "s": "The plan is problematic.",
    "sb": "পরিকল্পনাটি সমস্যাজনক।",
    "w": "Problematic",
@@ -12859,9 +12602,8 @@
     "#F6A609"
    ],
    "m": "অপব্যয়ী, টাকাপয়সায় বেপরোয়া",
-   "enMeaning": "spending money carelessly and wastefully, without thinking about the future",
-   "memo": "Prodi + gal — ‘প্রো’ভাবে গলায় টাকা ঢালে! prodigal মানে অপব্যয়ী।",
-   "p": "প্রডিগাল",
+   "enMeaning": "spending wastefully",
+   "memo": "টাকা উড়িয়ে অপব্যয় করা — বেপরোয়া খরচই prodigal।",
    "s": "The prodigal son wasted his money.",
    "sb": "অপব্যয়ী ছেলেটি তার টাকা নষ্ট করল।",
    "w": "Prodigal",
@@ -12909,9 +12651,8 @@
     "#2471A3"
    ],
    "m": "গভীর, উপর-উপর নয় এমন, সম্পূর্ণ",
-   "enMeaning": "very deep and serious, not shallow; or complete and strongly felt",
-   "memo": "Pro + found — গভীরে গিয়ে ‘খুঁজে পাওয়া’ (found)! profound মানে গভীর।",
-   "p": "প্রোফাউন্ড",
+   "enMeaning": "very deep and serious",
+   "memo": "গভীর সমুদ্রের মতো উপর-উপর নয় — গভীরই profound।",
    "s": "The book had a profound effect on me.",
    "sb": "বইটি আমার ওপর গভীর প্রভাব ফেলল।",
    "w": "Profound",
@@ -12959,9 +12700,8 @@
     "#C0392B"
    ],
    "m": "নিষেধাজ্ঞামূলক, কেনা বা ব্যবহারে বাধা দেয় এমন (বিশেষ করে অতিরিক্ত দামের কারণে)",
-   "enMeaning": "so high or strict that it stops people from buying or doing something, especially a very high price",
-   "memo": "Prohibit + ive — prohibit মানে নিষেধ! দাম এত বেশি যে কেনাই নিষেধের মতো — prohibitive।",
-   "p": "প্রোহিবিটিভ",
+   "enMeaning": "so expensive it stops buying",
+   "memo": "দাম এত বেশি যে কেনাই নিষেধের মতো — prohibitive মানেই তাই।",
    "s": "The price is prohibitive for students.",
    "sb": "ছাত্রদের জন্য দামটি নাগালের বাইরে।",
    "w": "Prohibitive",
@@ -13003,15 +12743,14 @@
    ]
   },
   {
-   "e": "🌿",
+   "e": "🐰",
    "g": [
     "#107C88",
     "#27AE60"
    ],
    "m": "দ্রুত বেড়ে যাওয়া, ছড়িয়ে পড়া, সংখ্যায় বাড়া",
-   "enMeaning": "to increase very fast in number and spread widely, like bacteria or mobile phones",
-   "memo": "Proli + ferate — ‘প্রো’ গতিতে ফুলে-ফেঁপে বাড়া! proliferate মানে দ্রুত ছড়িয়ে বাড়া।",
-   "p": "প্রলিফারেট",
+   "enMeaning": "to increase rapidly",
+   "memo": "খরগোশের মতো দ্রুত সংখ্যায় বেড়ে ছড়িয়ে পড়া — proliferate মানেই দ্রুত বৃদ্ধি।",
    "s": "Rumours proliferate on social media.",
    "sb": "সামাজিক মাধ্যমে গুজব দ্রুত ছড়িয়ে পড়ে।",
    "w": "Proliferate",
@@ -13059,9 +12798,8 @@
     "#8E44AD"
    ],
    "m": "স্বাভাবিক ঝোঁক, প্রবণতা",
-   "enMeaning": "a natural tendency to behave in a certain way; you often do it without being forced",
-   "memo": "Propen + sity — মন ‘প্রো’ দিকে ঝুঁকে থাকে! propensity মানে স্বাভাবিক ঝোঁক।",
-   "p": "প্রোপেনসিটি",
+   "enMeaning": "a natural tendency",
+   "memo": "চুম্বকের টানের মতো স্বাভাবিক ঝোঁক — প্রবণতাই propensity।",
    "s": "He has a propensity to lie.",
    "sb": "মিথ্যা বলার দিকে তার প্রবণতা আছে।",
    "w": "Propensity",
@@ -13109,9 +12847,8 @@
     "#E91E63"
    ],
    "m": "তুষ্ট করা, শান্ত করা",
-   "enMeaning": "to win back the favour of an angry person or god by offering something or apologising",
-   "memo": "Propi + tiate — ‘প্রোপার’ উপহার দিয়ে মন গলানো! propitiate মানে তুষ্ট করা।",
-   "p": "প্রোপিশিয়েট",
+   "enMeaning": "to win back favour",
+   "memo": "উপহার দিয়ে রাগী মন গলানো — তুষ্ট করাই propitiate।",
    "s": "They offered gifts to propitiate the god.",
    "sb": "দেবতাকে তুষ্ট করতে তারা উপহার দিল।",
    "w": "Propitiate",
@@ -13159,9 +12896,8 @@
     "#7D6608"
    ],
    "m": "যথার্থতা, সঠিক আচরণ, শালীনতা",
-   "enMeaning": "behaving in the correct and socially acceptable way; good manners and proper conduct",
-   "memo": "Proper + iety — proper মানেই ঠিকঠাক! propriety মানে সঠিক ও শালীন আচরণ।",
-   "p": "প্রোপ্রাইয়েটি",
+   "enMeaning": "correct, acceptable behaviour",
+   "memo": "ভদ্র পোশাকের মতো শালীন আচরণ — যথার্থতাই propriety।",
    "s": "She behaved with propriety.",
    "sb": "তিনি শালীনভাবে আচরণ করলেন।",
    "w": "Propriety",
@@ -13209,9 +12945,8 @@
     "#922B21"
    ],
    "m": "নিষিদ্ধ করা, বহিষ্কার করা, বেআইনি ঘোষণা করা",
-   "enMeaning": "to officially forbid something, or to banish and outlaw a person",
-   "memo": "Pro + scribe — লিখে (scribe) নিষেধাজ্ঞা জারি! proscribe মানে নিষিদ্ধ বা বহিষ্কার করা।",
-   "p": "প্রোস্ক্রাইব",
+   "enMeaning": "to officially forbid",
+   "memo": "নিষেধের সাইনবোর্ড ঝুলিয়ে দেওয়া — নিষিদ্ধ করাই proscribe।",
    "s": "The group was proscribed by law.",
    "sb": "দলটিকে আইন দ্বারা নিষিদ্ধ করা হলো।",
    "w": "Proscribe",
@@ -13259,9 +12994,8 @@
     "#CA6F1E"
    ],
    "m": "ঝাঁজালো, তীব্র গন্ধ বা স্বাদের, কটু",
-   "enMeaning": "having a very strong, sharp smell or taste that almost stings your nose or tongue",
-   "memo": "Pun + gent — পেঁয়াজের ‘পাঞ্চ’ নাকে লাগে! pungent মানে ঝাঁজালো তীব্র গন্ধ।",
-   "p": "পাঞ্জেন্ট",
+   "enMeaning": "having a strong, sharp smell",
+   "memo": "পেঁয়াজ কাটতেই চোখে-নাকে ঝাঁজ — তীব্র গন্ধই pungent।",
    "s": "The pungent smell made me cough.",
    "sb": "ঝাঁজালো গন্ধে আমার কাশি উঠল।",
    "w": "Pungent",
@@ -13303,15 +13037,14 @@
    ]
   },
   {
-   "e": "📋",
+   "e": "🌓",
    "g": [
     "#107C88",
     "#5D6D7E"
    ],
    "m": "সীমিত, শর্তসাপেক্ষ, সংরক্ষিত",
-   "enMeaning": "limited or not complete; given with conditions or reservations, not fully",
-   "memo": "Qualify + ed — ‘কোয়ালিটি’ যাচাই করে সীমা বেঁধে দেওয়া! qualified এখানে মানে সীমিত বা শর্তসাপেক্ষ।",
-   "p": "কোয়ালিফাইড",
+   "enMeaning": "limited, with conditions",
+   "memo": "পুরোপুরি হ্যাঁ নয়, অর্ধেক সমর্থন — শর্তসাপেক্ষ ও সীমিতই qualified।",
    "s": "He gave qualified support to the plan.",
    "sb": "তিনি পরিকল্পনাটিকে শর্তসাপেক্ষ সমর্থন দিলেন।",
    "w": "Qualified",
@@ -13353,15 +13086,14 @@
    ]
   },
   {
-   "e": "🔍",
+   "e": "🐜",
    "g": [
     "#0d5c66",
     "#F39C12"
    ],
    "m": "ছোটখাটো আপত্তি বা অভিযোগ",
-   "enMeaning": "to argue or complain about a very small, unimportant point",
-   "memo": "Qui + bble — ‘কী’ ‘কী’ করে ছোট বিষয়ে খুঁত ধরা! quibble মানে তুচ্ছ আপত্তি।",
-   "p": "কুইবল",
+   "enMeaning": "to argue over a tiny point",
+   "memo": "পিঁপড়ের মতো ছোট বিষয়ে খুঁত ধরা — তুচ্ছ আপত্তিই quibble।",
    "s": "Do not quibble over small things.",
    "sb": "ছোটখাটো বিষয়ে আপত্তি করো না।",
    "w": "Quibble",
@@ -13409,9 +13141,8 @@
     "#839192"
    ],
    "m": "নিশ্চল, সুপ্ত, সাময়িকভাবে নিষ্ক্রিয়",
-   "enMeaning": "quiet and still for now; inactive at the moment but able to become active again",
-   "memo": "Quie + scent — quiet এর মতো চুপচাপ! quiescent মানে নিশ্চল ও সুপ্ত।",
-   "p": "কুইয়েসেন্ট",
+   "enMeaning": "quiet and inactive for now",
+   "memo": "ঘুমন্ত আগ্নেয়গিরি — আপাতত নিশ্চল, পরে জাগতে পারে; এটাই quiescent।",
    "s": "The volcano is now quiescent.",
    "sb": "আগ্নেয়গিরিটি এখন সুপ্ত আছে।",
    "w": "Quiescent",
@@ -13459,9 +13190,8 @@
     "#AED6F1"
    ],
    "m": "পাতলা করা (গ্যাস), ঘনত্ব কমানো",
-   "enMeaning": "made thinner and less dense, like the air high up on a mountain where breathing is hard",
-   "memo": "Rare + fied — rare মানে কম! বাতাস কমে পাতলা হলেই rarefied।",
-   "p": "রেয়ারিফাইড",
+   "enMeaning": "made thinner and less dense",
+   "memo": "পাহাড়ের চূড়ায় পাতলা বাতাস — ঘনত্ব কমই rarefied।",
    "s": "Climbers struggle in rarefied air.",
    "sb": "পাতলা বাতাসে পর্বতারোহীরা কষ্ট পান।",
    "w": "Rarefied",
@@ -13509,9 +13239,8 @@
     "#B03A2E"
    ],
    "m": "একগুঁয়ে, কর্তৃত্ব মানতে নারাজ, অবাধ্য",
-   "enMeaning": "stubbornly refusing to obey rules or authority; very hard to control",
-   "memo": "Re + calcitrant — বারবার ‘না’ বলে পা ঠোকে! recalcitrant মানে একগুঁয়ে অবাধ্য।",
-   "p": "রিক্যালসিট্র্যান্ট",
+   "enMeaning": "refusing to obey authority",
+   "memo": "ঘোড়ার মতো পা ঠুকে অবাধ্য — কর্তৃত্ব মানতে নারাজই recalcitrant।",
    "s": "The recalcitrant student ignored orders.",
    "sb": "অবাধ্য ছাত্রটি নির্দেশ উপেক্ষা করল।",
    "w": "Recalcitrant",
@@ -13559,9 +13288,8 @@
     "#7FB3D5"
    ],
    "m": "আগের বক্তব্য প্রত্যাহার করা, ভুল স্বীকার করা",
-   "enMeaning": "to publicly take back something you said before and admit it was wrong",
-   "memo": "Re + cant — ‘ক্যান্ট’ বলে আগের কথা ফিরিয়ে নেওয়া! recant মানে বক্তব্য প্রত্যাহার করা।",
-   "p": "রিক্যান্ট",
+   "enMeaning": "to take back what you said",
+   "memo": "আগের কথা ফিরিয়ে নেওয়া — বক্তব্য প্রত্যাহারই recant।",
    "s": "He recanted his earlier statement.",
    "sb": "তিনি তার আগের বক্তব্য প্রত্যাহার করলেন।",
    "w": "Recant",
@@ -13603,15 +13331,14 @@
    ]
   },
   {
-   "e": "🏚️",
+   "e": "🏝️",
    "g": [
     "#107C88",
     "#616A6B"
    ],
    "m": "নির্জনবাসী, একাকী মানুষ",
-   "enMeaning": "a person who lives alone away from society and avoids meeting other people",
-   "memo": "Re + cluse — close করে দরজা বন্ধ, একা থাকে! recluse মানে নির্জনবাসী।",
-   "p": "রেক্লুস",
+   "enMeaning": "one who lives alone, avoiding people",
+   "memo": "সবার থেকে দূরে একা দ্বীপে থাকা মানুষ — নির্জনবাসীই recluse।",
    "s": "The old writer lived as a recluse.",
    "sb": "বৃদ্ধ লেখক নির্জনবাসী হিসেবে থাকতেন।",
    "w": "Recluse",
@@ -13659,9 +13386,8 @@
     "#6C3483"
    ],
    "m": "দুর্বোধ্য, গভীর, গোপন",
-   "enMeaning": "very hard to understand because it is deep and known only to a few experts",
-   "memo": "Re + condite — ‘কন্ডিশন’ এত গভীর যে বোঝা কঠিন! recondite মানে দুর্বোধ্য ও গোপন।",
-   "p": "রেকন্ডাইট",
+   "enMeaning": "hard to understand",
+   "memo": "তালাবদ্ধ গভীর জ্ঞান, বোঝা কঠিন — দুর্বোধ্যই recondite।",
    "s": "He wrote on recondite subjects.",
    "sb": "তিনি দুর্বোধ্য বিষয়ে লিখতেন।",
    "w": "Recondite",
@@ -13709,9 +13435,8 @@
     "#935116"
    ],
    "m": "একগুঁয়ে, নিয়ন্ত্রণের বাইরে",
-   "enMeaning": "stubborn and difficult to control or manage; refusing to respond as expected",
-   "memo": "Re + fractory — ‘ফ্র্যাকচার’ হলেও মানবে না! refractory মানে একগুঁয়ে, বশ মানে না।",
-   "p": "রিফ্র্যাক্টরি",
+   "enMeaning": "stubborn and hard to control",
+   "memo": "ইটের দেয়ালের মতো বশ মানে না — একগুঁয়েই refractory।",
    "s": "The refractory horse would not move.",
    "sb": "একগুঁয়ে ঘোড়াটি নড়ছিল না।",
    "w": "Refractory",
@@ -13753,15 +13478,14 @@
    ]
   },
   {
-   "e": "✋",
+   "e": "🗣️",
    "g": [
     "#107C88",
     "#2E86C1"
    ],
    "m": "খণ্ডন করা, মিথ্যা প্রমাণ করা",
-   "enMeaning": "to prove that a statement or idea is false by giving strong evidence against it",
-   "memo": "Re + fute — ‘ফিউট’ বলে উড়িয়ে দেওয়া! refute মানে যুক্তি দিয়ে খণ্ডন করা।",
-   "p": "রিফিউট",
+   "enMeaning": "to prove false with evidence",
+   "memo": "প্রমাণ দিয়ে ভুল দাবি খণ্ডন করা — মিথ্যা প্রমাণ করাই refute।",
    "s": "She refuted the false claim.",
    "sb": "তিনি মিথ্যা দাবিটি খণ্ডন করলেন।",
    "w": "Refute",
@@ -13809,9 +13533,8 @@
     "#808B96"
    ],
    "m": "নিচু অবস্থানে পাঠানো, দায়িত্ব অর্পণ করা",
-   "enMeaning": "to send someone or something to a lower, less important position; or to hand a task over to another",
-   "memo": "Re + legate — লিগ থেকে নিচে নামিয়ে দেওয়া! relegate মানে নিচু পদে পাঠানো।",
-   "p": "রেলিগেট",
+   "enMeaning": "to send to a lower position",
+   "memo": "উপরের লিগ থেকে নিচে নামিয়ে দেওয়া — নিচু অবস্থানে পাঠানোই relegate।",
    "s": "He was relegated to a minor role.",
    "sb": "তাকে ছোট একটি ভূমিকায় পাঠানো হলো।",
    "w": "Relegate",
@@ -13853,15 +13576,14 @@
    ]
   },
   {
-   "e": "😞",
+   "e": "👉",
    "g": [
     "#0B6E6E",
     "#CA6F1E"
    ],
    "m": "অসন্তোষ প্রকাশ করা, তিরস্কার করা",
-   "enMeaning": "to blame or criticise someone gently because you are disappointed in what they did",
-   "memo": "Re + proach — ‘প্রোচ’ মানে কাছে এসে বকা! reproach মানে তিরস্কার বা অসন্তোষ প্রকাশ।",
-   "p": "রিপ্রোচ",
+   "enMeaning": "to blame with disappointment",
+   "memo": "আঙুল তুলে হতাশ গলায় তিরস্কার — অসন্তোষ প্রকাশই reproach।",
    "s": "She reproached him for being late.",
    "sb": "দেরি করার জন্য তিনি তাকে তিরস্কার করলেন।",
    "w": "Reproach",
@@ -13909,9 +13631,8 @@
     "#641E16"
    ],
    "m": "পাপে অভ্যস্ত ব্যক্তি, নৈতিকতাহীন লোক",
-   "enMeaning": "a person with no morals who keeps doing wrong and feels no shame about it",
-   "memo": "Re + probate — ভালো হওয়ার ‘প্রোবেশন’ ফেল! reprobate মানে পাপে পাকা লোক।",
-   "p": "রেপ্রোবেট",
+   "enMeaning": "a shamelessly immoral person",
+   "memo": "পাপে পাকা, লজ্জাও নেই — নৈতিকতাহীনই reprobate।",
    "s": "He was known as a reprobate.",
    "sb": "সে নৈতিকতাহীন লোক হিসেবে পরিচিত ছিল।",
    "w": "Reprobate",
@@ -13959,9 +13680,8 @@
     "#922B21"
    ],
    "m": "অস্বীকার করা, প্রত্যাখ্যান করা, ত্যাগ করা",
-   "enMeaning": "to refuse to accept something, or to publicly say it is not yours and you reject it",
-   "memo": "Re + pudiate — ‘পিউ’ বলে ছুড়ে ফেলা! repudiate মানে অস্বীকার করে প্রত্যাখ্যান করা।",
-   "p": "রিপিউডিয়েট",
+   "enMeaning": "to reject or refuse to accept",
+   "memo": "হাত নেড়ে প্রত্যাখ্যান করা — অস্বীকার করাই repudiate।",
    "s": "He repudiated the agreement.",
    "sb": "তিনি চুক্তিটি প্রত্যাখ্যান করলেন।",
    "w": "Repudiate",
@@ -14004,13 +13724,12 @@
   },
   {
    "w": "Rescind",
-   "p": "রিসিন্ড",
    "m": "বাতিল করা",
-   "enMeaning": "to officially cancel something; a law, order or decision is taken back and no longer counts",
+   "enMeaning": "to officially cancel",
    "s": "The school will rescind the rule.",
    "sb": "স্কুলটি নিয়মটি বাতিল করবে।",
-   "memo": "Re + scind — সিন্ধুক থেকে কেটে ফেলো! আগের সিদ্ধান্ত কেটে বাতিল করাই rescind।",
-   "e": "🚫",
+   "memo": "আগের আদেশের কাগজ কেটে বাতিল করা — সিদ্ধান্ত প্রত্যাহারই rescind।",
+   "e": "✂️",
    "g": [
     "#0d5c66",
     "#F6A609"
@@ -14054,12 +13773,11 @@
   },
   {
    "w": "Resolution",
-   "p": "রেজোলিউশন",
    "m": "দৃঢ় সংকল্প",
-   "enMeaning": "a strong decision in your mind; you decide firmly to do something and do not give up",
+   "enMeaning": "a firm decision",
    "s": "Her resolution to study is strong.",
    "sb": "পড়াশোনা করার ব্যাপারে তার সংকল্প দৃঢ়।",
-   "memo": "নতুন বছরের resolution মনে করো — মন শক্ত করে নেওয়া দৃঢ় সংকল্পই resolution।",
+   "memo": "মুষ্টি শক্ত করে নেওয়া সংকল্প — দৃঢ় সিদ্ধান্তই resolution।",
    "e": "💪",
    "g": [
     "#107C88",
@@ -14104,12 +13822,11 @@
   },
   {
    "w": "Resolve",
-   "p": "রিজলভ",
    "m": "দৃঢ়তা; উদ্দেশ্যে অটল থাকা",
-   "enMeaning": "strong firmness of purpose; you stay fixed on your goal and do not change your mind easily",
+   "enMeaning": "firmness of purpose",
    "s": "He showed great resolve in the exam.",
    "sb": "পরীক্ষায় সে দারুণ দৃঢ়তা দেখাল।",
-   "memo": "Re + solve — সমস্যা যতই হোক, আবার solve করবই! এই অটল মনোভাবই resolve।",
+   "memo": "লক্ষ্যে অটল থাকা — দৃঢ়তাই resolve।",
    "e": "🎯",
    "g": [
     "#0B5563",
@@ -14154,12 +13871,11 @@
   },
   {
    "w": "Reticent",
-   "p": "রেটিসেন্ট",
    "m": "চুপচাপ; কম কথা বলা, মনের কথা সহজে বলে না এমন",
-   "enMeaning": "quiet and not talking much; a person who keeps feelings and thoughts inside and speaks very little",
+   "enMeaning": "quiet",
    "s": "The reticent boy spoke very little.",
    "sb": "চুপচাপ ছেলেটি খুব কম কথা বলল।",
-   "memo": "Reticent = রেটি সেন্ট? না, মুখে সেন্ট-পারসেন্ট তালা! কম কথা বলা মানুষই reticent।",
+   "memo": "মুখে তালা, মনের কথা বলে না — চুপচাপই reticent।",
    "e": "🤐",
    "g": [
     "#128091",
@@ -14204,12 +13920,11 @@
   },
   {
    "w": "Reverent",
-   "p": "রেভারেন্ট",
    "m": "শ্রদ্ধাশীল; ভক্তিপূর্ণ",
-   "enMeaning": "full of deep respect; showing honour and devotion, like before a holy place or a great person",
+   "enMeaning": "full of deep respect",
    "s": "They stood in reverent silence.",
    "sb": "তারা শ্রদ্ধাপূর্ণ নীরবতায় দাঁড়িয়ে ছিল।",
-   "memo": "Reverent শুনলেই মনে করো মাথা নত করে শ্রদ্ধা — ভক্তি আর সম্মানে ভরা মন।",
+   "memo": "মাথা নত করে শ্রদ্ধা — ভক্তিপূর্ণই reverent।",
    "e": "🙏",
    "g": [
     "#0E6B7A",
@@ -14254,12 +13969,11 @@
   },
   {
    "w": "Sage",
-   "p": "সেজ",
    "m": "জ্ঞানী ব্যক্তি",
-   "enMeaning": "a very wise person; someone people respect and go to for good advice",
+   "enMeaning": "a very wise person",
    "s": "The old sage gave wise advice.",
    "sb": "বৃদ্ধ জ্ঞানী ব্যক্তি বুদ্ধিমানের মতো উপদেশ দিলেন।",
-   "memo": "Sage = সেজে-গুজে জ্ঞানী সাজা নয়, আসলেই জ্ঞানে ভরা মানুষ।",
+   "memo": "জ্ঞানে ভরা প্রবীণ মানুষ — জ্ঞানীই sage।",
    "e": "🧙",
    "g": [
     "#084C61",
@@ -14304,13 +14018,12 @@
   },
   {
    "w": "Salubrious",
-   "p": "স্যালুব্রিয়াস",
    "m": "স্বাস্থ্যকর",
-   "enMeaning": "good for health; a place or air that makes you feel healthy and fresh",
+   "enMeaning": "good for health",
    "s": "Fresh air is salubrious for us.",
    "sb": "তাজা বাতাস আমাদের জন্য স্বাস্থ্যকর।",
-   "memo": "Salu- শুনলেই salute দাও স্বাস্থ্যকে! যা শরীর ভালো রাখে, তাই salubrious।",
-   "e": "🌿",
+   "memo": "গাছের ছায়ায় পরিষ্কার বাতাস — স্বাস্থ্যকর পরিবেশই salubrious।",
+   "e": "🌳",
    "g": [
     "#147A8A",
     "#F6A609"
@@ -14354,12 +14067,11 @@
   },
   {
    "w": "Sanction",
-   "p": "স্যাংশন",
    "m": "অনুমোদন করা; মঞ্জুর করা",
-   "enMeaning": "to officially approve something; to give permission so it is allowed",
+   "enMeaning": "to officially approve",
    "s": "The board will sanction the plan.",
    "sb": "বোর্ড পরিকল্পনাটি অনুমোদন করবে।",
-   "memo": "Sanction = সাইন করে শন-শন অনুমতি! অফিসিয়ালি হ্যাঁ বলাই sanction।",
+   "memo": "সাইন করে অফিসিয়াল অনুমতি — অনুমোদনই sanction।",
    "e": "✅",
    "g": [
     "#0d5c66",
@@ -14404,12 +14116,11 @@
   },
   {
    "w": "Satiate",
-   "p": "সেশিয়েট",
    "m": "পুরোপুরি তৃপ্ত করা",
-   "enMeaning": "to satisfy fully; you eat or get so much that you want no more",
+   "enMeaning": "to satisfy fully",
    "s": "A big meal will satiate his hunger.",
    "sb": "বড় একটা খাবার তার ক্ষুধা পুরোপুরি মেটাবে।",
-   "memo": "Satiate = স্যাটিসফাইড হয়ে পেট ভরা! ক্ষুধা পুরো মিটলেই satiate।",
+   "memo": "পেট ভরে তৃপ্ত, আর চাই না — পুরোপুরি তৃপ্তই satiate।",
    "e": "😋",
    "g": [
     "#107C88",
@@ -14454,12 +14165,11 @@
   },
   {
    "w": "Saturate",
-   "p": "স্যাচুরেট",
    "m": "পুরোপুরি ভিজিয়ে দেওয়া; সম্পৃক্ত করা",
-   "enMeaning": "to soak completely; something takes in so much water or liquid that it cannot hold any more",
+   "enMeaning": "to soak completely",
    "s": "Rain will saturate the soil.",
    "sb": "বৃষ্টি মাটিকে পুরোপুরি ভিজিয়ে দেবে।",
-   "memo": "Saturate = স্পঞ্জ পানিতে ডুবিয়ে একদম চুপসে যাওয়া, আর এক ফোঁটাও ধরবে না!",
+   "memo": "স্পঞ্জ পানিতে চুপসে গেছে, আর ধরে না — সম্পৃক্তই saturate।",
    "e": "💧",
    "g": [
     "#0B5563",
@@ -14504,12 +14214,11 @@
   },
   {
    "w": "Savor",
-   "p": "সেভার",
    "m": "উপভোগ করা; স্বাদ নেওয়া",
-   "enMeaning": "to enjoy slowly; to taste food or enjoy a moment with full pleasure, not in a hurry",
+   "enMeaning": "to enjoy slowly",
    "s": "Please savor every bite of the cake.",
    "sb": "কেকের প্রতিটা কামড়ের স্বাদ উপভোগ করো।",
-   "memo": "Savor = স্বাদে ডুবে সেভ করে রাখা মুহূর্ত! ধীরে ধীরে উপভোগ করাই savor।",
+   "memo": "কেকের স্বাদ ধীরে ধীরে উপভোগ — savor মানেই উপভোগ করা।",
    "e": "🍰",
    "g": [
     "#128091",
@@ -14554,13 +14263,12 @@
   },
   {
    "w": "Secrete",
-   "p": "সিক্রিট",
    "m": "লুকিয়ে রাখা; শরীর থেকে পদার্থ নিঃসরণ করা",
-   "enMeaning": "to hide something away; also, the body produces and releases a substance, like a gland releasing fluid",
+   "enMeaning": "to hide away",
    "s": "The gland will secrete a hormone.",
    "sb": "গ্রন্থিটি একটি হরমোন নিঃসরণ করবে।",
-   "memo": "Secret-এর কাছাকাছি secrete — গোপনে লুকানো, আবার শরীর গোপনে রস ছাড়েও!",
-   "e": "🧪",
+   "memo": "জিনিসটা চোখের আড়ালে লুকিয়ে রাখা — গোপনে সরিয়ে রাখাই secrete।",
+   "e": "🙈",
    "g": [
     "#0E6B7A",
     "#F6A609"
@@ -14604,12 +14312,11 @@
   },
   {
    "w": "Shard",
-   "p": "শার্ড",
    "m": "ভাঙা টুকরো, বিশেষ করে মাটির পাত্রের",
-   "enMeaning": "a broken piece; a sharp small fragment, usually of a broken clay pot or glass",
+   "enMeaning": "a sharp broken piece",
    "s": "A shard of pottery lay on the floor.",
    "sb": "মেঝেতে মাটির পাত্রের একটা ভাঙা টুকরো পড়ে ছিল।",
-   "memo": "Shard = শার্প ধারালো টুকরো! ভাঙা হাঁড়ির ধারালো খণ্ডই shard।",
+   "memo": "ভাঙা হাঁড়ির ধারালো টুকরো — shard মানেই ভাঙা খণ্ড।",
    "e": "🏺",
    "g": [
     "#084C61",
@@ -14654,12 +14361,11 @@
   },
   {
    "w": "Skeptic",
-   "p": "স্কেপটিক",
    "m": "সন্দেহবাদী; প্রমাণ না দেখে বিশ্বাস করে না এমন ব্যক্তি",
-   "enMeaning": "a person who doubts; he does not believe a claim until he sees clear proof",
+   "enMeaning": "one who doubts without proof",
    "s": "The skeptic asked for proof.",
    "sb": "সন্দেহবাদী ব্যক্তিটি প্রমাণ চাইল।",
-   "memo": "Skeptic = 'সবই কেপটিক?' প্রমাণ ছাড়া কিছুই বিশ্বাস করে না যে, সেই skeptic।",
+   "memo": "প্রমাণ না দেখে ভুরু তুলে সন্দেহ — সন্দেহবাদীই skeptic।",
    "e": "🤨",
    "g": [
     "#147A8A",
@@ -14704,12 +14410,11 @@
   },
   {
    "w": "Solicitous",
-   "p": "সলিসিটাস",
    "m": "উদ্বিগ্ন; যত্নশীলভাবে চিন্তিত",
-   "enMeaning": "worried and caring; showing anxious concern for someone's health or comfort",
+   "enMeaning": "worried and caring",
    "s": "She was solicitous about her sick child.",
    "sb": "অসুস্থ সন্তানকে নিয়ে সে উদ্বিগ্ন ছিল।",
-   "memo": "Solicitous মা বারবার জিজ্ঞেস করে 'খেয়েছিস তো?' — যত্নে ভরা দুশ্চিন্তাই solicitous।",
+   "memo": "যত্নে ভরা দুশ্চিন্তায় বারবার খোঁজ নেওয়া — solicitous মানেই তাই।",
    "e": "🥺",
    "g": [
     "#0d5c66",
@@ -14754,12 +14459,11 @@
   },
   {
    "w": "Soporific",
-   "p": "সোপোরিফিক",
    "m": "ঘুম পাড়ানি; ঘুমঘুম ভাব আনে এমন",
-   "enMeaning": "making you sleepy; a drug, voice or lecture that slowly brings sleep",
+   "enMeaning": "making you sleepy",
    "s": "The boring lecture was soporific.",
    "sb": "বিরক্তিকর বক্তৃতাটা ঘুম পাড়ানি ছিল।",
-   "memo": "Soporific = সোফায় বসতেই ঘুম! যা শুনলেই চোখ বুজে আসে, তাই soporific।",
+   "memo": "শুনলেই চোখ বুজে আসে — ঘুম পাড়ানিই soporific।",
    "e": "😴",
    "g": [
     "#107C88",
@@ -14804,12 +14508,11 @@
   },
   {
    "w": "Specious",
-   "p": "স্পিশাস",
    "m": "আপাতদৃষ্টিতে যুক্তিযুক্ত কিন্তু ভুল; বিভ্রান্তিকর",
-   "enMeaning": "seeming right but actually wrong; an argument that looks logical at first but misleads you",
+   "enMeaning": "seeming right but actually wrong",
    "s": "His specious argument fooled many people.",
    "sb": "তার আপাত-যুক্তিযুক্ত কিন্তু ভুল যুক্তি অনেককে বোকা বানাল।",
-   "memo": "Specious = স্পেশাল শোনায়, কিন্তু ভিতরে ফাঁকা! সুন্দর মোড়কে ভুল যুক্তি।",
+   "memo": "সুন্দর মোড়কে ভুল যুক্তি — আপাত-যুক্তিযুক্ত কিন্তু ভুলই specious।",
    "e": "🎭",
    "g": [
     "#0B5563",
@@ -14854,12 +14557,11 @@
   },
   {
    "w": "Spectrum",
-   "p": "স্পেকট্রাম",
    "m": "বর্ণালি; প্রিজমে আলো ভেঙে তৈরি রঙের সারি",
-   "enMeaning": "the band of colours; when light passes through a prism, it breaks into rainbow colours in a row",
+   "enMeaning": "the band of colours in light",
    "s": "A prism shows the spectrum of light.",
    "sb": "প্রিজম আলোর বর্ণালি দেখায়।",
-   "memo": "Spectrum = রংধনুর সাত রঙ এক সারিতে! প্রিজমে আলো ভাঙলেই spectrum।",
+   "memo": "প্রিজমে আলো ভেঙে রঙের সারি — বর্ণালিই spectrum।",
    "e": "🌈",
    "g": [
     "#128091",
@@ -14904,13 +14606,12 @@
   },
   {
    "w": "Sporadic",
-   "p": "স্পোরাডিক",
    "m": "অনিয়মিতভাবে মাঝে মাঝে ঘটে এমন",
-   "enMeaning": "happening now and then, not regularly; it comes at irregular times with gaps in between",
+   "enMeaning": "happening now and then",
    "s": "We had sporadic rain this week.",
    "sb": "এই সপ্তাহে মাঝে মাঝে অনিয়মিত বৃষ্টি হয়েছে।",
-   "memo": "Sporadic = স্পোরের মতো এখানে-ওখানে ছিটেফোঁটা! নিয়ম নেই, হঠাৎ হঠাৎ ঘটে।",
-   "e": "🌦️",
+   "memo": "মানচিত্রে এখানে-ওখানে ছিটেফোঁটা দাগ — মাঝে মাঝে অনিয়মিত ঘটাই sporadic।",
+   "e": "📍",
    "g": [
     "#0E6B7A",
     "#F2994A"
@@ -14954,12 +14655,11 @@
   },
   {
    "w": "Stigma",
-   "p": "স্টিগমা",
    "m": "কলঙ্ক; লজ্জার চিহ্ন",
-   "enMeaning": "a mark of shame; something that makes people look down on a person or thing",
+   "enMeaning": "a mark of shame",
    "s": "There is no stigma in asking for help.",
    "sb": "সাহায্য চাওয়ার মধ্যে কোনো কলঙ্ক নেই।",
-   "memo": "Stigma = গায়ে লেগে থাকা লজ্জার দাগ, সমাজ যেটা মুছতে দেয় না।",
+   "memo": "গায়ে লেগে থাকা লজ্জার তকমা — কলঙ্কই stigma।",
    "e": "🏷️",
    "g": [
     "#084C61",
@@ -15004,13 +14704,12 @@
   },
   {
    "w": "Stint",
-   "p": "স্টিন্ট",
    "m": "কৃপণতা করা; সীমা বেঁধে দেওয়া",
-   "enMeaning": "to be stingy and give very little; to limit how much you spend or give",
+   "enMeaning": "to give very little",
    "s": "Do not stint on good books.",
    "sb": "ভালো বইয়ের ব্যাপারে কৃপণতা কোরো না।",
-   "memo": "Stint = স্টিংজি মন! খরচে টান দিয়ে সীমা বাঁধাই stint।",
-   "e": "🪙",
+   "memo": "চিমটি পরিমাণ দিয়ে খরচে টান দেওয়া — কৃপণতা করে সীমা বাঁধাই stint।",
+   "e": "🤏",
    "g": [
     "#147A8A",
     "#3AA99E"
@@ -15054,12 +14753,11 @@
   },
   {
    "w": "Stipulate",
-   "p": "স্টিপুলেট",
    "m": "শর্ত স্পষ্ট করে বলা; নির্দিষ্ট করা",
-   "enMeaning": "to state a condition clearly; to say exactly what must be done in an agreement",
+   "enMeaning": "to state a condition clearly",
    "s": "The contract will stipulate the price.",
    "sb": "চুক্তিতে দাম স্পষ্ট করে বলা থাকবে।",
-   "memo": "Stipulate = স্ট্যাম্প মেরে শর্ত লিখে দেওয়া! চুক্তিতে স্পষ্ট শর্তই stipulate।",
+   "memo": "চুক্তিতে শর্ত স্পষ্ট লিখে দেওয়া — শর্ত নির্দিষ্ট করাই stipulate।",
    "e": "📜",
    "g": [
     "#0d5c66",
@@ -15104,12 +14802,11 @@
   },
   {
    "w": "Stolid",
-   "p": "স্টলিড",
    "m": "নির্বিকার; অনুভূতিহীন ও ধীর",
-   "enMeaning": "showing no feeling; a dull, slow person who does not react or get excited easily",
+   "enMeaning": "showing no feeling",
    "s": "The stolid man showed no emotion.",
    "sb": "নির্বিকার লোকটি কোনো আবেগ দেখাল না।",
-   "memo": "Stolid = স্টোন-সলিড মুখ! পাথরের মতো নির্বিকার, হাসি-কান্না কিছুই নেই।",
+   "memo": "পাথরের মূর্তির মতো নির্বিকার মুখ — অনুভূতিহীনই stolid।",
    "e": "🗿",
    "g": [
     "#107C88",
@@ -15154,12 +14851,11 @@
   },
   {
    "w": "Striated",
-   "p": "স্ট্রাইয়েটেড",
    "m": "সমান্তরাল দাগযুক্ত; খাঁজকাটা",
-   "enMeaning": "marked with parallel lines; having thin stripes or grooves running side by side",
+   "enMeaning": "marked with parallel lines",
    "s": "The rock has a striated surface.",
    "sb": "পাথরটির উপরিভাগে সমান্তরাল দাগ আছে।",
-   "memo": "Striated = স্ট্রাইপ-স্ট্রাইপ দাগ! পাশাপাশি লম্বা খাঁজ মানেই striated।",
+   "memo": "জেব্রার মতো সমান্তরাল দাগ — খাঁজকাটা দাগই striated।",
    "e": "🦓",
    "g": [
     "#0B5563",
@@ -15204,12 +14900,11 @@
   },
   {
    "w": "Strut",
-   "p": "স্ট্রাট",
    "m": "গর্বভরে হাঁটা",
-   "enMeaning": "to walk proudly; walking with chest out to show pride or importance",
+   "enMeaning": "to walk proudly",
    "s": "The peacock will strut around the yard.",
    "sb": "ময়ূরটি গর্বভরে উঠোনে হেঁটে বেড়াবে।",
-   "memo": "Strut = বুক ফুলিয়ে স্টার-এর মতো হাঁটা! অহংকারী ভঙ্গির হাঁটাই strut।",
+   "memo": "বুক ফুলিয়ে গর্বভরে হাঁটা — অহংকারী ভঙ্গির হাঁটাই strut।",
    "e": "🦚",
    "g": [
     "#128091",
@@ -15254,12 +14949,11 @@
   },
   {
    "w": "Strut",
-   "p": "স্ট্রাট",
    "m": "ঠেকনা দেওয়ার দণ্ড; সাপোর্ট বার",
-   "enMeaning": "a support bar; a strong rod that holds up or braces a structure",
+   "enMeaning": "a support bar",
    "s": "A metal strut supports the roof.",
    "sb": "একটা ধাতব ঠেকনা-দণ্ড ছাদটিকে ধরে রেখেছে।",
-   "memo": "এই strut হাঁটে না, ধরে রাখে! ছাদ-সেতুকে ঠেকনা দেওয়া বারই strut।",
+   "memo": "ছাদ ধরে রাখা ঠেকনা-দণ্ড — এই strut হাঁটে না, সাপোর্ট দেয়।",
    "e": "🏗️",
    "g": [
     "#0E6B7A",
@@ -15304,12 +14998,11 @@
   },
   {
    "w": "Subpoena",
-   "p": "সাবপিনা",
    "m": "সাক্ষীকে হাজির হতে বলার আদালতের নির্দেশ",
-   "enMeaning": "a court order to appear; an official paper telling a witness he must come to court",
+   "enMeaning": "a court order to appear",
    "s": "The court sent a subpoena to the witness.",
    "sb": "আদালত সাক্ষীকে হাজির হওয়ার নির্দেশ পাঠাল।",
-   "memo": "Subpoena = 'সাব, পিনা (শাস্তি) হবে না এলে!' আদালতের হাজিরার ডাকই subpoena।",
+   "memo": "আদালতের হাজিরার নির্দেশ — সাক্ষীকে ডাকাই subpoena।",
    "e": "⚖️",
    "g": [
     "#084C61",
@@ -15354,13 +15047,12 @@
   },
   {
    "w": "Subside",
-   "p": "সাবসাইড",
    "m": "থিতিয়ে যাওয়া; কমে শান্ত হওয়া",
-   "enMeaning": "to become calm and less; flood water, pain or anger slowly goes down and settles",
+   "enMeaning": "to become calm and less",
    "s": "The flood water will subside soon.",
    "sb": "বন্যার পানি শীঘ্রই কমে যাবে।",
-   "memo": "Sub + side — নিচের দিকে নেমে যাওয়া! পানি বা রাগ কমে শান্ত হওয়াই subside।",
-   "e": "🌊",
+   "memo": "বন্যার পানি ধীরে ধীরে নেমে যাচ্ছে — কমে শান্ত হওয়াই subside।",
+   "e": "📉",
    "g": [
     "#147A8A",
     "#F2994A"
@@ -15404,12 +15096,11 @@
   },
   {
    "w": "Substantiate",
-   "p": "সাবস্ট্যানশিয়েট",
    "m": "প্রমাণ দিয়ে সত্য প্রমাণ করা",
-   "enMeaning": "to prove with evidence; to show facts that make a claim true",
+   "enMeaning": "to prove with evidence",
    "s": "Evidence will substantiate his claim.",
    "sb": "প্রমাণ তার দাবিকে সত্য প্রমাণ করবে।",
-   "memo": "Substance মানে আসল বস্তু — দাবিতে আসল প্রমাণ জোগাড় করাই substantiate।",
+   "memo": "প্রমাণ খুঁজে দাবি সত্য করা — substantiate মানেই প্রমাণ দেওয়া।",
    "e": "🔍",
    "g": [
     "#0d5c66",
@@ -15454,13 +15145,12 @@
   },
   {
    "w": "Supersede",
-   "p": "সুপারসিড",
    "m": "আগেরটাকে সরিয়ে জায়গা নেওয়া; অপ্রচলিত করা",
-   "enMeaning": "to take the place of something old; the new thing replaces the old and makes it useless",
+   "enMeaning": "to take the place of",
    "s": "New phones supersede old models.",
    "sb": "নতুন ফোন পুরনো মডেলগুলোর জায়গা নেয়।",
-   "memo": "Super + sede — সুপার নতুন এসে পুরনোকে সিট থেকে সরিয়ে বসে! সেটাই supersede।",
-   "e": "🔄",
+   "memo": "নতুন সংস্করণ এসে পুরনোটার জায়গা নিল — সরিয়ে জায়গা নেওয়াই supersede।",
+   "e": "🆕",
    "g": [
     "#107C88",
     "#E8833A"
@@ -15504,12 +15194,11 @@
   },
   {
    "w": "Supposition",
-   "p": "সাপোজিশন",
    "m": "অনুমান; ধারণা",
-   "enMeaning": "a guess or assumption; an idea you think may be true but have not proved",
+   "enMeaning": "a guess or assumption",
    "s": "His supposition was wrong.",
    "sb": "তার অনুমান ভুল ছিল।",
-   "memo": "Suppose থেকে supposition — 'ধরো যদি...' বলে অনুমান করাই supposition।",
+   "memo": "“ধরো যদি…” বলে অনুমান — ধারণাই supposition।",
    "e": "💭",
    "g": [
     "#0B5563",
@@ -15554,12 +15243,11 @@
   },
   {
    "w": "Tacit",
-   "p": "ট্যাসিট",
    "m": "মুখে না বললেও বোঝা যায় এমন; নীরব সম্মত",
-   "enMeaning": "understood without words; not spoken aloud, but everyone silently agrees or knows it",
+   "enMeaning": "understood without words",
    "s": "They had a tacit agreement.",
    "sb": "তাদের মধ্যে নীরব সম্মতি ছিল।",
-   "memo": "Tacit = চুপচাপ 'টা-সিট' বসে বোঝাপড়া! না বললেও সবাই বোঝে, সেটাই tacit।",
+   "memo": "না বললেও সবাই বোঝে — নীরব সম্মতিই tacit।",
    "e": "🤫",
    "g": [
     "#128091",
@@ -15604,12 +15292,11 @@
   },
   {
    "w": "Tangential",
-   "p": "ট্যানজেনশাল",
    "m": "মূল বিষয়ের পাশের; সামান্য সম্পর্কিত, প্রসঙ্গ থেকে সরে যাওয়া",
-   "enMeaning": "only slightly related; touching the main topic from the side and moving away from it",
+   "enMeaning": "only slightly related",
    "s": "His comment was tangential to the topic.",
    "sb": "তার মন্তব্যটি মূল বিষয়ের সঙ্গে সামান্যই সম্পর্কিত ছিল।",
-   "memo": "Tangent বৃত্তকে শুধু ছুঁয়ে যায় — tangential কথাও মূল বিষয়কে শুধু ছুঁয়ে সরে যায়!",
+   "memo": "মূল বিষয়কে শুধু ছুঁয়ে পাশ কাটিয়ে যাওয়া — সামান্য সম্পর্কিতই tangential।",
    "e": "↗️",
    "g": [
     "#0E6B7A",
@@ -15654,12 +15341,11 @@
   },
   {
    "w": "Tenuous",
-   "p": "টেনুয়াস",
    "m": "ক্ষীণ; পাতলা; দুর্বল",
-   "enMeaning": "very thin and weak; a connection or reason so weak it may break easily",
+   "enMeaning": "thin and weak",
    "s": "The link between them is tenuous.",
    "sb": "তাদের মধ্যে সম্পর্কটা খুবই ক্ষীণ।",
-   "memo": "Tenuous = টেনে-টুনে ধরে রাখা সরু সুতো! যেকোনো সময় ছিঁড়তে পারে, এতই দুর্বল।",
+   "memo": "সরু সুতোর মতো যেকোনো সময় ছিঁড়তে পারে — ক্ষীণ ও দুর্বলই tenuous।",
    "e": "🧵",
    "g": [
     "#084C61",
@@ -15704,12 +15390,11 @@
   },
   {
    "w": "Tirade",
-   "p": "টাইরেড",
    "m": "দীর্ঘ বকাবকি; তীব্র নিন্দা-বক্তৃতা",
-   "enMeaning": "a long angry speech; someone scolds or criticises loudly for a long time",
+   "enMeaning": "a long, angry speech",
    "s": "He launched into a tirade against corruption.",
    "sb": "সে দুর্নীতির বিরুদ্ধে দীর্ঘ তীব্র বকাবকি শুরু করল।",
-   "memo": "Tirade = টায়ার্ড না হয়ে টানা বকা! থামাথামি ছাড়া ঝাড়াই tirade।",
+   "memo": "থামাথামি ছাড়া দীর্ঘ বকাবকি — tirade মানেই তাই।",
    "e": "📣",
    "g": [
     "#147A8A",
@@ -15754,12 +15439,11 @@
   },
   {
    "w": "Torpor",
-   "p": "টরপর",
    "m": "জড়তা; অলস ঘুমঘুম অবস্থা",
-   "enMeaning": "a state of dull inactivity; the body and mind feel heavy, lazy and sleepy, with no energy",
+   "enMeaning": "dull inactivity",
    "s": "The bear wakes from its winter torpor.",
    "sb": "ভালুকটি শীতের জড়তা থেকে জেগে ওঠে।",
-   "memo": "Torpor = তর-তর করে নড়াচড়া বন্ধ! শরীর-মন জমে যাওয়া অলস অবস্থাই torpor।",
+   "memo": "শীতঘুমে থাকা ভালুকের মতো জড়তা — অলস ঘুমঘুম অবস্থাই torpor।",
    "e": "🐻",
    "g": [
     "#0d5c66",
@@ -15804,12 +15488,11 @@
   },
   {
    "w": "Tortuous",
-   "p": "টরচুয়াস",
    "m": "আঁকাবাঁকা; বাঁকে ভরা",
-   "enMeaning": "full of twists and turns; a road or path that bends again and again",
+   "enMeaning": "full of twists and turns",
    "s": "We drove along a tortuous mountain road.",
    "sb": "আমরা আঁকাবাঁকা পাহাড়ি রাস্তা ধরে গাড়ি চালালাম।",
-   "memo": "Tortuous = টর্চের আলোয়ও পথ খুঁজে পাওয়া কঠিন! বাঁকে বাঁকে ভরা রাস্তা।",
+   "memo": "বাঁকে বাঁকে ভরা আঁকাবাঁকা রাস্তা — tortuous মানেই প্যাঁচানো।",
    "e": "🌀",
    "g": [
     "#107C88",
@@ -15854,12 +15537,11 @@
   },
   {
    "w": "Tractable",
-   "p": "ট্র্যাক্টেবল",
    "m": "বাধ্য; সহজে সামলানো যায় এমন",
-   "enMeaning": "easy to control; a person or animal who obeys and can be managed without trouble",
+   "enMeaning": "easy to control",
    "s": "The tractable horse obeyed the rider.",
    "sb": "বাধ্য ঘোড়াটি আরোহীর কথা মানল।",
-   "memo": "Tractor যেমন টেনে নেওয়া যায়, tractable-ও তেমনি সহজে চালানো যায়!",
+   "memo": "লাগাম টানলেই চলে, বশ মানে — সহজে সামলানো যায় এমনই tractable।",
    "e": "🐴",
    "g": [
     "#0B5563",
@@ -15904,12 +15586,11 @@
   },
   {
    "w": "Transgression",
-   "p": "ট্রান্সগ্রেশন",
    "m": "আইন ভঙ্গ; সীমালঙ্ঘন, পাপ",
-   "enMeaning": "breaking a law or rule; doing something wrong that crosses a moral or legal limit",
+   "enMeaning": "breaking a law or rule",
    "s": "Stealing is a serious transgression.",
    "sb": "চুরি করা গুরুতর আইন ভঙ্গ।",
-   "memo": "Trans + gression — সীমার লাইন পার হয়ে যাওয়া! আইন ভাঙাই transgression।",
+   "memo": "সীমার বাধা পার হয়ে আইন ভাঙা — সীমালঙ্ঘনই transgression।",
    "e": "🚧",
    "g": [
     "#128091",
@@ -15954,12 +15635,11 @@
   },
   {
    "w": "Truculence",
-   "p": "ট্রাকিউলেন্স",
    "m": "আক্রমণাত্মকতা; হিংস্র মেজাজ",
-   "enMeaning": "aggressive fierceness; a ready-to-fight, violent temper",
+   "enMeaning": "aggressive fierceness",
    "s": "His truculence scared the children.",
    "sb": "তার হিংস্র মেজাজ বাচ্চাদের ভয় পাইয়ে দিল।",
-   "memo": "Truculence = ট্রাকের মতো ধাক্কা মারার মেজাজ! সবসময় ঝগড়ায় প্রস্তুত ভাব।",
+   "memo": "ঝগড়ায় প্রস্তুত হিংস্র মেজাজ — আক্রমণাত্মকতাই truculence।",
    "e": "😤",
    "g": [
     "#0E6B7A",
@@ -16004,13 +15684,12 @@
   },
   {
    "w": "Vacillate",
-   "p": "ভ্যাসিলেট",
    "m": "দোদুল্যমান হওয়া; সিদ্ধান্তে টলমল করা",
-   "enMeaning": "to waver between choices; your mind keeps going back and forth and cannot decide",
+   "enMeaning": "to waver between choices",
    "s": "Do not vacillate; choose one option.",
    "sb": "দোদুল্যমান হয়ো না; একটা বিকল্প বেছে নাও।",
-   "memo": "Vacillate = পেন্ডুলামের মতো এদিক-ওদিক দোলা! হ্যাঁ-না-হ্যাঁ-না করাই vacillate।",
-   "e": "⚖️",
+   "memo": "পেন্ডুলামের মতো হ্যাঁ-না, হ্যাঁ-না দোলা — সিদ্ধান্তে টলমল করাই vacillate।",
+   "e": "↔️",
    "g": [
     "#084C61",
     "#3AA99E"
@@ -16054,12 +15733,11 @@
   },
   {
    "w": "Venerate",
-   "p": "ভেনারেট",
    "m": "গভীর শ্রদ্ধা করা",
-   "enMeaning": "to respect deeply; to honour someone almost like a holy person",
+   "enMeaning": "to respect deeply",
    "s": "Students venerate their teachers.",
    "sb": "ছাত্ররা তাদের শিক্ষকদের গভীর শ্রদ্ধা করে।",
-   "memo": "Venerate = ভক্তিতে মাথা নত! যাকে পূজার মতো শ্রদ্ধা করো, তাকে venerate করো।",
+   "memo": "পূজার মতো গভীর শ্রদ্ধা — venerate মানেই শ্রদ্ধা করা।",
    "e": "🛐",
    "g": [
     "#147A8A",
@@ -16104,13 +15782,12 @@
   },
   {
    "w": "Veracious",
-   "p": "ভেরেশাস",
    "m": "সত্যবাদী",
-   "enMeaning": "truthful; a person who always speaks the truth and does not lie",
+   "enMeaning": "truthful",
    "s": "A veracious witness told the truth.",
    "sb": "সত্যবাদী সাক্ষী সত্য কথা বললেন।",
-   "memo": "Vera মানে সত্য (very true)! যার মুখে শুধু সত্য, সেই veracious।",
-   "e": "✋",
+   "memo": "যার প্রতিটি কথাই সত্য বলে প্রমাণিত — সত্যবাদীই veracious।",
+   "e": "✅",
    "g": [
     "#0d5c66",
     "#F2994A"
@@ -16154,12 +15831,11 @@
   },
   {
    "w": "Verbose",
-   "p": "ভারবোস",
    "m": "অতিরিক্ত শব্দবহুল; বকবকে",
-   "enMeaning": "using too many words; saying a simple thing in a long, wordy way",
+   "enMeaning": "using too many words",
    "s": "His verbose speech bored everyone.",
    "sb": "তার অতিরিক্ত শব্দবহুল বক্তৃতা সবাইকে বিরক্ত করল।",
-   "memo": "Verb বেশি মানেই verbose! এক কথায় দশ কথা বলা বকবকেই verbose।",
+   "memo": "এক কথায় দশ কথা বলা — শব্দবহুলই verbose।",
    "e": "🗣️",
    "g": [
     "#107C88",
@@ -16204,13 +15880,12 @@
   },
   {
    "w": "Viable",
-   "p": "ভায়াবল",
    "m": "বাস্তবে কাজ করে এমন; কার্যকর",
-   "enMeaning": "able to work in real life; a plan that is practical and can succeed",
+   "enMeaning": "able to work in real life",
    "s": "Solar power is a viable option.",
    "sb": "সৌরশক্তি একটি কার্যকর বিকল্প।",
-   "memo": "Viable = 'ভাই, এটা চলবে!' বাস্তবে কাজ করে এমন পরিকল্পনাই viable।",
-   "e": "💡",
+   "memo": "বীজটা গজাতে পারবে, পরিকল্পনাটা চলবে — বাস্তবে কার্যকরই viable।",
+   "e": "🌱",
    "g": [
     "#0B5563",
     "#2BB3A3"
@@ -16254,12 +15929,11 @@
   },
   {
    "w": "Viscous",
-   "p": "ভিসকাস",
    "m": "আঠালো; ঘন ও চটচটে",
-   "enMeaning": "thick and sticky; a liquid like honey that flows very slowly",
+   "enMeaning": "thick and sticky",
    "s": "Honey is a viscous liquid.",
    "sb": "মধু একটি ঘন আঠালো তরল।",
-   "memo": "Viscous = আঠায় আটকে যাওয়া! মধুর মতো ঘন চটচটে হলেই viscous।",
+   "memo": "মধুর মতো ঘন আঠালো — চটচটেই viscous।",
    "e": "🍯",
    "g": [
     "#128091",
@@ -16304,12 +15978,11 @@
   },
   {
    "w": "Vituperative",
-   "p": "ভিটুপারেটিভ",
    "m": "গালিগালাজপূর্ণ; কটু বকাবকি করে এমন",
-   "enMeaning": "full of harsh abuse; using bitter, insulting words to scold someone",
+   "enMeaning": "full of harsh abuse",
    "s": "He used vituperative language.",
    "sb": "সে গালিগালাজপূর্ণ ভাষা ব্যবহার করল।",
-   "memo": "Vituperative = বিষ-তুপার মতো মুখ থেকে গালি ছোড়া! কটু কথার ঝড়ই vituperative।",
+   "memo": "মুখ থেকে গালির ঝড় — কটু বকাবকিই vituperative।",
    "e": "🤬",
    "g": [
     "#0E6B7A",
@@ -16354,12 +16027,11 @@
   },
   {
    "w": "Volatile",
-   "p": "ভোলাটাইল",
    "m": "দ্রুত বদলে যায় এমন; বিস্ফোরক; সহজে বাষ্পীভূত হয়",
-   "enMeaning": "changing quickly and unpredictably; also explosive, or a liquid that turns to vapour very fast",
+   "enMeaning": "changing quickly and unpredictably",
    "s": "The volatile liquid evaporates quickly.",
    "sb": "সহজে বাষ্পীভূত তরলটি দ্রুত উবে যায়।",
-   "memo": "Volatile = উড়ে যায় (volatile মেজাজও)! কখন বদলাবে বা ফাটবে, ঠিক নেই।",
+   "memo": "কখন বদলাবে বা ফাটবে ঠিক নেই — অস্থির ও বিস্ফোরকই volatile।",
    "e": "💥",
    "g": [
     "#084C61",
@@ -16404,13 +16076,12 @@
   },
   {
    "w": "Warranted",
-   "p": "ওয়ারান্টেড",
    "m": "যুক্তিসংগত; অনুমোদিত",
-   "enMeaning": "justified and allowed; there is a good reason for it, so it is officially permitted",
+   "enMeaning": "justified",
    "s": "His anger was warranted.",
    "sb": "তার রাগ যুক্তিসংগত ছিল।",
-   "memo": "Warrant আছে মানেই অনুমতি আছে! যুক্তি ও অনুমোদন দুটোই থাকলে warranted।",
-   "e": "📋",
+   "memo": "যুক্তি আছে, তাই সিদ্ধান্তটা ঠিক — যুক্তিসংগতই warranted।",
+   "e": "✅",
    "g": [
     "#147A8A",
     "#2BB3A3"
@@ -16454,12 +16125,11 @@
   },
   {
    "w": "Wary",
-   "p": "ওয়েয়ারি",
    "m": "খুব সতর্ক",
-   "enMeaning": "very careful and watchful; not trusting easily because danger may come",
+   "enMeaning": "very careful and watchful",
    "s": "Be wary of strangers.",
    "sb": "অপরিচিতদের ব্যাপারে খুব সতর্ক থেকো।",
-   "memo": "Wary = 'ওয়ে, আরে!' বলে চারদিকে তাকানো সতর্ক চোখ!",
+   "memo": "চারদিকে সতর্ক চোখে তাকানো — wary মানেই খুব সতর্ক।",
    "e": "👀",
    "g": [
     "#0d5c66",
@@ -16504,12 +16174,11 @@
   },
   {
    "w": "Welter",
-   "p": "ওয়েল্টার",
    "m": "বিশৃঙ্খলা; এলোমেলো জট",
-   "enMeaning": "a confused mess; a jumbled mixture where everything is in disorder",
+   "enMeaning": "a confused mess",
    "s": "The room was a welter of papers.",
    "sb": "ঘরটা কাগজপত্রের এলোমেলো জটে ভরা ছিল।",
-   "memo": "Welter = ওলটপালট জট! সবকিছু এলোমেলো হয়ে থাকাই welter।",
+   "memo": "ঘূর্ণির মতো সব এলোমেলো জট — বিশৃঙ্খলাই welter।",
    "e": "🌪️",
    "g": [
     "#107C88",
@@ -16554,13 +16223,12 @@
   },
   {
    "w": "Whimsical",
-   "p": "হুইমজিক্যাল",
    "m": "খেয়ালি; কল্পনাপ্রবণ",
-   "enMeaning": "playfully fanciful; acting on sudden funny ideas, like a childlike imagination",
+   "enMeaning": "playfully fanciful",
    "s": "She has a whimsical sense of humor.",
    "sb": "তার খেয়ালি ধরনের রসবোধ আছে।",
-   "memo": "Whimsical = হুট করে খেয়াল চাপা! মজার কল্পনায় ভরা মনই whimsical।",
-   "e": "🎈",
+   "memo": "কল্পনার ইউনিকর্নের মতো খেয়ালি মজা — খেয়ালি ও কল্পনাপ্রবণই whimsical।",
+   "e": "🦄",
    "g": [
     "#0B5563",
     "#F2994A"
@@ -16604,12 +16272,11 @@
   },
   {
    "w": "Zealot",
-   "p": "জেলট",
    "m": "অন্ধ ভক্ত; অতিরিক্ত উৎসাহী গোঁড়া ব্যক্তি",
-   "enMeaning": "a fanatic; a person with extreme, blind enthusiasm for a belief or cause",
+   "enMeaning": "a blindly enthusiastic fanatic",
    "s": "The zealot refused to hear other views.",
    "sb": "গোঁড়া ব্যক্তিটি অন্য মত শুনতে অস্বীকার করল।",
-   "memo": "Zeal (উৎসাহ) বেশি হলেই zealot — উৎসাহ অন্ধত্বে পৌঁছালে সে আর কিছু শোনে না!",
+   "memo": "উৎসাহ আগুনের মতো অন্ধ হয়ে গেছে, অন্য কথা শোনে না — অন্ধ ভক্তই zealot।",
    "e": "🔥",
    "g": [
     "#128091",
