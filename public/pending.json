@@ -1391,5 +1391,22 @@
     "summary": null,
     "source": "collection",
     "priority": 2
+  },
+  {
+    "id": "b86f46c45d95",
+    "org": "BD Govt Job (সংকলন)",
+    "title": "ঢাকা বিশ্ববিদ্যালয় নিয়োগ বিজ্ঞপ্তি ২০২৭ – Dhaka University Job Circular 2027",
+    "positions": "29",
+    "posted": "2026-12-31",
+    "startDate": "2026-12-31",
+    "deadline": null,
+    "eligibility": null,
+    "applyMode": null,
+    "applyUrl": "https://bdgovtjob.net/dhaka-university-job-circular/",
+    "pdfUrl": null,
+    "sourceUrl": "https://bdgovtjob.net/dhaka-university-job-circular/",
+    "summary": null,
+    "source": "collection",
+    "priority": 2
   }
 ]
