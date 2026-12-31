@@ -22,6 +22,52 @@
       },
       {
        "type": "table",
+       "title": "সময়ে at / in / on এক নজরে",
+       "rows": [
+        [
+         "at",
+         "ঘড়ির সময়, খাবারের সময়, নির্দিষ্ট মুহূর্ত",
+         "at 7 o’clock, at lunch, at noon, at night, at dawn, at the moment"
+        ],
+        [
+         "on",
+         "দিন, তারিখ, দিন+অংশ",
+         "on Monday, on 15 August, on Friday morning"
+        ],
+        [
+         "in",
+         "দিনের অংশ, মাস, বছর, ঋতু, শতাব্দী",
+         "in the morning, in April, in 1971, in spring"
+        ],
+        [
+         "by",
+         "deadline — এর মধ্যে শেষ",
+         "by Thursday, by the end of the year, by the time you get back"
+        ],
+        [
+         "in / within",
+         "এখন থেকে কতক্ষণ পরে/মধ্যে",
+         "in five minutes, in an hour, within a week"
+        ],
+        [
+         "until / till",
+         "পর্যন্ত চলমান",
+         "away until Friday, slept till eight"
+        ],
+        [
+         "during",
+         "চলাকালীন",
+         "during the exam, during the summer"
+        ],
+        [
+         "since / for",
+         "শুরুর বিন্দু / ব্যাপ্তি",
+         "since 2000, since morning; for three months, for ages"
+        ]
+       ]
+      },
+      {
+       "type": "table",
        "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
        "rows": [
         [
@@ -148,52 +194,6 @@
         "ব্যতিক্রমগুলো মুখস্থ করো: at dawn, at noon, at night, at the moment, at the weekend, at Christmas/Eid (উৎসবের সময়কাল), at the age of seventeen। আবার in a moment (একটু পরেই), in the next few days, in the summer holidays।",
         "ভবিষ্যতে “কতক্ষণের মধ্যে” বোঝালে in/within + সময়ের ব্যাপ্তি: Dinner will be ready __in__ ten minutes. Hurry up! We have to go __in__ five minutes. ★ কিন্তু “নির্দিষ্ট সময়ের মধ্যে শেষ করতে হবে” (deadline) বোঝালে by: Complete this work __by__ Thursday. You must be back __by__ four o’clock. আর ঠিক সেই মুহূর্তে শুরু বোঝালে at: The meeting starts __at__ three.",
         "Until/till মানে কোনো সময় পর্যন্ত চলতে থাকা: I will be away __until__ Friday. He slept __till__ eight o’clock. By মানে তার আগেই শেষ: I will be back __by__ Friday. During মানে কোনো ঘটনা চলাকালীন: during the exam, during the film, during the 1990s। Before মানে আগে: leave your keys __before__ departure।"
-       ]
-      },
-      {
-       "type": "table",
-       "title": "সময়ে at / in / on এক নজরে",
-       "rows": [
-        [
-         "at",
-         "ঘড়ির সময়, খাবারের সময়, নির্দিষ্ট মুহূর্ত",
-         "at 7 o’clock, at lunch, at noon, at night, at dawn, at the moment"
-        ],
-        [
-         "on",
-         "দিন, তারিখ, দিন+অংশ",
-         "on Monday, on 15 August, on Friday morning"
-        ],
-        [
-         "in",
-         "দিনের অংশ, মাস, বছর, ঋতু, শতাব্দী",
-         "in the morning, in April, in 1971, in spring"
-        ],
-        [
-         "by",
-         "deadline — এর মধ্যে শেষ",
-         "by Thursday, by the end of the year, by the time you get back"
-        ],
-        [
-         "in / within",
-         "এখন থেকে কতক্ষণ পরে/মধ্যে",
-         "in five minutes, in an hour, within a week"
-        ],
-        [
-         "until / till",
-         "পর্যন্ত চলমান",
-         "away until Friday, slept till eight"
-        ],
-        [
-         "during",
-         "চলাকালীন",
-         "during the exam, during the summer"
-        ],
-        [
-         "since / for",
-         "শুরুর বিন্দু / ব্যাপ্তি",
-         "since 2000, since morning; for three months, for ages"
-        ]
        ]
       },
       {
@@ -1145,23 +1145,28 @@
        ]
       },
       {
-       "type": "memory",
-       "title": "মনে রাখার কৌশল",
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
        "items": [
-        "সময়: __at__ = ঘড়ির কাঁটা, __on__ = ক্যালেন্ডারের দিন, __in__ = বড় বাক্স (মাস/বছর)।",
-        "স্থান: __at__ = মানচিত্রের বিন্দু, __in__ = সীমানার ভেতর, __on__ = পৃষ্ঠতল।",
-        "by = কে করল, with = কী দিয়ে করল।",
-        "since = কবে থেকে শুরু, for = কতক্ষণ ধরে।",
-        "between = নির্দিষ্ট দুই/নাম ধরে, among = ভিড়ের মধ্যে।",
-        "beside = পাশে (s নেই), besides = বাড়তি (s = extra)।",
-        "in time = আগেই, on time = ঠিক সময়ে; at the end = শেষে, in the end = অবশেষে।",
-        "Latin comparative + to: senior/junior/superior/inferior/preferable/prefer + to।",
-        "বিশ্বাসের শব্দে in (believe/faith/trust/confidence in), অবিশ্বাসে of (doubtful/distrust of), বিচ্ছেদে from (absent/abstain/refrain/different from)।"
+        "He lives at Mirpur in Dhaka. ★ (at ছোট, in বড়)",
+        "Jamal was born on 13 April in 1992. ★",
+        "Please put the vase on the table. [৩৮তম বিসিএস] ★",
+        "Would you please find out Bangladesh on the map? [৪২তম বিসিএস] ★",
+        "“Among” is used when more than two people are involved. [৩৮তম বিসিএস] ★",
+        "Julia has been ill for three months. [২৮তম বিসিএস] ★",
+        "I have been living in Dhaka since 2000. [৩৬তম বিসিএস] ★",
+        "We need two hundred dollars besides this. [২৪তম বিসিএস] ★",
+        "You may go for a walk if you feel like it. [৪০তম বিসিএস] ★",
+        "What is the time by your watch? [১২তম বিসিএস] ★",
+        "Hurry up! We have to go in five minutes. [২৭তম বিসিএস] ★",
+        "I should appreciate it if you could complete this work by Thursday. [২৬তম বিসিএস] ★",
+        "Rizvi requested Rini by telephone to attend the meeting. [২৮তম বিসিএস] ★",
+        "Congratulations on your success; deviation from the code; cure for AIDS; clue to the mystery।"
        ]
       },
       {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "((in the morning কিন্তু at night))",
@@ -1230,23 +1235,18 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "type": "memory",
+       "title": "মনে রাখার কৌশল",
        "items": [
-        "He lives at Mirpur in Dhaka. ★ (at ছোট, in বড়)",
-        "Jamal was born on 13 April in 1992. ★",
-        "Please put the vase on the table. [৩৮তম বিসিএস] ★",
-        "Would you please find out Bangladesh on the map? [৪২তম বিসিএস] ★",
-        "“Among” is used when more than two people are involved. [৩৮তম বিসিএস] ★",
-        "Julia has been ill for three months. [২৮তম বিসিএস] ★",
-        "I have been living in Dhaka since 2000. [৩৬তম বিসিএস] ★",
-        "We need two hundred dollars besides this. [২৪তম বিসিএস] ★",
-        "You may go for a walk if you feel like it. [৪০তম বিসিএস] ★",
-        "What is the time by your watch? [১২তম বিসিএস] ★",
-        "Hurry up! We have to go in five minutes. [২৭তম বিসিএস] ★",
-        "I should appreciate it if you could complete this work by Thursday. [২৬তম বিসিএস] ★",
-        "Rizvi requested Rini by telephone to attend the meeting. [২৮তম বিসিএস] ★",
-        "Congratulations on your success; deviation from the code; cure for AIDS; clue to the mystery।"
+        "সময়: __at__ = ঘড়ির কাঁটা, __on__ = ক্যালেন্ডারের দিন, __in__ = বড় বাক্স (মাস/বছর)।",
+        "স্থান: __at__ = মানচিত্রের বিন্দু, __in__ = সীমানার ভেতর, __on__ = পৃষ্ঠতল।",
+        "by = কে করল, with = কী দিয়ে করল।",
+        "since = কবে থেকে শুরু, for = কতক্ষণ ধরে।",
+        "between = নির্দিষ্ট দুই/নাম ধরে, among = ভিড়ের মধ্যে।",
+        "beside = পাশে (s নেই), besides = বাড়তি (s = extra)।",
+        "in time = আগেই, on time = ঠিক সময়ে; at the end = শেষে, in the end = অবশেষে।",
+        "Latin comparative + to: senior/junior/superior/inferior/preferable/prefer + to।",
+        "বিশ্বাসের শব্দে in (believe/faith/trust/confidence in), অবিশ্বাসে of (doubtful/distrust of), বিচ্ছেদে from (absent/abstain/refrain/different from)।"
        ]
       },
       {
@@ -1284,7 +1284,7 @@
       },
       {
        "type": "table",
-       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
+       "title": "এক নজরে ছক — Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
        "rows": [
         [
          "১. Verb-এর ছয়টা রূপ — আগে এটা পরিষ্কার করো",
@@ -1888,22 +1888,28 @@
        ]
       },
       {
-       "type": "memory",
-       "title": "মনে রাখার কৌশল",
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
        "items": [
-        "Modal দেখলেই base — can live, must go, had better plant, would rather read।",
-        "Preposition দেখলেই ing — after solving, instead of playing, look forward to receiving।",
-        "To দেখলে থামো: phrase-টা look forward / with a view / used / addicted / devoted / object / prior হলে ing, নইলে to+V1।",
-        "Wish, as if, it is time — present-এর বাক্যে past, be verb হলে were।",
-        "Since-এর আগে present/perfect, পরে past; since = নির্দিষ্ট সময়, for = ব্যাপ্তি।",
-        "If-clause-এ will নয়; third conditional-এ would have + V3।",
-        "বস্তু object হলে have/get + V3 — have my hair cut, get the car repaired।",
-        "Have/has/had/having-এর পর সবসময় V3; yesterday/ago থাকলে শুধু V2।"
+        "No man can **live** alone — modal + base। ★",
+        "We look forward **to receiving** a response — look forward to + gerund। ★",
+        "I am used **to studying** in crowded places; I used **to play** with dolls। ★",
+        "They treat me **as if I were** a child — as if + were। ★",
+        "It is high time we **acted** on the matter — it is high time + subject + past। ★",
+        "Ten years **have passed since** I last visited the museum। ★",
+        "I wish I **were** taller; I wish he **would stop** talking। ★",
+        "If I **were** a king! / If I **had known**, I would have helped। ★",
+        "I had it **mended** at a shop; have my hair **cut** — causative + V3। ★",
+        "English **is spoken** across the world; the accident **occurred** (passive নয়)। ★",
+        "No sooner **had** he **entered** than the students stood up। ★",
+        "He ran fast **lest he should miss** the train।",
+        "Would you mind **opening** the gate? He gave up **playing** football।",
+        "My father **had left** before I came — past perfect + before + past। ★"
        ]
       },
       {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "((used to + V1)) বনাম ((be used to + ing))",
@@ -1964,23 +1970,17 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "type": "memory",
+       "title": "মনে রাখার কৌশল",
        "items": [
-        "No man can **live** alone — modal + base। ★",
-        "We look forward **to receiving** a response — look forward to + gerund। ★",
-        "I am used **to studying** in crowded places; I used **to play** with dolls। ★",
-        "They treat me **as if I were** a child — as if + were। ★",
-        "It is high time we **acted** on the matter — it is high time + subject + past। ★",
-        "Ten years **have passed since** I last visited the museum। ★",
-        "I wish I **were** taller; I wish he **would stop** talking। ★",
-        "If I **were** a king! / If I **had known**, I would have helped। ★",
-        "I had it **mended** at a shop; have my hair **cut** — causative + V3। ★",
-        "English **is spoken** across the world; the accident **occurred** (passive নয়)। ★",
-        "No sooner **had** he **entered** than the students stood up। ★",
-        "He ran fast **lest he should miss** the train।",
-        "Would you mind **opening** the gate? He gave up **playing** football।",
-        "My father **had left** before I came — past perfect + before + past। ★"
+        "Modal দেখলেই base — can live, must go, had better plant, would rather read।",
+        "Preposition দেখলেই ing — after solving, instead of playing, look forward to receiving।",
+        "To দেখলে থামো: phrase-টা look forward / with a view / used / addicted / devoted / object / prior হলে ing, নইলে to+V1।",
+        "Wish, as if, it is time — present-এর বাক্যে past, be verb হলে were।",
+        "Since-এর আগে present/perfect, পরে past; since = নির্দিষ্ট সময়, for = ব্যাপ্তি।",
+        "If-clause-এ will নয়; third conditional-এ would have + V3।",
+        "বস্তু object হলে have/get + V3 — have my hair cut, get the car repaired।",
+        "Have/has/had/having-এর পর সবসময় V3; yesterday/ago থাকলে শুধু V2।"
        ]
       },
       {
@@ -2018,6 +2018,32 @@
        "type": "overview",
        "title": "এক লাইনে মূল কথা",
        "text": "[[Subject-এর number (singular/plural) ও person (1st/2nd/3rd) অনুযায়ী verb-এর form বসানোই Subject-Verb Agreement]] — verb কখনো পাশের শব্দ দেখে নয়, আসল subject (headword) দেখে বসে। ★"
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে: কোনটা singular, কোনটা plural",
+       "rows": [
+        [
+         "সবসময় singular",
+         "each, every, either, neither, one of, everybody, nobody, someone, gerund/infinitive subject, news, mathematics, a/the title, amount-distance-time (একক হিসেবে)"
+        ],
+        [
+         "সবসময় plural",
+         "both, many, few, several, police, people, cattle, the + adjective (the poor), memoranda/data জাতীয় foreign plural"
+        ],
+        [
+         "পরের noun অনুযায়ী",
+         "all, some, most, any, none, fraction, percent, a lot of, half of, the majority of, no + noun, there is/are"
+        ],
+        [
+         "কাছের subject অনুযায়ী",
+         "either...or, neither...nor, not only...but also, or, nor (proximity)"
+        ],
+        [
+         "প্রথম subject অনুযায়ী",
+         "as well as, along with, together with, with, including, excluding, not (Rahim and not you)"
+        ]
+       ]
       },
       {
        "type": "table",
@@ -2093,32 +2119,6 @@
         "A basket of apples __has__ been sold. — basket singular। ★ / The files of any computer __are__ vulnerable... — files plural।",
         "The cause of the series of disasters __is__ not yet known... — দুটো of-phrase থাকলেও প্রথম headword cause-ই নির্ণায়ক। ★",
         "কৌশল: বাক্য পড়ার সময় of... অংশটা মনে মনে বন্ধনীতে রেখে বাদ দাও, তারপর verb মেলাও।"
-       ]
-      },
-      {
-       "type": "table",
-       "title": "এক নজরে: কোনটা singular, কোনটা plural",
-       "rows": [
-        [
-         "সবসময় singular",
-         "each, every, either, neither, one of, everybody, nobody, someone, gerund/infinitive subject, news, mathematics, a/the title, amount-distance-time (একক হিসেবে)"
-        ],
-        [
-         "সবসময় plural",
-         "both, many, few, several, police, people, cattle, the + adjective (the poor), memoranda/data জাতীয় foreign plural"
-        ],
-        [
-         "পরের noun অনুযায়ী",
-         "all, some, most, any, none, fraction, percent, a lot of, half of, the majority of, no + noun, there is/are"
-        ],
-        [
-         "কাছের subject অনুযায়ী",
-         "either...or, neither...nor, not only...but also, or, nor (proximity)"
-        ],
-        [
-         "প্রথম subject অনুযায়ী",
-         "as well as, along with, together with, with, including, excluding, not (Rahim and not you)"
-        ]
        ]
       },
       {
@@ -2311,19 +2311,38 @@
        ]
       },
       {
-       "type": "memory",
-       "title": "মুখস্থের তালিকা",
+       "type": "deep",
+       "title": "১৯. বইয়ের ছবি থেকে বাড়তি পয়েন্ট (নিয়ম ১–৩৫)",
+       "paras": [
+        "[[গ্রহ, বই, সিনেমা, দেশ, সংগঠন ও পাঠ্যবিষয়ের নাম singular]] — Mars __is__ a planet; The Arabian Nights __is__ still a great favourite; The United States __has__ a big Navy; Ethics __is__ a subject। অক্ষরকে subject ধরলেও singular: I __is__ the 9th letter of the English alphabet। ★",
+        "[[Stative verb-এ সাধারণত continuous হয় না]] — want, like, belong, know: The headmaster __wants__ to speak to you (is wanting নয়); This book __belongs__ to my uncle।",
+        "দুই অংশের জিনিস (trousers, scissors, pants) plural, কিন্তু [[a pair of + plural noun হলে verb singular]]: A pair of pants __is__ in the drawer। উল্টো দিকে adjective দিয়ে শুরু হওয়া inversion-এ verb পরের subject অনুযায়ী: Sweet __are__ the uses of adversity; Loud __were__ the cries of the victim। ★",
+        "[[One and a half + plural noun + singular verb]] (দেড়): One and a half hours __is__ enough। আর অবাস্তব ইচ্ছায় If / If only / I wish-এর পর সব person-এই __were__: If I __were__ a king!; I wish I __were__ a lawyer। ★",
+        "একই ব্যক্তির দুই পদবি হলে the একবার ও verb singular: The Headmaster and Secretary __was__ present; দুজন হলে the দুবার ও verb plural: The Headmaster and the Principal __were__ present। Each/Every/No + and দিয়েও singular: Every man, woman and child __has__ suffered; No boy and no girl __performs__ well। ★",
+        "ভগ্নাংশের বানান: লব one-এর বেশি হলে হরে s — two-__thirds__, three-__fourths__; verb পরের noun অনুযায়ী: Three-fourths of the work __has been__ finished, কিন্তু One-third of the students __are__ present। Percent-ও একই: Fifty percent of the land __is__ cultivated; 'four percent' হয়, 'four percentage' নয়। ★",
+        "[[No + noun: verb noun অনুযায়ী]] — There __are__ no lessons today; There __were__ no steamships। A lot of / lots of-ও পরের noun অনুযায়ী: A lot of news __is__ unreliable; There __are__ a lot of people here।",
+        "It-cleft-এ who-এর verb আগের pronoun অনুযায়ী: It is you who __are__ to blame; It is I who __am__ to blame। More than one + singular, কিন্তু [[more than two + plural]]: More than two people __were__ killed। None of + plural noun-এ পরীক্ষায় singular-ই ধরা হয়: None of the students __has__ a car। ★"
+       ]
+      },
+      {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
        "items": [
-        "Singular-চিরকাল: news, mathematics, physics, economics, politics, ethics, civics, statistics, measles, mumps, machinery, furniture, advice, information, scenery, luggage, innings।",
-        "Plural-চিরকাল: police, people, cattle, both, many, few, several, memoranda, data, phenomena, criteria, bacteria।",
-        "এক-ভাবের জুটি: bread and butter, slow and steady, horse and carriage, rice and curry, bed and breakfast, truth and honesty।",
-        "প্রথম-subject দল: as well as, along with, together with, with, including, excluding, accompanied by, in addition to।",
-        "কাছের-subject দল: either...or, neither...nor, not only...but also, or, nor।"
+        "'Subject-Verb Agreement' refers to — number and person ★",
+        "Slow and steady wins the race. ★ / Bread and butter is my favourite breakfast. ★",
+        "The Arabian Nights is still a great favourite. ★ / Cultural Studies gives a new meaning of culture. ★",
+        "The police were informed yesterday. ★ / Cattle are grazing in the field. ★",
+        "At least one of the students gets full marks every time. ★",
+        "Neither Rini nor Simi is qualified for the job. ★ / Either you or I am wrong. ★",
+        "Three-fourths of the work has been finished. ★ / One-third of the students are present. ★",
+        "All of it depends on you. ★ / Everybody has gone there. ★",
+        "He as well as his parents is spending vacation abroad. ★",
+        "Two and two makes four. ★ / No news is good news. ★"
        ]
       },
       {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "((One of my friends are...))",
@@ -2368,33 +2387,14 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "type": "memory",
+       "title": "মনে রাখার কৌশল",
        "items": [
-        "'Subject-Verb Agreement' refers to — number and person ★",
-        "Slow and steady wins the race. ★ / Bread and butter is my favourite breakfast. ★",
-        "The Arabian Nights is still a great favourite. ★ / Cultural Studies gives a new meaning of culture. ★",
-        "The police were informed yesterday. ★ / Cattle are grazing in the field. ★",
-        "At least one of the students gets full marks every time. ★",
-        "Neither Rini nor Simi is qualified for the job. ★ / Either you or I am wrong. ★",
-        "Three-fourths of the work has been finished. ★ / One-third of the students are present. ★",
-        "All of it depends on you. ★ / Everybody has gone there. ★",
-        "He as well as his parents is spending vacation abroad. ★",
-        "Two and two makes four. ★ / No news is good news. ★"
-       ]
-      },
-      {
-       "type": "deep",
-       "title": "১৯. বইয়ের ছবি থেকে বাড়তি পয়েন্ট (নিয়ম ১–৩৫)",
-       "paras": [
-        "[[গ্রহ, বই, সিনেমা, দেশ, সংগঠন ও পাঠ্যবিষয়ের নাম singular]] — Mars __is__ a planet; The Arabian Nights __is__ still a great favourite; The United States __has__ a big Navy; Ethics __is__ a subject। অক্ষরকে subject ধরলেও singular: I __is__ the 9th letter of the English alphabet। ★",
-        "[[Stative verb-এ সাধারণত continuous হয় না]] — want, like, belong, know: The headmaster __wants__ to speak to you (is wanting নয়); This book __belongs__ to my uncle।",
-        "দুই অংশের জিনিস (trousers, scissors, pants) plural, কিন্তু [[a pair of + plural noun হলে verb singular]]: A pair of pants __is__ in the drawer। উল্টো দিকে adjective দিয়ে শুরু হওয়া inversion-এ verb পরের subject অনুযায়ী: Sweet __are__ the uses of adversity; Loud __were__ the cries of the victim। ★",
-        "[[One and a half + plural noun + singular verb]] (দেড়): One and a half hours __is__ enough। আর অবাস্তব ইচ্ছায় If / If only / I wish-এর পর সব person-এই __were__: If I __were__ a king!; I wish I __were__ a lawyer। ★",
-        "একই ব্যক্তির দুই পদবি হলে the একবার ও verb singular: The Headmaster and Secretary __was__ present; দুজন হলে the দুবার ও verb plural: The Headmaster and the Principal __were__ present। Each/Every/No + and দিয়েও singular: Every man, woman and child __has__ suffered; No boy and no girl __performs__ well। ★",
-        "ভগ্নাংশের বানান: লব one-এর বেশি হলে হরে s — two-__thirds__, three-__fourths__; verb পরের noun অনুযায়ী: Three-fourths of the work __has been__ finished, কিন্তু One-third of the students __are__ present। Percent-ও একই: Fifty percent of the land __is__ cultivated; 'four percent' হয়, 'four percentage' নয়। ★",
-        "[[No + noun: verb noun অনুযায়ী]] — There __are__ no lessons today; There __were__ no steamships। A lot of / lots of-ও পরের noun অনুযায়ী: A lot of news __is__ unreliable; There __are__ a lot of people here।",
-        "It-cleft-এ who-এর verb আগের pronoun অনুযায়ী: It is you who __are__ to blame; It is I who __am__ to blame। More than one + singular, কিন্তু [[more than two + plural]]: More than two people __were__ killed। None of + plural noun-এ পরীক্ষায় singular-ই ধরা হয়: None of the students __has__ a car। ★"
+        "Singular-চিরকাল: news, mathematics, physics, economics, politics, ethics, civics, statistics, measles, mumps, machinery, furniture, advice, information, scenery, luggage, innings।",
+        "Plural-চিরকাল: police, people, cattle, both, many, few, several, memoranda, data, phenomena, criteria, bacteria।",
+        "এক-ভাবের জুটি: bread and butter, slow and steady, horse and carriage, rice and curry, bed and breakfast, truth and honesty।",
+        "প্রথম-subject দল: as well as, along with, together with, with, including, excluding, accompanied by, in addition to।",
+        "কাছের-subject দল: either...or, neither...nor, not only...but also, or, nor।"
        ]
       },
       {
@@ -2847,8 +2847,24 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "My father had left before I came. [44th BCS] ★",
+        "Galileo taught that the earth revolves around the sun. ★",
+        "By the time I go to Khulna this evening, I will have been driving more than three hundred miles. ★",
+        "She has been the principal for the last five years. (for + period) ★",
+        "It has been raining since morning. (since + point) ★",
+        "Next month I will have known John for 20 years. (know stative) ★",
+        "I have already read this book twice. ★",
+        "He often reads newspaper but he has never read a novel. ★",
+        "If we had taken a taxi, we wouldn't have missed the train. ★",
+        "It is high time we acted on the matter. ★"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "((I have visited Rajshahi last year.))",
@@ -2902,7 +2918,7 @@
       },
       {
        "type": "memory",
-       "title": "মনে রাখার সূত্র",
+       "title": "মনে রাখার কৌশল",
        "items": [
         "Perfect = have + V3, Continuous = be + ing, Perfect Continuous = have + been + ing।",
         "Since = থেকে (point), For = ধরে (period)।",
@@ -2911,22 +2927,6 @@
         "By the time দেখলেই future perfect (বা past হলে past perfect) খোঁজো।",
         "If-এর সিঁড়ি: present → will, past → would, had + V3 → would have + V3।",
         "Said-এর পর will হয় would, present perfect হয় past perfect — কিন্তু সূর্য ওঠে present-এই।"
-       ]
-      },
-      {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "My father had left before I came. [44th BCS] ★",
-        "Galileo taught that the earth revolves around the sun. ★",
-        "By the time I go to Khulna this evening, I will have been driving more than three hundred miles. ★",
-        "She has been the principal for the last five years. (for + period) ★",
-        "It has been raining since morning. (since + point) ★",
-        "Next month I will have known John for 20 years. (know stative) ★",
-        "I have already read this book twice. ★",
-        "He often reads newspaper but he has never read a novel. ★",
-        "If we had taken a taxi, we wouldn't have missed the train. ★",
-        "It is high time we acted on the matter. ★"
        ]
       },
       {
@@ -2966,7 +2966,7 @@
       },
       {
        "type": "table",
-       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
+       "title": "এক নজরে ছক — Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
        "rows": [
         [
          "Voice আসলে কী — কর্তা সামনে, নাকি কর্ম সামনে",
@@ -3372,8 +3372,24 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "Who/whom-এর passive ★ — প্রায় প্রতি বছর BCS ও বিশ্ববিদ্যালয় ভর্তিতে আসে: Who taught you French? Who will do the work? Who is calling me?",
+        "Know-এর পর to ★ — Do you know them? (৩৯তম BCS Special), I know him — বারবার ঘুরে আসে।",
+        "Imperative-এর let ও please-এর requested ★ — Do not close the door (৪৪তম BCS), Please grant me leave।",
+        "Modal + be + V3 ও modal + have been + V3 ★ — You must shut these doors (৩৫তম BCS)।",
+        "Quasi-passive ★ — Rice sells cheap, The pill tastes bitter, Honey tastes sweet।",
+        "Nobody/people/one উঠে যাওয়া ★ — Nobody trusts a traitor (৪৩তম BCS), People always remember the patriots (১৫তম BCS)।",
+        "Make/see/hear-এর পর to, let-এর পর নয় ★ — They made him tell them everything, He was let go।",
+        "Embody/fill/annoy-এর preposition ★ — embodied in (২৭তম BCS), filled with, annoyed with/at।",
+        "It is impossible to do this → This is impossible to be done ★ (৩৮তম BCS) আর It is time for... to be done।",
+        "By whom can our country be saved? → Who can save our country? ★ (৪৪তম BCS) — উল্টো দিকের প্রশ্ন।"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "((The brave is favoured by fortune.))",
@@ -3435,7 +3451,7 @@
       },
       {
        "type": "memory",
-       "title": "মনে রাখার সূত্র",
+       "title": "মনে রাখার কৌশল",
        "items": [
         "Passive = be + V3। Continuousে being, Perfectে been, Modal/Futureে be।",
         "Who → By whom, Whom → Who — প্রশ্নে এই উল্টোটাই সবচেয়ে বেশি আসে ★",
@@ -3443,22 +3459,6 @@
         "Let + object + be + V3; please থাকলে You are requested to।",
         "People/one/nobody থাকলে by-অংশ নেই।",
         "Taste/feel/sell + adjective মানেই when it is + V3।"
-       ]
-      },
-      {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "Who/whom-এর passive ★ — প্রায় প্রতি বছর BCS ও বিশ্ববিদ্যালয় ভর্তিতে আসে: Who taught you French? Who will do the work? Who is calling me?",
-        "Know-এর পর to ★ — Do you know them? (৩৯তম BCS Special), I know him — বারবার ঘুরে আসে।",
-        "Imperative-এর let ও please-এর requested ★ — Do not close the door (৪৪তম BCS), Please grant me leave।",
-        "Modal + be + V3 ও modal + have been + V3 ★ — You must shut these doors (৩৫তম BCS)।",
-        "Quasi-passive ★ — Rice sells cheap, The pill tastes bitter, Honey tastes sweet।",
-        "Nobody/people/one উঠে যাওয়া ★ — Nobody trusts a traitor (৪৩তম BCS), People always remember the patriots (১৫তম BCS)।",
-        "Make/see/hear-এর পর to, let-এর পর নয় ★ — They made him tell them everything, He was let go।",
-        "Embody/fill/annoy-এর preposition ★ — embodied in (২৭তম BCS), filled with, annoyed with/at।",
-        "It is impossible to do this → This is impossible to be done ★ (৩৮তম BCS) আর It is time for... to be done।",
-        "By whom can our country be saved? → Who can save our country? ★ (৪৪তম BCS) — উল্টো দিকের প্রশ্ন।"
        ]
       },
       {
@@ -3500,7 +3500,7 @@
       },
       {
        "type": "table",
-       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
+       "title": "এক নজরে ছক — Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
        "rows": [
         [
          "Narration আসলে কী",
@@ -4033,8 +4033,24 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "He advised him to see a doctor. — had better উপদেশে advised + to [42nd BCS] ★",
+        "He demanded of me why I had beaten his dog. — wh-linker + assertive গঠন [38th BCS] ★",
+        "She asked me if I was happy in my new job. — auxiliary প্রশ্নে if [27th BCS] ★",
+        "The earth moves round the sun. — বৈজ্ঞানিক সত্যে tense অপরিবর্তিত [36th BCS] ★",
+        "He said that he had been working since sunrise. — present perfect continuous → past perfect continuous ★",
+        "My friend proposed to me that we should leave the place. — let us প্রস্তাব ★",
+        "He desired that he might have some milk. — let me অনুমতি/ইচ্ছা ★",
+        "Nila said that she had to write a letter. — must → had to ★",
+        "The father forbade his sons to quarrel. — forbid-এর পর not নয় ★",
+        "Teacher prayed that God might bless me. — প্রার্থনায় prayed ★"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "((He told to me that he was ill.))",
@@ -4088,7 +4104,7 @@
       },
       {
        "type": "memory",
-       "title": "মনে রাখার সূত্র",
+       "title": "মনে রাখার কৌশল",
        "items": [
         "SON: Subject (1st person), Object (2nd person), No change (3rd person)।",
         "Reporting past = tense এক ধাপ পেছনে; reporting present = tense যেমন তেমন।",
@@ -4097,22 +4113,6 @@
         "Forbid/prohibit-এর পর not নয়, শুধু to।",
         "May God = pray, May you = wish; good morning = wish, goodbye = bid (bade)।",
         "How/What উঠে adjective-এ very, noun-এ great।"
-       ]
-      },
-      {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "He advised him to see a doctor. — had better উপদেশে advised + to [42nd BCS] ★",
-        "He demanded of me why I had beaten his dog. — wh-linker + assertive গঠন [38th BCS] ★",
-        "She asked me if I was happy in my new job. — auxiliary প্রশ্নে if [27th BCS] ★",
-        "The earth moves round the sun. — বৈজ্ঞানিক সত্যে tense অপরিবর্তিত [36th BCS] ★",
-        "He said that he had been working since sunrise. — present perfect continuous → past perfect continuous ★",
-        "My friend proposed to me that we should leave the place. — let us প্রস্তাব ★",
-        "He desired that he might have some milk. — let me অনুমতি/ইচ্ছা ★",
-        "Nila said that she had to write a letter. — must → had to ★",
-        "The father forbade his sons to quarrel. — forbid-এর পর not নয় ★",
-        "Teacher prayed that God might bless me. — প্রার্থনায় prayed ★"
        ]
       },
       {
@@ -4148,7 +4148,7 @@
       },
       {
        "type": "table",
-       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
+       "title": "এক নজরে ছক — Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
        "rows": [
         [
          "Conditional sentence আসলে কী",
@@ -4494,8 +4494,20 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "চার প্রকারের ছক ও কোন clause দেখে অন্যটা বের করা ★",
+        "If I were you, Had I known — এই দুই বাক্য পরিবার ★",
+        "Unless, but for, provided that, in case-এর অর্থ ও গঠন ★",
+        "Inversion: Had/Were/Should দিয়ে শুরু বাক্য চেনা ★",
+        "Wish/if only-তে were ও had + V3 ★",
+        "Mixed conditional-এ now দেখে ফলের সময় ঠিক করা ★"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "((If he will come, I will go.))",
@@ -4541,7 +4553,7 @@
       },
       {
        "type": "memory",
-       "title": "মনে রাখার সূত্র",
+       "title": "মনে রাখার কৌশল",
        "items": [
         "শর্ত যত অবাস্তব, verb তত এক ধাপ পেছনে: present+will → past+would → had+V3+would have+V3।",
         "If-clause-এ will আর would have কখনো নয়।",
@@ -4549,18 +4561,6 @@
         "Unless = if not, তাই unless-এর ঘরে not ঢোকে না।",
         "Had + V3 = third, Had + noun = second, Should = ক্ষীণ সম্ভাবনা।",
         "But for = না থাকলে, in case = সতর্কতায়, provided = এই শর্তে।"
-       ]
-      },
-      {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "চার প্রকারের ছক ও কোন clause দেখে অন্যটা বের করা ★",
-        "If I were you, Had I known — এই দুই বাক্য পরিবার ★",
-        "Unless, but for, provided that, in case-এর অর্থ ও গঠন ★",
-        "Inversion: Had/Were/Should দিয়ে শুরু বাক্য চেনা ★",
-        "Wish/if only-তে were ও had + V3 ★",
-        "Mixed conditional-এ now দেখে ফলের সময় ঠিক করা ★"
        ]
       },
       {
@@ -4596,7 +4596,7 @@
       },
       {
        "type": "table",
-       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
+       "title": "এক নজরে ছক — Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
        "rows": [
         [
          "Sentence Correction আসলে কী",
@@ -5042,8 +5042,22 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "Pin-point error-এর চেকলিস্ট ক্রমটা মুখস্থ করে প্রতিটা প্রশ্নে প্রয়োগ করো ★",
+        "Parallelism ও redundancy — আলাদা অধ্যায় হিসেবেও প্রশ্ন আসে ★",
+        "Dangling modifier চেনা: 'কে করছে?' প্রশ্নটা অভ্যাস করো ★",
+        "জোড়া শব্দের তালিকা: either–or, neither–nor, hardly–when, no sooner–than ★",
+        "Comparison-এর ফাঁদ: preferable to, double comparative, absolute adjective ★",
+        "Pronoun case: let + objective, who/whom, possessive before gerund ★",
+        "Uncountable noun ও determiner: furniture, advice, much/many, fewer/less ★",
+        "Unless/until/lest ও inversion (never, seldom, only then) ★"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "((He resembles like his father.))",
@@ -5129,7 +5143,7 @@
       },
       {
        "type": "memory",
-       "title": "মনে রাখার সূত্র",
+       "title": "মনে রাখার কৌশল",
        "items": [
         "আগে subject–verb, তারপর pronoun, তারপর parallelism — এই ক্রমে ভুল খোঁজো।",
         "One of/each of/neither of + plural noun + singular verb।",
@@ -5141,20 +5155,6 @@
         "Comma-র আগের -ing phrase-এর কর্তা = পরের subject; না মিললে dangling।",
         "Repeat again, return back, cousin brother — বাহুল্য দেখলেই বাদ।",
         "Let-এর পর me/him/us; subject হলে I/he/we; gerund-এর আগে my/your/his।"
-       ]
-      },
-      {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "Pin-point error-এর চেকলিস্ট ক্রমটা মুখস্থ করে প্রতিটা প্রশ্নে প্রয়োগ করো ★",
-        "Parallelism ও redundancy — আলাদা অধ্যায় হিসেবেও প্রশ্ন আসে ★",
-        "Dangling modifier চেনা: 'কে করছে?' প্রশ্নটা অভ্যাস করো ★",
-        "জোড়া শব্দের তালিকা: either–or, neither–nor, hardly–when, no sooner–than ★",
-        "Comparison-এর ফাঁদ: preferable to, double comparative, absolute adjective ★",
-        "Pronoun case: let + objective, who/whom, possessive before gerund ★",
-        "Uncountable noun ও determiner: furniture, advice, much/many, fewer/less ★",
-        "Unless/until/lest ও inversion (never, seldom, only then) ★"
        ]
       },
       {
@@ -5604,8 +5604,22 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "Friendly/homely/motherly/scholarly adjective — ly-এর ফাঁদটা প্রতি বছর আসে।",
+        "But, above, down, like, fast, wrong, enough, only, all — একই শব্দের ভিন্ন ব্যবহারের ছক।",
+        "Suffix-এর ছক: noun, adjective, verb চেনার প্রত্যয়গুলো।",
+        "Interchange-এর অনিয়মিত রূপ: cowardice, grandeur, hatred, deed, sale, unity, urgency, availability।",
+        "Latin adjective: bovine (ox/cow), marine (sea), feline (cat), canine (dog), avian (bird), pieridine (butterfly)।",
+        "Gerund বনাম participle বনাম verbal noun-এর পার্থক্য।",
+        "Position-সূত্র: determiner+noun, adjective+noun, modal+verb, linking verb+adjective।",
+        "Parts of speech আট প্রকার; adverb = ভাব বিশেষণ; gerund প্রকার নয়।"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "((ly থাকলেই adverb))",
@@ -5651,7 +5665,7 @@
       },
       {
        "type": "memory",
-       "title": "মনে রাখার সূত্র",
+       "title": "মনে রাখার কৌশল",
        "items": [
         "শব্দ নয়, কাজ: বাক্যে শব্দটা কী করছে সেটাই তার শ্রেণি।",
         "Noun+ly = adjective, adjective+ly = adverb।",
@@ -5661,20 +5675,6 @@
         "-tion/-ness/-ity noun, -ous/-ful/-able adjective, -ify/-ize/-en verb।",
         "Among দুয়ের বেশি, between দুজনের মধ্যে।",
         "আট প্রকার: Noun, Pronoun, Adjective, Verb, Adverb, Preposition, Conjunction, Interjection।"
-       ]
-      },
-      {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "Friendly/homely/motherly/scholarly adjective — ly-এর ফাঁদটা প্রতি বছর আসে।",
-        "But, above, down, like, fast, wrong, enough, only, all — একই শব্দের ভিন্ন ব্যবহারের ছক।",
-        "Suffix-এর ছক: noun, adjective, verb চেনার প্রত্যয়গুলো।",
-        "Interchange-এর অনিয়মিত রূপ: cowardice, grandeur, hatred, deed, sale, unity, urgency, availability।",
-        "Latin adjective: bovine (ox/cow), marine (sea), feline (cat), canine (dog), avian (bird), pieridine (butterfly)।",
-        "Gerund বনাম participle বনাম verbal noun-এর পার্থক্য।",
-        "Position-সূত্র: determiner+noun, adjective+noun, modal+verb, linking verb+adjective।",
-        "Parts of speech আট প্রকার; adverb = ভাব বিশেষণ; gerund প্রকার নয়।"
        ]
       },
       {
@@ -5714,7 +5714,7 @@
       },
       {
        "type": "table",
-       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
+       "title": "এক নজরে ছক — Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
        "rows": [
         [
          "Article আসলে কী, কয় প্রকার",
@@ -6057,8 +6057,24 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "উচ্চারণ-ভিত্তিক a/an: a university, a European, a unique, a one-eyed man বনাম an honest, an hour, an heir, an MBA, an FRCS — প্রতি পরীক্ষায় আসে। ★",
+        "Superlative ও ordinal-এ the, দুটির তুলনায় the + comparative, যত-তত গঠনে the...the। ★",
+        "শ্রেণিবাচক the/a: The cow is a useful animal, An orange is round = সব কমলা।",
+        "The + adjective শ্রেণি ও plural verb: the rich, the poor, the virtuous are।",
+        "জাতি বনাম ভাষা: the English/French/Germans বনাম English/French ভাষা।",
+        "নামে the: নদী, সাগর, পর্বতমালা, দ্বীপপুঞ্জ, ধর্মগ্রন্থ, সংবাদপত্র, জাহাজ, the USA/Philippines/Netherlands; বিপরীতে Mount Everest, Sandwip, Lake Chilka, Canada, Spain-এ নয়। ★",
+        "Omission: school/hospital/church-এর মূল উদ্দেশ্য, breakfast, cricket, English, Man, Nature, home, bed। ★",
+        "Few/little পরিবার ও fewer/less, much/many, some/any — determiner প্রশ্নের বড় অংশ।",
+        "Repetition: the একবার একজন, দুইবার দুজন — verb-এর number-ও বদলায়।",
+        "Phrase: in a temper, a quarter of an hour, by the kilo, speak the truth tell a lie, on the wane, in the wrong।"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "((a university / an honest))",
@@ -6123,22 +6139,6 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "উচ্চারণ-ভিত্তিক a/an: a university, a European, a unique, a one-eyed man বনাম an honest, an hour, an heir, an MBA, an FRCS — প্রতি পরীক্ষায় আসে। ★",
-        "Superlative ও ordinal-এ the, দুটির তুলনায় the + comparative, যত-তত গঠনে the...the। ★",
-        "শ্রেণিবাচক the/a: The cow is a useful animal, An orange is round = সব কমলা।",
-        "The + adjective শ্রেণি ও plural verb: the rich, the poor, the virtuous are।",
-        "জাতি বনাম ভাষা: the English/French/Germans বনাম English/French ভাষা।",
-        "নামে the: নদী, সাগর, পর্বতমালা, দ্বীপপুঞ্জ, ধর্মগ্রন্থ, সংবাদপত্র, জাহাজ, the USA/Philippines/Netherlands; বিপরীতে Mount Everest, Sandwip, Lake Chilka, Canada, Spain-এ নয়। ★",
-        "Omission: school/hospital/church-এর মূল উদ্দেশ্য, breakfast, cricket, English, Man, Nature, home, bed। ★",
-        "Few/little পরিবার ও fewer/less, much/many, some/any — determiner প্রশ্নের বড় অংশ।",
-        "Repetition: the একবার একজন, দুইবার দুজন — verb-এর number-ও বদলায়।",
-        "Phrase: in a temper, a quarter of an hour, by the kilo, speak the truth tell a lie, on the wane, in the wrong।"
-       ]
-      },
-      {
        "type": "revision",
        "title": "শেষ রাতের রিভিশন",
        "items": [
@@ -6173,6 +6173,47 @@
        "type": "overview",
        "title": "এক লাইনে মূল কথা",
        "text": "[[Determiner হলো noun-এর আগে বসে noun-টা নির্দিষ্ট না অনির্দিষ্ট, কয়টা বা কতটা — তা জানিয়ে দেওয়া শব্দ]] — a, the, this, my, each, every, few, little, much, many, some, any, no, all, both সবাই এই পরিবারের। পরীক্ষার আসল খেলা একটাই: __noun-টা countable না uncountable, singular না plural, আর অর্থ positive না negative__ — এই তিনটা মিললেই উত্তর মিলে যায়। ★"
+      },
+      {
+       "type": "table",
+       "title": "Few বনাম Little — এক নজরে ★",
+       "rows": [
+        [
+         "অর্থ",
+         "Countable (few দল)",
+         "Uncountable (little দল)"
+        ],
+        [
+         "প্রায় নেই (negative)",
+         "few friends",
+         "little money"
+        ],
+        [
+         "কিছুটা আছে (positive)",
+         "a few friends",
+         "a little money"
+        ],
+        [
+         "অল্প সবটুকু",
+         "the few friends",
+         "the little milk"
+        ],
+        [
+         "একেবারে কম",
+         "very few people",
+         "very little time"
+        ],
+        [
+         "তুলনামূলক কম",
+         "fewer students",
+         "less money"
+        ],
+        [
+         "সবচেয়ে কম",
+         "the fewest teenagers",
+         "the least work"
+        ]
+       ]
       },
       {
        "type": "table",
@@ -6310,47 +6351,6 @@
        ]
       },
       {
-       "type": "table",
-       "title": "Few বনাম Little — এক নজরে ★",
-       "rows": [
-        [
-         "অর্থ",
-         "Countable (few দল)",
-         "Uncountable (little দল)"
-        ],
-        [
-         "প্রায় নেই (negative)",
-         "few friends",
-         "little money"
-        ],
-        [
-         "কিছুটা আছে (positive)",
-         "a few friends",
-         "a little money"
-        ],
-        [
-         "অল্প সবটুকু",
-         "the few friends",
-         "the little milk"
-        ],
-        [
-         "একেবারে কম",
-         "very few people",
-         "very little time"
-        ],
-        [
-         "তুলনামূলক কম",
-         "fewer students",
-         "less money"
-        ],
-        [
-         "সবচেয়ে কম",
-         "the fewest teenagers",
-         "the least work"
-        ]
-       ]
-      },
-      {
        "type": "deep",
        "title": "Many, much, a lot of — বেশি বোঝাতে ★",
        "paras": [
@@ -6436,8 +6436,21 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "Few/a few/the few আর little/a little/the little — অর্থের দিকসহ, প্রতি বছরই আসে। Tamara speaks very little Russian, but she knows a few words জাতীয় জোড়া প্রশ্ন মুখস্থ রাখো। ★",
+        "Much/many, fewer/less, a lot of, a number of বনাম the number of — verb-এর সংখ্যাসহ। ★",
+        "Some/any/no/none: I have no interest in the matter (24th BCS), Would you like some...?, never/not-এর পর any। ★",
+        "Determiner শনাক্তকরণ: Bring me that book (42nd BCS), I have no news for you (40th BCS), Will it take much time? (35th BCS) — noun-এর আগের শব্দটাই উত্তর। ★",
+        "Each/every/either/neither/both/all: each of + plural noun + singular verb, either side, neither of them, not all। ★",
+        "Uncountable তালিকা: furniture, advice, information, luggage, equipment, scenery, traffic — a piece of দিয়ে countable করা। ★",
+        "Order ও predeterminer: all his money, most of the boys, all the four pens, many a student।"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "((few বনাম a few))",
@@ -6512,19 +6525,6 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "Few/a few/the few আর little/a little/the little — অর্থের দিকসহ, প্রতি বছরই আসে। Tamara speaks very little Russian, but she knows a few words জাতীয় জোড়া প্রশ্ন মুখস্থ রাখো। ★",
-        "Much/many, fewer/less, a lot of, a number of বনাম the number of — verb-এর সংখ্যাসহ। ★",
-        "Some/any/no/none: I have no interest in the matter (24th BCS), Would you like some...?, never/not-এর পর any। ★",
-        "Determiner শনাক্তকরণ: Bring me that book (42nd BCS), I have no news for you (40th BCS), Will it take much time? (35th BCS) — noun-এর আগের শব্দটাই উত্তর। ★",
-        "Each/every/either/neither/both/all: each of + plural noun + singular verb, either side, neither of them, not all। ★",
-        "Uncountable তালিকা: furniture, advice, information, luggage, equipment, scenery, traffic — a piece of দিয়ে countable করা। ★",
-        "Order ও predeterminer: all his money, most of the boys, all the four pens, many a student।"
-       ]
-      },
-      {
        "type": "revision",
        "title": "শেষ রাতের রিভিশন",
        "items": [
@@ -6557,6 +6557,54 @@
        "type": "overview",
        "title": "এক লাইনে মূল কথা",
        "text": "[[Number বলে noun/pronoun একজন না একাধিক, Gender বলে পুরুষ না স্ত্রী না উভয় না জড়]] — plural-এর বেশিরভাগই শেষে __s/es__; পরীক্ষা আটকায় ব্যতিক্রমে: বিদেশি plural (datum–data), রূপ-না-বদলানো (deer, sheep), সবসময় singular (news, scenery), সবসময় plural (scissors, cattle), আর gender-এর আলাদা শব্দ (ram–ewe, drone–bee)। ★"
+      },
+      {
+       "type": "table",
+       "title": "সাধারণ plural এক নজরে ★",
+       "rows": [
+        [
+         "শেষে যা আছে",
+         "নিয়ম",
+         "উদাহরণ",
+         "ব্যতিক্রম"
+        ],
+        [
+         "সাধারণ noun",
+         "শুধু s",
+         "book–books, boy–boys",
+         "—"
+        ],
+        [
+         "s / ss / sh / ch / x / z",
+         "es",
+         "bus–buses, fox–foxes, branch–branches",
+         "ch='ক' হলে s: stomach–stomachs"
+        ],
+        [
+         "consonant + y",
+         "y→i + es",
+         "army–armies, lady–ladies",
+         "vowel+y: day–days"
+        ],
+        [
+         "f / fe",
+         "f/fe→ves",
+         "knife–knives, leaf–leaves, wolf–wolves",
+         "chief–chiefs, roof–roofs, dwarf–dwarfs"
+        ],
+        [
+         "consonant + o",
+         "oes",
+         "hero–heroes, mango–mangoes",
+         "photo–photos, piano–pianos"
+        ],
+        [
+         "vowel + o",
+         "শুধু s",
+         "studio–studios, bamboo–bamboos",
+         "—"
+        ]
+       ]
       },
       {
        "type": "table",
@@ -6633,54 +6681,6 @@
         "__শুধু s (f-এর ব্যতিক্রম):__ chief–chiefs, belief–beliefs, brief–briefs, cliff–cliffs, gulf–gulfs, proof–proofs, roof–roofs, dwarf–dwarfs, hoof–hoofs, scarf–scarfs। পরীক্ষায় 'কোনটি -ves নেয় না' এলে roof/chief/dwarf খুঁজো। ★",
         "__oes:__ consonant+o হলে সাধারণত es — hero–heroes, mango–mangoes, echo–echoes, zero–zeroes, potato–potatoes, mosquito–mosquitoes, buffalo–buffaloes (buffalos/buffalo-ও চলে)।",
         "__শুধু s (o-এর ব্যতিক্রম):__ photo–photos, piano–pianos, radio–radios, canto–cantos, dynamo–dynamos, quarto–quartos, studio–studios, bamboo–bamboos, cuckoo–cuckoos। সংক্ষেপণ/বাদ্যযন্ত্রজাতীয় শব্দে os নয়, s। ★"
-       ]
-      },
-      {
-       "type": "table",
-       "title": "সাধারণ plural এক নজরে ★",
-       "rows": [
-        [
-         "শেষে যা আছে",
-         "নিয়ম",
-         "উদাহরণ",
-         "ব্যতিক্রম"
-        ],
-        [
-         "সাধারণ noun",
-         "শুধু s",
-         "book–books, boy–boys",
-         "—"
-        ],
-        [
-         "s / ss / sh / ch / x / z",
-         "es",
-         "bus–buses, fox–foxes, branch–branches",
-         "ch='ক' হলে s: stomach–stomachs"
-        ],
-        [
-         "consonant + y",
-         "y→i + es",
-         "army–armies, lady–ladies",
-         "vowel+y: day–days"
-        ],
-        [
-         "f / fe",
-         "f/fe→ves",
-         "knife–knives, leaf–leaves, wolf–wolves",
-         "chief–chiefs, roof–roofs, dwarf–dwarfs"
-        ],
-        [
-         "consonant + o",
-         "oes",
-         "hero–heroes, mango–mangoes",
-         "photo–photos, piano–pianos"
-        ],
-        [
-         "vowel + o",
-         "শুধু s",
-         "studio–studios, bamboo–bamboos",
-         "—"
-        ]
        ]
       },
       {
@@ -6940,8 +6940,22 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "বিদেশি plural-এর সাত সূত্র ★ — datum–data, phenomenon–phenomena, criterion–criteria, analysis–analyses, crisis–crises, oasis–oases, radius–radii, syllabus–syllabi, appendix–appendices, bureau–bureaux, formula–formulae বারবার আসে।",
+        "সবসময় singular দল: news, mathematics, physics, ethics, measles, scenery, advice, information, furniture, poetry, machinery — verb singular। ★",
+        "সবসময়/অর্থে plural দল: cattle, police, people, scissors, spectacles, trousers, proceeds, alms, thanks — verb plural।",
+        "রূপ-অপরিবর্তিত: deer, sheep, species, series, aircraft, offspring, corps, fish, swine।",
+        "অনিয়মিত: man–men, woman–women, foot–feet, tooth–teeth, goose–geese, mouse–mice, louse–lice, ox–oxen, child–children।",
+        "Gender জোড়া: ram–ewe, boar–sow, drake–duck, gander–goose, drone–bee, fox–vixen, stag–hind, bachelor–spinster, monk–nun, wizard–witch, tailor–seamstress, earl–countess, nephew–niece, don–donna, hero–heroine, administrator–administratrix। ★",
+        "Common gender: child, baby, parent, spouse, orphan, sibling, cousin, teacher, doctor, monarch/sovereign; neuter: book, table, pen।",
+        "Personification: sun/death/time/war masculine; moon/earth/nature/spring/peace feminine।"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "((news, mathematics, physics))",
@@ -6994,20 +7008,6 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "বিদেশি plural-এর সাত সূত্র ★ — datum–data, phenomenon–phenomena, criterion–criteria, analysis–analyses, crisis–crises, oasis–oases, radius–radii, syllabus–syllabi, appendix–appendices, bureau–bureaux, formula–formulae বারবার আসে।",
-        "সবসময় singular দল: news, mathematics, physics, ethics, measles, scenery, advice, information, furniture, poetry, machinery — verb singular। ★",
-        "সবসময়/অর্থে plural দল: cattle, police, people, scissors, spectacles, trousers, proceeds, alms, thanks — verb plural।",
-        "রূপ-অপরিবর্তিত: deer, sheep, species, series, aircraft, offspring, corps, fish, swine।",
-        "অনিয়মিত: man–men, woman–women, foot–feet, tooth–teeth, goose–geese, mouse–mice, louse–lice, ox–oxen, child–children।",
-        "Gender জোড়া: ram–ewe, boar–sow, drake–duck, gander–goose, drone–bee, fox–vixen, stag–hind, bachelor–spinster, monk–nun, wizard–witch, tailor–seamstress, earl–countess, nephew–niece, don–donna, hero–heroine, administrator–administratrix। ★",
-        "Common gender: child, baby, parent, spouse, orphan, sibling, cousin, teacher, doctor, monarch/sovereign; neuter: book, table, pen।",
-        "Personification: sun/death/time/war masculine; moon/earth/nature/spring/peace feminine।"
-       ]
-      },
-      {
        "type": "revision",
        "title": "শেষ রাতের রিভিশন",
        "items": [
@@ -7045,7 +7045,7 @@
       },
       {
        "type": "table",
-       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
+       "title": "এক নজরে ছক — Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
        "rows": [
         [
          "তিন degree — কখন কোনটা",
@@ -7425,8 +7425,21 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "সংকেত-চেনা: as...as → positive, than → comparative, the/of/in/all → superlative, of the two → the + comparative। ★",
+        "Irregular ছক: good–better–best, bad–worse–worst, little–less–least, much–more–most, far, old, late, near। ★",
+        "Latin comparative + to; elder-এ than নয়; absolute adjective-এ most নয়। ★",
+        "Very + positive, much/far + comparative; double form কখনো নয়। ★",
+        "One of the + superlative + plural; no other/very few/any other/most other transformation। ★",
+        "The comparative, the comparative; twice as much/many as; that of/those of। ★",
+        "Than/as-এর পরে formal subjective pronoun (than I, as good as I)—দুটো option থাকলে এটাই। ★"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ফাঁদ",
@@ -7511,19 +7524,6 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "সংকেত-চেনা: as...as → positive, than → comparative, the/of/in/all → superlative, of the two → the + comparative। ★",
-        "Irregular ছক: good–better–best, bad–worse–worst, little–less–least, much–more–most, far, old, late, near। ★",
-        "Latin comparative + to; elder-এ than নয়; absolute adjective-এ most নয়। ★",
-        "Very + positive, much/far + comparative; double form কখনো নয়। ★",
-        "One of the + superlative + plural; no other/very few/any other/most other transformation। ★",
-        "The comparative, the comparative; twice as much/many as; that of/those of। ★",
-        "Than/as-এর পরে formal subjective pronoun (than I, as good as I)—দুটো option থাকলে এটাই। ★"
-       ]
-      },
-      {
        "type": "revision",
        "title": "শেষ রাতের রিভিশন",
        "items": [
@@ -7557,6 +7557,77 @@
        "type": "overview",
        "title": "এক লাইনে মূল কথা",
        "text": "[[Conjunction মানে দুটি word, phrase বা clause-কে যুক্ত করে তাদের সম্পর্কটা জানিয়ে দেওয়া]] — সমান মর্যাদার দুই অংশে __co-ordinating__, একটা আরেকটার ওপর নির্ভরশীল হলে __subordinating__, আর জোড়ায় জোড়ায় এলে __correlative__। ★"
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে ফাঁদ-ছক ★",
+       "rows": [
+        [
+         "জোড়া",
+         "কখন কোনটা",
+         "মনে রাখো"
+        ],
+        [
+         "because / because of",
+         "clause-এর আগে / noun phrase-এর আগে",
+         "because there was a jam; because of the jam"
+        ],
+        [
+         "although / despite",
+         "clause-এর আগে / noun phrase বা -ing-এর আগে",
+         "despite-এর পর of নয়"
+        ],
+        [
+         "in case / in case of",
+         "clause-এর আগে / noun-এর আগে",
+         "in case it rains; in case of rain"
+        ],
+        [
+         "even if / even though",
+         "কাল্পনিক শর্ত / সত্য ঘটনা",
+         "even if I stand; even though she can't drive"
+        ],
+        [
+         "unless / until",
+         "শর্ত (যদি না) / সময় (যতক্ষণ না)",
+         "দুটোর পরেই not নয়"
+        ],
+        [
+         "lest / so that",
+         "যাতে না (+should) / যাতে (+can/could)",
+         "lest you should fail; so that we may live"
+        ],
+        [
+         "no sooner / scarcely",
+         "than / when",
+         "No sooner had...than; Scarcely had...when"
+        ],
+        [
+         "as...as / so...as",
+         "হ্যাঁ-বোধক / না-বোধক তুলনা",
+         "as hot as; not so beautiful as"
+        ],
+        [
+         "besides / beside",
+         "ছাড়াও / পাশে",
+         "besides English; beside me"
+        ],
+        [
+         "much as / as much as",
+         "যদিও / যতটা পরিমাণ",
+         "Much as I respect...; as much as you like"
+        ],
+        [
+         "whether / if",
+         "or not থাকলে whether",
+         "whether you return or not"
+        ],
+        [
+         "though + but",
+         "একসঙ্গে নয়",
+         "Though poor, he is honest"
+        ]
+       ]
       },
       {
        "type": "table",
@@ -7810,79 +7881,21 @@
        ]
       },
       {
-       "type": "table",
-       "title": "এক নজরে ফাঁদ-ছক ★",
-       "rows": [
-        [
-         "জোড়া",
-         "কখন কোনটা",
-         "মনে রাখো"
-        ],
-        [
-         "because / because of",
-         "clause-এর আগে / noun phrase-এর আগে",
-         "because there was a jam; because of the jam"
-        ],
-        [
-         "although / despite",
-         "clause-এর আগে / noun phrase বা -ing-এর আগে",
-         "despite-এর পর of নয়"
-        ],
-        [
-         "in case / in case of",
-         "clause-এর আগে / noun-এর আগে",
-         "in case it rains; in case of rain"
-        ],
-        [
-         "even if / even though",
-         "কাল্পনিক শর্ত / সত্য ঘটনা",
-         "even if I stand; even though she can't drive"
-        ],
-        [
-         "unless / until",
-         "শর্ত (যদি না) / সময় (যতক্ষণ না)",
-         "দুটোর পরেই not নয়"
-        ],
-        [
-         "lest / so that",
-         "যাতে না (+should) / যাতে (+can/could)",
-         "lest you should fail; so that we may live"
-        ],
-        [
-         "no sooner / scarcely",
-         "than / when",
-         "No sooner had...than; Scarcely had...when"
-        ],
-        [
-         "as...as / so...as",
-         "হ্যাঁ-বোধক / না-বোধক তুলনা",
-         "as hot as; not so beautiful as"
-        ],
-        [
-         "besides / beside",
-         "ছাড়াও / পাশে",
-         "besides English; beside me"
-        ],
-        [
-         "much as / as much as",
-         "যদিও / যতটা পরিমাণ",
-         "Much as I respect...; as much as you like"
-        ],
-        [
-         "whether / if",
-         "or not থাকলে whether",
-         "whether you return or not"
-        ],
-        [
-         "though + but",
-         "একসঙ্গে নয়",
-         "Though poor, he is honest"
-        ]
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "FAN BOYS সাতটি আর তাদের অর্থ: for (কারণ), and (যোগ), nor (এটাও না), but (কিন্তু), or (বিকল্প/নইলে), yet (তৎসত্ত্বেও), so (ফল)। ★",
+        "Clause না noun phrase — এই পরীক্ষায় because/because of, although/despite, in case/in case of, though/in spite of আলাদা করা। ★",
+        "জোড়াগুলো: either–or, neither–nor, not only–but also, no sooner–than, scarcely/hardly–when, as–as, so–as, whether–or not, so–that। ★",
+        "শর্তের সূক্ষ্ম তফাত: if সাধারণ, unless = if not, provided = এই শর্তে, in case = আগাম সতর্কতা, even if = কাল্পনিক, even though = সত্য। ★",
+        "সময়ের tense: until/as soon as/when/in case-এর পর present indefinite; since-এর tense-জোড়া; while + continuous।",
+        "Lest + should/might, as if + were, let alone, much as, in that, notwithstanding — ছোট কিন্তু বারবার আসা বিশেষ ব্যবহার।",
+        "Linker-এর punctuation: semicolon + however/moreover/therefore + comma।"
        ]
       },
       {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ফাঁদ",
@@ -7952,19 +7965,6 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "FAN BOYS সাতটি আর তাদের অর্থ: for (কারণ), and (যোগ), nor (এটাও না), but (কিন্তু), or (বিকল্প/নইলে), yet (তৎসত্ত্বেও), so (ফল)। ★",
-        "Clause না noun phrase — এই পরীক্ষায় because/because of, although/despite, in case/in case of, though/in spite of আলাদা করা। ★",
-        "জোড়াগুলো: either–or, neither–nor, not only–but also, no sooner–than, scarcely/hardly–when, as–as, so–as, whether–or not, so–that। ★",
-        "শর্তের সূক্ষ্ম তফাত: if সাধারণ, unless = if not, provided = এই শর্তে, in case = আগাম সতর্কতা, even if = কাল্পনিক, even though = সত্য। ★",
-        "সময়ের tense: until/as soon as/when/in case-এর পর present indefinite; since-এর tense-জোড়া; while + continuous।",
-        "Lest + should/might, as if + were, let alone, much as, in that, notwithstanding — ছোট কিন্তু বারবার আসা বিশেষ ব্যবহার।",
-        "Linker-এর punctuation: semicolon + however/moreover/therefore + comma।"
-       ]
-      },
-      {
        "type": "revision",
        "title": "শেষ রাতের রিভিশন",
        "items": [
@@ -7996,77 +7996,6 @@
        "type": "overview",
        "title": "এক লাইনে মূল কথা",
        "text": "Modal auxiliary হলো main verb-এর আগে বসে বক্তার মনোভাব — [[সামর্থ্য, অনুমতি, সম্ভাবনা, বাধ্যবাধকতা, উপদেশ, ইচ্ছা বা অনুমান]] — প্রকাশ করা সাহায্যকারী verb; এর পরে সবসময় __verb-এর base form__ বসে, s/es বা to বসে না। ★"
-      },
-      {
-       "type": "table",
-       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
-       "rows": [
-        [
-         "Modal কী, কারা modal",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "এক নজরে সব modal ও মূল অর্থ",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Can ও Could",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "May ও Might",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Must, Have to ও নিশ্চিত অনুমান",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Should ও Ought to",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Will, Would ও Shall",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Perfect Modal — এক ছকে সব অর্থ",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Perfect modal অর্থভেদ",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Need ও Dare — Semi-modal",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Used to, Be used to, Get used to",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Had better ও Would rather",
-         "এই অংশেই বিস্তারিত"
-        ]
-       ]
-      },
-      {
-       "type": "deep",
-       "title": "Modal কী, কারা modal",
-       "paras": [
-        "**Modal auxiliary**",
-        "যে auxiliary verb main verb-এর আগে বসে কাজটা ঘটার ধরন নয়, বক্তার দৃষ্টিভঙ্গি বোঝায় — পারা, অনুমতি, সম্ভাবনা, জরুরিত্ব, উপদেশ, ইচ্ছা — তাকে modal auxiliary বলে। He runs মানে শুধু দৌড়ায়; He [[can]] run মানে দৌড়াতে পারে — বাড়তি অর্থটা modal-এর।",
-        "**খাঁটি modal**",
-        "can, could, may, might, shall, should, will, would, must — এই নয়টি খাঁটি modal। এদের কোনো s/es হয় না, past form বলতে শুধু could/might/should/would আছে, আর প্রশ্ন/না-বোধক করতে do/does/did লাগে না: Can he swim? He cannot swim। ★",
-        "**Semi-modal**",
-        "need, dare, used to, ought to — কখনো modal-এর মতো, কখনো main verb-এর মতো আচরণ করে বলে semi-modal বা marginal modal। পরীক্ষায় 'Which of the following are semi-modals?' সরাসরি এসেছে — উত্তর __need, dare__। ★",
-        "**Modal-এর মতো গঠন**",
-        "have to, be able to, be going to, be to, be supposed to, had better, would rather — অর্থে modal-এর কাজ করে, কিন্তু গঠনে আলাদা। এগুলোকে অনেক বই semi-modal-এর তালিকাতেও রাখে।",
-        "**সাধারণ গঠন**",
-        "Modal-এর পরে verb-এর [[base form]]: No man can live alone, Birds will chirp, They thought the plan would succeed। (Modal-এর পরে lives/living/lived বা to বসানোই সবচেয়ে সাধারণ ফাঁদ।) ★",
-        "দুটি modal একসঙ্গে বসে না: ((can be able to)) ভুল, শুধু can অথবা be able to। একইভাবে will can, must should হয় না। ★"
-       ]
       },
       {
        "type": "table",
@@ -8152,6 +8081,77 @@
          "বরং পছন্দ করা",
          "I would rather starve than beg"
         ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
+       "rows": [
+        [
+         "Modal কী, কারা modal",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "এক নজরে সব modal ও মূল অর্থ",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Can ও Could",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "May ও Might",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Must, Have to ও নিশ্চিত অনুমান",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Should ও Ought to",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Will, Would ও Shall",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Perfect Modal — এক ছকে সব অর্থ",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Perfect modal অর্থভেদ",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Need ও Dare — Semi-modal",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Used to, Be used to, Get used to",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Had better ও Would rather",
+         "এই অংশেই বিস্তারিত"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Modal কী, কারা modal",
+       "paras": [
+        "**Modal auxiliary**",
+        "যে auxiliary verb main verb-এর আগে বসে কাজটা ঘটার ধরন নয়, বক্তার দৃষ্টিভঙ্গি বোঝায় — পারা, অনুমতি, সম্ভাবনা, জরুরিত্ব, উপদেশ, ইচ্ছা — তাকে modal auxiliary বলে। He runs মানে শুধু দৌড়ায়; He [[can]] run মানে দৌড়াতে পারে — বাড়তি অর্থটা modal-এর।",
+        "**খাঁটি modal**",
+        "can, could, may, might, shall, should, will, would, must — এই নয়টি খাঁটি modal। এদের কোনো s/es হয় না, past form বলতে শুধু could/might/should/would আছে, আর প্রশ্ন/না-বোধক করতে do/does/did লাগে না: Can he swim? He cannot swim। ★",
+        "**Semi-modal**",
+        "need, dare, used to, ought to — কখনো modal-এর মতো, কখনো main verb-এর মতো আচরণ করে বলে semi-modal বা marginal modal। পরীক্ষায় 'Which of the following are semi-modals?' সরাসরি এসেছে — উত্তর __need, dare__। ★",
+        "**Modal-এর মতো গঠন**",
+        "have to, be able to, be going to, be to, be supposed to, had better, would rather — অর্থে modal-এর কাজ করে, কিন্তু গঠনে আলাদা। এগুলোকে অনেক বই semi-modal-এর তালিকাতেও রাখে।",
+        "**সাধারণ গঠন**",
+        "Modal-এর পরে verb-এর [[base form]]: No man can live alone, Birds will chirp, They thought the plan would succeed। (Modal-এর পরে lives/living/lived বা to বসানোই সবচেয়ে সাধারণ ফাঁদ।) ★",
+        "দুটি modal একসঙ্গে বসে না: ((can be able to)) ভুল, শুধু can অথবা be able to। একইভাবে will can, must should হয় না। ★"
        ]
       },
       {
@@ -8450,8 +8450,24 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "★ Modal + base form — No man can live alone, Birds will chirp, Everyone should speak the truth জাতীয় প্রশ্ন প্রতিবার থাকে।",
+        "★ Must have / should have / might have / could have + past participle-এর অর্থভেদ — অতীত অনুমান বনাম আফসোস বনাম পারত-কিন্তু-হয়নি।",
+        "★ Had better + base form (Travellers had better get...) — BCS-এ বারবার এসেছে।",
+        "★ Would rather ... than ... এবং would rather that + past form।",
+        "★ Used to + base form বনাম be/get used to + -ing।",
+        "★ Need not/dare not + base form; semi-modal = need, dare।",
+        "★ Mustn't (নিষেধ) বনাম don't have to/needn't (দরকার নেই)।",
+        "★ Lest + should, but for + would have, would that + could — নির্দিষ্ট গঠন তিনটি।",
+        "★ Sequence of tense-এ will → would (He said that he would be unable to come)।",
+        "★ একবারের সাফল্যে was able to, ভবিষ্যৎ সামর্থ্যে will be able to।"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ফাঁদ",
@@ -8516,22 +8532,6 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "★ Modal + base form — No man can live alone, Birds will chirp, Everyone should speak the truth জাতীয় প্রশ্ন প্রতিবার থাকে।",
-        "★ Must have / should have / might have / could have + past participle-এর অর্থভেদ — অতীত অনুমান বনাম আফসোস বনাম পারত-কিন্তু-হয়নি।",
-        "★ Had better + base form (Travellers had better get...) — BCS-এ বারবার এসেছে।",
-        "★ Would rather ... than ... এবং would rather that + past form।",
-        "★ Used to + base form বনাম be/get used to + -ing।",
-        "★ Need not/dare not + base form; semi-modal = need, dare।",
-        "★ Mustn't (নিষেধ) বনাম don't have to/needn't (দরকার নেই)।",
-        "★ Lest + should, but for + would have, would that + could — নির্দিষ্ট গঠন তিনটি।",
-        "★ Sequence of tense-এ will → would (He said that he would be unable to come)।",
-        "★ একবারের সাফল্যে was able to, ভবিষ্যৎ সামর্থ্যে will be able to।"
-       ]
-      },
-      {
        "type": "revision",
        "title": "শেষ রাতের রিভিশন",
        "items": [
@@ -8567,6 +8567,87 @@
        "type": "overview",
        "title": "এক লাইনে মূল কথা",
        "text": "[[Verb-এর যে রূপ tense/person দিয়ে বাঁধা নয়, সেটাই non-finite verb — তিনটি: gerund (verb+ing, noun-এর কাজ), participle (verb+ing / verb-এর v3 রূপ, adjective-এর কাজ), infinitive (to + base verb বা শুধু base verb)]]। ★ রূপ দেখে নয়, [[বাক্যে কাজ দেখে]] চিনতে হয় — একই -ing শব্দ এক বাক্যে gerund, আরেক বাক্যে participle।"
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে ফাঁদ-ছক ★",
+       "rows": [
+        [
+         "জোড়া",
+         "কখন কোনটা",
+         "মনে রাখো"
+        ],
+        [
+         "gerund / present participle",
+         "noun-এর কাজ / adjective-এর কাজ",
+         "Walking is good (gerund); a walking man (participle)"
+        ],
+        [
+         "a sleeping baby / a sleeping room",
+         "baby ঘুমাচ্ছে participle / ঘুমানোর ঘর gerund",
+         "noun কাজ করলে participle, কাজের জন্য হলে gerund"
+        ],
+        [
+         "gerund / verbal noun",
+         "সরাসরি object / the + -ing + of + object",
+         "Writing a letter; The writing of a letter"
+        ],
+        [
+         "-ing / -ed অনুভূতি",
+         "অনুভূতি তৈরি করে -ing / অনুভব করে -ed",
+         "boring film; bored student"
+        ],
+        [
+         "enjoy/avoid/finish + -ing",
+         "gerund-verb-এর পর to-infinitive নয়",
+         "enjoy teaching (to teach নয়)"
+        ],
+        [
+         "want/decide/hope + to",
+         "infinitive-verb-এর পর -ing নয়",
+         "want to play"
+        ],
+        [
+         "make/let + bare / get + to",
+         "causative-এর ফাঁদ",
+         "made me laugh; got him to clean"
+        ],
+        [
+         "have/get + thing + v3",
+         "অন্যে করে দিলে past participle",
+         "had my hair cut"
+        ],
+        [
+         "remember to / remember -ing",
+         "করতে মনে রাখা / করেছিলাম মনে আছে",
+         "remember to lock; remember visiting"
+        ],
+        [
+         "stop -ing / stop to",
+         "বন্ধ করা / উদ্দেশ্যে থামা",
+         "stopped running; stopped to smoke"
+        ],
+        [
+         "with a view to + -ing",
+         "to এখানে preposition",
+         "with a view to finding"
+        ],
+        [
+         "be used to -ing / used to + verb",
+         "অভ্যস্ত / অতীত অভ্যাস",
+         "am used to watching; used to ride"
+        ],
+        [
+         "regarding/following",
+         "noun phrase-এর আগে preposition",
+         "regarding your work"
+        ],
+        [
+         "provided + clause",
+         "conjunction",
+         "provided you obey me"
+        ]
+       ]
       },
       {
        "type": "table",
@@ -8807,89 +8888,22 @@
        ]
       },
       {
-       "type": "table",
-       "title": "এক নজরে ফাঁদ-ছক ★",
-       "rows": [
-        [
-         "জোড়া",
-         "কখন কোনটা",
-         "মনে রাখো"
-        ],
-        [
-         "gerund / present participle",
-         "noun-এর কাজ / adjective-এর কাজ",
-         "Walking is good (gerund); a walking man (participle)"
-        ],
-        [
-         "a sleeping baby / a sleeping room",
-         "baby ঘুমাচ্ছে participle / ঘুমানোর ঘর gerund",
-         "noun কাজ করলে participle, কাজের জন্য হলে gerund"
-        ],
-        [
-         "gerund / verbal noun",
-         "সরাসরি object / the + -ing + of + object",
-         "Writing a letter; The writing of a letter"
-        ],
-        [
-         "-ing / -ed অনুভূতি",
-         "অনুভূতি তৈরি করে -ing / অনুভব করে -ed",
-         "boring film; bored student"
-        ],
-        [
-         "enjoy/avoid/finish + -ing",
-         "gerund-verb-এর পর to-infinitive নয়",
-         "enjoy teaching (to teach নয়)"
-        ],
-        [
-         "want/decide/hope + to",
-         "infinitive-verb-এর পর -ing নয়",
-         "want to play"
-        ],
-        [
-         "make/let + bare / get + to",
-         "causative-এর ফাঁদ",
-         "made me laugh; got him to clean"
-        ],
-        [
-         "have/get + thing + v3",
-         "অন্যে করে দিলে past participle",
-         "had my hair cut"
-        ],
-        [
-         "remember to / remember -ing",
-         "করতে মনে রাখা / করেছিলাম মনে আছে",
-         "remember to lock; remember visiting"
-        ],
-        [
-         "stop -ing / stop to",
-         "বন্ধ করা / উদ্দেশ্যে থামা",
-         "stopped running; stopped to smoke"
-        ],
-        [
-         "with a view to + -ing",
-         "to এখানে preposition",
-         "with a view to finding"
-        ],
-        [
-         "be used to -ing / used to + verb",
-         "অভ্যস্ত / অতীত অভ্যাস",
-         "am used to watching; used to ride"
-        ],
-        [
-         "regarding/following",
-         "noun phrase-এর আগে preposition",
-         "regarding your work"
-        ],
-        [
-         "provided + clause",
-         "conjunction",
-         "provided you obey me"
-        ]
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "Gerund = verb+ing, noun-এর কাজ (verbal noun); participle = verb+ing/v3/having+v3, adjective-এর কাজ (verbal adjective); infinitive = to + base verb বা bare base verb। ★",
+        "Gerund-এর পাঁচ জায়গা: subject, transitive verb-এর object, preposition-এর object, complement, compound noun-এর অংশ। ★",
+        "Article + -ing + noun: noun কাজ করলে participle (sleeping baby), কাজের জন্য হলে gerund (sleeping room)। Complement-এ what = gerund, how = participle। ★",
+        "Verb-এর তালিকা: enjoy/avoid/finish/mind/suggest + -ing; want/decide/hope/refuse + to; make/let/modal/had better/would rather + bare; get + person + to; have/get + thing + v3। ★",
+        "অর্থ বদলানো জোড়া: remember/forget/regret/stop/try/mean + -ing বনাম + to-infinitive। ★",
+        "-ing বনাম -ed অনুভূতি: boring/bored, embarrassing/embarrassed, satisfying/satisfied।",
+        "Dangling participle: শুরুর phrase-এর কর্তা comma-র পরের subject হতে হবে; না মিললে ভুল। ★",
+        "Verbal noun: the + -ing + of + object (the reading of history); participial preposition: regarding/following/considering + noun phrase।"
        ]
       },
       {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ফাঁদ",
@@ -8969,20 +8983,6 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "Gerund = verb+ing, noun-এর কাজ (verbal noun); participle = verb+ing/v3/having+v3, adjective-এর কাজ (verbal adjective); infinitive = to + base verb বা bare base verb। ★",
-        "Gerund-এর পাঁচ জায়গা: subject, transitive verb-এর object, preposition-এর object, complement, compound noun-এর অংশ। ★",
-        "Article + -ing + noun: noun কাজ করলে participle (sleeping baby), কাজের জন্য হলে gerund (sleeping room)। Complement-এ what = gerund, how = participle। ★",
-        "Verb-এর তালিকা: enjoy/avoid/finish/mind/suggest + -ing; want/decide/hope/refuse + to; make/let/modal/had better/would rather + bare; get + person + to; have/get + thing + v3। ★",
-        "অর্থ বদলানো জোড়া: remember/forget/regret/stop/try/mean + -ing বনাম + to-infinitive। ★",
-        "-ing বনাম -ed অনুভূতি: boring/bored, embarrassing/embarrassed, satisfying/satisfied।",
-        "Dangling participle: শুরুর phrase-এর কর্তা comma-র পরের subject হতে হবে; না মিললে ভুল। ★",
-        "Verbal noun: the + -ing + of + object (the reading of history); participial preposition: regarding/following/considering + noun phrase।"
-       ]
-      },
-      {
        "type": "revision",
        "title": "শেষ রাতের রিভিশন",
        "items": [
@@ -9016,6 +9016,52 @@
        "type": "overview",
        "title": "এক লাইনে মূল কথা",
        "text": "[[Causative verb মানে নিজে কাজ না করে অন্য কাউকে দিয়ে করানো, করতে দেওয়া বা করিয়ে নেওয়া]] — প্রধান পাঁচটি __make, have, get, let, help__; কে কাজটা করছে (ব্যক্তি) আর কীসের ওপর কাজ হচ্ছে (বস্তু) দেখলেই পরের verb-এর রূপ ঠিক হয়ে যায়। ★"
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে ফাঁদ-ছক ★",
+       "rows": [
+        [
+         "জোড়া",
+         "কখন কোনটা",
+         "মনে রাখো"
+        ],
+        [
+         "make/have/let + ব্যক্তি",
+         "bare infinitive (V1)",
+         "made him do, had John wash, let me go"
+        ],
+        [
+         "get + ব্যক্তি",
+         "to + V1",
+         "got Marvin to type ★"
+        ],
+        [
+         "have/get + বস্তু",
+         "past participle (V3)",
+         "had it mended, got the work done ★"
+        ],
+        [
+         "help + ব্যক্তি",
+         "V1 বা to + V1",
+         "helped him (to) finish"
+        ],
+        [
+         "be made (passive)",
+         "to + V1",
+         "were made to laugh ★"
+        ],
+        [
+         "let + বস্তু (passive)",
+         "be + V3",
+         "let the task be done"
+        ],
+        [
+         "have + ব্যক্তি + -ing",
+         "চলমান অবস্থা",
+         "had us laughing, have you walking"
+        ]
+       ]
       },
       {
        "type": "table",
@@ -9194,52 +9240,6 @@
       },
       {
        "type": "table",
-       "title": "এক নজরে ফাঁদ-ছক ★",
-       "rows": [
-        [
-         "জোড়া",
-         "কখন কোনটা",
-         "মনে রাখো"
-        ],
-        [
-         "make/have/let + ব্যক্তি",
-         "bare infinitive (V1)",
-         "made him do, had John wash, let me go"
-        ],
-        [
-         "get + ব্যক্তি",
-         "to + V1",
-         "got Marvin to type ★"
-        ],
-        [
-         "have/get + বস্তু",
-         "past participle (V3)",
-         "had it mended, got the work done ★"
-        ],
-        [
-         "help + ব্যক্তি",
-         "V1 বা to + V1",
-         "helped him (to) finish"
-        ],
-        [
-         "be made (passive)",
-         "to + V1",
-         "were made to laugh ★"
-        ],
-        [
-         "let + বস্তু (passive)",
-         "be + V3",
-         "let the task be done"
-        ],
-        [
-         "have + ব্যক্তি + -ing",
-         "চলমান অবস্থা",
-         "had us laughing, have you walking"
-        ]
-       ]
-      },
-      {
-       "type": "table",
        "title": "পাঁচ verb-এর রূপ ★",
        "rows": [
         [
@@ -9297,8 +9297,20 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "চার shortcut মুখস্থ: ১) make/have/let/help + ব্যক্তি + V1; ২) have/get + বস্তু + V3; ৩) make/let + বস্তু + V1; ৪) get + ব্যক্তি + to + V1। ★",
+        "Object ব্যক্তি না বস্তু — এটাই পুরো অধ্যায়ের চাবি। ব্যক্তি কাজ করে (V1/to+V1), বস্তুর ওপর কাজ হয় (V3)।",
+        "Passive make-এ to ফেরে (were made to laugh), let-এর passive-এ be + V3 (let the task be done) আর He was let go। ★",
+        "Have/get something done-এর অর্থ: নিজে নয়, অন্যে দিয়ে করানো — I couldn't mend it, so I had it mended (37th BCS)। ★",
+        "জন্মগত causative জোড়া: rise–raise, eat–feed, see–show, know–inform, learn–teach, fall–fell, dive–dip, sit–set। 'Dip, feed, fell, raise, set' সবই causative। ★",
+        "Help-এর পর V1 ও to + V1 দুটোই শুদ্ধ; force/allow/permit/persuade-এর পর শুধু to + V1।"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ফাঁদ",
@@ -9358,18 +9370,6 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "চার shortcut মুখস্থ: ১) make/have/let/help + ব্যক্তি + V1; ২) have/get + বস্তু + V3; ৩) make/let + বস্তু + V1; ৪) get + ব্যক্তি + to + V1। ★",
-        "Object ব্যক্তি না বস্তু — এটাই পুরো অধ্যায়ের চাবি। ব্যক্তি কাজ করে (V1/to+V1), বস্তুর ওপর কাজ হয় (V3)।",
-        "Passive make-এ to ফেরে (were made to laugh), let-এর passive-এ be + V3 (let the task be done) আর He was let go। ★",
-        "Have/get something done-এর অর্থ: নিজে নয়, অন্যে দিয়ে করানো — I couldn't mend it, so I had it mended (37th BCS)। ★",
-        "জন্মগত causative জোড়া: rise–raise, eat–feed, see–show, know–inform, learn–teach, fall–fell, dive–dip, sit–set। 'Dip, feed, fell, raise, set' সবই causative। ★",
-        "Help-এর পর V1 ও to + V1 দুটোই শুদ্ধ; force/allow/permit/persuade-এর পর শুধু to + V1।"
-       ]
-      },
-      {
        "type": "revision",
        "title": "শেষ রাতের রিভিশন",
        "items": [
@@ -9400,6 +9400,142 @@
        "type": "overview",
        "title": "এক লাইনে মূল কথা",
        "text": "[[Group verb বা phrasal verb মানে একটি মূল verb-এর সঙ্গে adverb/preposition (particle) জুড়ে তৈরি হওয়া নতুন অর্থের verb]] — put মানে রাখা, কিন্তু __put off__ মানে স্থগিত করা, __put out__ মানে নেভানো, __put up with__ মানে সহ্য করা। অর্থটা verb দেখে নয়, [[verb + particle মিলিয়ে]] বুঝতে হয়। ★"
+      },
+      {
+       "type": "table",
+       "title": "এক নজরে ফাঁদ-ছক ★",
+       "rows": [
+        [
+         "গুলিয়ে ফেলা জোড়া",
+         "তফাত",
+         "উদাহরণ"
+        ],
+        [
+         "look after / look for",
+         "দেখাশোনা / খোঁজা",
+         "look after parents; look for pen"
+        ],
+        [
+         "look into / look over",
+         "তদন্ত / যাচাই করে পড়া",
+         "look into case; look over script"
+        ],
+        [
+         "look up / look up to",
+         "অভিধানে খোঁজা / শ্রদ্ধা",
+         "look up word; look up to teacher"
+        ],
+        [
+         "look down on / look up to",
+         "অবজ্ঞা / শ্রদ্ধা",
+         "look down on poor; look up to old"
+        ],
+        [
+         "put off / put out / put up with",
+         "স্থগিত / নেভানো / সহ্য",
+         "put off meeting; put out lamp; put up with noise"
+        ],
+        [
+         "put on / take off",
+         "পরা / খোলা",
+         "put on dress; take off shoes"
+        ],
+        [
+         "take after / look after",
+         "সদৃশ হওয়া / দেখাশোনা",
+         "takes after mother; look after mother"
+        ],
+        [
+         "take over / take up / take in",
+         "দায়িত্ব নেওয়া / শুরু করা / বোঝা-ঠকা",
+         "take over class; take up guitar; taken in"
+        ],
+        [
+         "come round / come about / come across",
+         "সেরে ওঠা / ঘটা / হঠাৎ পাওয়া",
+         "patient comes round; how came about; came across friend"
+        ],
+        [
+         "get over / get through / get by",
+         "সেরে ওঠা / পাস করা / কোনোমতে চলা",
+         "get over shock; get through exam; get by on little"
+        ],
+        [
+         "give in / give up / give away",
+         "হার মানা / ছেড়ে দেওয়া / দান করা",
+         "rebels gave in; give up smoking; give away prizes"
+        ],
+        [
+         "go through / go over / go through with",
+         "অভিজ্ঞতা / পর্যালোচনা / কার্যকর করা",
+         "go through sufferings; go over figures; go through with plan"
+        ],
+        [
+         "carry on / carry out",
+         "চালিয়ে যাওয়া / পালন করা",
+         "carry on study; carry out orders"
+        ],
+        [
+         "call on / call at / call for",
+         "দেখা করা (মানুষ) / থামা (স্থান) / দাবি",
+         "call on me; call at station; call for explanation"
+        ],
+        [
+         "break down / break out / break into",
+         "নষ্ট-ভেঙে পড়া / প্রাদুর্ভাব / ভেঙে ঢোকা",
+         "car broke down; cholera broke out; broke into house"
+        ],
+        [
+         "bring about / bring up / bring out",
+         "ঘটানো / লালন / প্রকাশ",
+         "bring about ruin; bring up child; bring out book"
+        ],
+        [
+         "turn down / turn up / turn out",
+         "প্রত্যাখ্যান / হাজির / হয়ে ওঠা",
+         "turn down offer; turn up on time; turned out right"
+        ],
+        [
+         "run into / run over / run out of",
+         "হঠাৎ দেখা-ঋণ / চাপা দেওয়া / শেষ হওয়া",
+         "ran into teacher/debt; run over by car; ran out of patience"
+        ],
+        [
+         "set out / set up / set in / set off",
+         "ব্যাখ্যা-যাত্রা / প্রতিষ্ঠা / শুরু (ঋতু) / যাত্রা শুরু",
+         "set out points; set up school; winter set in; set off for Dhaka"
+        ],
+        [
+         "stand by / stand for / stand against",
+         "সমর্থন / প্রতীক-সহ্য / বিরোধিতা",
+         "stand by honest; stand for peace; stand against injustice"
+        ],
+        [
+         "die of / die from / die for",
+         "রোগ-ক্ষুধা / ক্ষত-কারণ / জন্য প্রাণ",
+         "died of cancer; died from wounds; die for country"
+        ],
+        [
+         "fall through / fall flat / fall out",
+         "ব্যর্থ (পরিকল্পনা) / ব্যর্থ (রসিকতা) / ঝগড়া",
+         "plan fell through; joke fell flat; friends fell out"
+        ],
+        [
+         "make out / make up / make up for",
+         "বোঝা / গঠন-মনস্থ / ক্ষতিপূরণ",
+         "make out writing; make up story; make up for loss"
+        ],
+        [
+         "act on/upon / act for / act up",
+         "অনুসারে কাজ / পক্ষে কাজ / খারাপ আচরণ",
+         "act on advice; act for clients; kids act up"
+        ],
+        [
+         "bear out / bear with / bear off",
+         "সমর্থন / সহ্য / জয়",
+         "evidence bears out; bear with insult; bear off trophy"
+        ]
+       ]
       },
       {
        "type": "table",
@@ -12320,144 +12456,25 @@
        ]
       },
       {
-       "type": "table",
-       "title": "এক নজরে ফাঁদ-ছক ★",
-       "rows": [
-        [
-         "গুলিয়ে ফেলা জোড়া",
-         "তফাত",
-         "উদাহরণ"
-        ],
-        [
-         "look after / look for",
-         "দেখাশোনা / খোঁজা",
-         "look after parents; look for pen"
-        ],
-        [
-         "look into / look over",
-         "তদন্ত / যাচাই করে পড়া",
-         "look into case; look over script"
-        ],
-        [
-         "look up / look up to",
-         "অভিধানে খোঁজা / শ্রদ্ধা",
-         "look up word; look up to teacher"
-        ],
-        [
-         "look down on / look up to",
-         "অবজ্ঞা / শ্রদ্ধা",
-         "look down on poor; look up to old"
-        ],
-        [
-         "put off / put out / put up with",
-         "স্থগিত / নেভানো / সহ্য",
-         "put off meeting; put out lamp; put up with noise"
-        ],
-        [
-         "put on / take off",
-         "পরা / খোলা",
-         "put on dress; take off shoes"
-        ],
-        [
-         "take after / look after",
-         "সদৃশ হওয়া / দেখাশোনা",
-         "takes after mother; look after mother"
-        ],
-        [
-         "take over / take up / take in",
-         "দায়িত্ব নেওয়া / শুরু করা / বোঝা-ঠকা",
-         "take over class; take up guitar; taken in"
-        ],
-        [
-         "come round / come about / come across",
-         "সেরে ওঠা / ঘটা / হঠাৎ পাওয়া",
-         "patient comes round; how came about; came across friend"
-        ],
-        [
-         "get over / get through / get by",
-         "সেরে ওঠা / পাস করা / কোনোমতে চলা",
-         "get over shock; get through exam; get by on little"
-        ],
-        [
-         "give in / give up / give away",
-         "হার মানা / ছেড়ে দেওয়া / দান করা",
-         "rebels gave in; give up smoking; give away prizes"
-        ],
-        [
-         "go through / go over / go through with",
-         "অভিজ্ঞতা / পর্যালোচনা / কার্যকর করা",
-         "go through sufferings; go over figures; go through with plan"
-        ],
-        [
-         "carry on / carry out",
-         "চালিয়ে যাওয়া / পালন করা",
-         "carry on study; carry out orders"
-        ],
-        [
-         "call on / call at / call for",
-         "দেখা করা (মানুষ) / থামা (স্থান) / দাবি",
-         "call on me; call at station; call for explanation"
-        ],
-        [
-         "break down / break out / break into",
-         "নষ্ট-ভেঙে পড়া / প্রাদুর্ভাব / ভেঙে ঢোকা",
-         "car broke down; cholera broke out; broke into house"
-        ],
-        [
-         "bring about / bring up / bring out",
-         "ঘটানো / লালন / প্রকাশ",
-         "bring about ruin; bring up child; bring out book"
-        ],
-        [
-         "turn down / turn up / turn out",
-         "প্রত্যাখ্যান / হাজির / হয়ে ওঠা",
-         "turn down offer; turn up on time; turned out right"
-        ],
-        [
-         "run into / run over / run out of",
-         "হঠাৎ দেখা-ঋণ / চাপা দেওয়া / শেষ হওয়া",
-         "ran into teacher/debt; run over by car; ran out of patience"
-        ],
-        [
-         "set out / set up / set in / set off",
-         "ব্যাখ্যা-যাত্রা / প্রতিষ্ঠা / শুরু (ঋতু) / যাত্রা শুরু",
-         "set out points; set up school; winter set in; set off for Dhaka"
-        ],
-        [
-         "stand by / stand for / stand against",
-         "সমর্থন / প্রতীক-সহ্য / বিরোধিতা",
-         "stand by honest; stand for peace; stand against injustice"
-        ],
-        [
-         "die of / die from / die for",
-         "রোগ-ক্ষুধা / ক্ষত-কারণ / জন্য প্রাণ",
-         "died of cancer; died from wounds; die for country"
-        ],
-        [
-         "fall through / fall flat / fall out",
-         "ব্যর্থ (পরিকল্পনা) / ব্যর্থ (রসিকতা) / ঝগড়া",
-         "plan fell through; joke fell flat; friends fell out"
-        ],
-        [
-         "make out / make up / make up for",
-         "বোঝা / গঠন-মনস্থ / ক্ষতিপূরণ",
-         "make out writing; make up story; make up for loss"
-        ],
-        [
-         "act on/upon / act for / act up",
-         "অনুসারে কাজ / পক্ষে কাজ / খারাপ আচরণ",
-         "act on advice; act for clients; kids act up"
-        ],
-        [
-         "bear out / bear with / bear off",
-         "সমর্থন / সহ্য / জয়",
-         "evidence bears out; bear with insult; bear off trophy"
-        ]
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "__put up with__ = tolerate/endure, __put off__ = postpone, __put out__ = extinguish, __put on__ ↔ __take off__, __put us up__ = থাকতে দেওয়া — put পরিবার থেকে প্রায় প্রতি পরীক্ষায় প্রশ্ন থাকে। ★",
+        "__look after, look for, look into, look over, look up, look up to, look down on/upon, look forward to__ — look পরিবারের আটটি অর্থ আলাদা করে মুখস্থ করো। ★",
+        "__take after__ = resemble, __take off__ = খোলা/ওড়া, __take over__ = দায়িত্ব নেওয়া, __take up__ = শুরু করা, __take in__ = ঠকা/বোঝা, __take to__ = অভ্যাস করা। ★",
+        "__give in__ = yield/surrender, __give up__ = ছেড়ে দেওয়া, __give away__ = দান, __give off__ = নির্গত করা, __give over__ = ত্যাগ করা। ★",
+        "__go through__ = অভিজ্ঞতা, __go over__ = review, __go through with__ = implement, __go off__ = বিস্ফোরণ/বাজা, __go back on one's word__ = কথা না রাখা, __go by__ = মেনে চলা। ★",
+        "__come about, come across, come round, come out, come up with, come down with__ আর __get over, get through, get on with, get in with, get away with, get by, get at__। ★",
+        "__break down, break out, break into, break up__; __bring about, bring up, bring out, bring forth__; __call off, call on, call for, call in, call up__; __carry on__ বনাম __carry out__। ★",
+        "__turn down__ = refuse, __turn up__ = arrive/appear, __turn out__ = প্রমাণিত হওয়া, __turn on/off__; __run into, run over, run out of, run after__; __set up, set out, set in, set off, set down__। ★",
+        "__make out__ = understand, __make up for__ = compensate, __make up of__ = composed of, __make off with__ = নিয়ে পালানো; __die of/from/for/down/out__; __fall through, fall flat, fall behind, fall out, fall in with__। ★",
+        "__bear out__ = confirm, __bear with__ = tolerate, __tell upon__ = harm, __act on/upon__ = অনুসারে কাজ, __act for__ = পক্ষে, __stand against/by/for, stand to reason__, __sort out, work out, think up, figure out, tide over, crack down, reach out to, live up to, abide by, deal with, dwell on, hand in, let down, strike off__। ★",
+        "গঠন: pronoun মাঝখানে (turn it off, fill it in), inseparable-এ object পরে (look after him, put up with it), look forward to + verb-ing। ★"
        ]
       },
       {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ভুল",
@@ -12557,23 +12574,6 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "__put up with__ = tolerate/endure, __put off__ = postpone, __put out__ = extinguish, __put on__ ↔ __take off__, __put us up__ = থাকতে দেওয়া — put পরিবার থেকে প্রায় প্রতি পরীক্ষায় প্রশ্ন থাকে। ★",
-        "__look after, look for, look into, look over, look up, look up to, look down on/upon, look forward to__ — look পরিবারের আটটি অর্থ আলাদা করে মুখস্থ করো। ★",
-        "__take after__ = resemble, __take off__ = খোলা/ওড়া, __take over__ = দায়িত্ব নেওয়া, __take up__ = শুরু করা, __take in__ = ঠকা/বোঝা, __take to__ = অভ্যাস করা। ★",
-        "__give in__ = yield/surrender, __give up__ = ছেড়ে দেওয়া, __give away__ = দান, __give off__ = নির্গত করা, __give over__ = ত্যাগ করা। ★",
-        "__go through__ = অভিজ্ঞতা, __go over__ = review, __go through with__ = implement, __go off__ = বিস্ফোরণ/বাজা, __go back on one's word__ = কথা না রাখা, __go by__ = মেনে চলা। ★",
-        "__come about, come across, come round, come out, come up with, come down with__ আর __get over, get through, get on with, get in with, get away with, get by, get at__। ★",
-        "__break down, break out, break into, break up__; __bring about, bring up, bring out, bring forth__; __call off, call on, call for, call in, call up__; __carry on__ বনাম __carry out__। ★",
-        "__turn down__ = refuse, __turn up__ = arrive/appear, __turn out__ = প্রমাণিত হওয়া, __turn on/off__; __run into, run over, run out of, run after__; __set up, set out, set in, set off, set down__। ★",
-        "__make out__ = understand, __make up for__ = compensate, __make up of__ = composed of, __make off with__ = নিয়ে পালানো; __die of/from/for/down/out__; __fall through, fall flat, fall behind, fall out, fall in with__। ★",
-        "__bear out__ = confirm, __bear with__ = tolerate, __tell upon__ = harm, __act on/upon__ = অনুসারে কাজ, __act for__ = পক্ষে, __stand against/by/for, stand to reason__, __sort out, work out, think up, figure out, tide over, crack down, reach out to, live up to, abide by, deal with, dwell on, hand in, let down, strike off__। ★",
-        "গঠন: pronoun মাঝখানে (turn it off, fill it in), inseparable-এ object পরে (look after him, put up with it), look forward to + verb-ing। ★"
-       ]
-      },
-      {
        "type": "revision",
        "title": "শেষ রাতের রিভিশন",
        "items": [
@@ -12612,7 +12612,7 @@
       },
       {
        "type": "table",
-       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
+       "title": "এক নজরে ছক — Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
        "rows": [
         [
          "Tag question কী, গঠন কেমন",
@@ -12922,8 +12922,24 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "[[Affirmative → negative tag, negative → affirmative tag]] — এই এক নিয়মেই অর্ধেক প্রশ্ন ★।",
+        "[[I am → aren't I/ain't I]], ((amn't I কখনো নয়)) ★।",
+        "[[Let's/let us → shall we]], [[let me/him/her/them → will you]], সাধারণ imperative → will you ★।",
+        "[[Everybody/nobody/none → they]] (auxiliary-ও they অনুযায়ী: don't/were/are/have they) ★।",
+        "[[Everything/nothing/gerund subject → it]]; [[there → there]] ★।",
+        "[[Hardly/never/seldom/few/little/nobody → affirmative tag]]; a few/a little হলে উল্টো ★।",
+        "Auxiliary না থাকলে present-এ do/does, past-এ did; একাধিক auxiliary থাকলে প্রথমটা ★।",
+        "[[Will → won't, shall → shan't]]; need main verb হলে don't/doesn't, modal হলে needn't; used to → didn't; ought to → oughtn't ★।",
+        "Complex sentence-এ main clause অনুযায়ী tag, কিন্তু I think/believe/know-এর পরে subordinate clause অনুযায়ী ★।",
+        "Tag-এ সবসময় contracted form + pronoun; full form (will not she) আর noun (doesn't Kamal) ভুল ★।"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "I am late, amn't I?",
@@ -13048,22 +13064,6 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "[[Affirmative → negative tag, negative → affirmative tag]] — এই এক নিয়মেই অর্ধেক প্রশ্ন ★।",
-        "[[I am → aren't I/ain't I]], ((amn't I কখনো নয়)) ★।",
-        "[[Let's/let us → shall we]], [[let me/him/her/them → will you]], সাধারণ imperative → will you ★।",
-        "[[Everybody/nobody/none → they]] (auxiliary-ও they অনুযায়ী: don't/were/are/have they) ★।",
-        "[[Everything/nothing/gerund subject → it]]; [[there → there]] ★।",
-        "[[Hardly/never/seldom/few/little/nobody → affirmative tag]]; a few/a little হলে উল্টো ★।",
-        "Auxiliary না থাকলে present-এ do/does, past-এ did; একাধিক auxiliary থাকলে প্রথমটা ★।",
-        "[[Will → won't, shall → shan't]]; need main verb হলে don't/doesn't, modal হলে needn't; used to → didn't; ought to → oughtn't ★।",
-        "Complex sentence-এ main clause অনুযায়ী tag, কিন্তু I think/believe/know-এর পরে subordinate clause অনুযায়ী ★।",
-        "Tag-এ সবসময় contracted form + pronoun; full form (will not she) আর noun (doesn't Kamal) ভুল ★।"
-       ]
-      },
-      {
        "type": "revision",
        "title": "শেষ রাতের রিভিশন",
        "items": [
@@ -13099,7 +13099,7 @@
       },
       {
        "type": "table",
-       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
+       "title": "এক নজরে ছক — Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
        "rows": [
         [
          "Transformation কী, কোথায় কোথায় বদল হয়",
@@ -13573,24 +13573,6 @@
        ]
       },
       {
-       "type": "trap",
-       "title": "ফাঁদ",
-       "items": [
-        "((অর্থ বদলে যাওয়া অপশন)) — গঠন ঠিক হলেও অর্থ বদলালে ভুল। যেমন Only Rina can do this sum-এর negative Only Rina cannot do this sum নয়। ★",
-        "((Everybody → who does not, nobody → who)) — উল্টো করে ফেলা সবচেয়ে সাধারণ ভুল।",
-        "((Do/does/did-এর পরে verb-এর past/স-যুক্ত রূপ)) — Didn't he came নয়, Didn't he come।",
-        "((How a / What beautiful)) — article থাকলে What a/an, না থাকলে How। What beautiful eyes she has! (noun আছে বলে what)। ★",
-        "((Though-এর সঙ্গে but/yet/so)) — Though he is poor, he is honest; but বসালে ভুল। But থাকলে though উঠে যাবে। ★",
-        "((লম্বা বাক্য মানেই complex নয়)) — participle/phrase যতই থাকুক, finite verb একটা হলে simple।",
-        "((But দেখলেই compound নয়)) — There is no mother but loves her child = complex (but = who does not)।",
-        "((Too...to-কে positive ভাবা)) — too weak to walk মানেই হাঁটতে পারে না; so...that cannot দিয়ে বদল হয়।",
-        "((In spite of-এর পরে clause)) — In spite of he is poor নয়; In spite of his poverty / being poor। Despite-এর সঙ্গে of বসে না। ★",
-        "((None but-এর জায়গায় nothing but ব্যক্তির ক্ষেত্রে)) — ব্যক্তি হলে none but, বস্তু হলে nothing but, সংখ্যা হলে not more than।",
-        "((No sooner...when)) — no sooner-এর সঙ্গে than, hardly/scarcely-এর সঙ্গে when। গুলিয়ে ফেললেই ভুল। ★",
-        "((Let-এর পরে subject form)) — Let he go নয়, Let him go।"
-       ]
-      },
-      {
        "type": "important",
        "title": "গুরুত্বপূর্ণ",
        "items": [
@@ -13604,6 +13586,72 @@
         "Too...to (simple) ↔ so...that cannot (complex); enough to ↔ so...that can। ★",
         "Noun phrase ↔ noun clause: her name ↔ what her name is; the reason of his silence ↔ why he is silent। ★",
         "Degree: no other...as (positive) ↔ than any other (comparative) ↔ the + superlative; very few...as ↔ than most other ↔ one of the + superlative। ★"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "কনফিউশন দূর করো",
+       "rows": [
+        [
+         "((অর্থ বদলে যাওয়া অপশন)) — গঠন ঠিক হলেও অর্থ বদলালে ভুল। যেমন Only Rina can do this sum-এর negative Only Rina cannot do this sum নয়। ★",
+         "",
+         ""
+        ],
+        [
+         "((Everybody → who does not, nobody → who)) — উল্টো করে ফেলা সবচেয়ে সাধারণ ভুল।",
+         "",
+         ""
+        ],
+        [
+         "((Do/does/did-এর পরে verb-এর past/স-যুক্ত রূপ)) — Didn't he came নয়, Didn't he come।",
+         "",
+         ""
+        ],
+        [
+         "((How a / What beautiful)) — article থাকলে What a/an, না থাকলে How। What beautiful eyes she has! (noun আছে বলে what)। ★",
+         "",
+         ""
+        ],
+        [
+         "((Though-এর সঙ্গে but/yet/so)) — Though he is poor, he is honest; but বসালে ভুল। But থাকলে though উঠে যাবে। ★",
+         "",
+         ""
+        ],
+        [
+         "((লম্বা বাক্য মানেই complex নয়)) — participle/phrase যতই থাকুক, finite verb একটা হলে simple।",
+         "",
+         ""
+        ],
+        [
+         "((But দেখলেই compound নয়)) — There is no mother but loves her child = complex (but = who does not)।",
+         "",
+         ""
+        ],
+        [
+         "((Too...to-কে positive ভাবা)) — too weak to walk মানেই হাঁটতে পারে না; so...that cannot দিয়ে বদল হয়।",
+         "",
+         ""
+        ],
+        [
+         "((In spite of-এর পরে clause)) — In spite of he is poor নয়; In spite of his poverty / being poor। Despite-এর সঙ্গে of বসে না। ★",
+         "",
+         ""
+        ],
+        [
+         "((None but-এর জায়গায় nothing but ব্যক্তির ক্ষেত্রে)) — ব্যক্তি হলে none but, বস্তু হলে nothing but, সংখ্যা হলে not more than।",
+         "",
+         ""
+        ],
+        [
+         "((No sooner...when)) — no sooner-এর সঙ্গে than, hardly/scarcely-এর সঙ্গে when। গুলিয়ে ফেললেই ভুল। ★",
+         "",
+         ""
+        ],
+        [
+         "((Let-এর পরে subject form)) — Let he go নয়, Let him go।",
+         "",
+         ""
+        ]
        ]
       },
       {
@@ -13647,70 +13695,6 @@
        "type": "overview",
        "title": "এক লাইনে মূল কথা",
        "text": "[[Phrase-এ finite verb থাকে না, clause-এ subject + finite verb থাকে]] — আর দুটোরই নাম ঠিক হয় [[বাক্যে তারা কোন parts of speech-এর কাজ করছে]] তা দেখে: noun-এর কাজ করলে noun phrase/clause, noun-কে modify করলে adjective phrase/clause, verb-কে modify করলে adverbial phrase/clause। ★"
-      },
-      {
-       "type": "table",
-       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
-       "rows": [
-        [
-         "Phrase বনাম Clause — মূল পার্থক্য",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Phrase-এর প্রকার — এক নজরে",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Noun Phrase",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Adjective Phrase",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Adverbial Phrase ও Prepositional Phrase — গঠন বনাম কাজ",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Verb, Gerund, Participle, Infinitive ও Absolute Phrase",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Conjunctional ও Interjectional Phrase",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Phrase চেনার shortcut ছক",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Clause-এর প্রকার: Principal ও Co-ordinate",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Noun Clause — অবস্থান অনুযায়ী",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Adjective Clause (Relative Clause)",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Adverbial Clause-এর প্রকার",
-         "এই অংশেই বিস্তারিত"
-        ]
-       ]
-      },
-      {
-       "type": "deep",
-       "title": "Phrase বনাম Clause — মূল পার্থক্য ★",
-       "paras": [
-        "**Phrase (শব্দগুচ্ছ)**\n\nদুই বা ততোধিক শব্দ মিলে যখন একটি মাত্র parts of speech-এর মতো কাজ করে, অথচ তার ভিতরে [[subject ও finite verb একসঙ্গে থাকে না]], তখন তাকে phrase বলে। যেমন __a man of letters__ (noun-এর কাজ), __with great speed__ (adverb-এর কাজ), __in front of me__ (preposition-এর কাজ)। Phrase সম্পূর্ণ অর্থ দেয় না — 'A group of words that does not make a complete sense and does not contain a finite verb is a phrase' — এই সংজ্ঞাটাই পরীক্ষায় হুবহু আসে। ★",
-        "**Clause (বাক্যাংশ)**\n\nযে শব্দগুচ্ছের ভিতরে [[একটি subject ও একটি finite verb]] থাকে, তাকে clause বলে: I know __that he has come__ (he = subject, has come = finite verb)। Clause একা সম্পূর্ণ বাক্য হতেও পারে (principal), নাও হতে পারে (subordinate)। ★",
-        "**Finite verb চেনা**\n\nFinite verb হলো সেই verb যা subject-এর number/person ও tense অনুযায়ী বদলায়: I __go__, he __goes__, I __went__। Non-finite verb (gerund __walking__, participle __broken__, infinitive __to go__) থাকলেও সেটা phrase-ই থাকে, clause নয়। ((Verb থাকলেই clause নয় — finite verb লাগবে।)) ★",
-        "**এক বাক্যে অনেক phrase, অনেক clause**\n\nThe quick brown fox jumps __over a very lazy dog__: over a very lazy dog = prepositional/adverbial phrase, a very lazy dog = noun phrase, very lazy = adjective phrase। বড় অংশের ভিতরে ছোট phrase লুকিয়ে থাকে — underlined ঠিক কতটুকু, সেটাই আগে দেখো। ★"
-       ]
       },
       {
        "type": "table",
@@ -13776,6 +13760,70 @@
          "আবেগ প্রকাশ করে, শেষে ! থাকে",
          "__What a pity!__ __Oh dear me!__ ★"
         ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
+       "rows": [
+        [
+         "Phrase বনাম Clause — মূল পার্থক্য",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Phrase-এর প্রকার — এক নজরে",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Noun Phrase",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Adjective Phrase",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Adverbial Phrase ও Prepositional Phrase — গঠন বনাম কাজ",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Verb, Gerund, Participle, Infinitive ও Absolute Phrase",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Conjunctional ও Interjectional Phrase",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Phrase চেনার shortcut ছক",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Clause-এর প্রকার: Principal ও Co-ordinate",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Noun Clause — অবস্থান অনুযায়ী",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Adjective Clause (Relative Clause)",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Adverbial Clause-এর প্রকার",
+         "এই অংশেই বিস্তারিত"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Phrase বনাম Clause — মূল পার্থক্য ★",
+       "paras": [
+        "**Phrase (শব্দগুচ্ছ)**\n\nদুই বা ততোধিক শব্দ মিলে যখন একটি মাত্র parts of speech-এর মতো কাজ করে, অথচ তার ভিতরে [[subject ও finite verb একসঙ্গে থাকে না]], তখন তাকে phrase বলে। যেমন __a man of letters__ (noun-এর কাজ), __with great speed__ (adverb-এর কাজ), __in front of me__ (preposition-এর কাজ)। Phrase সম্পূর্ণ অর্থ দেয় না — 'A group of words that does not make a complete sense and does not contain a finite verb is a phrase' — এই সংজ্ঞাটাই পরীক্ষায় হুবহু আসে। ★",
+        "**Clause (বাক্যাংশ)**\n\nযে শব্দগুচ্ছের ভিতরে [[একটি subject ও একটি finite verb]] থাকে, তাকে clause বলে: I know __that he has come__ (he = subject, has come = finite verb)। Clause একা সম্পূর্ণ বাক্য হতেও পারে (principal), নাও হতে পারে (subordinate)। ★",
+        "**Finite verb চেনা**\n\nFinite verb হলো সেই verb যা subject-এর number/person ও tense অনুযায়ী বদলায়: I __go__, he __goes__, I __went__। Non-finite verb (gerund __walking__, participle __broken__, infinitive __to go__) থাকলেও সেটা phrase-ই থাকে, clause নয়। ((Verb থাকলেই clause নয় — finite verb লাগবে।)) ★",
+        "**এক বাক্যে অনেক phrase, অনেক clause**\n\nThe quick brown fox jumps __over a very lazy dog__: over a very lazy dog = prepositional/adverbial phrase, a very lazy dog = noun phrase, very lazy = adjective phrase। বড় অংশের ভিতরে ছোট phrase লুকিয়ে থাকে — underlined ঠিক কতটুকু, সেটাই আগে দেখো। ★"
        ]
       },
       {
@@ -14313,8 +14361,20 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "BCS-এর চারটি: __To win a prize__ = noun phrase (41st), __with great speed__ = adverb phrase (40th), __Strike while the iron is hot__ = adverbial clause (38th), __I lost__ (the book I lost) = adjective clause (37th), __with all sincerity__ = adverbial phrase (37th), __Writing a diary__ = noun phrase ও __to depend on__ = adjective phrase (46th)। ★",
+        "Noun clause-এর অবস্থান: subject, object, indirect object-এর পর, preposition-এর পর, complement, apposition — ছয়টাই আসে। ★",
+        "Adjective clause চেনা: noun + who/whom/which/that/where/when/why + clause; pronoun উহ্যও থাকে। ★",
+        "Adverbial clause-এর marker তালিকা: when/while/till (time), where/wherever (place), so that/lest (purpose), because/since (reason), if/unless (condition), though/although (concession), as/as if (manner), than (comparison), so...that (result)। ★",
+        "Phrase-এর কাজ বনাম গঠন: in the room / in front of the gate / for the bus — অবস্থান অনুযায়ী adjective বা adverbial। ★",
+        "Conjunctional phrase: as well as, as much as; interjectional: What a pity!, Oh dear me!; participle: Loudly knocking at the door। ★"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ফাঁদ",
@@ -14363,18 +14423,6 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "BCS-এর চারটি: __To win a prize__ = noun phrase (41st), __with great speed__ = adverb phrase (40th), __Strike while the iron is hot__ = adverbial clause (38th), __I lost__ (the book I lost) = adjective clause (37th), __with all sincerity__ = adverbial phrase (37th), __Writing a diary__ = noun phrase ও __to depend on__ = adjective phrase (46th)। ★",
-        "Noun clause-এর অবস্থান: subject, object, indirect object-এর পর, preposition-এর পর, complement, apposition — ছয়টাই আসে। ★",
-        "Adjective clause চেনা: noun + who/whom/which/that/where/when/why + clause; pronoun উহ্যও থাকে। ★",
-        "Adverbial clause-এর marker তালিকা: when/while/till (time), where/wherever (place), so that/lest (purpose), because/since (reason), if/unless (condition), though/although (concession), as/as if (manner), than (comparison), so...that (result)। ★",
-        "Phrase-এর কাজ বনাম গঠন: in the room / in front of the gate / for the bus — অবস্থান অনুযায়ী adjective বা adverbial। ★",
-        "Conjunctional phrase: as well as, as much as; interjectional: What a pity!, Oh dear me!; participle: Loudly knocking at the door। ★"
-       ]
-      },
-      {
        "type": "revision",
        "title": "শেষ রাতের রিভিশন",
        "items": [
@@ -14413,6 +14461,90 @@
        "type": "overview",
        "title": "এক লাইনে মূল কথা",
        "text": "এই টপিকের চারটি অংশ একই মূল নীতির ওপর দাঁড়িয়ে — বাক্যের প্রতিটি অংশকে [[তার জায়গা ও জোড়ার সঙ্গে মিলতে হবে]]: Parallelism-এ conjunction-এর দুই পাশে সমজাতীয় form, Redundancy-তে একই অর্থ দুইবার নয়, Dangling Modifier-এ modifier-এর কাজ যে করে comma-র পর subject-ও সেই, আর Embedded Question-এ বাক্যের ভেতরের প্রশ্নে [[subject + verb]] (assertive) গঠন। ★"
+      },
+      {
+       "type": "table",
+       "title": "Parallelism এক নজরে — ছক ★",
+       "rows": [
+        [
+         "গঠন",
+         "আগে যা থাকবে",
+         "পরে যা বসবে",
+         "উদাহরণ"
+        ],
+        [
+         "and / or / but",
+         "gerund",
+         "gerund",
+         "reading and playing"
+        ],
+        [
+         "and / or / but",
+         "infinitive (to + V1)",
+         "base form / infinitive",
+         "to swim, play tennis, and ride"
+        ],
+        [
+         "and",
+         "past tense verb",
+         "past tense verb",
+         "entered, sat, and opened"
+        ],
+        [
+         "than",
+         "infinitive",
+         "infinitive",
+         "to answer … than to finish"
+        ],
+        [
+         "than",
+         "gerund",
+         "gerund",
+         "lying … than sitting"
+        ],
+        [
+         "be verb (is)",
+         "gerund",
+         "gerund",
+         "Seeing is believing"
+        ],
+        [
+         "similar to",
+         "gerund + noun",
+         "gerund + noun",
+         "riding a bicycle … driving a car"
+        ],
+        [
+         "both … and",
+         "noun",
+         "noun",
+         "both plants and animals"
+        ],
+        [
+         "neither … nor",
+         "noun / adjective / verb-ing",
+         "একই form",
+         "neither English nor French"
+        ],
+        [
+         "not only … but also",
+         "past verb / prep + noun",
+         "একই form",
+         "not only broke … but also dislocated"
+        ],
+        [
+         "either … or (subject)",
+         "subjective pronoun",
+         "subjective pronoun",
+         "Either you or he"
+        ],
+        [
+         "the + comparative",
+         "the + comparative clause",
+         "the + comparative clause",
+         "The greater the demand, the higher the price"
+        ]
+       ]
       },
       {
        "type": "table",
@@ -14514,90 +14646,6 @@
         "Taking the time to eat a good breakfast is a simple way to make the morning __better__ and the day __easier__ — দুটোই comparative adjective।",
         "**as … as ও so … as**",
         "Writing a beautiful sonnet is as much an achievement as __finishing__ a 400-page novel — as much as-এর আগে writing gerund বলে পরেও finishing। Poetry in every language celebrates beauty and truth. __So does art__ — so + auxiliary + subject গঠনে আগের বাক্যের সঙ্গে মিল।"
-       ]
-      },
-      {
-       "type": "table",
-       "title": "Parallelism এক নজরে — ছক ★",
-       "rows": [
-        [
-         "গঠন",
-         "আগে যা থাকবে",
-         "পরে যা বসবে",
-         "উদাহরণ"
-        ],
-        [
-         "and / or / but",
-         "gerund",
-         "gerund",
-         "reading and playing"
-        ],
-        [
-         "and / or / but",
-         "infinitive (to + V1)",
-         "base form / infinitive",
-         "to swim, play tennis, and ride"
-        ],
-        [
-         "and",
-         "past tense verb",
-         "past tense verb",
-         "entered, sat, and opened"
-        ],
-        [
-         "than",
-         "infinitive",
-         "infinitive",
-         "to answer … than to finish"
-        ],
-        [
-         "than",
-         "gerund",
-         "gerund",
-         "lying … than sitting"
-        ],
-        [
-         "be verb (is)",
-         "gerund",
-         "gerund",
-         "Seeing is believing"
-        ],
-        [
-         "similar to",
-         "gerund + noun",
-         "gerund + noun",
-         "riding a bicycle … driving a car"
-        ],
-        [
-         "both … and",
-         "noun",
-         "noun",
-         "both plants and animals"
-        ],
-        [
-         "neither … nor",
-         "noun / adjective / verb-ing",
-         "একই form",
-         "neither English nor French"
-        ],
-        [
-         "not only … but also",
-         "past verb / prep + noun",
-         "একই form",
-         "not only broke … but also dislocated"
-        ],
-        [
-         "either … or (subject)",
-         "subjective pronoun",
-         "subjective pronoun",
-         "Either you or he"
-        ],
-        [
-         "the + comparative",
-         "the + comparative clause",
-         "the + comparative clause",
-         "The greater the demand, the higher the price"
-        ]
        ]
       },
       {
@@ -15029,8 +15077,22 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "★ similar to / be verb-এর দুই পাশে gerund: riding a bicycle is similar to driving a car (33rd BCS); Seeing is believing।",
+        "★ correlative-এর অবস্থান: speaks neither English nor French; interested in both plants and animals; not only broke … but also dislocated।",
+        "★ ভিন্ন preposition দুটোই লিখতে হয়: faith in and hopes for the future (23rd BCS)।",
+        "★ auxiliary ঝুলন্ত রাখা যাবে না: She never has done and she will never do; She is not running and does not intend।",
+        "★ redundancy জোড়া: true fact, repeat again, final conclusion, entire/total monopoly, prefer most, fetch — আর transitive verb-এর পর preposition নয় (discuss, await, resign, join, resemble, order, reach, answer)।",
+        "★ dangling-এর BCS প্রশ্ন: after finishing my degree, I will be employed by the university (20th BCS); Having been served lunch, the committee members discussed the problem।",
+        "★ embedded-এর BCS প্রশ্ন: Can you tell me where Mr. Ali lives? (14th BCS); Why have you done this? (16th, 27th BCS); painted green-এ no preposition (14th BCS)।",
+        "★ জন্মের প্রশ্নে were you born; মালিকানায় who does the house belong to বনাম embedded-এ who the house belongs to।"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ভুল",
@@ -15110,20 +15172,6 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "★ similar to / be verb-এর দুই পাশে gerund: riding a bicycle is similar to driving a car (33rd BCS); Seeing is believing।",
-        "★ correlative-এর অবস্থান: speaks neither English nor French; interested in both plants and animals; not only broke … but also dislocated।",
-        "★ ভিন্ন preposition দুটোই লিখতে হয়: faith in and hopes for the future (23rd BCS)।",
-        "★ auxiliary ঝুলন্ত রাখা যাবে না: She never has done and she will never do; She is not running and does not intend।",
-        "★ redundancy জোড়া: true fact, repeat again, final conclusion, entire/total monopoly, prefer most, fetch — আর transitive verb-এর পর preposition নয় (discuss, await, resign, join, resemble, order, reach, answer)।",
-        "★ dangling-এর BCS প্রশ্ন: after finishing my degree, I will be employed by the university (20th BCS); Having been served lunch, the committee members discussed the problem।",
-        "★ embedded-এর BCS প্রশ্ন: Can you tell me where Mr. Ali lives? (14th BCS); Why have you done this? (16th, 27th BCS); painted green-এ no preposition (14th BCS)।",
-        "★ জন্মের প্রশ্নে were you born; মালিকানায় who does the house belong to বনাম embedded-এ who the house belongs to।"
-       ]
-      },
-      {
        "type": "revision",
        "title": "শেষ রাতের রিভিশন",
        "items": [
@@ -15159,6 +15207,126 @@
        "type": "overview",
        "title": "এক লাইনে মূল কথা",
        "text": "Spelling প্রশ্নে জেতা যায় [[শব্দটা চেনা]] থাকলে — আর চেনা হয় তিনভাবে: double letter, silent letter আর suffix-এর নিয়ম জানলে, British/American দুই রূপ আলাদা করতে পারলে, আর বারবার আসা শব্দগুলো (accommodation, questionnaire, lieutenant, miscellaneous ★) চোখে গেঁথে রাখলে।"
+      },
+      {
+       "type": "table",
+       "title": "British–American এক নজরে ★",
+       "rows": [
+        [
+         "British",
+         "American",
+         "British",
+         "American"
+        ],
+        [
+         "behaviour",
+         "behavior",
+         "centre",
+         "center"
+        ],
+        [
+         "honour",
+         "honor",
+         "theatre",
+         "theater"
+        ],
+        [
+         "colour",
+         "color",
+         "litre",
+         "liter"
+        ],
+        [
+         "favour",
+         "favor",
+         "fibre",
+         "fiber"
+        ],
+        [
+         "neighbour",
+         "neighbor",
+         "metre",
+         "meter"
+        ],
+        [
+         "labour",
+         "labor",
+         "sombre",
+         "somber"
+        ],
+        [
+         "travelled",
+         "traveled",
+         "fulfil",
+         "fulfill"
+        ],
+        [
+         "traveller",
+         "traveler",
+         "enrolment",
+         "enrollment"
+        ],
+        [
+         "modelling",
+         "modeling",
+         "instalment",
+         "installment"
+        ],
+        [
+         "counsellor",
+         "counselor",
+         "skilful",
+         "skillful"
+        ],
+        [
+         "catalogue",
+         "catalog",
+         "analyse",
+         "analyze"
+        ],
+        [
+         "dialogue",
+         "dialog",
+         "organise",
+         "organize"
+        ],
+        [
+         "defence",
+         "defense",
+         "anaemia",
+         "anemia"
+        ],
+        [
+         "licence (n)",
+         "license",
+         "diarrhoea",
+         "diarrhea"
+        ],
+        [
+         "cheque",
+         "check",
+         "aluminium",
+         "aluminum"
+        ],
+        [
+         "tyre",
+         "tire",
+         "aeroplane",
+         "airplane"
+        ],
+        [
+         "grey",
+         "gray",
+         "pyjamas",
+         "pajamas"
+        ],
+        [
+         "judgement",
+         "judgment",
+         "storey",
+         "story"
+        ]
+       ]
       },
       {
        "type": "table",
@@ -15530,126 +15698,6 @@
        ]
       },
       {
-       "type": "table",
-       "title": "British–American এক নজরে ★",
-       "rows": [
-        [
-         "British",
-         "American",
-         "British",
-         "American"
-        ],
-        [
-         "behaviour",
-         "behavior",
-         "centre",
-         "center"
-        ],
-        [
-         "honour",
-         "honor",
-         "theatre",
-         "theater"
-        ],
-        [
-         "colour",
-         "color",
-         "litre",
-         "liter"
-        ],
-        [
-         "favour",
-         "favor",
-         "fibre",
-         "fiber"
-        ],
-        [
-         "neighbour",
-         "neighbor",
-         "metre",
-         "meter"
-        ],
-        [
-         "labour",
-         "labor",
-         "sombre",
-         "somber"
-        ],
-        [
-         "travelled",
-         "traveled",
-         "fulfil",
-         "fulfill"
-        ],
-        [
-         "traveller",
-         "traveler",
-         "enrolment",
-         "enrollment"
-        ],
-        [
-         "modelling",
-         "modeling",
-         "instalment",
-         "installment"
-        ],
-        [
-         "counsellor",
-         "counselor",
-         "skilful",
-         "skillful"
-        ],
-        [
-         "catalogue",
-         "catalog",
-         "analyse",
-         "analyze"
-        ],
-        [
-         "dialogue",
-         "dialog",
-         "organise",
-         "organize"
-        ],
-        [
-         "defence",
-         "defense",
-         "anaemia",
-         "anemia"
-        ],
-        [
-         "licence (n)",
-         "license",
-         "diarrhoea",
-         "diarrhea"
-        ],
-        [
-         "cheque",
-         "check",
-         "aluminium",
-         "aluminum"
-        ],
-        [
-         "tyre",
-         "tire",
-         "aeroplane",
-         "airplane"
-        ],
-        [
-         "grey",
-         "gray",
-         "pyjamas",
-         "pajamas"
-        ],
-        [
-         "judgement",
-         "judgment",
-         "storey",
-         "story"
-        ]
-       ]
-      },
-      {
        "type": "deep",
        "title": "অর্থে আলাদা, বানানে কাছাকাছি — confusable জোড়া ★",
        "paras": [
@@ -15784,39 +15832,24 @@
        ]
       },
       {
-       "type": "memory",
-       "title": "কৌশল দিয়ে মনে রাখো (mnemonic) ★",
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
        "items": [
-        "assassination — Ass + ass + i + nation: গাধা গাধা আইরিশ জাতি ★",
-        "assessment — Ass + ess + men + t: গাধার পরে এসে লোকেরা চা খায়",
-        "hallucination — Hall + uc + i + nation: হল তুমি কি আইরিশ জাতি",
-        "lieutenant — Lie + u + ten + ant: মিথ্যা তুমি দশ পিঁপড়া ★ (lie-u-ten-ant)",
-        "restaurant — Rest + a + u + rant: বিশ্রামে তুমি আর পিঁপড়া (rest-a-u-rant) ★",
-        "psychological — Psy + cho + logical: পিসি চলো যাই কাল",
-        "millionaire — Mil + lion + aire: শান্ত সিংহ আয়ারে (mild = শান্ত; billionaire-ও একই ধাঁচ)",
-        "questionnaire — Question + nai + re: কোশ্চেন নাই রে ★",
-        "bureaucrat — Bu + rea + uc + rat: বুড়িয়া তোকে ইঁদুরে খাক; bureaucracy — Bu + rea + uc + racy ★",
-        "miscellaneous — Mis + cell + aneo + us: মিস সেল আনিও আমাদের জন্য ★",
-        "parallel — Par + all + el: পরে সবাই এলো (মাঝে ll, শেষে এক l) ★",
-        "harass — har + ass; embarrass — em + barr + ass (rr + ss) ★",
-        "separate — Sep + a + rate: সেপ্টেম্বরে এক রেট বাড়ে/কমে (মাঝে a, e নয়) ★",
-        "massacre — mass + ac + re: জনগণ এক রে",
-        "illegitimate — illeg + i + tim + ate: অসুস্থ আমি টিম খেলাম",
-        "varsity — শুধু বিশ্ববিদ্যালয় অর্থে a, অন্য সব ক্ষেত্রে e: university, adversity, diversity ★",
-        "gonorrhoea, diarrhoea, pyorrhoea — GDP-তে rr হয়ে hoea/hea যাবে",
-        "necessary — এক c, দুই s: শার্টের এক কলার, দুই হাতা (one collar, two sleeves)",
-        "occasion — cc কিন্তু এক s; occurrence — cc আর rr দুটোই",
-        "accommodation — cc আর mm: দুই জোড়া double, যেন দুটো ঘর দুটো বিছানা",
-        "committee — mm, tt, ee: তিন জোড়া double",
-        "beginning — begin-এ জোর শেষে, তাই nn",
-        "forty — four থেকে u পালিয়েছে; fourteen-এ u আছে ★",
-        "pronunciation — pronounce থেকে o বাদ: pro-nun-ci-a-tion ★",
-        "supersede — একমাত্র -sede; বাকি সব -ceed (proceed, exceed, succeed) আর -cede (precede, recede, concede) ★"
+        "★ প্রশ্নে misspelt/incorrect/not আছে কি না সবার আগে দেখো — অর্ধেক ভুল এখানেই হয়।",
+        "★ Double letter-এর রাজা শব্দ: accommodation, committee, occasion, occurrence, embarrass, necessary, possession, assassination, beginning, dilemma, miscellaneous, questionnaire, parallel, personnel, exaggeration।",
+        "★ Silent letter: psychology, pneumonia, receipt, lieutenant, colonel, rhythm, bouquet, Wednesday, handkerchief, mortgage, debt, doubt, island, foreign, reign, campaign।",
+        "★ ie/ei: believe, achieve, chief, piece বনাম receive, deceive, ceiling, conceive; ব্যতিক্রম seize, leisure, foreign, sovereign, weird, height।",
+        "★ Suffix: maintenance, attendance, appearance, existence, independence, accessible, admissible, irresistible, dependable, acceptable, changeable, manageable, courageous।",
+        "★ British ধরন: behaviour, honour, centre, theatre, catalogue, defence, licence (noun), practice (noun) — American রূপের সঙ্গে গুলিয়ে ফেলো না।",
+        "★ সংখ্যা: forty, fourteen, ninety, ninth, thirteen, twelfth, eighth, eighty।",
+        "★ Confusable: principal/principle, complement/compliment, stationary/stationery, desert/dessert, council/counsel, quiet/quite/quit, loose/lose, precede/proceed, eminent/imminent।",
+        "★ একমাত্র -sede: supersede; -ceed: proceed, exceed, succeed; বাকি -cede।",
+        "★ কৌশল দিয়ে: lieutenant (lie-u-ten-ant), restaurant (rest-a-u-rant), questionnaire (question-nai-re), separate (sep-a-rate), bureaucracy (bu-rea-u-cracy)।"
        ]
       },
       {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ভুল",
@@ -16041,19 +16074,34 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "type": "memory",
+       "title": "মনে রাখার কৌশল",
        "items": [
-        "★ প্রশ্নে misspelt/incorrect/not আছে কি না সবার আগে দেখো — অর্ধেক ভুল এখানেই হয়।",
-        "★ Double letter-এর রাজা শব্দ: accommodation, committee, occasion, occurrence, embarrass, necessary, possession, assassination, beginning, dilemma, miscellaneous, questionnaire, parallel, personnel, exaggeration।",
-        "★ Silent letter: psychology, pneumonia, receipt, lieutenant, colonel, rhythm, bouquet, Wednesday, handkerchief, mortgage, debt, doubt, island, foreign, reign, campaign।",
-        "★ ie/ei: believe, achieve, chief, piece বনাম receive, deceive, ceiling, conceive; ব্যতিক্রম seize, leisure, foreign, sovereign, weird, height।",
-        "★ Suffix: maintenance, attendance, appearance, existence, independence, accessible, admissible, irresistible, dependable, acceptable, changeable, manageable, courageous।",
-        "★ British ধরন: behaviour, honour, centre, theatre, catalogue, defence, licence (noun), practice (noun) — American রূপের সঙ্গে গুলিয়ে ফেলো না।",
-        "★ সংখ্যা: forty, fourteen, ninety, ninth, thirteen, twelfth, eighth, eighty।",
-        "★ Confusable: principal/principle, complement/compliment, stationary/stationery, desert/dessert, council/counsel, quiet/quite/quit, loose/lose, precede/proceed, eminent/imminent।",
-        "★ একমাত্র -sede: supersede; -ceed: proceed, exceed, succeed; বাকি -cede।",
-        "★ কৌশল দিয়ে: lieutenant (lie-u-ten-ant), restaurant (rest-a-u-rant), questionnaire (question-nai-re), separate (sep-a-rate), bureaucracy (bu-rea-u-cracy)।"
+        "assassination — Ass + ass + i + nation: গাধা গাধা আইরিশ জাতি ★",
+        "assessment — Ass + ess + men + t: গাধার পরে এসে লোকেরা চা খায়",
+        "hallucination — Hall + uc + i + nation: হল তুমি কি আইরিশ জাতি",
+        "lieutenant — Lie + u + ten + ant: মিথ্যা তুমি দশ পিঁপড়া ★ (lie-u-ten-ant)",
+        "restaurant — Rest + a + u + rant: বিশ্রামে তুমি আর পিঁপড়া (rest-a-u-rant) ★",
+        "psychological — Psy + cho + logical: পিসি চলো যাই কাল",
+        "millionaire — Mil + lion + aire: শান্ত সিংহ আয়ারে (mild = শান্ত; billionaire-ও একই ধাঁচ)",
+        "questionnaire — Question + nai + re: কোশ্চেন নাই রে ★",
+        "bureaucrat — Bu + rea + uc + rat: বুড়িয়া তোকে ইঁদুরে খাক; bureaucracy — Bu + rea + uc + racy ★",
+        "miscellaneous — Mis + cell + aneo + us: মিস সেল আনিও আমাদের জন্য ★",
+        "parallel — Par + all + el: পরে সবাই এলো (মাঝে ll, শেষে এক l) ★",
+        "harass — har + ass; embarrass — em + barr + ass (rr + ss) ★",
+        "separate — Sep + a + rate: সেপ্টেম্বরে এক রেট বাড়ে/কমে (মাঝে a, e নয়) ★",
+        "massacre — mass + ac + re: জনগণ এক রে",
+        "illegitimate — illeg + i + tim + ate: অসুস্থ আমি টিম খেলাম",
+        "varsity — শুধু বিশ্ববিদ্যালয় অর্থে a, অন্য সব ক্ষেত্রে e: university, adversity, diversity ★",
+        "gonorrhoea, diarrhoea, pyorrhoea — GDP-তে rr হয়ে hoea/hea যাবে",
+        "necessary — এক c, দুই s: শার্টের এক কলার, দুই হাতা (one collar, two sleeves)",
+        "occasion — cc কিন্তু এক s; occurrence — cc আর rr দুটোই",
+        "accommodation — cc আর mm: দুই জোড়া double, যেন দুটো ঘর দুটো বিছানা",
+        "committee — mm, tt, ee: তিন জোড়া double",
+        "beginning — begin-এ জোর শেষে, তাই nn",
+        "forty — four থেকে u পালিয়েছে; fourteen-এ u আছে ★",
+        "pronunciation — pronounce থেকে o বাদ: pro-nun-ci-a-tion ★",
+        "supersede — একমাত্র -sede; বাকি সব -ceed (proceed, exceed, succeed) আর -cede (precede, recede, concede) ★"
        ]
       },
       {
@@ -16096,77 +16144,6 @@
        "type": "overview",
        "title": "এক লাইনে মূল কথা",
        "text": "অনেকগুলো শব্দের সংজ্ঞাকে [[একটি মাত্র শব্দে]] প্রকাশ করাই One Word Substitution — যেমন one who loves mankind = **philanthropist**, a place where bees are kept = **apiary**। পরীক্ষায় হয় সংজ্ঞা দিয়ে শব্দ চায়, নয়তো শব্দ দিয়ে তার অর্থ চায়; দুই ক্ষেত্রেই জেতার উপায় একটাই — শব্দের __root (মূলাংশ) আর suffix__ চিনে ফেলা, কারণ বেশিরভাগ শব্দই কয়েকটি পরিচিত অংশ জোড়া দিয়ে তৈরি। ★"
-      },
-      {
-       "type": "table",
-       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
-       "rows": [
-        [
-         "মূল কৌশল — root আর suffix চেনা",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "Root এক নজরে — ছক",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "ব্যক্তি — পেশা, স্বভাব ও পরিচয়",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "ব্যক্তি এক নজরে — ছক",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "স্থান — কোথায় কী রাখা হয়",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "বিদ্যা ও বিজ্ঞান — -logy পরিবার",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "চিকিৎসা-বিশেষজ্ঞ — ছক",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "ধর্ম, বিশ্বাস ও মতবাদ",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "শাসনব্যবস্থা — -cracy পরিবার",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "বিবাহ, সম্পর্ক, হত্যা ও মৃত্যু",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "সময়, বয়স, সংখ্যা ও পরিমাপ",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "লেখা, বক্তৃতা ও সাহিত্য",
-         "এই অংশেই বিস্তারিত"
-        ]
-       ]
-      },
-      {
-       "type": "deep",
-       "title": "মূল কৌশল — root আর suffix চেনা ★",
-       "paras": [
-        "**Root দিয়ে শব্দ ভাঙা**",
-        "One Word Substitution-এর বেশিরভাগ শব্দ গ্রিক/লাতিন অংশ দিয়ে গড়া। অংশগুলোর অর্থ জানলে পুরো শব্দটা না জানলেও অর্থ বের করা যায় — যেমন [[misogynist]] = mis (ঘৃণা) + gyn (নারী) + ist (ব্যক্তি) = নারীবিদ্বেষী।",
-        "**সবচেয়ে কাজের অংশগুলো**",
-        "__omni-__ = সব: omnipotent (সর্বশক্তিমান), omniscient (সর্বজ্ঞ), omnipresent (সর্বত্র বিরাজমান), omnivorous (সর্বভুক)।",
-        "__mis-__ = ঘৃণা: misanthrope (মানববিদ্বেষী), misogynist (নারীবিদ্বেষী), misandrist (পুরুষবিদ্বেষী), misologist (জ্ঞানবিদ্বেষী), misogamist (বিবাহবিদ্বেষী)।",
-        "__-phile / philo-__ = ভালোবাসা: bibliophile (গ্রন্থপ্রেমী), philanthropist (মানবপ্রেমী), philologist (ভাষাপ্রেমী/ভাষাতত্ত্ববিদ), Anglophile (ইংরেজপ্রেমী), philosopher (জ্ঞানপ্রেমী/দার্শনিক)।",
-        "__-cide__ = হত্যা, __-gamy__ = বিবাহ, __-cracy__ = শাসন, __-logy__ = বিদ্যা, __-graphy__ = লেখা/বর্ণনা, __-phobia__ = ভয়, __-vorous__ = খাদক।",
-        "__theo-__ = ঈশ্বর/ধর্ম: theist, monotheist, polytheist, pantheist, theocracy, theology। __anthropo-__ = মানুষ: anthropology, philanthropist, misanthrope। __auto-__ = নিজে: autobiography, autograph, autonomy, autocracy।",
-        "__patri-/pater__ = পিতা, __matri-/mater__ = মাতা: patricide, matricide, patrimony, matriarchy, alma mater (নিজের শিক্ষাপ্রতিষ্ঠান)। __andro-__ = পুরুষ, __gyn-__ = নারী: androphile, philogyny, polyandry, androgynous।",
-        "__-ambulist__ = হাঁটে যে: somnambulist (ঘুমে হাঁটে), noctambulist (রাতে হাঁটে), funambulist (দড়িতে হাঁটে)। __bio-__ = জীবন, __biblio-__ = বই, __hydro-/aqua-__ = পানি, __pisci-__ = মাছ, __mono-__ = এক, __bi-__ = দুই, __poly-__ = বহু।",
-        "পরীক্ষায় অচেনা শব্দ এলে আগে এই অংশগুলো খোঁজো — চারটি option-এর মধ্যে যেটার অংশ সংজ্ঞার সঙ্গে মেলে, সেটাই উত্তর। ★"
-       ]
       },
       {
        "type": "table",
@@ -16267,6 +16244,77 @@
          "পানি",
          "hydrophobia, hydrology, aquarium, aquaculture"
         ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
+       "rows": [
+        [
+         "মূল কৌশল — root আর suffix চেনা",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "Root এক নজরে — ছক",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "ব্যক্তি — পেশা, স্বভাব ও পরিচয়",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "ব্যক্তি এক নজরে — ছক",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "স্থান — কোথায় কী রাখা হয়",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "বিদ্যা ও বিজ্ঞান — -logy পরিবার",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "চিকিৎসা-বিশেষজ্ঞ — ছক",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "ধর্ম, বিশ্বাস ও মতবাদ",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "শাসনব্যবস্থা — -cracy পরিবার",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "বিবাহ, সম্পর্ক, হত্যা ও মৃত্যু",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "সময়, বয়স, সংখ্যা ও পরিমাপ",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "লেখা, বক্তৃতা ও সাহিত্য",
+         "এই অংশেই বিস্তারিত"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "মূল কৌশল — root আর suffix চেনা ★",
+       "paras": [
+        "**Root দিয়ে শব্দ ভাঙা**",
+        "One Word Substitution-এর বেশিরভাগ শব্দ গ্রিক/লাতিন অংশ দিয়ে গড়া। অংশগুলোর অর্থ জানলে পুরো শব্দটা না জানলেও অর্থ বের করা যায় — যেমন [[misogynist]] = mis (ঘৃণা) + gyn (নারী) + ist (ব্যক্তি) = নারীবিদ্বেষী।",
+        "**সবচেয়ে কাজের অংশগুলো**",
+        "__omni-__ = সব: omnipotent (সর্বশক্তিমান), omniscient (সর্বজ্ঞ), omnipresent (সর্বত্র বিরাজমান), omnivorous (সর্বভুক)।",
+        "__mis-__ = ঘৃণা: misanthrope (মানববিদ্বেষী), misogynist (নারীবিদ্বেষী), misandrist (পুরুষবিদ্বেষী), misologist (জ্ঞানবিদ্বেষী), misogamist (বিবাহবিদ্বেষী)।",
+        "__-phile / philo-__ = ভালোবাসা: bibliophile (গ্রন্থপ্রেমী), philanthropist (মানবপ্রেমী), philologist (ভাষাপ্রেমী/ভাষাতত্ত্ববিদ), Anglophile (ইংরেজপ্রেমী), philosopher (জ্ঞানপ্রেমী/দার্শনিক)।",
+        "__-cide__ = হত্যা, __-gamy__ = বিবাহ, __-cracy__ = শাসন, __-logy__ = বিদ্যা, __-graphy__ = লেখা/বর্ণনা, __-phobia__ = ভয়, __-vorous__ = খাদক।",
+        "__theo-__ = ঈশ্বর/ধর্ম: theist, monotheist, polytheist, pantheist, theocracy, theology। __anthropo-__ = মানুষ: anthropology, philanthropist, misanthrope। __auto-__ = নিজে: autobiography, autograph, autonomy, autocracy।",
+        "__patri-/pater__ = পিতা, __matri-/mater__ = মাতা: patricide, matricide, patrimony, matriarchy, alma mater (নিজের শিক্ষাপ্রতিষ্ঠান)। __andro-__ = পুরুষ, __gyn-__ = নারী: androphile, philogyny, polyandry, androgynous।",
+        "__-ambulist__ = হাঁটে যে: somnambulist (ঘুমে হাঁটে), noctambulist (রাতে হাঁটে), funambulist (দড়িতে হাঁটে)। __bio-__ = জীবন, __biblio-__ = বই, __hydro-/aqua-__ = পানি, __pisci-__ = মাছ, __mono-__ = এক, __bi-__ = দুই, __poly-__ = বহু।",
+        "পরীক্ষায় অচেনা শব্দ এলে আগে এই অংশগুলো খোঁজো — চারটি option-এর মধ্যে যেটার অংশ সংজ্ঞার সঙ্গে মেলে, সেটাই উত্তর। ★"
        ]
       },
       {
@@ -16632,8 +16680,24 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "★ omni- চারটি: omnipotent, omniscient, omnipresent, omnivorous — প্রায় প্রতি বছরই আসে।",
+        "★ philanthropist / misanthrope / misogynist / misologist — mis আর phile-এর খেলা।",
+        "★ epitaph, verbose speech, maiden speech, extempore, autobiography, postscript — BCS-এ বারবার।",
+        "★ geriatrics (বৃদ্ধ), paediatrics (শিশু), cardiologist, neurologist, nephrologist, oncologist, ophthalmologist — চিকিৎসা-বিশেষজ্ঞ।",
+        "★ decade, millennium, octogenarian, sexagenarian, three score = 60 — সময় ও বয়স।",
+        "★ theocracy, aristocracy, plutocracy, bureaucracy, autocracy, secular, anarchy — শাসনব্যবস্থা।",
+        "★ panacea, antidote, anodyne, myopia, insomnia, coma, stupor — ঔষধ ও শরীর।",
+        "★ kennel, stable, apiary, aviary, aquarium, hangar, mint, granary, vault — স্থান।",
+        "★ syntax, semantics, morphology, etymology, philology, linguistics — ভাষাবিদ্যা চারটি।",
+        "★ cliche, deja vu, nostalgia, lingua franca, first language, razzmatazz, plebiscite, ordinance — BCS-এর বিখ্যাত শব্দগুলো।"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ফাঁদ",
@@ -16722,22 +16786,6 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "★ omni- চারটি: omnipotent, omniscient, omnipresent, omnivorous — প্রায় প্রতি বছরই আসে।",
-        "★ philanthropist / misanthrope / misogynist / misologist — mis আর phile-এর খেলা।",
-        "★ epitaph, verbose speech, maiden speech, extempore, autobiography, postscript — BCS-এ বারবার।",
-        "★ geriatrics (বৃদ্ধ), paediatrics (শিশু), cardiologist, neurologist, nephrologist, oncologist, ophthalmologist — চিকিৎসা-বিশেষজ্ঞ।",
-        "★ decade, millennium, octogenarian, sexagenarian, three score = 60 — সময় ও বয়স।",
-        "★ theocracy, aristocracy, plutocracy, bureaucracy, autocracy, secular, anarchy — শাসনব্যবস্থা।",
-        "★ panacea, antidote, anodyne, myopia, insomnia, coma, stupor — ঔষধ ও শরীর।",
-        "★ kennel, stable, apiary, aviary, aquarium, hangar, mint, granary, vault — স্থান।",
-        "★ syntax, semantics, morphology, etymology, philology, linguistics — ভাষাবিদ্যা চারটি।",
-        "★ cliche, deja vu, nostalgia, lingua franca, first language, razzmatazz, plebiscite, ordinance — BCS-এর বিখ্যাত শব্দগুলো।"
-       ]
-      },
-      {
        "type": "revision",
        "title": "শেষ রাতের রিভিশন",
        "items": [
@@ -16774,54 +16822,6 @@
        "type": "overview",
        "title": "এক লাইনে মূল কথা",
        "text": "Analogy মানে দুটি শব্দের মধ্যে [[সম্পর্ক]] খুঁজে বের করে ঠিক একই সম্পর্কের আরেকটি জোড়া বেছে নেওয়া — শব্দের অর্থ জানা যতটা জরুরি, সম্পর্কের [[ধরন ও ক্রম]] (কোনটা আগে, কোনটা পরে) ঠিকমতো ধরতে পারা তার চেয়েও বেশি জরুরি। ★"
-      },
-      {
-       "type": "table",
-       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
-       "rows": [
-        [
-         "Analogy কী — প্রশ্নের গঠন",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "সম্পর্কের ধরন এক নজরে — মূল ছক",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "সমার্থক ও বিপরীতার্থক — সবচেয়ে বেশি আসা ধরন",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "কর্মী-কেন্দ্রিক সম্পর্ক — হাতিয়ার, কর্মস্থল, সৃষ্টি",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "বিশেষ vocabulary — বিদ্যা, একক, সমষ্টি, রাখার স্থান",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "প্রাণী-সংক্রান্ত ছক — ডাক, শাবক, মাংস",
-         "এই অংশেই বিস্তারিত"
-        ],
-        [
-         "অন্যান্য গুরুত্বপূর্ণ ধরন",
-         "এই অংশেই বিস্তারিত"
-        ]
-       ]
-      },
-      {
-       "type": "deep",
-       "title": "Analogy কী — প্রশ্নের গঠন ★",
-       "paras": [
-        "**Analogy**",
-        "Analogy শব্দের অর্থ সাদৃশ্য বা মিল। প্রশ্নে একটি শব্দজোড়া (stem pair) দেওয়া থাকে, যেমন Entrepreneur : Profit। Option-এ থাকে চার-পাঁচটি জোড়া। কাজ হলো stem জোড়ার দুই শব্দের মধ্যে যে ধরনের সম্পর্ক আছে, ঠিক সেই ধরনের সম্পর্ক যে option জোড়ায় আছে সেটি বেছে নেওয়া। Entrepreneur মুনাফার (profit) জন্য কাজ করে, laborer মজুরির (wages) জন্য কাজ করে — তাই উত্তর laborer : wages। ★",
-        "প্রশ্ন তিনভাবে আসতে পারে: (১) সরাসরি জোড়া — Vacillate : Hesitate; (২) বাক্য আকারে — 'Botany' is to 'plants' as 'Zoology' is to —; (৩) এক পাশ ফাঁকা — Tiger : Zoology :: Mars : ?। তিন ক্ষেত্রেই কাজ একই: সম্পর্ক ধরা।",
-        "**সম্পর্ক বাক্যে বলার কৌশল**",
-        "সবচেয়ে নির্ভরযোগ্য কৌশল হলো stem দিয়ে একটি ছোট বাক্য বানানো। যেমন DOCTOR : DISEASE → 'চিকিৎসকের কাজ রোগ নিয়ে'। এবার option-এ বসাও: psychiatrist-এর কাজ maladjustment (মানসিক অসামঞ্জস্য) নিয়ে — মিলে গেল। broker-এর কাজ stock নিয়ে বললেও সেটা 'কাজের বিষয়' হিসেবে কাছাকাছি, কিন্তু পরীক্ষার key অনুযায়ী চিকিৎসা-সংক্রান্ত জোড়াটাই সঠিক — অর্থাৎ সম্পর্ক যত নির্দিষ্টভাবে বলবে, উত্তর তত পরিষ্কার হবে। ★",
-        "বাক্য বানানোর সময় ক্রম ঠিক রাখো। 'A দিয়ে B কাটা হয়' আর 'B দিয়ে A কাটা হয়' সম্পূর্ণ আলাদা। Option বাছাইয়ের সময় একই ক্রমে বাক্যটা আবার বলো; ক্রম উল্টে গেলে সেই option বাদ, যতই কাছাকাছি মনে হোক।",
-        "**Part of speech মেলানো**",
-        "কখনো সম্পর্কটা অর্থের নয়, পদের (parts of speech)। Quiet : Quite-এ quiet adjective, quite adverb — তাই calm (adjective) : fully (adverb)। আবার Conscious : Careless-এ দুটোই adjective বলে Careful : Indifferent (adjective : adjective) সঠিক, Generous : Unkind দেখতে বিপরীত হলেও key অনুযায়ী নয়। অর্থের পাশাপাশি পদের ক্রমও খেয়াল করো। ★"
-       ]
       },
       {
        "type": "table",
@@ -16952,6 +16952,54 @@
          "A হলো B-এর শাবক",
          "— : swan (cygnet); HORSE : COLT → sheep : lamb"
         ]
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
+       "rows": [
+        [
+         "Analogy কী — প্রশ্নের গঠন",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "সম্পর্কের ধরন এক নজরে — মূল ছক",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "সমার্থক ও বিপরীতার্থক — সবচেয়ে বেশি আসা ধরন",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "কর্মী-কেন্দ্রিক সম্পর্ক — হাতিয়ার, কর্মস্থল, সৃষ্টি",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "বিশেষ vocabulary — বিদ্যা, একক, সমষ্টি, রাখার স্থান",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "প্রাণী-সংক্রান্ত ছক — ডাক, শাবক, মাংস",
+         "এই অংশেই বিস্তারিত"
+        ],
+        [
+         "অন্যান্য গুরুত্বপূর্ণ ধরন",
+         "এই অংশেই বিস্তারিত"
+        ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "Analogy কী — প্রশ্নের গঠন ★",
+       "paras": [
+        "**Analogy**",
+        "Analogy শব্দের অর্থ সাদৃশ্য বা মিল। প্রশ্নে একটি শব্দজোড়া (stem pair) দেওয়া থাকে, যেমন Entrepreneur : Profit। Option-এ থাকে চার-পাঁচটি জোড়া। কাজ হলো stem জোড়ার দুই শব্দের মধ্যে যে ধরনের সম্পর্ক আছে, ঠিক সেই ধরনের সম্পর্ক যে option জোড়ায় আছে সেটি বেছে নেওয়া। Entrepreneur মুনাফার (profit) জন্য কাজ করে, laborer মজুরির (wages) জন্য কাজ করে — তাই উত্তর laborer : wages। ★",
+        "প্রশ্ন তিনভাবে আসতে পারে: (১) সরাসরি জোড়া — Vacillate : Hesitate; (২) বাক্য আকারে — 'Botany' is to 'plants' as 'Zoology' is to —; (৩) এক পাশ ফাঁকা — Tiger : Zoology :: Mars : ?। তিন ক্ষেত্রেই কাজ একই: সম্পর্ক ধরা।",
+        "**সম্পর্ক বাক্যে বলার কৌশল**",
+        "সবচেয়ে নির্ভরযোগ্য কৌশল হলো stem দিয়ে একটি ছোট বাক্য বানানো। যেমন DOCTOR : DISEASE → 'চিকিৎসকের কাজ রোগ নিয়ে'। এবার option-এ বসাও: psychiatrist-এর কাজ maladjustment (মানসিক অসামঞ্জস্য) নিয়ে — মিলে গেল। broker-এর কাজ stock নিয়ে বললেও সেটা 'কাজের বিষয়' হিসেবে কাছাকাছি, কিন্তু পরীক্ষার key অনুযায়ী চিকিৎসা-সংক্রান্ত জোড়াটাই সঠিক — অর্থাৎ সম্পর্ক যত নির্দিষ্টভাবে বলবে, উত্তর তত পরিষ্কার হবে। ★",
+        "বাক্য বানানোর সময় ক্রম ঠিক রাখো। 'A দিয়ে B কাটা হয়' আর 'B দিয়ে A কাটা হয়' সম্পূর্ণ আলাদা। Option বাছাইয়ের সময় একই ক্রমে বাক্যটা আবার বলো; ক্রম উল্টে গেলে সেই option বাদ, যতই কাছাকাছি মনে হোক।",
+        "**Part of speech মেলানো**",
+        "কখনো সম্পর্কটা অর্থের নয়, পদের (parts of speech)। Quiet : Quite-এ quiet adjective, quite adverb — তাই calm (adjective) : fully (adverb)। আবার Conscious : Careless-এ দুটোই adjective বলে Careful : Indifferent (adjective : adjective) সঠিক, Generous : Unkind দেখতে বিপরীত হলেও key অনুযায়ী নয়। অর্থের পাশাপাশি পদের ক্রমও খেয়াল করো। ★"
        ]
       },
       {
@@ -17280,8 +17328,19 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "BCS-এর পুরোনো analogy প্রশ্নগুলো (১৮-৩৫তম) — CARPENTER : SAW, FIRE : ASHES, STARE : GLANCE, Vacillate : Hesitate, Assert : Dissent, Eager : Indifferent, Lengthen : Prolong, Heart : human, Harm : Damage বারবার ঘুরে এসেছে। ★",
+        "সম্পর্কের বাক্য বানানোর কৌশল ও ক্রম মেলানো — এ দুটোই সবচেয়ে বেশি নম্বর বাঁচায়। ★",
+        "বিদ্যা-বিষয়, পরিমাপের একক, সমষ্টি, প্রাণীর মাংস/শাবক/ডাকের ছক মুখস্থ। ★",
+        "অভাব (lack of) ধাঁচ: ANARCHY : GOVERNMENT, Anonymous : Identity, Tacit : Words। ★",
+        "কর্মী-হাতিয়ার/কর্মস্থল/সৃষ্টির তালিকা, বিশেষ করে কাটার হাতিয়ার ও কর্মের বিষয়ের পার্থক্য। ★"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ফাঁদ",
@@ -17341,17 +17400,6 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "BCS-এর পুরোনো analogy প্রশ্নগুলো (১৮-৩৫তম) — CARPENTER : SAW, FIRE : ASHES, STARE : GLANCE, Vacillate : Hesitate, Assert : Dissent, Eager : Indifferent, Lengthen : Prolong, Heart : human, Harm : Damage বারবার ঘুরে এসেছে। ★",
-        "সম্পর্কের বাক্য বানানোর কৌশল ও ক্রম মেলানো — এ দুটোই সবচেয়ে বেশি নম্বর বাঁচায়। ★",
-        "বিদ্যা-বিষয়, পরিমাপের একক, সমষ্টি, প্রাণীর মাংস/শাবক/ডাকের ছক মুখস্থ। ★",
-        "অভাব (lack of) ধাঁচ: ANARCHY : GOVERNMENT, Anonymous : Identity, Tacit : Words। ★",
-        "কর্মী-হাতিয়ার/কর্মস্থল/সৃষ্টির তালিকা, বিশেষ করে কাটার হাতিয়ার ও কর্মের বিষয়ের পার্থক্য। ★"
-       ]
-      },
-      {
        "type": "revision",
        "title": "শেষ রাতের রিভিশন",
        "items": [
@@ -17381,6 +17429,36 @@
        "type": "overview",
        "title": "এক লাইনে মূল কথা",
        "text": "Comprehension মানে passage পড়ে [[লেখকের মূল বক্তব্য]] ধরা — প্রতিটি শব্দ নয়; প্রশ্নের উত্তর passage-এর ভেতরেই থাকে, বাইরের জ্ঞান দিয়ে উত্তর দিলে ভুল হয়।"
+      },
+      {
+       "type": "table",
+       "title": "বারবার আসা প্রশ্নের ভাষা এক নজরে",
+       "rows": [
+        [
+         "The passage mainly discusses…",
+         "Main idea"
+        ],
+        [
+         "It can be inferred that…",
+         "Inference"
+        ],
+        [
+         "The author’s attitude towards… is",
+         "Tone"
+        ],
+        [
+         "The word “X” in the passage means",
+         "Vocabulary in context"
+        ],
+        [
+         "Which of the following is NOT true?",
+         "তিনটি সত্য বাদ দিয়ে মিথ্যাটি"
+        ],
+        [
+         "The author mentions X in order to…",
+         "Purpose — উদাহরণ কেন দেওয়া হয়েছে"
+        ]
+       ]
       },
       {
        "type": "table",
@@ -17464,38 +17542,18 @@
        ]
       },
       {
-       "type": "table",
-       "title": "বারবার আসা প্রশ্নের ভাষা এক নজরে",
-       "rows": [
-        [
-         "The passage mainly discusses…",
-         "Main idea"
-        ],
-        [
-         "It can be inferred that…",
-         "Inference"
-        ],
-        [
-         "The author’s attitude towards… is",
-         "Tone"
-        ],
-        [
-         "The word “X” in the passage means",
-         "Vocabulary in context"
-        ],
-        [
-         "Which of the following is NOT true?",
-         "তিনটি সত্য বাদ দিয়ে মিথ্যাটি"
-        ],
-        [
-         "The author mentions X in order to…",
-         "Purpose — উদাহরণ কেন দেওয়া হয়েছে"
-        ]
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "আগে প্রশ্ন, তারপর passage — keyword ধরে উত্তর খোঁজা। ★",
+        "Main idea = পুরো passage; detail = নির্দিষ্ট লাইন; inference = যৌক্তিক সিদ্ধান্ত। ★",
+        "However/but-এর পরের অংশেই লেখকের আসল মত থাকে। ★",
+        "সঠিক উত্তর paraphrase-এ থাকে, হুবহু শব্দের option ফাঁদ হতে পারে। ★"
        ]
       },
       {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "((নিজের জ্ঞান দিয়ে উত্তর))",
@@ -17513,16 +17571,6 @@
          "((always, never, all, none))",
          "চরম শব্দের option সাধারণত ভুল, passage অতটা জোর দিয়ে বলে না।"
         ]
-       ]
-      },
-      {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "আগে প্রশ্ন, তারপর passage — keyword ধরে উত্তর খোঁজা। ★",
-        "Main idea = পুরো passage; detail = নির্দিষ্ট লাইন; inference = যৌক্তিক সিদ্ধান্ত। ★",
-        "However/but-এর পরের অংশেই লেখকের আসল মত থাকে। ★",
-        "সঠিক উত্তর paraphrase-এ থাকে, হুবহু শব্দের option ফাঁদ হতে পারে। ★"
        ]
       },
       {
@@ -17556,6 +17604,36 @@
        "type": "overview",
        "title": "এক লাইনে মূল কথা",
        "text": "Cloze / Sentence Completion-এ শূন্যস্থানের শব্দ ঠিক করে [[বাক্যের অর্থ + ব্যাকরণ]] দুটোই — আগে দেখো কোন parts of speech লাগবে, তারপর অর্থ মেলাও।"
+      },
+      {
+       "type": "table",
+       "title": "বারবার আসা collocation এক নজরে ★",
+       "rows": [
+        [
+         "make",
+         "a decision, a mistake, progress, an effort"
+        ],
+        [
+         "take",
+         "a bath, a rest, a photo, care of"
+        ],
+        [
+         "do",
+         "homework, business, harm, one’s best"
+        ],
+        [
+         "heavy",
+         "rain, traffic, loss, workload"
+        ],
+        [
+         "strong",
+         "tea, coffee, evidence, opposition"
+        ],
+        [
+         "high",
+         "price, temperature, risk, standard"
+        ]
+       ]
       },
       {
        "type": "table",
@@ -17623,38 +17701,18 @@
        ]
       },
       {
-       "type": "table",
-       "title": "বারবার আসা collocation এক নজরে ★",
-       "rows": [
-        [
-         "make",
-         "a decision, a mistake, progress, an effort"
-        ],
-        [
-         "take",
-         "a bath, a rest, a photo, care of"
-        ],
-        [
-         "do",
-         "homework, business, harm, one’s best"
-        ],
-        [
-         "heavy",
-         "rain, traffic, loss, workload"
-        ],
-        [
-         "strong",
-         "tea, coffee, evidence, opposition"
-        ],
-        [
-         "high",
-         "price, temperature, risk, standard"
-        ]
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "আগে parts of speech/form, তারপর অর্থ — এই ক্রমেই option বাদ দাও। ★",
+        "Linker দেখলেই clause নাকি phrase যাচাই করো। ★",
+        "Collocation মুখস্থ জুটি: make a decision, heavy rain, strong evidence। ★",
+        "But/however থাকলে বিপরীত অর্থ, and/moreover থাকলে একই সুর। ★"
        ]
       },
       {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "((অর্থ মেলে, form মেলে না))",
@@ -17672,16 +17730,6 @@
          "((কাছাকাছি অর্থের option))",
          "collocation ও মাত্রা মেলাও — heavy rain, strong tea।"
         ]
-       ]
-      },
-      {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "আগে parts of speech/form, তারপর অর্থ — এই ক্রমেই option বাদ দাও। ★",
-        "Linker দেখলেই clause নাকি phrase যাচাই করো। ★",
-        "Collocation মুখস্থ জুটি: make a decision, heavy rain, strong evidence। ★",
-        "But/however থাকলে বিপরীত অর্থ, and/moreover থাকলে একই সুর। ★"
        ]
       },
       {
@@ -17719,7 +17767,7 @@
       },
       {
        "type": "table",
-       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
+       "title": "এক নজরে ছক — Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
        "rows": [
         [
          "Translation-এর মূল নীতি — আক্ষরিক নয়, ভাবানুবাদ",
@@ -18288,8 +18336,23 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "★ since/for + perfect continuous: ‘ছোটবেলা থেকে শিখছি’ = have been learning since childhood; ‘অনেক দিন থেকে চিনি’ = have known for a long time।",
+        "★ as if + past tense: He talks as if he knew everything। I wish I were he!",
+        "★ let + object + be + past participle: Let the work be done।",
+        "★ conditional চেনা: If you come, I will go / If I were you, I would… / If you had worked hard, you could have passed।",
+        "★ been to বনাম gone to; ever/never + present perfect।",
+        "★ phrasal verb: put out, cut short, make room, drop by, do without, burst into, tell off, start afresh।",
+        "★ প্রবাদ জোড়া: rolling stone, strike while the iron is hot, too many cooks, stitch in time, empty vessels, fine words butter no parsnips।",
+        "★ সময়: struck five, quarter past/to, half past, ten minutes to ten by my watch।",
+        "★ discuss the matter (about নয়), senior to (than নয়), laugh at, speak to, weak in, obliged to, by dint of, by leaps and bounds।"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ভুল",
@@ -18389,21 +18452,6 @@
        ]
       },
       {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "★ since/for + perfect continuous: ‘ছোটবেলা থেকে শিখছি’ = have been learning since childhood; ‘অনেক দিন থেকে চিনি’ = have known for a long time।",
-        "★ as if + past tense: He talks as if he knew everything। I wish I were he!",
-        "★ let + object + be + past participle: Let the work be done।",
-        "★ conditional চেনা: If you come, I will go / If I were you, I would… / If you had worked hard, you could have passed।",
-        "★ been to বনাম gone to; ever/never + present perfect।",
-        "★ phrasal verb: put out, cut short, make room, drop by, do without, burst into, tell off, start afresh।",
-        "★ প্রবাদ জোড়া: rolling stone, strike while the iron is hot, too many cooks, stitch in time, empty vessels, fine words butter no parsnips।",
-        "★ সময়: struck five, quarter past/to, half past, ten minutes to ten by my watch।",
-        "★ discuss the matter (about নয়), senior to (than নয়), laugh at, speak to, weak in, obliged to, by dint of, by leaps and bounds।"
-       ]
-      },
-      {
        "type": "revision",
        "title": "শেষ রাতের রিভিশন",
        "items": [
@@ -18464,7 +18512,7 @@
       },
       {
        "type": "revision",
-       "title": "শেষ মুহূর্তের রিভিশন",
+       "title": "শেষ রাতের রিভিশন",
        "items": [
         "He go to school. → He goes to school. ★",
         "One of the boys is absent. (one-এর সঙ্গে is)"
@@ -18521,7 +18569,7 @@
       },
       {
        "type": "revision",
-       "title": "শেষ মুহূর্তের রিভিশন",
+       "title": "শেষ রাতের রিভিশন",
        "items": [
         "water (noun) / Water the plants. (verb) ★",
         "fast গাড়ির গুণ হলে adjective, দৌড়ের ধরন হলে adverb"
@@ -18578,7 +18626,7 @@
       },
       {
        "type": "revision",
-       "title": "শেষ মুহূর্তের রিভিশন",
+       "title": "শেষ রাতের রিভিশন",
        "items": [
         "since + point of time, for + period of time ★",
         "Yesterday থাকলে সাধারণত Past Indefinite"
@@ -18635,7 +18683,7 @@
       },
       {
        "type": "revision",
-       "title": "শেষ মুহূর্তের রিভিশন",
+       "title": "শেষ রাতের রিভিশন",
        "items": [
         "Active: Rahim wrote a letter. → Passive: A letter was written by Rahim. ★",
         "Intransitive verb-এর সাধারণত passive হয় না"
@@ -18692,7 +18740,7 @@
       },
       {
        "type": "revision",
-       "title": "শেষ মুহূর্তের রিভিশন",
+       "title": "শেষ রাতের রিভিশন",
        "items": [
         "today → that day, tomorrow → the next day ★",
         "Universal truth হলে tense বদলায় না"
@@ -18749,7 +18797,7 @@
       },
       {
        "type": "revision",
-       "title": "শেষ মুহূর্তের রিভিশন",
+       "title": "শেষ রাতের রিভিশন",
        "items": [
         "good at, afraid of, depend on, interested in ★",
         "an hour (h silent), a university (yu ধ্বনি)"
@@ -18806,7 +18854,7 @@
       },
       {
        "type": "revision",
-       "title": "শেষ মুহূর্তের রিভিশন",
+       "title": "শেষ রাতের রিভিশন",
        "items": [
         "Because he was ill. — fragment; Because he was ill, he stayed home. ★",
         "Parallel structure: reading, writing and speaking"
@@ -18863,7 +18911,7 @@
       },
       {
        "type": "revision",
-       "title": "শেষ মুহূর্তের রিভিশন",
+       "title": "শেষ রাতের রিভিশন",
        "items": [
         "Neither of them is correct. ★",
         "He is senior to me. (than নয়)"
@@ -18920,7 +18968,7 @@
       },
       {
        "type": "revision",
-       "title": "শেষ মুহূর্তের রিভিশন",
+       "title": "শেষ রাতের রিভিশন",
        "items": [
         "Precis-এ নিজের মতামত যোগ করা যাবে না ★",
         "একই শব্দ বারবার না ব্যবহার করে synonym ব্যবহার করুন"
@@ -18953,7 +19001,7 @@
       },
       {
        "type": "table",
-       "title": "প্রাচীন থেকে Renaissance কবি ★",
+       "title": "এক নজরে ছক — প্রাচীন থেকে Renaissance কবি ★",
        "rows": [
         [
          "কবি",
@@ -19270,8 +19318,18 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "1798 = Lyrical Ballads = Romantic যুগের শুরু ★",
+        "উপাধি: Wordsworth Nature, Keats Beauty, Coleridge Supernaturalism, Byron Rebel, Shelley Revolutionary, Spenser Poet of Poets, Donne Metaphysical নেতা। ★",
+        "উক্তি: Beauty is truth = Keats; If winter comes = Shelley; April is the cruellest month = Eliot; Good fences = Frost।",
+        "Paradise Lost = Milton-এর epic; The Rape of the Lock = Pope-এর mock-heroic; My Last Duchess = Browning-এর dramatic monologue।"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ভুল",
@@ -19322,22 +19380,12 @@
       },
       {
        "type": "memory",
-       "title": "মনে রাখার কৌশল ★",
+       "title": "মনে রাখার কৌশল",
        "items": [
         "Romantic ছয় কবি উপাধি দিয়ে: [[Blake-painter, Wordsworth-Nature, Coleridge-Supernatural, Byron-Rebel, Shelley-Revolutionary, Keats-Beauty]] ★",
         "Lake Poets = Wordsworth, Coleridge, Southey — 'WCS'।",
         "Elegy-জোড়া: Lycidas-Milton (King), In Memoriam-Tennyson (Hallam), Adonais-Shelley (Keats), Thyrsis-Arnold (Clough)।",
         "Ode মানেই Keats/Shelley: Nightingale/Grecian Urn/Autumn = Keats; West Wind/Skylark = Shelley।"
-       ]
-      },
-      {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "1798 = Lyrical Ballads = Romantic যুগের শুরু ★",
-        "উপাধি: Wordsworth Nature, Keats Beauty, Coleridge Supernaturalism, Byron Rebel, Shelley Revolutionary, Spenser Poet of Poets, Donne Metaphysical নেতা। ★",
-        "উক্তি: Beauty is truth = Keats; If winter comes = Shelley; April is the cruellest month = Eliot; Good fences = Frost।",
-        "Paradise Lost = Milton-এর epic; The Rape of the Lock = Pope-এর mock-heroic; My Last Duchess = Browning-এর dramatic monologue।"
        ]
       },
       {
@@ -19374,7 +19422,7 @@
       },
       {
        "type": "table",
-       "title": "নাটক — Renaissance থেকে Restoration ★",
+       "title": "এক নজরে ছক — নাটক — Renaissance থেকে Restoration ★",
        "rows": [
         [
          "নাট্যকার",
@@ -19764,8 +19812,18 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "Marlowe = Father of English Tragedy; Udall = Father of English Comedy; Jonson = Comedy of Humours। ★",
+        "Pride and Prejudice = Austen; Wuthering Heights = Emily Brontë; Jane Eyre = Charlotte Brontë; Vanity Fair = Thackeray।",
+        "Ulysses = Joyce; Animal Farm/1984 = Orwell; Waiting for Godot = Beckett; Pygmalion/Arms and the Man = Shaw।",
+        "Defoe/Fielding = Father of English Novel (দুই মত); Richardson = epistolary; Scott = historical novel।"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ভুল",
@@ -19816,22 +19874,12 @@
       },
       {
        "type": "memory",
-       "title": "মনে রাখার কৌশল ★",
+       "title": "মনে রাখার কৌশল",
        "items": [
         "Brontë বোনদের ছদ্মনাম: [[Charlotte-Currer, Emily-Ellis, Anne-Acton]] — C-E-A ক্রমে Bell।",
         "Dickens-এর ছদ্মনাম Boz; George Eliot = Mary Ann Evans; Orwell = Eric Blair; Mark Twain = Samuel Clemens।",
         "Novel-ধরনের উদাহরণ জোড়া: Pamela-epistolary, Tom Jones-picaresque, Ivanhoe-historical, Frankenstein-Gothic, 1984-dystopian।",
         "Shaw-এর নাটক মনে রাখো 'Pygmalion-এ Eliza, Arms-এ chocolate soldier Bluntschli, Saint Joan-এ Joan'।"
-       ]
-      },
-      {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "Marlowe = Father of English Tragedy; Udall = Father of English Comedy; Jonson = Comedy of Humours। ★",
-        "Pride and Prejudice = Austen; Wuthering Heights = Emily Brontë; Jane Eyre = Charlotte Brontë; Vanity Fair = Thackeray।",
-        "Ulysses = Joyce; Animal Farm/1984 = Orwell; Waiting for Godot = Beckett; Pygmalion/Arms and the Man = Shaw।",
-        "Defoe/Fielding = Father of English Novel (দুই মত); Richardson = epistolary; Scott = historical novel।"
        ]
       },
       {
@@ -19867,19 +19915,8 @@
        "text": "শেক্সপিয়র থেকে প্রশ্নের কেন্দ্র [[নাটকের ধরন–চরিত্র–উক্তি–জীবনী]]; ট্র্যাজেডি, কমেডি, ইতিহাস-নাটক আলাদা করে চরিত্র আর বিখ্যাত লাইন জোড়া বাঁধলেই এই টপিকের প্রায় সব প্রশ্ন ধরা পড়ে। ★"
       },
       {
-       "type": "deep",
-       "title": "জীবনী ও পরিচিতি ★",
-       "paras": [
-        "**William Shakespeare (1564–1616)**",
-        "জন্ম [[1564]] সালে [[Stratford-upon-Avon]]-এ, মৃত্যু [[1616]] (২৩ এপ্রিল ধরা হয়)। রানি Elizabeth I ও রাজা James I — দুই যুগেই লিখেছেন, তবু পরিচিতি [[Elizabethan dramatist]] হিসেবেই বেশি। উপাধি: [[Bard of Avon]], Swan of Avon, National Poet of England। ★",
-        "তিনি কবি ও নাট্যকার — ((উপন্যাস লেখেননি))। প্রায় ৩৭টি নাটক (কোনো কোনো গণনায় ৩৮), [[154টি sonnet]] ও দুটি দীর্ঘ narrative poem (Venus and Adonis, The Rape of Lucrece)। নাট্যদল Lord Chamberlain's Men, পরে King's Men; Globe Theatre-এর সঙ্গে যুক্ত ছিলেন। স্ত্রী Anne Hathaway।",
-        "**গঠন**",
-        "Shakespearean tragedy-র hero হন [[high-ranking man]] (রাজা/রাজপুত্র/সেনাপতি), যার hamartia বা tragic flaw পতন ডেকে আনে। প্রতিটি নাটকে [[পাঁচটি act]]; সংলাপের verse হলো [[iambic pentameter]] অর্থাৎ blank verse, পাশাপাশি গদ্যও আছে। Soliloquy দিয়ে চরিত্রের মনের কথা জানা যায়। ★"
-       ]
-      },
-      {
        "type": "table",
-       "title": "ট্র্যাজেডি — চরিত্রসহ ★",
+       "title": "এক নজরে ছক — ট্র্যাজেডি — চরিত্রসহ ★",
        "rows": [
         [
          "নাটক",
@@ -19931,6 +19968,17 @@
          "Timon",
          "অকৃতজ্ঞ বন্ধুদের কাহিনি"
         ]
+       ]
+      },
+      {
+       "type": "deep",
+       "title": "জীবনী ও পরিচিতি ★",
+       "paras": [
+        "**William Shakespeare (1564–1616)**",
+        "জন্ম [[1564]] সালে [[Stratford-upon-Avon]]-এ, মৃত্যু [[1616]] (২৩ এপ্রিল ধরা হয়)। রানি Elizabeth I ও রাজা James I — দুই যুগেই লিখেছেন, তবু পরিচিতি [[Elizabethan dramatist]] হিসেবেই বেশি। উপাধি: [[Bard of Avon]], Swan of Avon, National Poet of England। ★",
+        "তিনি কবি ও নাট্যকার — ((উপন্যাস লেখেননি))। প্রায় ৩৭টি নাটক (কোনো কোনো গণনায় ৩৮), [[154টি sonnet]] ও দুটি দীর্ঘ narrative poem (Venus and Adonis, The Rape of Lucrece)। নাট্যদল Lord Chamberlain's Men, পরে King's Men; Globe Theatre-এর সঙ্গে যুক্ত ছিলেন। স্ত্রী Anne Hathaway।",
+        "**গঠন**",
+        "Shakespearean tragedy-র hero হন [[high-ranking man]] (রাজা/রাজপুত্র/সেনাপতি), যার hamartia বা tragic flaw পতন ডেকে আনে। প্রতিটি নাটকে [[পাঁচটি act]]; সংলাপের verse হলো [[iambic pentameter]] অর্থাৎ blank verse, পাশাপাশি গদ্যও আছে। Soliloquy দিয়ে চরিত্রের মনের কথা জানা যায়। ★"
        ]
       },
       {
@@ -20070,8 +20118,18 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "জন্ম 1564, মৃত্যু 1616, Stratford-upon-Avon, Bard of Avon, 154 sonnet, উপন্যাস লেখেননি। ★",
+        "ট্র্যাজেডি চারটি: Hamlet, Macbeth, Othello, King Lear — চরিত্রসহ। ★",
+        "কমেডি: As You Like It, Twelfth Night, Merchant of Venice, Midsummer Night's Dream; শেষ দিকের The Tempest।",
+        "উক্তি: To be or not to be = Hamlet; All the world's a stage = As You Like It; Cowards die many times = Julius Caesar।"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ভুল",
@@ -20122,22 +20180,12 @@
       },
       {
        "type": "memory",
-       "title": "মনে রাখার কৌশল ★",
+       "title": "মনে রাখার কৌশল",
        "items": [
         "চার বড় ট্র্যাজেডি: [[Hamlet, Macbeth, Othello, King Lear]] — 'HMOL' ক্রমে মনে রাখো। ★",
         "স্ত্রী-জোড়া: Desdemona-Othello, Lady Macbeth-Macbeth, Gertrude-Claudius, Portia-Bassanio, Miranda-Ferdinand।",
         "উক্তির নাটক ধরো শব্দে: stage=As You Like It, rose=Romeo-Juliet, glitters=Merchant, green-eyed=Othello, perfumes of Arabia=Macbeth।",
         "জন্ম-মৃত্যু 1564–1616 — দুটোই 23 April ঘিরে প্রচলিত, Stratford-upon-Avon।"
-       ]
-      },
-      {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "জন্ম 1564, মৃত্যু 1616, Stratford-upon-Avon, Bard of Avon, 154 sonnet, উপন্যাস লেখেননি। ★",
-        "ট্র্যাজেডি চারটি: Hamlet, Macbeth, Othello, King Lear — চরিত্রসহ। ★",
-        "কমেডি: As You Like It, Twelfth Night, Merchant of Venice, Midsummer Night's Dream; শেষ দিকের The Tempest।",
-        "উক্তি: To be or not to be = Hamlet; All the world's a stage = As You Like It; Cowards die many times = Julius Caesar।"
        ]
       },
       {
@@ -20173,7 +20221,7 @@
       },
       {
        "type": "table",
-       "title": "নাটকের পরিভাষা ★",
+       "title": "এক নজরে ছক — নাটকের পরিভাষা ★",
        "rows": [
         [
          "পরিভাষা",
@@ -20717,8 +20765,18 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "Simile বনাম metaphor, personification, hyperbole, irony, oxymoron, alliteration — উদাহরণসহ চেনা। ★",
+        "Soliloquy, aside, prologue, epilogue, catharsis, hamartia — নাটকের পরিভাষা।",
+        "Epic (canto), elegy, ode, sonnet (14 লাইন), ballad, lyric — কবিতার ধরন।",
+        "Allegory, satire, parody, fable, myth, epistolary, picaresque — গদ্যের ধরন।"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ভুল",
@@ -20769,22 +20827,12 @@
       },
       {
        "type": "memory",
-       "title": "মনে রাখার কৌশল ★",
+       "title": "মনে রাখার কৌশল",
        "items": [
         "Simile-তে [[S = সরাসরি like/as]], Metaphor-এ মিলিয়ে দেওয়া — 'like থাকলেই simile'।",
         "Aristotle-পাঁচ: catharsis, hamartia, hubris, anagnorisis, peripeteia — tragedy-র শব্দ।",
         "ধ্বনির তিন: alliteration-consonant শুরু, assonance-vowel, onomatopoeia-শব্দেই ধ্বনি।",
         "Epi-শব্দ: prologue শুরু, epilogue শেষ, epitaph সমাধি, epigram ছোট চতুর, epistolary চিঠি।"
-       ]
-      },
-      {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "Simile বনাম metaphor, personification, hyperbole, irony, oxymoron, alliteration — উদাহরণসহ চেনা। ★",
-        "Soliloquy, aside, prologue, epilogue, catharsis, hamartia — নাটকের পরিভাষা।",
-        "Epic (canto), elegy, ode, sonnet (14 লাইন), ballad, lyric — কবিতার ধরন।",
-        "Allegory, satire, parody, fable, myth, epistolary, picaresque — গদ্যের ধরন।"
        ]
       },
       {
@@ -20821,7 +20869,7 @@
       },
       {
        "type": "table",
-       "title": "যুগের ক্রম — সালসহ মানচিত্র ★",
+       "title": "এক নজরে ছক — যুগের ক্রম — সালসহ মানচিত্র ★",
        "rows": [
         [
          "যুগ",
@@ -21160,8 +21208,18 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "যুগের সাল: Renaissance 1500–1660, Elizabethan 1558–1603, Neo-Classical 1660–1798, Romantic 1798–1832, Victorian 1832–1901, Modern 1901–1939। ★",
+        "Golden Age = Elizabethan; Lyrical Ballads 1798 = Romantic শুরু; Victorian = উপন্যাসের স্বর্ণযুগ।",
+        "Nobel: শুরু 1901, প্রথম Sully Prudhomme, Kipling প্রথম English বিজয়ী, Tagore 1913, Sartre প্রত্যাখ্যান করেন। ★",
+        "Father উপাধি ও ছদ্মনামের ছক দুটি মুখস্থ রাখো।"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "ভুল",
@@ -21212,22 +21270,12 @@
       },
       {
        "type": "memory",
-       "title": "মনে রাখার কৌশল ★",
+       "title": "মনে রাখার কৌশল",
        "items": [
         "যুগের ক্রম: [[Old → Middle → Renaissance → Neo-Classical → Romantic → Victorian → Modern → Post-Modern]] ★",
         "সালের নোঙর: 1066 Norman, 1558 Elizabethan, 1660 Restoration, 1798 Romantic, 1832 Victorian, 1901 Modern/Nobel শুরু।",
         "Father-জোড়া: Chaucer-Literature, Bacon-Essay, Marlowe-Tragedy, Shaw-Modern Literature, Poe-Detective Story।",
         "ছদ্মনাম: Eliot-Evans, Twain-Clemens, Orwell-Blair, Boz-Dickens, Elia-Lamb।"
-       ]
-      },
-      {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "যুগের সাল: Renaissance 1500–1660, Elizabethan 1558–1603, Neo-Classical 1660–1798, Romantic 1798–1832, Victorian 1832–1901, Modern 1901–1939। ★",
-        "Golden Age = Elizabethan; Lyrical Ballads 1798 = Romantic শুরু; Victorian = উপন্যাসের স্বর্ণযুগ।",
-        "Nobel: শুরু 1901, প্রথম Sully Prudhomme, Kipling প্রথম English বিজয়ী, Tagore 1913, Sartre প্রত্যাখ্যান করেন। ★",
-        "Father উপাধি ও ছদ্মনামের ছক দুটি মুখস্থ রাখো।"
        ]
       },
       {
@@ -21298,7 +21346,7 @@
       },
       {
        "type": "revision",
-       "title": "শেষ মুহূর্তের রিভিশন",
+       "title": "শেষ রাতের রিভিশন",
        "items": [
         "Economic = অর্থনীতি-সংক্রান্ত, economical = সাশ্রয়ী ★",
         "Affect সাধারণত verb, effect noun"
@@ -21324,7 +21372,7 @@
       },
       {
        "type": "table",
-       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
+       "title": "এক নজরে ছক — Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
        "rows": [
         [
          "Synonym-Antonym আসলে কী, প্রশ্ন আসে কীভাবে",
@@ -22390,8 +22438,22 @@
        ]
       },
       {
+       "type": "important",
+       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
+       "items": [
+        "প্রশ্ন synonym নাকি antonym — দুইবার পড়ে নিশ্চিত হও ★",
+        "Elimination কৌশল: পরস্পরের synonym option একসঙ্গে বাদ ★",
+        "Prefix–root–suffix ভেঙে অজানা শব্দের অর্থ ধরা ★",
+        "ছকের শব্দজোড়াগুলো (A–Z) মুখস্থ করা ★",
+        "Confusing pair: affect–effect, principal–principle, ingenious–ingenuous ★",
+        "Hardly/scarcely/rarely আর deliberately = intentionally ★",
+        "বাক্যে underlined শব্দের প্রসঙ্গভিত্তিক অর্থ (minutes, protocol) ★",
+        "Antonym-এ মাত্রার ঠিক উল্টো প্রান্ত বাছা ★"
+       ]
+      },
+      {
        "type": "trap",
-       "title": "ফাঁদ",
+       "title": "কনফিউশন দূর করো",
        "rows": [
         [
          "((inflammable মানে অদাহ্য))",
@@ -22445,7 +22507,7 @@
       },
       {
        "type": "memory",
-       "title": "মনে রাখার সূত্র",
+       "title": "মনে রাখার কৌশল",
        "items": [
         "Synonym-এ একই tone, antonym-এ উল্টো tone — আগে tone, তারপর অর্থ।",
         "দুটো option পরস্পরের synonym হলে দুটোই বাদ — উত্তর একটাই হয়।",
@@ -22457,20 +22519,6 @@
         "Parts of speech মেলাও: adjective-এর উত্তর adjective।",
         "বাক্যে থাকলে প্রসঙ্গই অর্থ; minutes = কার্যবিবরণী।",
         "জোড়ায় পড়ো: abundant–scarce, benevolent–malevolent, lucid–obscure।"
-       ]
-      },
-      {
-       "type": "important",
-       "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
-       "items": [
-        "প্রশ্ন synonym নাকি antonym — দুইবার পড়ে নিশ্চিত হও ★",
-        "Elimination কৌশল: পরস্পরের synonym option একসঙ্গে বাদ ★",
-        "Prefix–root–suffix ভেঙে অজানা শব্দের অর্থ ধরা ★",
-        "ছকের শব্দজোড়াগুলো (A–Z) মুখস্থ করা ★",
-        "Confusing pair: affect–effect, principal–principle, ingenious–ingenuous ★",
-        "Hardly/scarcely/rarely আর deliberately = intentionally ★",
-        "বাক্যে underlined শব্দের প্রসঙ্গভিত্তিক অর্থ (minutes, protocol) ★",
-        "Antonym-এ মাত্রার ঠিক উল্টো প্রান্ত বাছা ★"
        ]
       },
       {
@@ -22541,7 +22589,7 @@
       },
       {
        "type": "revision",
-       "title": "শেষ মুহূর্তের রিভিশন",
+       "title": "শেষ রাতের রিভিশন",
        "items": [
         "bank, bat, light—context অনুযায়ী অর্থ বদলায় ★",
         "Prefix un-, in-, dis- অনেক সময় বিপরীত অর্থ দেয়"
@@ -22567,7 +22615,7 @@
       },
       {
        "type": "table",
-       "title": "Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
+       "title": "এক নজরে ছক — Pinpoint shortcut — কোন প্রশ্নে কোন অংশ ★",
        "rows": [
         [
          "Idiom আর Phrase — পার্থক্যটা কোথায়",
@@ -23736,33 +23784,6 @@
        ]
       },
       {
-       "type": "trap",
-       "title": "ফাঁদ",
-       "items": [
-        "((at a loss)) মানে টাকার ক্ষতি নয় — হতবুদ্ধি হওয়া। আর ((at a stretch)) মানে একটানা। দুটোকে গুলিয়ো না।",
-        "((in no time)) মানে শীঘ্রই, কিন্তু ((in time)) মানে সময়মতো/যথাসময়ে — অর্থ আলাদা।",
-        "((once in a blue moon)) শুদ্ধ রূপ; ((one in a blue moon)) বলে কিছু নেই।",
-        "((in detail)) শুদ্ধ, ((in details)) ভুল — detail এখানে একবচনেই থাকে।",
-        "((with a view to))-এর পর verb-ing বসে, infinitive নয়: with a view to seeing, ((to see নয়))।",
-        "((pros and cons)) মানে শুধু 'বিস্তারিত' নয় — পক্ষে-বিপক্ষে যুক্তি। কোনো বইয়ে ভুল উত্তর ছাপা থাকলেও সঠিক অর্থ এটাই।",
-        "((feel at home)) মানে বাড়িতে থাকা নয় — স্বচ্ছন্দ বোধ করা। ((at home)) আলাদা করে 'দক্ষ' অর্থেও আসে।",
-        "((hard and fast)) মানে কঠিন ও দ্রুত নয় — বাঁধাধরা নিয়ম। ((hard and fixed)) বলে কোনো phrase নেই।",
-        "((bear and burnt)) বা ((a dark coloured horse))-এর মতো বিকৃত রূপ পরীক্ষায় এসেছে যার কোনো অর্থই হয় না — এমন option দেখলে বুঝবে প্রশ্নটাই ত্রুটিপূর্ণ, কাছাকাছি শুদ্ধ রূপটা (bear the brunt, dark horse) মাথায় রাখো।",
-        "((six of one and half a dozen of the other)) — পুরো রূপটা লম্বা বলে option-এ ছোট করে দেওয়া থাকে; অর্থ নগণ্য পার্থক্য।"
-       ]
-      },
-      {
-       "type": "memory",
-       "title": "মনে রাখার সূত্র",
-       "items": [
-        "থিম ধরে পড়ো: শরীর, প্রাণী, রং, টাকা, সময় — পাঁচ থিমে ভাগ করলেই অর্ধেক তালিকা গোছানো হয়ে যায়।",
-        "জোড়া ধরে পড়ো: take heart ↔ lose heart, keep a low profile ↔ keep a high profile, go to the dogs ↔ turn over a new leaf।",
-        "বাংলা প্রবাদে মিল খুঁজো: kick the bucket = পটল তোলা, bolt from the blue = বিনা মেঘে বজ্রপাত, at loggerheads = দা-কুমড়ো সম্পর্ক — মিল থাকলে ভুলবে না।",
-        "প্রতিটি idiom দিয়ে নিজের জীবনের একটা বাক্য বানাও — নিজের বানানো বাক্য বইয়ের বাক্যের চেয়ে বেশি মনে থাকে।",
-        "★ তালিকাটা আলাদা কাগজে লিখে পড়ার টেবিলে রাখো; প্রতিদিন চোখ বুলালেই পরীক্ষার আগে মুখস্থ হয়ে যাবে।"
-       ]
-      },
-      {
        "type": "important",
        "title": "পরীক্ষার জন্য সবচেয়ে গুরুত্বপূর্ণ",
        "items": [
@@ -23777,6 +23798,73 @@
         "★ [[turn over a new leaf]] — নতুন অধ্যায় শুরু (14th BCS)",
         "★ [[three score]] — ষাট (16th BCS), [[worth his salt]] — যোগ্য কর্মী (18th BCS), [[red rag to a bull]] (37th BCS)",
         "★ [[Achilles' heel]], [[gift of the gab]], [[tooth and nail]], [[at one's wit's end]], [[break the ice]], [[dark horse]], [[cold shoulder]], [[spill the beans]] — ব্যাংক ও নিবন্ধনে বারবার"
+       ]
+      },
+      {
+       "type": "trap",
+       "title": "কনফিউশন দূর করো",
+       "rows": [
+        [
+         "((at a loss)) মানে টাকার ক্ষতি নয় — হতবুদ্ধি হওয়া। আর ((at a stretch)) মানে একটানা। দুটোকে গুলিয়ো না।",
+         "",
+         ""
+        ],
+        [
+         "((in no time)) মানে শীঘ্রই, কিন্তু ((in time)) মানে সময়মতো/যথাসময়ে — অর্থ আলাদা।",
+         "",
+         ""
+        ],
+        [
+         "((once in a blue moon)) শুদ্ধ রূপ; ((one in a blue moon)) বলে কিছু নেই।",
+         "",
+         ""
+        ],
+        [
+         "((in detail)) শুদ্ধ, ((in details)) ভুল — detail এখানে একবচনেই থাকে।",
+         "",
+         ""
+        ],
+        [
+         "((with a view to))-এর পর verb-ing বসে, infinitive নয়: with a view to seeing, ((to see নয়))।",
+         "",
+         ""
+        ],
+        [
+         "((pros and cons)) মানে শুধু 'বিস্তারিত' নয় — পক্ষে-বিপক্ষে যুক্তি। কোনো বইয়ে ভুল উত্তর ছাপা থাকলেও সঠিক অর্থ এটাই।",
+         "",
+         ""
+        ],
+        [
+         "((feel at home)) মানে বাড়িতে থাকা নয় — স্বচ্ছন্দ বোধ করা। ((at home)) আলাদা করে 'দক্ষ' অর্থেও আসে।",
+         "",
+         ""
+        ],
+        [
+         "((hard and fast)) মানে কঠিন ও দ্রুত নয় — বাঁধাধরা নিয়ম। ((hard and fixed)) বলে কোনো phrase নেই।",
+         "",
+         ""
+        ],
+        [
+         "((bear and burnt)) বা ((a dark coloured horse))-এর মতো বিকৃত রূপ পরীক্ষায় এসেছে যার কোনো অর্থই হয় না — এমন option দেখলে বুঝবে প্রশ্নটাই ত্রুটিপূর্ণ, কাছাকাছি শুদ্ধ রূপটা (bear the brunt, dark horse) মাথায় রাখো।",
+         "",
+         ""
+        ],
+        [
+         "((six of one and half a dozen of the other)) — পুরো রূপটা লম্বা বলে option-এ ছোট করে দেওয়া থাকে; অর্থ নগণ্য পার্থক্য।",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "type": "memory",
+       "title": "মনে রাখার কৌশল",
+       "items": [
+        "থিম ধরে পড়ো: শরীর, প্রাণী, রং, টাকা, সময় — পাঁচ থিমে ভাগ করলেই অর্ধেক তালিকা গোছানো হয়ে যায়।",
+        "জোড়া ধরে পড়ো: take heart ↔ lose heart, keep a low profile ↔ keep a high profile, go to the dogs ↔ turn over a new leaf।",
+        "বাংলা প্রবাদে মিল খুঁজো: kick the bucket = পটল তোলা, bolt from the blue = বিনা মেঘে বজ্রপাত, at loggerheads = দা-কুমড়ো সম্পর্ক — মিল থাকলে ভুলবে না।",
+        "প্রতিটি idiom দিয়ে নিজের জীবনের একটা বাক্য বানাও — নিজের বানানো বাক্য বইয়ের বাক্যের চেয়ে বেশি মনে থাকে।",
+        "★ তালিকাটা আলাদা কাগজে লিখে পড়ার টেবিলে রাখো; প্রতিদিন চোখ বুলালেই পরীক্ষার আগে মুখস্থ হয়ে যাবে।"
        ]
       },
       {
@@ -23843,7 +23931,7 @@
       },
       {
        "type": "revision",
-       "title": "শেষ মুহূর্তের রিভিশন",
+       "title": "শেষ রাতের রিভিশন",
        "items": [
         "at sixes and sevens = বিশৃঙ্খল ★",
         "burn the midnight oil = রাত জেগে পড়া/কাজ করা"
