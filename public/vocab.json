@@ -909,6 +909,461 @@
           "ex": "Non-tax revenue can ease pressure on the budget."
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "words": [
+        {
+          "w": "unrest",
+          "pos": "n.",
+          "m": "অস্থিরতা; অশান্তি",
+          "ex": "Fresh unrest spread after the announcement."
+        },
+        {
+          "w": "checkpoint",
+          "pos": "n.",
+          "m": "তল্লাশি চৌকি",
+          "ex": "Security forces set up checkpoints near the border."
+        },
+        {
+          "w": "incumbent",
+          "pos": "adj.",
+          "m": "বর্তমানে পদে অধিষ্ঠিত",
+          "ex": "The incumbent chairman lost the ballot."
+        },
+        {
+          "w": "ballot",
+          "pos": "n.",
+          "m": "গোপন ভোট; ভোটপত্র",
+          "ex": "He won the chairmanship by ballot."
+        },
+        {
+          "w": "turnover",
+          "pos": "n.",
+          "m": "মোট লেনদেনের পরিমাণ",
+          "ex": "Daily turnover fell on the stock exchange."
+        },
+        {
+          "w": "disruption",
+          "pos": "n.",
+          "m": "ব্যাঘাত; বিঘ্ন",
+          "ex": "Digital disruption hurt fund transfers."
+        },
+        {
+          "w": "transparency",
+          "pos": "n.",
+          "m": "স্বচ্ছতা",
+          "ex": "Transparency is essential in banking."
+        },
+        {
+          "w": "accountability",
+          "pos": "n.",
+          "m": "জবাবদিহিতা",
+          "ex": "Accountability strengthens public institutions."
+        },
+        {
+          "w": "governance",
+          "pos": "n.",
+          "m": "শাসনব্যবস্থা; পরিচালনা",
+          "ex": "Weak governance discourages investment."
+        },
+        {
+          "w": "outbreak",
+          "pos": "n.",
+          "m": "প্রাদুর্ভাব; হঠাৎ ছড়িয়ে পড়া",
+          "ex": "The measles outbreak claimed more lives."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "words": [
+        {
+          "w": "tension",
+          "pos": "n.",
+          "m": "উত্তেজনা; টানাপোড়েন",
+          "ex": "Tension gripped the border town."
+        },
+        {
+          "w": "raid",
+          "pos": "n.",
+          "m": "অভিযান; হানা",
+          "ex": "Twelve activists were arrested in separate raids."
+        },
+        {
+          "w": "exclusion",
+          "pos": "n.",
+          "m": "বাদ দেওয়া; বর্জন",
+          "ex": "The cabinet approved the exclusion of some cases."
+        },
+        {
+          "w": "compromise",
+          "pos": "n.",
+          "m": "আপস; সমঝোতা",
+          "ex": "There will be no compromise on water rights."
+        },
+        {
+          "w": "constable",
+          "pos": "n.",
+          "m": "কনস্টেবল; পুলিশের নিম্নপদ",
+          "ex": "Nearly three hundred constables were recruited."
+        },
+        {
+          "w": "laundering",
+          "pos": "n.",
+          "m": "অবৈধ অর্থ বৈধ করা",
+          "ex": "Banks received training on money laundering."
+        },
+        {
+          "w": "cybersecurity",
+          "pos": "n.",
+          "m": "সাইবার নিরাপত্তা",
+          "ex": "Cybersecurity disruptions affected online banking."
+        },
+        {
+          "w": "havoc",
+          "pos": "n.",
+          "m": "ব্যাপক ক্ষতি; বিশৃঙ্খলা",
+          "ex": "Rain played havoc with the Test match."
+        },
+        {
+          "w": "relegation",
+          "pos": "n.",
+          "m": "নিম্ন বিভাগে অবনমন",
+          "ex": "The team moved clear of relegation danger."
+        },
+        {
+          "w": "pilot",
+          "pos": "adj.",
+          "m": "পরীক্ষামূলক",
+          "ex": "A pilot project will introduce e-health cards."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "words": [
+        {
+          "w": "memorial",
+          "pos": "n.",
+          "m": "স্মরণসভা; স্মৃতিসৌধ",
+          "ex": "A memorial will be held on Monday."
+        },
+        {
+          "w": "barricade",
+          "pos": "n.",
+          "m": "ব্যারিকেড; প্রতিবন্ধক",
+          "ex": "She stood beside an iron barricade."
+        },
+        {
+          "w": "entourage",
+          "pos": "n.",
+          "m": "সঙ্গীদল; অনুচরবৃন্দ",
+          "ex": "Her entourage walked back with her."
+        },
+        {
+          "w": "deposed",
+          "pos": "adj.",
+          "m": "ক্ষমতাচ্যুত",
+          "ex": "The deposed leader appeared at the border."
+        },
+        {
+          "w": "ousted",
+          "pos": "adj.",
+          "m": "উৎখাত হওয়া; ক্ষমতাচ্যুত",
+          "ex": "The ousted prime minister turned back."
+        },
+        {
+          "w": "infiltrate",
+          "pos": "v.",
+          "m": "অনুপ্রবেশ করা",
+          "ex": "No one could infiltrate through the border."
+        },
+        {
+          "w": "staged",
+          "pos": "adj.",
+          "m": "সাজানো; মঞ্চস্থ",
+          "ex": "Officials called it a staged drama."
+        },
+        {
+          "w": "curbs",
+          "pos": "n.",
+          "m": "বিধিনিষেধ; নিয়ন্ত্রণ",
+          "ex": "No curbs were imposed on her activities."
+        },
+        {
+          "w": "voluntarily",
+          "pos": "adv.",
+          "m": "স্বেচ্ছায়",
+          "ex": "She wanted to return voluntarily."
+        },
+        {
+          "w": "convoy",
+          "pos": "n.",
+          "m": "যানবহর; সশস্ত্র পাহারায় যাত্রীদল",
+          "ex": "The convoy was stopped near a bridge."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "words": [
+        {
+          "w": "summon",
+          "pos": "v.",
+          "m": "তলব করা; ডেকে পাঠানো",
+          "ex": "Dhaka summoned the Indian high commissioner."
+        },
+        {
+          "w": "envoy",
+          "pos": "n.",
+          "m": "দূত; রাষ্ট্রদূত",
+          "ex": "The envoy was called to the state guesthouse."
+        },
+        {
+          "w": "facilitate",
+          "pos": "v.",
+          "m": "সহজ করা; সহায়তা করা",
+          "ex": "Resources were allegedly used to facilitate her visit."
+        },
+        {
+          "w": "allegation",
+          "pos": "n.",
+          "m": "অভিযোগ",
+          "ex": "India rejected the allegations."
+        },
+        {
+          "w": "assurance",
+          "pos": "n.",
+          "m": "আশ্বাস; নিশ্চয়তা",
+          "ex": "Dhaka sought an assurance against a repeat."
+        },
+        {
+          "w": "gazette",
+          "pos": "n.",
+          "m": "সরকারি গেজেট; বিজ্ঞপ্তি",
+          "ex": "The wage was announced through a gazette."
+        },
+        {
+          "w": "retrospectively",
+          "pos": "adv.",
+          "m": "পূর্ববর্তী তারিখ থেকে কার্যকরভাবে",
+          "ex": "The wage took effect retrospectively from December."
+        },
+        {
+          "w": "ancestral",
+          "pos": "adj.",
+          "m": "পৈতৃক; বংশগত",
+          "ex": "The body reached his ancestral home."
+        },
+        {
+          "w": "slain",
+          "pos": "adj.",
+          "m": "নিহত",
+          "ex": "The slain officer was taken to his village."
+        },
+        {
+          "w": "baseless",
+          "pos": "adj.",
+          "m": "ভিত্তিহীন",
+          "ex": "The ministry called the allegations baseless."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "words": [
+        {
+          "w": "underprivileged",
+          "pos": "adj.",
+          "m": "সুবিধাবঞ্চিত",
+          "ex": "He spent the day with underprivileged people."
+        },
+        {
+          "w": "redeem",
+          "pos": "v.",
+          "m": "পরিশোধ করে ফেরত নেওয়া; মুক্ত করা",
+          "ex": "The government redeemed its first sukuk."
+        },
+        {
+          "w": "sukuk",
+          "pos": "n.",
+          "m": "ইসলামি বন্ড",
+          "ex": "The sukuk financed thousands of classrooms."
+        },
+        {
+          "w": "pavilion",
+          "pos": "n.",
+          "m": "প্রদর্শনী কক্ষ; প্যাভিলিয়ন",
+          "ex": "The fair has hundreds of pavilions and stalls."
+        },
+        {
+          "w": "exhibitor",
+          "pos": "n.",
+          "m": "প্রদর্শক",
+          "ex": "Foreign exhibitors will join the trade fair."
+        },
+        {
+          "w": "stipend",
+          "pos": "n.",
+          "m": "উপবৃত্তি; ভাতা",
+          "ex": "Students received education stipends."
+        },
+        {
+          "w": "beneficiary",
+          "pos": "n.",
+          "m": "সুবিধাভোগী",
+          "ex": "Millions of beneficiaries will get the stipend."
+        },
+        {
+          "w": "dropout",
+          "pos": "n.",
+          "m": "ঝরে পড়া শিক্ষার্থী",
+          "ex": "The programme aims to prevent dropout."
+        },
+        {
+          "w": "mandatory",
+          "pos": "adj.",
+          "m": "বাধ্যতামূলক",
+          "ex": "Certification will be mandatory for batteries."
+        },
+        {
+          "w": "certification",
+          "pos": "n.",
+          "m": "প্রত্যয়ন; সনদ প্রদান",
+          "ex": "BSTI will require certification for rice cookers."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "words": [
+        {
+          "w": "taxpayer",
+          "pos": "n.",
+          "m": "করদাতা",
+          "ex": "Individual taxpayers got one more month."
+        },
+        {
+          "w": "acknowledgement",
+          "pos": "n.",
+          "m": "প্রাপ্তিস্বীকার; স্বীকৃতিপত্র",
+          "ex": "Keep the acknowledgement slip safely."
+        },
+        {
+          "w": "depositor",
+          "pos": "n.",
+          "m": "আমানতকারী",
+          "ex": "Each depositor will get up to two lakh taka."
+        },
+        {
+          "w": "settlement",
+          "pos": "n.",
+          "m": "নিষ্পত্তি; মীমাংসা",
+          "ex": "Share settlement will take one working day."
+        },
+        {
+          "w": "undeclared",
+          "pos": "adj.",
+          "m": "অঘোষিত",
+          "ex": "Up to ten thousand dollars can enter undeclared."
+        },
+        {
+          "w": "projection",
+          "pos": "n.",
+          "m": "প্রক্ষেপণ; পূর্বাভাস",
+          "ex": "The projection shows higher reserves by 2029."
+        },
+        {
+          "w": "saboteur",
+          "pos": "n.",
+          "m": "নাশকতাকারী",
+          "ex": "Police launched a drive against suspected saboteurs."
+        },
+        {
+          "w": "irrelevant",
+          "pos": "adj.",
+          "m": "অপ্রাসঙ্গিক",
+          "ex": "He called her politically irrelevant."
+        },
+        {
+          "w": "lawful",
+          "pos": "adj.",
+          "m": "বৈধ; আইনসম্মত",
+          "ex": "Extradition is the only lawful way."
+        },
+        {
+          "w": "momentum",
+          "pos": "n.",
+          "m": "গতি; ভরবেগ",
+          "ex": "The economy still lacks momentum."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "words": [
+        {
+          "w": "subdued",
+          "pos": "adj.",
+          "m": "মন্থর; নিস্তেজ",
+          "ex": "Lenders forecast subdued growth."
+        },
+        {
+          "w": "fragile",
+          "pos": "adj.",
+          "m": "ভঙ্গুর; নাজুক",
+          "ex": "Near-term recovery is likely to be fragile."
+        },
+        {
+          "w": "stimulus",
+          "pos": "n.",
+          "m": "প্রণোদনা",
+          "ex": "The stimulus package may boost investment."
+        },
+        {
+          "w": "disbursed",
+          "pos": "adj.",
+          "m": "বিতরণ করা হয়েছে এমন",
+          "ex": "Half the package had been disbursed."
+        },
+        {
+          "w": "deficit",
+          "pos": "n.",
+          "m": "ঘাটতি",
+          "ex": "The balance of payments showed a deficit."
+        },
+        {
+          "w": "courtesy",
+          "pos": "n.",
+          "m": "সৌজন্য",
+          "ex": "The ambassador paid a courtesy call."
+        },
+        {
+          "w": "appreciation",
+          "pos": "n.",
+          "m": "কৃতজ্ঞতা; মূল্যায়ন",
+          "ex": "He expressed appreciation for the leadership."
+        },
+        {
+          "w": "destabilising",
+          "pos": "adj.",
+          "m": "অস্থিতিশীল করে এমন",
+          "ex": "No territory should be used for destabilising activities."
+        },
+        {
+          "w": "divisive",
+          "pos": "adj.",
+          "m": "বিভেদ সৃষ্টিকারী",
+          "ex": "The charter has emerged as divisive."
+        },
+        {
+          "w": "inaugurate",
+          "pos": "v.",
+          "m": "উদ্বোধন করা",
+          "ex": "The president will inaugurate the trade fair."
+        }
+      ]
     }
   ]
 }
