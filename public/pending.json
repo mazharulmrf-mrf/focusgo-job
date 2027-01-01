@@ -1459,5 +1459,39 @@
     "summary": null,
     "source": "collection",
     "priority": 2
+  },
+  {
+    "id": "b907db75b371",
+    "org": "BD Govt Job (সংকলন)",
+    "title": "সকল মেডিক্যাল কলেজ ও হাসপাতাল নিয়োগ বিজ্ঞপ্তি ২০২৭ – Medical College and Hospital Job Circular 2027",
+    "positions": "91+",
+    "posted": "2027-01-01",
+    "startDate": "2027-01-01",
+    "deadline": null,
+    "eligibility": null,
+    "applyMode": null,
+    "applyUrl": "https://bdgovtjob.net/medical-college-and-hospital-job-circular/",
+    "pdfUrl": null,
+    "sourceUrl": "https://bdgovtjob.net/medical-college-and-hospital-job-circular/",
+    "summary": null,
+    "source": "collection",
+    "priority": 2
+  },
+  {
+    "id": "f27a9a82414d",
+    "org": "BD Govt Job (সংকলন)",
+    "title": "সকল মাদ্রাসা ও মসজিদ নিয়োগ বিজ্ঞপ্তি ২০২৭ – Madrasa and Mosque Job Circular 2027",
+    "positions": "12",
+    "posted": "2027-01-01",
+    "startDate": "2026-12-24",
+    "deadline": null,
+    "eligibility": null,
+    "applyMode": null,
+    "applyUrl": "https://bdgovtjob.net/madrasa-and-mosque-job-circular/",
+    "pdfUrl": null,
+    "sourceUrl": "https://bdgovtjob.net/madrasa-and-mosque-job-circular/",
+    "summary": null,
+    "source": "collection",
+    "priority": 2
   }
 ]
