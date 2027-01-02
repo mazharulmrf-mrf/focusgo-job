@@ -1493,5 +1493,39 @@
     "summary": null,
     "source": "collection",
     "priority": 2
+  },
+  {
+    "id": "32cb6bfb3139",
+    "org": "BD Govt Job (সংকলন)",
+    "title": "অক্সফাম বাংলাদেশ নিয়োগ বিজ্ঞপ্তি ২০২৭ – Oxfam Bangladesh Job Circular 2027",
+    "positions": "4+",
+    "posted": "2027-01-02",
+    "startDate": "2027-01-02",
+    "deadline": null,
+    "eligibility": null,
+    "applyMode": null,
+    "applyUrl": "https://bdgovtjob.net/oxfam-job-circular/",
+    "pdfUrl": null,
+    "sourceUrl": "https://bdgovtjob.net/oxfam-job-circular/",
+    "summary": null,
+    "source": "collection",
+    "priority": 2
+  },
+  {
+    "id": "f6877f456a1c",
+    "org": "BD Govt Job (সংকলন)",
+    "title": "সেভ দ্য চিলড্রেন নিয়োগ বিজ্ঞপ্তি ২০২৭ – Save The Children Job Circular 2027",
+    "positions": "3",
+    "posted": "2027-01-02",
+    "startDate": "2027-01-02",
+    "deadline": null,
+    "eligibility": null,
+    "applyMode": null,
+    "applyUrl": "https://bdgovtjob.net/save-the-children-ngo-job-circular/",
+    "pdfUrl": null,
+    "sourceUrl": "https://bdgovtjob.net/save-the-children-ngo-job-circular/",
+    "summary": null,
+    "source": "collection",
+    "priority": 2
   }
 ]
