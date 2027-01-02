@@ -1,830 +1,830 @@
 {
-  "days": [
+ "days": [
+  {
+   "date": "2027-01-08",
+   "items": [
     {
-      "date": "2027-01-01",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "A new year does not change a country by itself; it only offers a clean page. What matters is whether institutions learn from the errors of the year that has passed. For an examinee, the same rule applies with greater force. A resolution without a daily routine is merely a wish dressed as a plan.",
-          "model": "নতুন বছর নিজে থেকে কোনো দেশকে বদলে দেয় না; এটি কেবল একটি পরিষ্কার পৃষ্ঠা উপহার দেয়। আসল কথা হলো, প্রতিষ্ঠানগুলো গত বছরের ভুল থেকে শিক্ষা নেয় কি না। একজন পরীক্ষার্থীর ক্ষেত্রে একই নিয়ম আরও জোরালোভাবে প্রযোজ্য। দৈনিক রুটিন ছাড়া সংকল্প হলো পরিকল্পনার ছদ্মবেশে একটি ইচ্ছা মাত্র।",
-          "vocab": [
-            {
-              "w": "clean page",
-              "m": "পরিষ্কার পৃষ্ঠা"
-            },
-            {
-              "w": "institution",
-              "m": "প্রতিষ্ঠান"
-            },
-            {
-              "w": "examinee",
-              "m": "পরীক্ষার্থী"
-            },
-            {
-              "w": "resolution",
-              "m": "সংকল্প"
-            },
-            {
-              "w": "dressed as",
-              "m": "ছদ্মবেশে"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "সরকারি সেবা ডিজিটাল হলেই নাগরিকের ভোগান্তি শেষ হয় না। সেবাটি সহজ ভাষায়, কম ধাপে এবং মোবাইলেই পাওয়া গেলে তবেই মানুষ অফিসের দ্বারে দ্বারে ঘোরা থেকে মুক্তি পায়। পাশাপাশি যাঁরা প্রযুক্তিতে অভ্যস্ত নন, তাঁদের জন্য সহায়তা কেন্দ্র থাকা জরুরি। নইলে ডিজিটাল ব্যবস্থা নতুন এক বৈষম্য তৈরি করে।",
-          "model": "Public services do not end citizens' suffering merely by going digital. People are freed from running from office to office only when a service is available on a mobile phone, in simple language and in few steps. At the same time, help centres are essential for those who are not used to technology. Otherwise, a digital system creates a new inequality.",
-          "vocab": [
-            {
-              "w": "ভোগান্তি",
-              "m": "suffering / hassle"
-            },
-            {
-              "w": "দ্বারে দ্বারে ঘোরা",
-              "m": "running from office to office"
-            },
-            {
-              "w": "অভ্যস্ত",
-              "m": "used to"
-            },
-            {
-              "w": "সহায়তা কেন্দ্র",
-              "m": "help centre"
-            },
-            {
-              "w": "বৈষম্য",
-              "m": "inequality"
-            }
-          ]
-        }
-      ]
+     "dir": "en2bn",
+     "passage": "A library is more than a room full of books; it is a place where a poor student and a rich one sit as equals. Knowledge kept behind a price becomes a privilege, but knowledge shared becomes a public good. Every upazila deserves such a room, open late and free of fear. A nation that reads together argues better and dreams larger.",
+     "model": "গ্রন্থাগার বইভরা একটি ঘরের চেয়ে বেশি কিছু; এটি এমন একটি জায়গা যেখানে গরিব ও ধনী শিক্ষার্থী সমান হয়ে বসে। দামের আড়ালে রাখা জ্ঞান বিশেষ সুবিধা হয়ে যায়, কিন্তু ভাগ করা জ্ঞান হয় জনসম্পদ। প্রতিটি উপজেলার এমন একটি ঘর প্রাপ্য, যা দেরি পর্যন্ত খোলা থাকবে এবং ভয়মুক্ত হবে। যে জাতি একসঙ্গে পড়ে, সে ভালোভাবে তর্ক করে এবং বড় স্বপ্ন দেখে।",
+     "vocab": [
+      {
+       "w": "as equals",
+       "m": "সমান হয়ে"
+      },
+      {
+       "w": "privilege",
+       "m": "বিশেষ সুবিধা"
+      },
+      {
+       "w": "public good",
+       "m": "জনসম্পদ"
+      },
+      {
+       "w": "free of fear",
+       "m": "ভয়মুক্ত"
+      },
+      {
+       "w": "argues better",
+       "m": "ভালোভাবে তর্ক করে"
+      }
+     ]
     },
     {
-      "date": "2026-12-31",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "Inflation hurts the poor first because food takes the largest share of their income. When prices rise faster than wages, a family quietly cuts protein, medicine and schooling before it cuts anything else. That is why controlling inflation is not only an economic target. It is also a measure of how fairly a society protects its weakest members.",
-          "model": "মূল্যস্ফীতি গরিবকে সবার আগে আঘাত করে, কারণ তাদের আয়ের সবচেয়ে বড় অংশ যায় খাবারে। দাম মজুরির চেয়ে দ্রুত বাড়লে একটি পরিবার অন্য কিছুর আগে নীরবে প্রোটিন, ওষুধ ও পড়াশোনা কমিয়ে দেয়। তাই মূল্যস্ফীতি নিয়ন্ত্রণ শুধু অর্থনৈতিক লক্ষ্য নয়। সমাজ তার দুর্বলতম সদস্যদের কতটা ন্যায্যভাবে রক্ষা করে, তারও একটি মাপকাঠি এটি।",
-          "vocab": [
-            {
-              "w": "inflation",
-              "m": "মূল্যস্ফীতি"
-            },
-            {
-              "w": "share of income",
-              "m": "আয়ের অংশ"
-            },
-            {
-              "w": "wages",
-              "m": "মজুরি"
-            },
-            {
-              "w": "quietly cuts",
-              "m": "নীরবে কমিয়ে দেয়"
-            },
-            {
-              "w": "measure",
-              "m": "মাপকাঠি"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "ব্যাংক খাতে আস্থা একদিনে তৈরি হয় না, কিন্তু একদিনেই ভেঙে যেতে পারে। আমানতকারীর টাকা নিরাপদ না থাকলে মানুষ সঞ্চয় থেকে মুখ ফিরিয়ে নেয়। তখন বিনিয়োগের জন্য দীর্ঘমেয়াদি অর্থের জোগান কমে যায়। তাই খেলাপি ঋণ কমানো ও স্বচ্ছ হিসাব প্রকাশ ব্যাংক সংস্কারের প্রথম শর্ত।",
-          "model": "Trust in the banking sector is not built in a day, but it can break in a day. If depositors' money is not safe, people turn away from saving. The supply of long-term funds for investment then shrinks. Reducing default loans and publishing transparent accounts are therefore the first conditions of banking reform.",
-          "vocab": [
-            {
-              "w": "আস্থা",
-              "m": "trust"
-            },
-            {
-              "w": "আমানতকারী",
-              "m": "depositor"
-            },
-            {
-              "w": "সঞ্চয়",
-              "m": "saving"
-            },
-            {
-              "w": "খেলাপি ঋণ",
-              "m": "default loan"
-            },
-            {
-              "w": "স্বচ্ছ হিসাব",
-              "m": "transparent accounts"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "A river is not merely a channel of water; it is a road, a fishery and a source of fertile silt. When rivers are encroached upon, navigation shrinks and floods become more destructive. Protecting a river therefore means protecting livelihoods far beyond its banks. Development that strangles a river eventually strangles itself.",
-          "model": "নদী কেবল পানির খাল নয়; এটি একটি সড়ক, মৎস্যক্ষেত্র এবং উর্বর পলির উৎস। নদী দখল হয়ে গেলে নৌচলাচল সংকুচিত হয় এবং বন্যা আরও ধ্বংসাত্মক হয়ে ওঠে। তাই নদী রক্ষা মানে তার তীরের অনেক দূরের জীবিকাও রক্ষা করা। যে উন্নয়ন নদীকে শ্বাসরোধ করে, শেষ পর্যন্ত তা নিজেকেই শ্বাসরোধ করে।",
-          "vocab": [
-            {
-              "w": "channel",
-              "m": "খাল / প্রবাহপথ"
-            },
-            {
-              "w": "fertile silt",
-              "m": "উর্বর পলি"
-            },
-            {
-              "w": "encroached upon",
-              "m": "দখল হয়ে যাওয়া"
-            },
-            {
-              "w": "navigation",
-              "m": "নৌচলাচল"
-            },
-            {
-              "w": "strangles",
-              "m": "শ্বাসরোধ করে"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "জলবায়ু পরিবর্তনের অভিঘাত বাংলাদেশে সবচেয়ে বেশি টের পান উপকূলের মানুষ। লবণাক্ত পানি জমিতে ঢুকলে ধানের ফলন কমে, খাবার পানির সংকট বাড়ে। বাঁধ মেরামতের পাশাপাশি লবণসহিষ্ণু জাত ও বৃষ্টির পানি সংরক্ষণ এখন জরুরি। অভিযোজনকে ব্যয় নয়, ভবিষ্যতের বিনিয়োগ হিসেবে দেখতে হবে।",
-          "model": "Coastal people feel the impact of climate change most in Bangladesh. When saline water enters the land, rice yields fall and the crisis of drinking water deepens. Alongside repairing embankments, salt-tolerant varieties and rainwater harvesting are now urgent. Adaptation must be seen not as an expense but as an investment in the future.",
-          "vocab": [
-            {
-              "w": "অভিঘাত",
-              "m": "impact"
-            },
-            {
-              "w": "লবণাক্ত",
-              "m": "saline"
-            },
-            {
-              "w": "ফলন",
-              "m": "yield"
-            },
-            {
-              "w": "লবণসহিষ্ণু জাত",
-              "m": "salt-tolerant variety"
-            },
-            {
-              "w": "অভিযোজন",
-              "m": "adaptation"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "Good governance begins with a simple habit: decisions must leave a written trail. When files move without reasons recorded, discretion quietly turns into favour. Citizens cannot question what they cannot see. Transparency is therefore not a courtesy of the state; it is a safeguard of the republic.",
-          "model": "সুশাসন শুরু হয় একটি সহজ অভ্যাস দিয়ে: সিদ্ধান্তের লিখিত চিহ্ন থাকতে হবে। কারণ লিপিবদ্ধ না করে নথি চললে বিবেচনামূলক ক্ষমতা নীরবে অনুগ্রহে রূপ নেয়। নাগরিক যা দেখতে পান না, তা নিয়ে প্রশ্নও তুলতে পারেন না। তাই স্বচ্ছতা রাষ্ট্রের সৌজন্য নয়; এটি প্রজাতন্ত্রের একটি সুরক্ষা।",
-          "vocab": [
-            {
-              "w": "governance",
-              "m": "শাসন / সুশাসন"
-            },
-            {
-              "w": "written trail",
-              "m": "লিখিত চিহ্ন"
-            },
-            {
-              "w": "discretion",
-              "m": "বিবেচনামূলক ক্ষমতা"
-            },
-            {
-              "w": "favour",
-              "m": "অনুগ্রহ"
-            },
-            {
-              "w": "safeguard",
-              "m": "সুরক্ষা"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "প্রাথমিক শিক্ষায় ঝরে পড়া কমাতে শুধু ভর্তি বাড়ালেই চলবে না। শিশু কেন স্কুল ছাড়ে, সেই কারণ খুঁজতে হবে—দারিদ্র্য, দূরত্ব, নাকি পাঠ বুঝতে না পারা। শিক্ষকের প্রশিক্ষণ ও মায়ের সচেতনতা একসঙ্গে কাজ করলে ফল মেলে। শিক্ষা শেষ পর্যন্ত একটি সামাজিক চুক্তি।",
-          "model": "To reduce dropout in primary education, merely increasing enrolment will not do. We must find why a child leaves school — poverty, distance, or failure to understand the lessons. Results come when teacher training and mothers' awareness work together. Education is, in the end, a social contract.",
-          "vocab": [
-            {
-              "w": "ঝরে পড়া",
-              "m": "dropout"
-            },
-            {
-              "w": "ভর্তি",
-              "m": "enrolment"
-            },
-            {
-              "w": "সচেতনতা",
-              "m": "awareness"
-            },
-            {
-              "w": "সামাজিক চুক্তি",
-              "m": "social contract"
-            },
-            {
-              "w": "কারণ খোঁজা",
-              "m": "to find the reason"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "Artificial intelligence can draft, summarise and translate at remarkable speed, but speed is not judgement. A machine does not know which fact matters to a village, a court or a patient. Human beings must therefore remain answerable for the final decision. Technology should widen our reach, not replace our responsibility.",
-          "model": "কৃত্রিম বুদ্ধিমত্তা অসাধারণ গতিতে খসড়া তৈরি, সারসংক্ষেপ ও অনুবাদ করতে পারে, কিন্তু গতি বিচারবোধ নয়। একটি গ্রাম, আদালত বা রোগীর কাছে কোন তথ্যটি গুরুত্বপূর্ণ, যন্ত্র তা জানে না। তাই চূড়ান্ত সিদ্ধান্তের জন্য মানুষকেই জবাবদিহি করতে হবে। প্রযুক্তির কাজ আমাদের নাগাল বাড়ানো, দায়িত্বের বিকল্প হওয়া নয়।",
-          "vocab": [
-            {
-              "w": "draft",
-              "m": "খসড়া তৈরি করা"
-            },
-            {
-              "w": "summarise",
-              "m": "সারসংক্ষেপ করা"
-            },
-            {
-              "w": "judgement",
-              "m": "বিচারবোধ"
-            },
-            {
-              "w": "answerable",
-              "m": "জবাবদিহি করতে হয় এমন"
-            },
-            {
-              "w": "widen our reach",
-              "m": "নাগাল বাড়ানো"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "রপ্তানি বাড়াতে শুধু তৈরি পোশাকের ওপর নির্ভরতা ঝুঁকিপূর্ণ। ওষুধ, চামড়াজাত পণ্য ও তথ্যপ্রযুক্তি সেবায় বাংলাদেশের সম্ভাবনা বাড়ছে। তবে নতুন বাজারে ঢুকতে মান নিয়ন্ত্রণ ও সময়মতো সরবরাহ অপরিহার্য। বৈচিত্র্যই রপ্তানি খাতের টেকসই পথ।",
-          "model": "Depending only on ready-made garments to raise exports is risky. Bangladesh's potential is growing in pharmaceuticals, leather goods and information-technology services. But to enter new markets, quality control and timely delivery are indispensable. Diversification is the sustainable path for the export sector.",
-          "vocab": [
-            {
-              "w": "নির্ভরতা",
-              "m": "dependence"
-            },
-            {
-              "w": "চামড়াজাত পণ্য",
-              "m": "leather goods"
-            },
-            {
-              "w": "মান নিয়ন্ত্রণ",
-              "m": "quality control"
-            },
-            {
-              "w": "অপরিহার্য",
-              "m": "indispensable"
-            },
-            {
-              "w": "বৈচিত্র্য",
-              "m": "diversification"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "Public health succeeds quietly. A vaccinated child, a clean tube-well and a mother who reaches a clinic in time rarely make headlines. Yet these small victories decide whether a nation grows up healthy. Prevention is cheaper than cure, and far kinder.",
-          "model": "জনস্বাস্থ্য নীরবে সফল হয়। টিকা পাওয়া শিশু, পরিষ্কার নলকূপ এবং সময়মতো ক্লিনিকে পৌঁছানো মা খুব কমই শিরোনাম হন। তবু এই ছোট ছোট জয়ই ঠিক করে দেয় একটি জাতি সুস্থভাবে বড় হবে কি না। প্রতিরোধ চিকিৎসার চেয়ে সস্তা, এবং অনেক বেশি মানবিক।",
-          "vocab": [
-            {
-              "w": "public health",
-              "m": "জনস্বাস্থ্য"
-            },
-            {
-              "w": "vaccinated",
-              "m": "টিকা পাওয়া"
-            },
-            {
-              "w": "headlines",
-              "m": "শিরোনাম"
-            },
-            {
-              "w": "prevention",
-              "m": "প্রতিরোধ"
-            },
-            {
-              "w": "cure",
-              "m": "চিকিৎসা / আরোগ্য"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "কৃষিতে যন্ত্রের ব্যবহার বাড়লে উৎপাদন খরচ কমে, কিন্তু ছোট কৃষকের পক্ষে যন্ত্র কেনা কঠিন। ভাড়াভিত্তিক সেবা ও সমবায়ের মাধ্যমে এই বাধা দূর করা যায়। একই সঙ্গে মাটির স্বাস্থ্য রক্ষায় জৈব সারের ব্যবহার বাড়াতে হবে। আধুনিক কৃষি মানে শুধু যন্ত্র নয়, জ্ঞানও।",
-          "model": "Greater use of machinery in agriculture lowers production costs, but buying machines is hard for small farmers. This barrier can be removed through rental services and cooperatives. At the same time, the use of organic fertiliser must increase to protect soil health. Modern agriculture means not only machines, but knowledge as well.",
-          "vocab": [
-            {
-              "w": "উৎপাদন খরচ",
-              "m": "production cost"
-            },
-            {
-              "w": "ভাড়াভিত্তিক সেবা",
-              "m": "rental service"
-            },
-            {
-              "w": "সমবায়",
-              "m": "cooperative"
-            },
-            {
-              "w": "জৈব সার",
-              "m": "organic fertiliser"
-            },
-            {
-              "w": "মাটির স্বাস্থ্য",
-              "m": "soil health"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "A free press is often described as the fourth estate, but its real strength lies elsewhere. It forces power to explain itself in public, every single day. Mistakes by journalists deserve criticism, yet the remedy is more reporting, not less freedom. A society that fears questions eventually fears the truth.",
-          "model": "মুক্ত সংবাদমাধ্যমকে প্রায়ই চতুর্থ স্তম্ভ বলা হয়, কিন্তু এর আসল শক্তি অন্য জায়গায়। এটি ক্ষমতাকে প্রতিদিন প্রকাশ্যে নিজের ব্যাখ্যা দিতে বাধ্য করে। সাংবাদিকদের ভুল সমালোচনার যোগ্য, তবু এর প্রতিকার আরও বেশি প্রতিবেদন, কম স্বাধীনতা নয়। যে সমাজ প্রশ্নকে ভয় পায়, সে শেষ পর্যন্ত সত্যকেই ভয় পায়।",
-          "vocab": [
-            {
-              "w": "fourth estate",
-              "m": "চতুর্থ স্তম্ভ"
-            },
-            {
-              "w": "explain itself",
-              "m": "নিজের ব্যাখ্যা দেওয়া"
-            },
-            {
-              "w": "remedy",
-              "m": "প্রতিকার"
-            },
-            {
-              "w": "reporting",
-              "m": "প্রতিবেদন"
-            },
-            {
-              "w": "fears questions",
-              "m": "প্রশ্নকে ভয় পায়"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "নির্বাচন শুধু ভোটের দিনের আয়োজন নয়, এটি আস্থার পরীক্ষা। ভোটার তালিকা নির্ভুল হলে, প্রচারে সমান সুযোগ থাকলে এবং ফলাফল স্বচ্ছভাবে ঘোষিত হলে সেই আস্থা গড়ে ওঠে। পরাজিত পক্ষ ফল মেনে নিলে গণতন্ত্র শক্তিশালী হয়। তাই নির্বাচন কমিশনের নিরপেক্ষতাই সবচেয়ে বড় সম্পদ।",
-          "model": "An election is not merely an arrangement for polling day; it is a test of trust. That trust is built when the voter list is accurate, campaigning offers equal opportunity, and results are declared transparently. Democracy grows stronger when the losing side accepts the result. The Election Commission's neutrality is therefore its greatest asset.",
-          "vocab": [
-            {
-              "w": "আস্থার পরীক্ষা",
-              "m": "test of trust"
-            },
-            {
-              "w": "ভোটার তালিকা",
-              "m": "voter list"
-            },
-            {
-              "w": "নির্ভুল",
-              "m": "accurate"
-            },
-            {
-              "w": "নিরপেক্ষতা",
-              "m": "neutrality"
-            },
-            {
-              "w": "সম্পদ",
-              "m": "asset"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "A library is more than a room of books; it is where a society keeps its memory and trains its judgement. For job seekers, the hours spent among reference books and newspapers quietly compound into confidence. Digital resources have widened the doorway, yet they have not replaced the discipline of sustained reading. Nations that read deeply tend, in time, to decide wisely.",
-          "model": "গ্রন্থাগার বইয়ের ঘরের চেয়ে বেশি কিছু; এটি সেই জায়গা যেখানে সমাজ তার স্মৃতি রাখে ও বিচারবোধ গড়ে তোলে। চাকরিপ্রার্থীদের জন্য রেফারেন্স বই ও সংবাদপত্রের মধ্যে কাটানো ঘণ্টাগুলো নীরবে আত্মবিশ্বাসে রূপ নেয়। ডিজিটাল সম্পদ দরজা প্রশস্ত করেছে, তবু দীর্ঘক্ষণ মনোযোগী পাঠের শৃঙ্খলার বিকল্প হয়নি। যে জাতি গভীরভাবে পড়ে, সময়ের সঙ্গে সে বিচক্ষণ সিদ্ধান্ত নিতে শেখে।",
-          "vocab": [
-            {
-              "w": "memory",
-              "m": "স্মৃতি"
-            },
-            {
-              "w": "compound into confidence",
-              "m": "আত্মবিশ্বাসে রূপ নেওয়া"
-            },
-            {
-              "w": "sustained reading",
-              "m": "মনোযোগী পাঠ"
-            },
-            {
-              "w": "discipline",
-              "m": "শৃঙ্খলা"
-            },
-            {
-              "w": "decide wisely",
-              "m": "বিচক্ষণ সিদ্ধান্ত নেওয়া"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "খেলাধুলায় সাফল্য জাতীয় মনোবল বাড়ায়, কিন্তু টেকসই সাফল্যের ভিত্তি হলো তৃণমূলের কাঠামো। স্কুল ও জেলাপর্যায়ে নিয়মিত প্রতিযোগিতা না হলে প্রতিভা হারিয়ে যায়। নতুন ঘরোয়া টুর্নামেন্টগুলো তরুণ খেলোয়াড়দের জন্য মঞ্চ তৈরি করতে পারে। তবে মঞ্চের পাশাপাশি চাই প্রশিক্ষণ, পুষ্টি ও আর্থিক নিরাপত্তা।",
-          "model": "Success in sport lifts national morale, but the foundation of lasting success is grassroots structure. Without regular competition at school and district level, talent is lost. New domestic tournaments can create a stage for young players. Yet alongside the stage, they need coaching, nutrition and financial security.",
-          "vocab": [
-            {
-              "w": "মনোবল",
-              "m": "morale"
-            },
-            {
-              "w": "তৃণমূল",
-              "m": "grassroots"
-            },
-            {
-              "w": "ঘরোয়া টুর্নামেন্ট",
-              "m": "domestic tournament"
-            },
-            {
-              "w": "পুষ্টি",
-              "m": "nutrition"
-            },
-            {
-              "w": "আর্থিক নিরাপত্তা",
-              "m": "financial security"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "Artificial intelligence is entering the examination hall, the newsroom and the bank counter at once. Used wisely, it can widen access to quality learning for students far from the capital. Used carelessly, it can spread error with impressive confidence and erode the habit of independent thought. The task for institutions is neither to worship the tool nor to ban it, but to teach judgement alongside its use.",
-          "model": "কৃত্রিম বুদ্ধিমত্তা একই সঙ্গে পরীক্ষার হল, সংবাদকক্ষ ও ব্যাংকের কাউন্টারে ঢুকছে। বুদ্ধিমত্তার সঙ্গে ব্যবহার করলে এটি রাজধানী থেকে দূরের শিক্ষার্থীদের জন্য মানসম্মত শিক্ষার সুযোগ বাড়াতে পারে। অসতর্কভাবে ব্যবহার করলে এটি চমকপ্রদ আত্মবিশ্বাসে ভুল ছড়াতে ও স্বাধীন চিন্তার অভ্যাস ক্ষয় করতে পারে। প্রতিষ্ঠানগুলোর কাজ যন্ত্রটিকে পূজা করাও নয়, নিষিদ্ধ করাও নয়—এর ব্যবহারের পাশাপাশি বিচারবোধ শেখানো।",
-          "vocab": [
-            {
-              "w": "artificial intelligence",
-              "m": "কৃত্রিম বুদ্ধিমত্তা"
-            },
-            {
-              "w": "widen access",
-              "m": "সুযোগ বাড়ানো"
-            },
-            {
-              "w": "erode",
-              "m": "ক্ষয় করা"
-            },
-            {
-              "w": "independent thought",
-              "m": "স্বাধীন চিন্তা"
-            },
-            {
-              "w": "judgement",
-              "m": "বিচারবোধ"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "পর্যটন খাতে বাংলাদেশের সম্ভাবনা বিশাল, কিন্তু অবকাঠামো ও প্রচারণায় ঘাটতি স্পষ্ট। সুন্দরবন থেকে সেন্ট মার্টিন পর্যন্ত প্রাকৃতিক সৌন্দর্যের কমতি নেই। প্রয়োজন নিরাপত্তা, পরিচ্ছন্নতা ও আন্তর্জাতিক মানের সেবা। পরিবেশ ধ্বংস করে পর্যটন বাড়ালে স্বল্পমেয়াদে আয় এলেও দীর্ঘমেয়াদে সম্পদই হারিয়ে যাবে।",
-          "model": "Bangladesh's tourism potential is immense, but gaps in infrastructure and promotion are evident. From the Sundarbans to Saint Martin, there is no shortage of natural beauty. What is needed is security, cleanliness and service of international standard. Expanding tourism by destroying the environment may bring short-term income, but in the long run the asset itself will be lost.",
-          "vocab": [
-            {
-              "w": "সম্ভাবনা",
-              "m": "potential"
-            },
-            {
-              "w": "প্রচারণা",
-              "m": "promotion"
-            },
-            {
-              "w": "পরিচ্ছন্নতা",
-              "m": "cleanliness"
-            },
-            {
-              "w": "স্বল্পমেয়াদে",
-              "m": "in the short term"
-            },
-            {
-              "w": "দীর্ঘমেয়াদে",
-              "m": "in the long run"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "The proposed Probashi Card recognises a simple truth: expatriates are citizens, not merely sources of foreign exchange. Linking legal remittances with healthcare, education and legal support for families could deepen trust in formal channels. Much will depend on design — simple enrolment, transparent benefits and services that actually arrive. A card that works will be remembered; a card that only promises will be forgotten.",
-          "model": "প্রস্তাবিত প্রবাসী কার্ড একটি সহজ সত্যকে স্বীকার করে: প্রবাসীরা নাগরিক, শুধু বৈদেশিক মুদ্রার উৎস নন। বৈধ পথে পাঠানো অর্থের সঙ্গে পরিবারের স্বাস্থ্য, শিক্ষা ও আইনি সহায়তা যুক্ত করলে আনুষ্ঠানিক মাধ্যমে আস্থা বাড়তে পারে। অনেক কিছু নির্ভর করবে নকশার ওপর—সহজ নিবন্ধন, স্বচ্ছ সুবিধা এবং সত্যিই পৌঁছানো সেবা। যে কার্ড কাজ করে তা মনে থাকে; যে কার্ড শুধু প্রতিশ্রুতি দেয় তা ভুলে যাওয়া হয়।",
-          "vocab": [
-            {
-              "w": "foreign exchange",
-              "m": "বৈদেশিক মুদ্রা"
-            },
-            {
-              "w": "formal channels",
-              "m": "আনুষ্ঠানিক মাধ্যম"
-            },
-            {
-              "w": "enrolment",
-              "m": "নিবন্ধন"
-            },
-            {
-              "w": "transparent benefits",
-              "m": "স্বচ্ছ সুবিধা"
-            },
-            {
-              "w": "legal support",
-              "m": "আইনি সহায়তা"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "নারী উদ্যোক্তাদের সাফল্য অর্থনীতির এক নীরব বিপ্লবের ইঙ্গিত দেয়। পুঁজির সীমাবদ্ধতা ও সামাজিক বাধা সত্ত্বেও তাঁরা রপ্তানি, প্রযুক্তি ও সৃজনশীল খাতে জায়গা করে নিচ্ছেন। ঋণের সহজলভ্যতা ও বাজারে প্রবেশের সুযোগ পেলে এই অগ্রযাত্রা আরও দ্রুত হবে। অর্থনীতির অর্ধেক জনশক্তিকে পেছনে রেখে টেকসই প্রবৃদ্ধি সম্ভব নয়।",
-          "model": "The success of women entrepreneurs signals a quiet revolution in the economy. Despite limited capital and social barriers, they are carving out space in exports, technology and the creative sector. With easier access to credit and markets, this advance will accelerate further. Sustainable growth is impossible while leaving half the workforce behind.",
-          "vocab": [
-            {
-              "w": "নীরব বিপ্লব",
-              "m": "quiet revolution"
-            },
-            {
-              "w": "পুঁজির সীমাবদ্ধতা",
-              "m": "limited capital"
-            },
-            {
-              "w": "জায়গা করে নেওয়া",
-              "m": "carve out space"
-            },
-            {
-              "w": "সহজলভ্যতা",
-              "m": "access"
-            },
-            {
-              "w": "টেকসই প্রবৃদ্ধি",
-              "m": "sustainable growth"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "Private credit growth of barely four percent tells a story of caution on both sides of the counter. Banks, burdened by bad loans, hesitate to lend; businesses, facing high interest rates, hesitate to borrow. The central bank's push towards small enterprises and retail lending is welcome, yet credit cannot be commanded into existence. Confidence, collateral reform and honest balance sheets must do the heavier work.",
-          "model": "মাত্র চার শতাংশের বেসরকারি ঋণ প্রবৃদ্ধি কাউন্টারের দুই পাশের সতর্কতার গল্প বলে। খেলাপি ঋণে ভারাক্রান্ত ব্যাংকগুলো ঋণ দিতে দ্বিধা করে; উচ্চ সুদহারের মুখে ব্যবসায়ীরা ঋণ নিতে দ্বিধা করেন। ক্ষুদ্র উদ্যোগ ও খুচরা ঋণের দিকে কেন্দ্রীয় ব্যাংকের ধাক্কা স্বাগত, তবু নির্দেশ দিয়ে ঋণ সৃষ্টি করা যায় না। আস্থা, জামানত সংস্কার ও সৎ ব্যালান্স শিটকেই ভারী কাজটি করতে হবে।",
-          "vocab": [
-            {
-              "w": "private credit growth",
-              "m": "বেসরকারি ঋণ প্রবৃদ্ধি"
-            },
-            {
-              "w": "hesitate",
-              "m": "দ্বিধা করা"
-            },
-            {
-              "w": "retail lending",
-              "m": "খুচরা ঋণ"
-            },
-            {
-              "w": "collateral reform",
-              "m": "জামানত সংস্কার"
-            },
-            {
-              "w": "balance sheet",
-              "m": "ব্যালান্স শিট"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "ডিজিটাল সেবা বিস্তারের সঙ্গে সঙ্গে সাইবার নিরাপত্তা জাতীয় অগ্রাধিকারে পরিণত হয়েছে। ব্যাংক, বিদ্যুৎ ও টেলিকম খাতে একটিমাত্র সফল হামলাই অর্থনীতিকে অচল করে দিতে পারে। সরকারের প্রস্তাবিত প্রকল্পে জেলাপর্যায়ে সুবিধা গড়ার পরিকল্পনা প্রশংসনীয়। তবে দক্ষ জনবল তৈরি না হলে যন্ত্রপাতি কেনা অর্থের অপচয় ছাড়া কিছু হবে না।",
-          "model": "With the expansion of digital services, cybersecurity has become a national priority. A single successful attack on banking, power or telecommunications could paralyse the economy. The government's proposed project, with facilities planned at district level, is commendable. But unless skilled personnel are developed, buying equipment will be nothing but a waste of money.",
-          "vocab": [
-            {
-              "w": "সাইবার নিরাপত্তা",
-              "m": "cybersecurity"
-            },
-            {
-              "w": "অচল করে দেওয়া",
-              "m": "paralyse"
-            },
-            {
-              "w": "প্রশংসনীয়",
-              "m": "commendable"
-            },
-            {
-              "w": "দক্ষ জনবল",
-              "m": "skilled personnel"
-            },
-            {
-              "w": "অপচয়",
-              "m": "waste"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "A new airport terminal can change first impressions, but it cannot by itself transform an aviation industry. The third terminal at Hazrat Shahjalal International Airport promises modern facilities and room for twenty-four million passengers a year. What travellers will judge, however, is the quality of service: immigration queues, baggage delivery and the treatment of migrant workers. Infrastructure earns admiration only when management matches its ambition.",
-          "model": "নতুন বিমানবন্দর টার্মিনাল প্রথম ধারণা বদলে দিতে পারে, কিন্তু একা একটি বিমানশিল্পকে রূপান্তর করতে পারে না। হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল আধুনিক সুবিধা ও বছরে ২ কোটি ৪০ লাখ যাত্রীর জায়গার প্রতিশ্রুতি দেয়। তবে যাত্রীরা বিচার করবেন সেবার মান দিয়ে: অভিবাসন সারি, মালপত্র পৌঁছে দেওয়া এবং প্রবাসী কর্মীদের প্রতি আচরণ। অবকাঠামো তখনই প্রশংসা পায়, যখন ব্যবস্থাপনা তার উচ্চাকাঙ্ক্ষার সমান হয়।",
-          "vocab": [
-            {
-              "w": "first impressions",
-              "m": "প্রথম ধারণা"
-            },
-            {
-              "w": "transform",
-              "m": "রূপান্তর করা"
-            },
-            {
-              "w": "immigration queues",
-              "m": "অভিবাসন সারি"
-            },
-            {
-              "w": "baggage delivery",
-              "m": "মালপত্র পৌঁছে দেওয়া"
-            },
-            {
-              "w": "ambition",
-              "m": "উচ্চাকাঙ্ক্ষা"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "কৃষিতে জলবায়ু পরিবর্তনের অভিঘাত এখন প্রতিদিনের বাস্তবতা। অনিয়মিত বৃষ্টি ও লবণাক্ততা বাড়ায় উপকূলীয় কৃষকদের ফলন কমছে, অথচ ঋণের বোঝা বাড়ছে। লবণসহিষ্ণু ধানের জাত ও সৌরসেচের মতো প্রযুক্তি আশার আলো দেখাচ্ছে। কিন্তু প্রযুক্তি পৌঁছাতে হবে প্রান্তিক কৃষকের দোরগোড়ায়, শুধু গবেষণাগারে আটকে থাকলে চলবে না।",
-          "model": "The impact of climate change on agriculture is now an everyday reality. Irregular rainfall and rising salinity are reducing yields for coastal farmers, while their debt burden grows. Technologies such as salt-tolerant rice varieties and solar irrigation offer a ray of hope. But technology must reach the doorstep of marginal farmers; it cannot remain confined to the laboratory.",
-          "vocab": [
-            {
-              "w": "অভিঘাত",
-              "m": "impact"
-            },
-            {
-              "w": "লবণাক্ততা",
-              "m": "salinity"
-            },
-            {
-              "w": "লবণসহিষ্ণু",
-              "m": "salt-tolerant"
-            },
-            {
-              "w": "প্রান্তিক কৃষক",
-              "m": "marginal farmer"
-            },
-            {
-              "w": "গবেষণাগার",
-              "m": "laboratory"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "Graduation from the least developed country category in 2029 will be both an honour and a test. Preferential market access that now shelters nearly three-quarters of Bangladesh's exports will gradually disappear. Trade agreements with the European Union and other partners are therefore not diplomatic ornaments but economic necessities. The real challenge, however, lies at home: raising productivity, diversifying exports and meeting stricter standards of compliance.",
-          "model": "২০২৯ সালে স্বল্পোন্নত দেশের তালিকা থেকে উত্তরণ হবে একই সঙ্গে সম্মান ও পরীক্ষা। বর্তমানে বাংলাদেশের প্রায় তিন-চতুর্থাংশ রপ্তানিকে আশ্রয় দেওয়া অগ্রাধিকারমূলক বাজারসুবিধা ধীরে ধীরে উঠে যাবে। তাই ইউরোপীয় ইউনিয়নসহ অন্যান্য অংশীদারের সঙ্গে বাণিজ্য চুক্তি কূটনৈতিক অলংকার নয়, অর্থনৈতিক প্রয়োজন। তবে আসল চ্যালেঞ্জ দেশের ভেতরে: উৎপাদনশীলতা বাড়ানো, রপ্তানি বৈচিত্র্যময় করা এবং কঠোর কমপ্লায়েন্স মান পূরণ করা।",
-          "vocab": [
-            {
-              "w": "graduation",
-              "m": "উত্তরণ"
-            },
-            {
-              "w": "preferential market access",
-              "m": "অগ্রাধিকারমূলক বাজারসুবিধা"
-            },
-            {
-              "w": "diplomatic ornament",
-              "m": "কূটনৈতিক অলংকার"
-            },
-            {
-              "w": "diversifying exports",
-              "m": "রপ্তানি বৈচিত্র্যময় করা"
-            },
-            {
-              "w": "compliance",
-              "m": "কমপ্লায়েন্স / মান-অনুসরণ"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "ঢাকার বায়ুদূষণ এখন জনস্বাস্থ্যের জরুরি সংকটে পরিণত হয়েছে। শীতের সকালে বায়ুমান সূচক বিপজ্জনক পর্যায়ে পৌঁছালে শিশু ও বয়স্করাই সবচেয়ে বেশি ক্ষতিগ্রস্ত হন। ইটভাটা, নির্মাণকাজের ধুলো ও যানবাহনের ধোঁয়া—তিনটি উৎসই নিয়ন্ত্রণের বাইরে রয়ে গেছে। শুধু সতর্কবার্তা দিয়ে এই সংকট মোকাবিলা করা যাবে না; প্রয়োজন কঠোর প্রয়োগ ও পরিষ্কার জ্বালানিতে বিনিয়োগ।",
-          "model": "Dhaka's air pollution has become a public-health emergency. When the air quality index reaches dangerous levels on winter mornings, children and the elderly suffer the most. Brick kilns, construction dust and vehicle emissions — all three sources remain beyond control. Warnings alone cannot confront this crisis; strict enforcement and investment in clean energy are essential.",
-          "vocab": [
-            {
-              "w": "বায়ুমান সূচক",
-              "m": "air quality index"
-            },
-            {
-              "w": "ইটভাটা",
-              "m": "brick kiln"
-            },
-            {
-              "w": "নির্গমন / ধোঁয়া",
-              "m": "emissions"
-            },
-            {
-              "w": "সতর্কবার্তা",
-              "m": "warning"
-            },
-            {
-              "w": "কঠোর প্রয়োগ",
-              "m": "strict enforcement"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "items": [
-        {
-          "dir": "en2bn",
-          "passage": "Remittances have become the quiet engine of Bangladesh's external stability. In the first five months of the fiscal year, expatriates sent home more than fourteen billion dollars, easing pressure on reserves and the exchange rate. Yet the inflow rests on a narrowing base, as overseas employment has fallen sharply amid visa restrictions and conflict in the Middle East. Policymakers therefore face a paradox: record remittances today, but fewer workers leaving to sustain them tomorrow.",
-          "model": "প্রবাসী আয় বাংলাদেশের বহিঃস্থিতিশীলতার নীরব চালিকাশক্তি হয়ে উঠেছে। অর্থবছরের প্রথম পাঁচ মাসে প্রবাসীরা ১,৪০০ কোটি ডলারের বেশি পাঠিয়েছেন, যা রিজার্ভ ও বিনিময় হারের ওপর চাপ কমিয়েছে। তবু এই প্রবাহ সংকীর্ণ ভিত্তির ওপর দাঁড়িয়ে, কারণ ভিসা বিধিনিষেধ ও মধ্যপ্রাচ্যের সংঘাতের মধ্যে বিদেশে কর্মসংস্থান তীব্রভাবে কমেছে। তাই নীতিনির্ধারকদের সামনে এক বৈপরীত্য: আজ রেকর্ড প্রবাসী আয়, কিন্তু আগামীতে তা ধরে রাখতে বিদেশগামী কর্মী কম।",
-          "vocab": [
-            {
-              "w": "external stability",
-              "m": "বহিঃস্থিতিশীলতা"
-            },
-            {
-              "w": "easing pressure",
-              "m": "চাপ কমানো"
-            },
-            {
-              "w": "narrowing base",
-              "m": "সংকীর্ণ ভিত্তি"
-            },
-            {
-              "w": "visa restrictions",
-              "m": "ভিসা বিধিনিষেধ"
-            },
-            {
-              "w": "paradox",
-              "m": "বৈপরীত্য"
-            }
-          ]
-        },
-        {
-          "dir": "bn2en",
-          "passage": "ব্যাংক খাতের আস্থা ফেরানোই এখন অর্থনৈতিক পুনরুদ্ধারের পূর্বশর্ত। খেলাপি ঋণ মোট ঋণের এক-তৃতীয়াংশ ছাড়িয়ে যাওয়ায় আমানতকারীদের মনে সংশয় তৈরি হয়েছে। সরকার রাজনৈতিক নিয়োগ বন্ধ ও পেশাদার ব্যবস্থাপনার প্রতিশ্রুতি দিয়েছে, তবে প্রতিশ্রুতির চেয়ে বড় কথা হলো প্রয়োগ। প্রভাবশালী খেলাপিদের বিরুদ্ধে ব্যবস্থা না নিলে সংস্কারের ঘোষণা কাগজেই থেকে যাবে।",
-          "model": "Restoring confidence in the banking sector is now a precondition for economic recovery. With classified loans exceeding one-third of total lending, depositors have grown uneasy. The government has pledged to end political appointments and ensure professional management, but enforcement matters more than promises. Unless action is taken against influential defaulters, reform announcements will remain on paper.",
-          "vocab": [
-            {
-              "w": "পূর্বশর্ত",
-              "m": "precondition"
-            },
-            {
-              "w": "খেলাপি ঋণ",
-              "m": "classified loans"
-            },
-            {
-              "w": "আমানতকারী",
-              "m": "depositor"
-            },
-            {
-              "w": "প্রভাবশালী খেলাপি",
-              "m": "influential defaulter"
-            },
-            {
-              "w": "কাগজেই থেকে যাওয়া",
-              "m": "remain on paper"
-            }
-          ]
-        }
-      ]
+     "dir": "bn2en",
+     "passage": "সড়ক দুর্ঘটনা কমাতে শুধু জরিমানা বাড়ালেই হবে না। চালকের প্রশিক্ষণ, গাড়ির ফিটনেস পরীক্ষা এবং সড়কের নকশা—তিনটিই একসঙ্গে ঠিক করতে হবে। পথচারীর জন্য নিরাপদ পারাপার না থাকলে শহর মানুষের জন্য নয়, গাড়ির জন্য হয়ে ওঠে। আইন প্রয়োগে বৈষম্য থাকলে নিয়মের প্রতি শ্রদ্ধা জন্মায় না।",
+     "model": "Raising fines alone will not reduce road accidents. Driver training, vehicle fitness tests and road design must all be fixed together. Without safe crossings for pedestrians, a city becomes a place for cars, not for people. If enforcement of the law is unequal, respect for rules does not grow.",
+     "vocab": [
+      {
+       "w": "জরিমানা",
+       "m": "fine"
+      },
+      {
+       "w": "ফিটনেস পরীক্ষা",
+       "m": "fitness test"
+      },
+      {
+       "w": "পথচারী",
+       "m": "pedestrian"
+      },
+      {
+       "w": "নিরাপদ পারাপার",
+       "m": "safe crossing"
+      },
+      {
+       "w": "বৈষম্য",
+       "m": "inequality / discrimination"
+      }
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "items": [
+    {
+     "dir": "en2bn",
+     "passage": "Remittance is often praised as a lifeline, yet it also tells a story of separation. Behind every transfer stands a worker who missed a wedding, a birth or a funeral. Policy should therefore do more than count the dollars. It should make migration safer, cheaper and a matter of choice rather than compulsion.",
+     "model": "রেমিট্যান্সকে প্রায়ই জীবনরেখা বলে প্রশংসা করা হয়, তবু এটি বিচ্ছেদের গল্পও বলে। প্রতিটি অর্থ পাঠানোর পেছনে আছেন একজন শ্রমিক, যিনি একটি বিয়ে, জন্ম বা জানাজা মিস করেছেন। তাই নীতির কাজ শুধু ডলার গোনা নয়। অভিবাসনকে নিরাপদ, সস্তা এবং বাধ্যবাধকতার বদলে পছন্দের বিষয় করা উচিত।",
+     "vocab": [
+      {
+       "w": "lifeline",
+       "m": "জীবনরেখা"
+      },
+      {
+       "w": "separation",
+       "m": "বিচ্ছেদ"
+      },
+      {
+       "w": "transfer",
+       "m": "অর্থ পাঠানো"
+      },
+      {
+       "w": "migration",
+       "m": "অভিবাসন"
+      },
+      {
+       "w": "compulsion",
+       "m": "বাধ্যবাধকতা"
+      }
+     ]
+    },
+    {
+     "dir": "bn2en",
+     "passage": "বিদ্যুৎ সাশ্রয় মানে অন্ধকারে থাকা নয়, অপচয় কমানো। অপ্রয়োজনীয় বাতি নেভানো, দক্ষ যন্ত্র ব্যবহার এবং দিনের আলো কাজে লাগানোতেই বড় সাশ্রয় সম্ভব। শিল্পকারখানায় শক্তির হিসাব নিয়মিত নিরীক্ষা করা হলে খরচও কমে। সাশ্রয় করা প্রতিটি ইউনিট নতুন বিদ্যুৎকেন্দ্রের চেয়ে সস্তা।",
+     "model": "Saving electricity does not mean living in darkness; it means reducing waste. Great savings are possible simply by switching off unnecessary lights, using efficient appliances and making use of daylight. If energy use in factories is audited regularly, costs also fall. Every unit saved is cheaper than a new power plant.",
+     "vocab": [
+      {
+       "w": "সাশ্রয়",
+       "m": "saving"
+      },
+      {
+       "w": "অপচয়",
+       "m": "waste"
+      },
+      {
+       "w": "দক্ষ যন্ত্র",
+       "m": "efficient appliance"
+      },
+      {
+       "w": "নিরীক্ষা",
+       "m": "audit"
+      },
+      {
+       "w": "বিদ্যুৎকেন্দ্র",
+       "m": "power plant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "items": [
+    {
+     "dir": "en2bn",
+     "passage": "Democracy is tested not when the majority wins, but when the minority is protected. Courts, a free press and an independent election commission are the guardrails of that protection. If these institutions bend before power, voting becomes a ritual without meaning. Citizens must therefore defend institutions even when they dislike their decisions.",
+     "model": "গণতন্ত্র পরীক্ষিত হয় সংখ্যাগরিষ্ঠের জয়ে নয়, সংখ্যালঘু সুরক্ষিত থাকলে। আদালত, মুক্ত সংবাদমাধ্যম এবং স্বাধীন নির্বাচন কমিশন সেই সুরক্ষার রেলিং। এসব প্রতিষ্ঠান ক্ষমতার সামনে নত হলে ভোট অর্থহীন আচারে পরিণত হয়। তাই নাগরিকদের প্রতিষ্ঠান রক্ষা করতে হবে, তাদের সিদ্ধান্ত অপছন্দ হলেও।",
+     "vocab": [
+      {
+       "w": "majority",
+       "m": "সংখ্যাগরিষ্ঠ"
+      },
+      {
+       "w": "minority",
+       "m": "সংখ্যালঘু"
+      },
+      {
+       "w": "guardrails",
+       "m": "সুরক্ষার রেলিং"
+      },
+      {
+       "w": "bend before power",
+       "m": "ক্ষমতার সামনে নত হওয়া"
+      },
+      {
+       "w": "ritual",
+       "m": "আচার"
+      }
+     ]
+    },
+    {
+     "dir": "bn2en",
+     "passage": "মৎস্য সম্পদ রক্ষায় নিষিদ্ধ সময়ে মাছ ধরা বন্ধ রাখা জরুরি। জাটকা ধরলে সাময়িক লাভ হলেও ভবিষ্যতের ইলিশ কমে যায়। জেলেদের বিকল্প জীবিকা ও সহায়তা না দিলে নিষেধাজ্ঞা টেকে না। নদী ও সাগরের সম্পদ সবার, তাই রক্ষার দায়িত্বও সবার।",
+     "model": "To protect fishery resources, fishing must stop during the banned period. Catching juvenile hilsa brings temporary gain but reduces future hilsa. Unless fishermen are given alternative livelihoods and support, the ban will not hold. The resources of rivers and seas belong to all, so the duty to protect them is also everyone's.",
+     "vocab": [
+      {
+       "w": "মৎস্য সম্পদ",
+       "m": "fishery resources"
+      },
+      {
+       "w": "জাটকা",
+       "m": "juvenile hilsa"
+      },
+      {
+       "w": "সাময়িক লাভ",
+       "m": "temporary gain"
+      },
+      {
+       "w": "বিকল্প জীবিকা",
+       "m": "alternative livelihood"
+      },
+      {
+       "w": "নিষেধাজ্ঞা",
+       "m": "ban"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "items": [
+    {
+     "dir": "en2bn",
+     "passage": "Urbanisation brings jobs and services closer, but it also concentrates risk. A single flooded street can paralyse a capital, and a single fire can expose years of neglected safety rules. Planning must therefore precede construction, not follow disaster. A city that grows without drains, pavements and open spaces grows towards crisis.",
+     "model": "নগরায়ণ চাকরি ও সেবা কাছাকাছি আনে, কিন্তু ঝুঁকিও কেন্দ্রীভূত করে। একটি প্লাবিত রাস্তা রাজধানীকে অচল করতে পারে, একটি অগ্নিকাণ্ড বছরের পর বছর অবহেলিত নিরাপত্তা নিয়ম উন্মোচন করতে পারে। তাই পরিকল্পনা নির্মাণের আগে হতে হবে, দুর্যোগের পরে নয়। ড্রেন, ফুটপাত ও খোলা জায়গা ছাড়া বেড়ে ওঠা শহর সংকটের দিকে বাড়ে।",
+     "vocab": [
+      {
+       "w": "urbanisation",
+       "m": "নগরায়ণ"
+      },
+      {
+       "w": "concentrates risk",
+       "m": "ঝুঁকি কেন্দ্রীভূত করে"
+      },
+      {
+       "w": "paralyse",
+       "m": "অচল করা"
+      },
+      {
+       "w": "neglected",
+       "m": "অবহেলিত"
+      },
+      {
+       "w": "pavements",
+       "m": "ফুটপাত"
+      }
+     ]
+    },
+    {
+     "dir": "bn2en",
+     "passage": "নারীর অর্থনৈতিক ক্ষমতায়ন ছাড়া উন্নয়ন অসম্পূর্ণ থেকে যায়। ঋণ পাওয়া, জমির মালিকানা এবং নিরাপদ কর্মপরিবেশ—তিন ক্ষেত্রেই বাধা দূর করতে হবে। মেয়েদের শিক্ষায় বিনিয়োগের সুফল পরের প্রজন্ম পর্যন্ত পৌঁছায়। সমতা কোনো দয়া নয়, এটি ন্যায়ের দাবি।",
+     "model": "Without women's economic empowerment, development remains incomplete. Barriers must be removed in three areas: access to credit, ownership of land and a safe working environment. The benefits of investing in girls' education reach the next generation. Equality is not charity; it is a demand of justice.",
+     "vocab": [
+      {
+       "w": "ক্ষমতায়ন",
+       "m": "empowerment"
+      },
+      {
+       "w": "মালিকানা",
+       "m": "ownership"
+      },
+      {
+       "w": "কর্মপরিবেশ",
+       "m": "working environment"
+      },
+      {
+       "w": "সুফল",
+       "m": "benefit"
+      },
+      {
+       "w": "দয়া",
+       "m": "charity"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "items": [
+    {
+     "dir": "en2bn",
+     "passage": "Science advances by doubt, not by obedience. A good researcher asks whether the data could be wrong, whether the method was fair and whether another explanation fits better. Such questioning is not disrespect; it is the engine of discovery. Societies that punish curiosity eventually import the knowledge they refused to produce.",
+     "model": "বিজ্ঞান এগোয় সন্দেহ দিয়ে, আনুগত্য দিয়ে নয়। ভালো গবেষক জিজ্ঞাসা করেন তথ্য ভুল হতে পারে কি না, পদ্ধতি ন্যায্য ছিল কি না এবং অন্য ব্যাখ্যা ভালোভাবে মেলে কি না। এমন প্রশ্ন অসম্মান নয়; এটি আবিষ্কারের ইঞ্জিন। যে সমাজ কৌতূহলকে শাস্তি দেয়, সে শেষ পর্যন্ত সেই জ্ঞানই আমদানি করে যা সে তৈরি করতে অস্বীকার করেছিল।",
+     "vocab": [
+      {
+       "w": "doubt",
+       "m": "সন্দেহ"
+      },
+      {
+       "w": "obedience",
+       "m": "আনুগত্য"
+      },
+      {
+       "w": "method",
+       "m": "পদ্ধতি"
+      },
+      {
+       "w": "curiosity",
+       "m": "কৌতূহল"
+      },
+      {
+       "w": "discovery",
+       "m": "আবিষ্কার"
+      }
+     ]
+    },
+    {
+     "dir": "bn2en",
+     "passage": "খাদ্য নিরাপত্তা মানে শুধু গুদামে চাল থাকা নয়। প্রতিটি পরিবারের ক্রয়ক্ষমতা, পুষ্টিকর খাবারের জোগান এবং বাজারে ন্যায্য দাম—সব মিলিয়েই নিরাপত্তা। কৃষক ন্যায্য দাম না পেলে উৎপাদনে আগ্রহ হারান। তাই উৎপাদক ও ভোক্তা দুজনের স্বার্থই রক্ষা করতে হবে।",
+     "model": "Food security does not merely mean having rice in warehouses. It consists of every family's purchasing power, the supply of nutritious food and fair prices in the market. If farmers do not get a fair price, they lose interest in production. The interests of both producers and consumers must therefore be protected.",
+     "vocab": [
+      {
+       "w": "খাদ্য নিরাপত্তা",
+       "m": "food security"
+      },
+      {
+       "w": "গুদাম",
+       "m": "warehouse"
+      },
+      {
+       "w": "ক্রয়ক্ষমতা",
+       "m": "purchasing power"
+      },
+      {
+       "w": "পুষ্টিকর",
+       "m": "nutritious"
+      },
+      {
+       "w": "ভোক্তা",
+       "m": "consumer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "items": [
+    {
+     "dir": "en2bn",
+     "passage": "A constitution is not a museum piece to be admired from a distance. It is a working promise about how power will be used and limited. When that promise is kept, even opponents accept defeat peacefully. When it is broken, every dispute becomes a struggle for survival.",
+     "model": "সংবিধান দূর থেকে প্রশংসা করার জাদুঘরের বস্তু নয়। এটি ক্ষমতা কীভাবে ব্যবহৃত ও সীমিত হবে, সে সম্পর্কে একটি কার্যকর প্রতিশ্রুতি। সেই প্রতিশ্রুতি রক্ষা হলে প্রতিপক্ষও শান্তিপূর্ণভাবে পরাজয় মেনে নেয়। তা ভাঙলে প্রতিটি বিরোধ অস্তিত্বের লড়াইয়ে পরিণত হয়।",
+     "vocab": [
+      {
+       "w": "museum piece",
+       "m": "জাদুঘরের বস্তু"
+      },
+      {
+       "w": "working promise",
+       "m": "কার্যকর প্রতিশ্রুতি"
+      },
+      {
+       "w": "limited",
+       "m": "সীমিত"
+      },
+      {
+       "w": "opponents",
+       "m": "প্রতিপক্ষ"
+      },
+      {
+       "w": "survival",
+       "m": "অস্তিত্ব / টিকে থাকা"
+      }
+     ]
+    },
+    {
+     "dir": "bn2en",
+     "passage": "পরিবেশ দূষণ এখন শুধু শহরের সমস্যা নয়, গ্রামেও পৌঁছেছে। প্লাস্টিক বর্জ্য, অতিরিক্ত সার ও অনিয়ন্ত্রিত ইটভাটা মাটি ও পানি নষ্ট করছে। আইন থাকলেও প্রয়োগ দুর্বল হলে দূষণকারীরা সাহস পায়। পরিষ্কার পরিবেশ ভবিষ্যৎ প্রজন্মের অধিকার।",
+     "model": "Environmental pollution is no longer only a problem of cities; it has reached villages too. Plastic waste, excessive fertiliser and uncontrolled brick kilns are damaging soil and water. Even where laws exist, weak enforcement emboldens polluters. A clean environment is the right of future generations.",
+     "vocab": [
+      {
+       "w": "দূষণ",
+       "m": "pollution"
+      },
+      {
+       "w": "বর্জ্য",
+       "m": "waste"
+      },
+      {
+       "w": "ইটভাটা",
+       "m": "brick kiln"
+      },
+      {
+       "w": "প্রয়োগ",
+       "m": "enforcement"
+      },
+      {
+       "w": "দূষণকারী",
+       "m": "polluter"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "items": [
+    {
+     "dir": "en2bn",
+     "passage": "Punctuality is a small virtue with large consequences. When trains, classes and offices begin on time, people can plan their lives with confidence. Delay, by contrast, taxes the poor most, because they cannot buy their way out of waiting. Respect for time is, in truth, respect for other people.",
+     "model": "সময়ানুবর্তিতা ছোট গুণ হলেও এর পরিণতি বড়। ট্রেন, ক্লাস ও অফিস সময়মতো শুরু হলে মানুষ আস্থা নিয়ে জীবন পরিকল্পনা করতে পারে। বিপরীতে বিলম্ব গরিবের ওপর সবচেয়ে বেশি কর চাপায়, কারণ তারা অর্থ দিয়ে অপেক্ষা থেকে মুক্তি কিনতে পারে না। সময়ের প্রতি শ্রদ্ধা আসলে অন্য মানুষের প্রতি শ্রদ্ধা।",
+     "vocab": [
+      {
+       "w": "punctuality",
+       "m": "সময়ানুবর্তিতা"
+      },
+      {
+       "w": "virtue",
+       "m": "গুণ"
+      },
+      {
+       "w": "consequences",
+       "m": "পরিণতি"
+      },
+      {
+       "w": "delay",
+       "m": "বিলম্ব"
+      },
+      {
+       "w": "confidence",
+       "m": "আস্থা"
+      }
+     ]
+    },
+    {
+     "dir": "bn2en",
+     "passage": "সঞ্চয়ের অভ্যাস ছোট আয় থেকেও শুরু করা যায়। প্রতিদিনের অপ্রয়োজনীয় খরচ কমিয়ে নির্দিষ্ট অঙ্ক আলাদা রাখলেই একটি তহবিল গড়ে ওঠে। জরুরি প্রয়োজনে এই সঞ্চয় ঋণের ফাঁদ থেকে বাঁচায়। আর্থিক শৃঙ্খলা ধনী হওয়ার আগেই শিখতে হয়।",
+     "model": "The habit of saving can begin even from a small income. By cutting unnecessary daily expenses and setting aside a fixed amount, a fund gradually builds up. In an emergency, these savings protect one from the trap of debt. Financial discipline must be learned before one becomes rich.",
+     "vocab": [
+      {
+       "w": "সঞ্চয়",
+       "m": "saving"
+      },
+      {
+       "w": "অপ্রয়োজনীয় খরচ",
+       "m": "unnecessary expense"
+      },
+      {
+       "w": "তহবিল",
+       "m": "fund"
+      },
+      {
+       "w": "ঋণের ফাঁদ",
+       "m": "debt trap"
+      },
+      {
+       "w": "আর্থিক শৃঙ্খলা",
+       "m": "financial discipline"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "items": [
+    {
+     "dir": "en2bn",
+     "passage": "A new year does not change a country by itself; it only offers a clean page. What matters is whether institutions learn from the errors of the year that has passed. For an examinee, the same rule applies with greater force. A resolution without a daily routine is merely a wish dressed as a plan.",
+     "model": "নতুন বছর নিজে থেকে কোনো দেশকে বদলে দেয় না; এটি কেবল একটি পরিষ্কার পৃষ্ঠা উপহার দেয়। আসল কথা হলো, প্রতিষ্ঠানগুলো গত বছরের ভুল থেকে শিক্ষা নেয় কি না। একজন পরীক্ষার্থীর ক্ষেত্রে একই নিয়ম আরও জোরালোভাবে প্রযোজ্য। দৈনিক রুটিন ছাড়া সংকল্প হলো পরিকল্পনার ছদ্মবেশে একটি ইচ্ছা মাত্র।",
+     "vocab": [
+      {
+       "w": "clean page",
+       "m": "পরিষ্কার পৃষ্ঠা"
+      },
+      {
+       "w": "institution",
+       "m": "প্রতিষ্ঠান"
+      },
+      {
+       "w": "examinee",
+       "m": "পরীক্ষার্থী"
+      },
+      {
+       "w": "resolution",
+       "m": "সংকল্প"
+      },
+      {
+       "w": "dressed as",
+       "m": "ছদ্মবেশে"
+      }
+     ]
+    },
+    {
+     "dir": "bn2en",
+     "passage": "সরকারি সেবা ডিজিটাল হলেই নাগরিকের ভোগান্তি শেষ হয় না। সেবাটি সহজ ভাষায়, কম ধাপে এবং মোবাইলেই পাওয়া গেলে তবেই মানুষ অফিসের দ্বারে দ্বারে ঘোরা থেকে মুক্তি পায়। পাশাপাশি যাঁরা প্রযুক্তিতে অভ্যস্ত নন, তাঁদের জন্য সহায়তা কেন্দ্র থাকা জরুরি। নইলে ডিজিটাল ব্যবস্থা নতুন এক বৈষম্য তৈরি করে।",
+     "model": "Public services do not end citizens' suffering merely by going digital. People are freed from running from office to office only when a service is available on a mobile phone, in simple language and in few steps. At the same time, help centres are essential for those who are not used to technology. Otherwise, a digital system creates a new inequality.",
+     "vocab": [
+      {
+       "w": "ভোগান্তি",
+       "m": "suffering / hassle"
+      },
+      {
+       "w": "দ্বারে দ্বারে ঘোরা",
+       "m": "running from office to office"
+      },
+      {
+       "w": "অভ্যস্ত",
+       "m": "used to"
+      },
+      {
+       "w": "সহায়তা কেন্দ্র",
+       "m": "help centre"
+      },
+      {
+       "w": "বৈষম্য",
+       "m": "inequality"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "items": [
+    {
+     "dir": "en2bn",
+     "passage": "Inflation hurts the poor first because food takes the largest share of their income. When prices rise faster than wages, a family quietly cuts protein, medicine and schooling before it cuts anything else. That is why controlling inflation is not only an economic target. It is also a measure of how fairly a society protects its weakest members.",
+     "model": "মূল্যস্ফীতি গরিবকে সবার আগে আঘাত করে, কারণ তাদের আয়ের সবচেয়ে বড় অংশ যায় খাবারে। দাম মজুরির চেয়ে দ্রুত বাড়লে একটি পরিবার অন্য কিছুর আগে নীরবে প্রোটিন, ওষুধ ও পড়াশোনা কমিয়ে দেয়। তাই মূল্যস্ফীতি নিয়ন্ত্রণ শুধু অর্থনৈতিক লক্ষ্য নয়। সমাজ তার দুর্বলতম সদস্যদের কতটা ন্যায্যভাবে রক্ষা করে, তারও একটি মাপকাঠি এটি।",
+     "vocab": [
+      {
+       "w": "inflation",
+       "m": "মূল্যস্ফীতি"
+      },
+      {
+       "w": "share of income",
+       "m": "আয়ের অংশ"
+      },
+      {
+       "w": "wages",
+       "m": "মজুরি"
+      },
+      {
+       "w": "quietly cuts",
+       "m": "নীরবে কমিয়ে দেয়"
+      },
+      {
+       "w": "measure",
+       "m": "মাপকাঠি"
+      }
+     ]
+    },
+    {
+     "dir": "bn2en",
+     "passage": "ব্যাংক খাতে আস্থা একদিনে তৈরি হয় না, কিন্তু একদিনেই ভেঙে যেতে পারে। আমানতকারীর টাকা নিরাপদ না থাকলে মানুষ সঞ্চয় থেকে মুখ ফিরিয়ে নেয়। তখন বিনিয়োগের জন্য দীর্ঘমেয়াদি অর্থের জোগান কমে যায়। তাই খেলাপি ঋণ কমানো ও স্বচ্ছ হিসাব প্রকাশ ব্যাংক সংস্কারের প্রথম শর্ত।",
+     "model": "Trust in the banking sector is not built in a day, but it can break in a day. If depositors' money is not safe, people turn away from saving. The supply of long-term funds for investment then shrinks. Reducing default loans and publishing transparent accounts are therefore the first conditions of banking reform.",
+     "vocab": [
+      {
+       "w": "আস্থা",
+       "m": "trust"
+      },
+      {
+       "w": "আমানতকারী",
+       "m": "depositor"
+      },
+      {
+       "w": "সঞ্চয়",
+       "m": "saving"
+      },
+      {
+       "w": "খেলাপি ঋণ",
+       "m": "default loan"
+      },
+      {
+       "w": "স্বচ্ছ হিসাব",
+       "m": "transparent accounts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "items": [
+    {
+     "dir": "en2bn",
+     "passage": "A river is not merely a channel of water; it is a road, a fishery and a source of fertile silt. When rivers are encroached upon, navigation shrinks and floods become more destructive. Protecting a river therefore means protecting livelihoods far beyond its banks. Development that strangles a river eventually strangles itself.",
+     "model": "নদী কেবল পানির খাল নয়; এটি একটি সড়ক, মৎস্যক্ষেত্র এবং উর্বর পলির উৎস। নদী দখল হয়ে গেলে নৌচলাচল সংকুচিত হয় এবং বন্যা আরও ধ্বংসাত্মক হয়ে ওঠে। তাই নদী রক্ষা মানে তার তীরের অনেক দূরের জীবিকাও রক্ষা করা। যে উন্নয়ন নদীকে শ্বাসরোধ করে, শেষ পর্যন্ত তা নিজেকেই শ্বাসরোধ করে।",
+     "vocab": [
+      {
+       "w": "channel",
+       "m": "খাল / প্রবাহপথ"
+      },
+      {
+       "w": "fertile silt",
+       "m": "উর্বর পলি"
+      },
+      {
+       "w": "encroached upon",
+       "m": "দখল হয়ে যাওয়া"
+      },
+      {
+       "w": "navigation",
+       "m": "নৌচলাচল"
+      },
+      {
+       "w": "strangles",
+       "m": "শ্বাসরোধ করে"
+      }
+     ]
+    },
+    {
+     "dir": "bn2en",
+     "passage": "জলবায়ু পরিবর্তনের অভিঘাত বাংলাদেশে সবচেয়ে বেশি টের পান উপকূলের মানুষ। লবণাক্ত পানি জমিতে ঢুকলে ধানের ফলন কমে, খাবার পানির সংকট বাড়ে। বাঁধ মেরামতের পাশাপাশি লবণসহিষ্ণু জাত ও বৃষ্টির পানি সংরক্ষণ এখন জরুরি। অভিযোজনকে ব্যয় নয়, ভবিষ্যতের বিনিয়োগ হিসেবে দেখতে হবে।",
+     "model": "Coastal people feel the impact of climate change most in Bangladesh. When saline water enters the land, rice yields fall and the crisis of drinking water deepens. Alongside repairing embankments, salt-tolerant varieties and rainwater harvesting are now urgent. Adaptation must be seen not as an expense but as an investment in the future.",
+     "vocab": [
+      {
+       "w": "অভিঘাত",
+       "m": "impact"
+      },
+      {
+       "w": "লবণাক্ত",
+       "m": "saline"
+      },
+      {
+       "w": "ফলন",
+       "m": "yield"
+      },
+      {
+       "w": "লবণসহিষ্ণু জাত",
+       "m": "salt-tolerant variety"
+      },
+      {
+       "w": "অভিযোজন",
+       "m": "adaptation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "dir": "en2bn",
+     "passage": "Good governance begins with a simple habit: decisions must leave a written trail. When files move without reasons recorded, discretion quietly turns into favour. Citizens cannot question what they cannot see. Transparency is therefore not a courtesy of the state; it is a safeguard of the republic.",
+     "model": "সুশাসন শুরু হয় একটি সহজ অভ্যাস দিয়ে: সিদ্ধান্তের লিখিত চিহ্ন থাকতে হবে। কারণ লিপিবদ্ধ না করে নথি চললে বিবেচনামূলক ক্ষমতা নীরবে অনুগ্রহে রূপ নেয়। নাগরিক যা দেখতে পান না, তা নিয়ে প্রশ্নও তুলতে পারেন না। তাই স্বচ্ছতা রাষ্ট্রের সৌজন্য নয়; এটি প্রজাতন্ত্রের একটি সুরক্ষা।",
+     "vocab": [
+      {
+       "w": "governance",
+       "m": "শাসন / সুশাসন"
+      },
+      {
+       "w": "written trail",
+       "m": "লিখিত চিহ্ন"
+      },
+      {
+       "w": "discretion",
+       "m": "বিবেচনামূলক ক্ষমতা"
+      },
+      {
+       "w": "favour",
+       "m": "অনুগ্রহ"
+      },
+      {
+       "w": "safeguard",
+       "m": "সুরক্ষা"
+      }
+     ]
+    },
+    {
+     "dir": "bn2en",
+     "passage": "প্রাথমিক শিক্ষায় ঝরে পড়া কমাতে শুধু ভর্তি বাড়ালেই চলবে না। শিশু কেন স্কুল ছাড়ে, সেই কারণ খুঁজতে হবে—দারিদ্র্য, দূরত্ব, নাকি পাঠ বুঝতে না পারা। শিক্ষকের প্রশিক্ষণ ও মায়ের সচেতনতা একসঙ্গে কাজ করলে ফল মেলে। শিক্ষা শেষ পর্যন্ত একটি সামাজিক চুক্তি।",
+     "model": "To reduce dropout in primary education, merely increasing enrolment will not do. We must find why a child leaves school — poverty, distance, or failure to understand the lessons. Results come when teacher training and mothers' awareness work together. Education is, in the end, a social contract.",
+     "vocab": [
+      {
+       "w": "ঝরে পড়া",
+       "m": "dropout"
+      },
+      {
+       "w": "ভর্তি",
+       "m": "enrolment"
+      },
+      {
+       "w": "সচেতনতা",
+       "m": "awareness"
+      },
+      {
+       "w": "সামাজিক চুক্তি",
+       "m": "social contract"
+      },
+      {
+       "w": "কারণ খোঁজা",
+       "m": "to find the reason"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "dir": "en2bn",
+     "passage": "Artificial intelligence can draft, summarise and translate at remarkable speed, but speed is not judgement. A machine does not know which fact matters to a village, a court or a patient. Human beings must therefore remain answerable for the final decision. Technology should widen our reach, not replace our responsibility.",
+     "model": "কৃত্রিম বুদ্ধিমত্তা অসাধারণ গতিতে খসড়া তৈরি, সারসংক্ষেপ ও অনুবাদ করতে পারে, কিন্তু গতি বিচারবোধ নয়। একটি গ্রাম, আদালত বা রোগীর কাছে কোন তথ্যটি গুরুত্বপূর্ণ, যন্ত্র তা জানে না। তাই চূড়ান্ত সিদ্ধান্তের জন্য মানুষকেই জবাবদিহি করতে হবে। প্রযুক্তির কাজ আমাদের নাগাল বাড়ানো, দায়িত্বের বিকল্প হওয়া নয়।",
+     "vocab": [
+      {
+       "w": "draft",
+       "m": "খসড়া তৈরি করা"
+      },
+      {
+       "w": "summarise",
+       "m": "সারসংক্ষেপ করা"
+      },
+      {
+       "w": "judgement",
+       "m": "বিচারবোধ"
+      },
+      {
+       "w": "answerable",
+       "m": "জবাবদিহি করতে হয় এমন"
+      },
+      {
+       "w": "widen our reach",
+       "m": "নাগাল বাড়ানো"
+      }
+     ]
+    },
+    {
+     "dir": "bn2en",
+     "passage": "রপ্তানি বাড়াতে শুধু তৈরি পোশাকের ওপর নির্ভরতা ঝুঁকিপূর্ণ। ওষুধ, চামড়াজাত পণ্য ও তথ্যপ্রযুক্তি সেবায় বাংলাদেশের সম্ভাবনা বাড়ছে। তবে নতুন বাজারে ঢুকতে মান নিয়ন্ত্রণ ও সময়মতো সরবরাহ অপরিহার্য। বৈচিত্র্যই রপ্তানি খাতের টেকসই পথ।",
+     "model": "Depending only on ready-made garments to raise exports is risky. Bangladesh's potential is growing in pharmaceuticals, leather goods and information-technology services. But to enter new markets, quality control and timely delivery are indispensable. Diversification is the sustainable path for the export sector.",
+     "vocab": [
+      {
+       "w": "নির্ভরতা",
+       "m": "dependence"
+      },
+      {
+       "w": "চামড়াজাত পণ্য",
+       "m": "leather goods"
+      },
+      {
+       "w": "মান নিয়ন্ত্রণ",
+       "m": "quality control"
+      },
+      {
+       "w": "অপরিহার্য",
+       "m": "indispensable"
+      },
+      {
+       "w": "বৈচিত্র্য",
+       "m": "diversification"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "dir": "en2bn",
+     "passage": "Public health succeeds quietly. A vaccinated child, a clean tube-well and a mother who reaches a clinic in time rarely make headlines. Yet these small victories decide whether a nation grows up healthy. Prevention is cheaper than cure, and far kinder.",
+     "model": "জনস্বাস্থ্য নীরবে সফল হয়। টিকা পাওয়া শিশু, পরিষ্কার নলকূপ এবং সময়মতো ক্লিনিকে পৌঁছানো মা খুব কমই শিরোনাম হন। তবু এই ছোট ছোট জয়ই ঠিক করে দেয় একটি জাতি সুস্থভাবে বড় হবে কি না। প্রতিরোধ চিকিৎসার চেয়ে সস্তা, এবং অনেক বেশি মানবিক।",
+     "vocab": [
+      {
+       "w": "public health",
+       "m": "জনস্বাস্থ্য"
+      },
+      {
+       "w": "vaccinated",
+       "m": "টিকা পাওয়া"
+      },
+      {
+       "w": "headlines",
+       "m": "শিরোনাম"
+      },
+      {
+       "w": "prevention",
+       "m": "প্রতিরোধ"
+      },
+      {
+       "w": "cure",
+       "m": "চিকিৎসা / আরোগ্য"
+      }
+     ]
+    },
+    {
+     "dir": "bn2en",
+     "passage": "কৃষিতে যন্ত্রের ব্যবহার বাড়লে উৎপাদন খরচ কমে, কিন্তু ছোট কৃষকের পক্ষে যন্ত্র কেনা কঠিন। ভাড়াভিত্তিক সেবা ও সমবায়ের মাধ্যমে এই বাধা দূর করা যায়। একই সঙ্গে মাটির স্বাস্থ্য রক্ষায় জৈব সারের ব্যবহার বাড়াতে হবে। আধুনিক কৃষি মানে শুধু যন্ত্র নয়, জ্ঞানও।",
+     "model": "Greater use of machinery in agriculture lowers production costs, but buying machines is hard for small farmers. This barrier can be removed through rental services and cooperatives. At the same time, the use of organic fertiliser must increase to protect soil health. Modern agriculture means not only machines, but knowledge as well.",
+     "vocab": [
+      {
+       "w": "উৎপাদন খরচ",
+       "m": "production cost"
+      },
+      {
+       "w": "ভাড়াভিত্তিক সেবা",
+       "m": "rental service"
+      },
+      {
+       "w": "সমবায়",
+       "m": "cooperative"
+      },
+      {
+       "w": "জৈব সার",
+       "m": "organic fertiliser"
+      },
+      {
+       "w": "মাটির স্বাস্থ্য",
+       "m": "soil health"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "dir": "en2bn",
+     "passage": "A free press is often described as the fourth estate, but its real strength lies elsewhere. It forces power to explain itself in public, every single day. Mistakes by journalists deserve criticism, yet the remedy is more reporting, not less freedom. A society that fears questions eventually fears the truth.",
+     "model": "মুক্ত সংবাদমাধ্যমকে প্রায়ই চতুর্থ স্তম্ভ বলা হয়, কিন্তু এর আসল শক্তি অন্য জায়গায়। এটি ক্ষমতাকে প্রতিদিন প্রকাশ্যে নিজের ব্যাখ্যা দিতে বাধ্য করে। সাংবাদিকদের ভুল সমালোচনার যোগ্য, তবু এর প্রতিকার আরও বেশি প্রতিবেদন, কম স্বাধীনতা নয়। যে সমাজ প্রশ্নকে ভয় পায়, সে শেষ পর্যন্ত সত্যকেই ভয় পায়।",
+     "vocab": [
+      {
+       "w": "fourth estate",
+       "m": "চতুর্থ স্তম্ভ"
+      },
+      {
+       "w": "explain itself",
+       "m": "নিজের ব্যাখ্যা দেওয়া"
+      },
+      {
+       "w": "remedy",
+       "m": "প্রতিকার"
+      },
+      {
+       "w": "reporting",
+       "m": "প্রতিবেদন"
+      },
+      {
+       "w": "fears questions",
+       "m": "প্রশ্নকে ভয় পায়"
+      }
+     ]
+    },
+    {
+     "dir": "bn2en",
+     "passage": "নির্বাচন শুধু ভোটের দিনের আয়োজন নয়, এটি আস্থার পরীক্ষা। ভোটার তালিকা নির্ভুল হলে, প্রচারে সমান সুযোগ থাকলে এবং ফলাফল স্বচ্ছভাবে ঘোষিত হলে সেই আস্থা গড়ে ওঠে। পরাজিত পক্ষ ফল মেনে নিলে গণতন্ত্র শক্তিশালী হয়। তাই নির্বাচন কমিশনের নিরপেক্ষতাই সবচেয়ে বড় সম্পদ।",
+     "model": "An election is not merely an arrangement for polling day; it is a test of trust. That trust is built when the voter list is accurate, campaigning offers equal opportunity, and results are declared transparently. Democracy grows stronger when the losing side accepts the result. The Election Commission's neutrality is therefore its greatest asset.",
+     "vocab": [
+      {
+       "w": "আস্থার পরীক্ষা",
+       "m": "test of trust"
+      },
+      {
+       "w": "ভোটার তালিকা",
+       "m": "voter list"
+      },
+      {
+       "w": "নির্ভুল",
+       "m": "accurate"
+      },
+      {
+       "w": "নিরপেক্ষতা",
+       "m": "neutrality"
+      },
+      {
+       "w": "সম্পদ",
+       "m": "asset"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
